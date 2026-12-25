@@ -2,8 +2,8 @@
 
 Performance data packages for [AircraftPerformance][library], one resource bundle per aircraft.
 
-**This repository is private.** The data is taken from licensed flight manuals. Don't publish it, or
-any part of it, in a public repository, release, issue, gist or web service.
+The figures come from the aircraft's flight manuals. Each package cites its manuals by edition and
+page, and holds none of their text. It doesn't replace the approved manual for the aircraft you fly.
 
 ## Choosing aircraft
 
@@ -14,7 +14,11 @@ listed in `Package.swift`.
 ```swift
 dependencies: [
   .package(url: "https://github.com/SF50-TOLD/SF50-Performance.git", from: "3.0.0"),
-  .package(path: "../AircraftData", traits: ["SF50", "SR22"])
+  .package(
+    url: "https://github.com/SF50-TOLD/AircraftData.git",
+    branch: "main",
+    traits: ["SF50", "SR22"]
+  )
 ],
 targets: [
   .target(
@@ -26,8 +30,6 @@ targets: [
   )
 ]
 ```
-
-A dependency by Git URL takes the same `traits:` argument.
 
 `AircraftData.bundles` holds one bundle for each enabled aircraft:
 
