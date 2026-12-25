@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "name": "cargo-pod-takeoff-climb-flaps-20-rate-speed",
+  "type": "polynomial",
+  "variables": [
+    "weight",
+    "altitude"
+  ],
+  "uncertainty_key": "208b-g1000/cargo pod/takeoff climb/flaps 20/rate speed",
+  "equation": {
+    "intercept": 86.18876535370755,
+    "terms": [
+      {
+        "coefficient": -3.96031268191967e-06,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": 7.349943948136007e-05,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": -1.8838698131040498e-07,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": -2.470674946497247e-07,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": 2.3973234340809365e-08,
+        "powers": [
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": 3.038928654406443e-11,
+        "powers": [
+          3,
+          0
+        ]
+      },
+      {
+        "coefficient": 1.4672974425705343e-11,
+        "powers": [
+          2,
+          1
+        ]
+      },
+      {
+        "coefficient": 4.699226640786186e-12,
+        "powers": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficient": -3.509645798373168e-12,
+        "powers": [
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

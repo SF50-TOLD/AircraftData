@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "name": "landing-run-downhill-factor-flaps50",
+  "type": "constant",
+  "variables": [],
+  "uncertainty_key": null,
+  "equation": {
+    "value": 0.27
+  }
+}

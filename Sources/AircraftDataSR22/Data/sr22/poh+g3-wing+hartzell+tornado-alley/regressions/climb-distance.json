@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "name": "climb-distance",
+  "type": "polynomial",
+  "variables": [
+    "altitude"
+  ],
+  "uncertainty_key": "tornado-alley/climb/time fuel distance/distance",
+  "equation": {
+    "intercept": 0.18489721457900998,
+    "terms": [
+      {
+        "coefficient": 0.0015452657864962352,
+        "powers": [
+          1
+        ]
+      },
+      {
+        "coefficient": 5.680935889406461e-08,
+        "powers": [
+          2
+        ]
+      },
+      {
+        "coefficient": 7.508599661061524e-13,
+        "powers": [
+          3
+        ]
+      }
+    ]
+  }
+}

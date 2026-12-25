@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "name": "climb-time",
+  "type": "polynomial",
+  "variables": [
+    "altitude"
+  ],
+  "uncertainty_key": "perspective-touch-plus/climb/time fuel distance/time",
+  "equation": {
+    "intercept": -0.2486123051393374,
+    "terms": [
+      {
+        "coefficient": 0.0011176162243532438,
+        "powers": [
+          1
+        ]
+      },
+      {
+        "coefficient": -4.6413071921590825e-08,
+        "powers": [
+          2
+        ]
+      },
+      {
+        "coefficient": 4.582511323682555e-12,
+        "powers": [
+          3
+        ]
+      }
+    ]
+  }
+}

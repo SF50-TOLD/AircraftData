@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "name": "takeoff-contaminated-moderate-depth-flaps-8-anti-ice-on-vr",
+  "type": "polynomial",
+  "variables": [
+    "altitude",
+    "weight"
+  ],
+  "uncertainty_key": "contaminated-runway-data/takeoff/contaminated/moderate depth/flaps 8/anti-ice on/vr",
+  "equation": {
+    "intercept": 347.1109017102218,
+    "terms": [
+      {
+        "coefficient": -0.0025810574511170403,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": -0.04011706757445559,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": -2.0224582689544637e-08,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": 3.012452111721056e-07,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": 2.14471063639061e-06,
+        "powers": [
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": 2.1374140631432767e-13,
+        "powers": [
+          3,
+          0
+        ]
+      },
+      {
+        "coefficient": 2.1247153698683597e-12,
+        "powers": [
+          2,
+          1
+        ]
+      },
+      {
+        "coefficient": -8.877597742506423e-12,
+        "powers": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficient": -3.547257485547631e-11,
+        "powers": [
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

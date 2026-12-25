@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "name": "no-cargo-pod-takeoff-climb-flaps-20-gradient-speed",
+  "type": "polynomial",
+  "variables": [
+    "weight",
+    "altitude"
+  ],
+  "uncertainty_key": "208b-g1000/no cargo pod/takeoff climb/flaps 20/gradient speed",
+  "equation": {
+    "intercept": 20.516256497133803,
+    "terms": [
+      {
+        "coefficient": 0.005712264868526283,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": 0.00014285481796674735,
+        "powers": [
+          0,
+          1
+        ]
+      }
+    ]
+  }
+}

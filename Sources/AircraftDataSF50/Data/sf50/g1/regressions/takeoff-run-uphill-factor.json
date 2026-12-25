@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "name": "takeoff-run-uphill-factor",
+  "type": "piecewise",
+  "variables": [
+    "weight"
+  ],
+  "uncertainty_key": null,
+  "equation": {
+    "breakpoints": [
+      {
+        "condition": {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 5500.0
+        },
+        "result": {
+          "type": "linear",
+          "slope": 2.000000000000002e-05,
+          "intercept": 0.019999999999999907
+        }
+      },
+      {
+        "condition": {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 6000.0
+        },
+        "result": {
+          "type": "linear",
+          "slope": 2.000000000000002e-05,
+          "intercept": 0.019999999999999907
+        }
+      },
+      {
+        "condition": {
+          "variable": "weight",
+          "operator": ">",
+          "value": 6000.0
+        },
+        "result": {
+          "type": "linear",
+          "slope": 2.000000000000002e-05,
+          "intercept": 0.019999999999999907
+        }
+      }
+    ]
+  }
+}

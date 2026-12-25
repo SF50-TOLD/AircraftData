@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "name": "landing-approach-speeds-vref",
+  "type": "polynomial",
+  "variables": [
+    "altitude",
+    "weight"
+  ],
+  "uncertainty_key": "afm/landing/approach speeds/vref",
+  "equation": {
+    "intercept": 50.07440371406989,
+    "terms": [
+      {
+        "coefficient": -0.0006532251899873108,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": 0.0062776943241977055,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 3.791182590554567e-08,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": 1.3053003340565194e-08,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": -8.39625352255472e-08,
+        "powers": [
+          0,
+          2
+        ]
+      }
+    ]
+  }
+}

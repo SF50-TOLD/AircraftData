@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "name": "no-cargo-pod-balked-landing-speed",
+  "type": "polynomial",
+  "variables": [
+    "weight",
+    "altitude"
+  ],
+  "uncertainty_key": "208b-g1000/no cargo pod/balked landing/speed",
+  "equation": {
+    "intercept": 67.68717192240338,
+    "terms": [
+      {
+        "coefficient": -3.858258784779329e-06,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": -6.433171102309929e-05,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 4.3661257466983165e-07,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": -8.740250892687105e-08,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": -7.619126165059943e-08,
+        "powers": [
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": -2.6544235603640854e-11,
+        "powers": [
+          3,
+          0
+        ]
+      },
+      {
+        "coefficient": 5.399280724131044e-12,
+        "powers": [
+          2,
+          1
+        ]
+      },
+      {
+        "coefficient": 7.10658879415888e-12,
+        "powers": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficient": 8.824784746907311e-13,
+        "powers": [
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

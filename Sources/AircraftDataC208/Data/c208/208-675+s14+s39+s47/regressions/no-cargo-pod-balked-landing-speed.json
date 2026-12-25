@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "name": "no-cargo-pod-balked-landing-speed",
+  "type": "polynomial",
+  "variables": [
+    "weight",
+    "altitude"
+  ],
+  "uncertainty_key": "208-675/no cargo pod/balked landing/speed",
+  "equation": {
+    "intercept": 78.01862263691356,
+    "terms": [
+      {
+        "coefficient": 4.895126607372968e-05,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": -0.0002646467884487213,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 1.0242958685288091e-07,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": 2.7669376207415292e-08,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": -3.295469895650645e-08,
+        "powers": [
+          0,
+          2
+        ]
+      }
+    ]
+  }
+}

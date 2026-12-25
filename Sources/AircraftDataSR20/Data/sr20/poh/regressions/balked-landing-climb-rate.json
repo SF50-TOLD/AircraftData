@@ -1,0 +1,80 @@
+{
+  "version": "1.0",
+  "name": "balked-landing-climb-rate",
+  "type": "polynomial",
+  "variables": [
+    "weight",
+    "altitude",
+    "temperature"
+  ],
+  "uncertainty_key": "poh/balked landing/rate",
+  "equation": {
+    "intercept": 2516.10334552783,
+    "terms": [
+      {
+        "coefficient": -0.5761822768002959,
+        "powers": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": -0.11058614458153682,
+        "powers": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": -5.414918195005279,
+        "powers": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 1.759204055084902e-05,
+        "powers": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": 0.0008323033848949521,
+        "powers": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": -1.5334007042489537e-07,
+        "powers": [
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": -8.260688354836289e-05,
+        "powers": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": -0.00034520907264461766,
+        "powers": [
+          0,
+          0,
+          2
+        ]
+      }
+    ]
+  }
+}

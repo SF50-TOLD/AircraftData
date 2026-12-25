@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "name": "vref-flaps50",
+  "type": "piecewise",
+  "variables": [
+    "weight"
+  ],
+  "uncertainty_key": null,
+  "equation": {
+    "breakpoints": [
+      {
+        "condition": {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 4500.0
+        },
+        "result": {
+          "type": "linear",
+          "slope": 0.01,
+          "intercept": 42.0
+        }
+      },
+      {
+        "condition": {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 5000.0
+        },
+        "result": {
+          "type": "linear",
+          "slope": 0.008,
+          "intercept": 51.0
+        }
+      },
+      {
+        "condition": {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 5550.0
+        },
+        "result": {
+          "type": "linear",
+          "slope": 0.00909090909090909,
+          "intercept": 45.54545454545455
+        }
+      },
+      {
+        "condition": {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 6000.0
+        },
+        "result": {
+          "type": "linear",
+          "slope": 0.008888888888888889,
+          "intercept": 46.666666666666664
+        }
+      },
+      {
+        "condition": {
+          "variable": "weight",
+          "operator": ">",
+          "value": 6000.0
+        },
+        "result": {
+          "type": "linear",
+          "slope": 0.008888888888888889,
+          "intercept": 46.666666666666664
+        }
+      }
+    ]
+  }
+}

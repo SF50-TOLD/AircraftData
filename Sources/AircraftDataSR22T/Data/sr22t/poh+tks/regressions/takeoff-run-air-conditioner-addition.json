@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "name": "takeoff-run-air-conditioner-addition",
+  "type": "constant",
+  "variables": [],
+  "uncertainty_key": null,
+  "equation": {
+    "value": 100.0
+  }
+}

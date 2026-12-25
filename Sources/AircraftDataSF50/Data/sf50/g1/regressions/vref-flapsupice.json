@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "name": "vref-flapsupice",
+  "type": "piecewise",
+  "variables": [
+    "weight"
+  ],
+  "uncertainty_key": null,
+  "equation": {
+    "breakpoints": [
+      {
+        "condition": {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 4500.0
+        },
+        "result": {
+          "type": "linear",
+          "slope": 0.014,
+          "intercept": 59.0
+        }
+      },
+      {
+        "condition": {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 5000.0
+        },
+        "result": {
+          "type": "linear",
+          "slope": 0.012,
+          "intercept": 68.0
+        }
+      },
+      {
+        "condition": {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 5550.0
+        },
+        "result": {
+          "type": "linear",
+          "slope": 0.012727272727272728,
+          "intercept": 64.36363636363636
+        }
+      },
+      {
+        "condition": {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 6000.0
+        },
+        "result": {
+          "type": "linear",
+          "slope": 0.011111111111111112,
+          "intercept": 73.33333333333333
+        }
+      },
+      {
+        "condition": {
+          "variable": "weight",
+          "operator": ">",
+          "value": 6000.0
+        },
+        "result": {
+          "type": "linear",
+          "slope": 0.011111111111111112,
+          "intercept": 73.33333333333333
+        }
+      }
+    ]
+  }
+}

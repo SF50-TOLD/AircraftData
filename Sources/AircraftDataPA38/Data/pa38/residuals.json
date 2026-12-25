@@ -1,0 +1,5858 @@
+{
+  "tomahawk/takeoff-ground-roll-flaps-0/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.7101,
+    "max_underprediction": 1.7101,
+    "max_overprediction": 1.7101,
+    "domain": {
+      "altitude": [
+        0.0,
+        7000.0
+      ],
+      "temperature": [
+        -30.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            1000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            3000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            4000.0,
+            5200.000000000017
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            5200.000000000017,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -30.0,
+            -18.2076
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            -18.2076,
+            0.5172
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            0.5172,
+            6.548
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            6.548,
+            10.3873
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            10.3873,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        }
+      ]
+    }
+  },
+  "tomahawk/takeoff-ground-roll-flaps-0/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.7101,
+    "max_underprediction": 1.7101,
+    "max_overprediction": 1.7101,
+    "domain": {
+      "takeoff-ground-roll-flaps-0-altitude": [
+        -258.3856,
+        -50.3681
+      ],
+      "headwind": [
+        0.0,
+        15.0
+      ]
+    },
+    "bins": {
+      "takeoff-ground-roll-flaps-0-altitude": [
+        {
+          "range": [
+            -258.3856,
+            -233.7928
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            -233.7928,
+            -191.4804
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            -191.4804,
+            -155.1086
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            -155.1086,
+            -120.9059
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            -120.9059,
+            -50.3681
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            1.25
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            1.25,
+            2.1875
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            2.1875,
+            3.4375
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            3.4375,
+            7.5
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        },
+        {
+          "range": [
+            7.5,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7101
+        }
+      ]
+    }
+  },
+  "tomahawk/takeoff-ground-roll-flaps-0/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "takeoff-ground-roll-flaps-0-headwind": [
+        -257.9911,
+        -52.226
+      ],
+      "tailwind": [
+        0.0,
+        5.2468
+      ]
+    },
+    "bins": {
+      "takeoff-ground-roll-flaps-0-headwind": [
+        {
+          "range": [
+            -257.9911,
+            -206.4125
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            -206.4125,
+            -172.2099
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            -172.2099,
+            -155.1086
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            -155.1086,
+            -125.7639
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            -125.7639,
+            -52.226
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            0.6524
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            0.6524,
+            1.1417
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            1.1417,
+            2.228719999999983
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            2.228719999999983,
+            5.1058
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            5.1058,
+            5.2468
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "tomahawk/takeoff-distance-flaps-0/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.7181,
+    "max_underprediction": 1.7181,
+    "max_overprediction": 1.7181,
+    "domain": {
+      "altitude": [
+        0.0,
+        7000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            1000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            3000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            4000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            5000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            -20.0,
+            -0.4914
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            -0.4914,
+            5.4054
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            5.4054,
+            13.3503
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            13.3503,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        }
+      ]
+    }
+  },
+  "tomahawk/takeoff-distance-flaps-0/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.7181,
+    "max_underprediction": 1.7181,
+    "max_overprediction": 1.7181,
+    "domain": {
+      "takeoff-distance-flaps-0-altitude": [
+        -254.5273,
+        -64.2342
+      ],
+      "headwind": [
+        0.0,
+        15.0
+      ]
+    },
+    "bins": {
+      "takeoff-distance-flaps-0-altitude": [
+        {
+          "range": [
+            -254.5273,
+            -219.5835
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            -219.5835,
+            -186.3157
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            -186.3157,
+            -150.8579
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            -150.8579,
+            -131.1196
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            -131.1196,
+            -64.2342
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            1.25
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            1.25,
+            3.000000000000007
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            3.000000000000007,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            5.0,
+            12.5
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        },
+        {
+          "range": [
+            12.5,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7181
+        }
+      ]
+    }
+  },
+  "tomahawk/takeoff-distance-flaps-0/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 20.0,
+    "max_underprediction": 20.0,
+    "max_overprediction": 20.0,
+    "domain": {
+      "takeoff-distance-flaps-0-headwind": [
+        -254.279,
+        -64.6182
+      ],
+      "tailwind": [
+        0.0,
+        5.0
+      ]
+    },
+    "bins": {
+      "takeoff-distance-flaps-0-headwind": [
+        {
+          "range": [
+            -254.279,
+            -202.4021
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        },
+        {
+          "range": [
+            -202.4021,
+            -185.2207
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        },
+        {
+          "range": [
+            -185.2207,
+            -145.7849
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        },
+        {
+          "range": [
+            -145.7849,
+            -114.8481
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        },
+        {
+          "range": [
+            -114.8481,
+            -64.6182
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            0.7604
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        },
+        {
+          "range": [
+            0.7604,
+            1.3308
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        },
+        {
+          "range": [
+            1.3308,
+            1.5209
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        },
+        {
+          "range": [
+            1.5209,
+            4.3971
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        },
+        {
+          "range": [
+            4.3971,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        }
+      ]
+    }
+  },
+  "tomahawk/takeoff-ground-roll-flaps-21/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.8161,
+    "max_underprediction": 1.8161,
+    "max_overprediction": 1.8161,
+    "domain": {
+      "altitude": [
+        0.0,
+        7000.0
+      ],
+      "temperature": [
+        -30.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        },
+        {
+          "range": [
+            2000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        },
+        {
+          "range": [
+            3000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        },
+        {
+          "range": [
+            6000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -30.0,
+            -23.8246
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        },
+        {
+          "range": [
+            -23.8246,
+            -10.1073
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        },
+        {
+          "range": [
+            -10.1073,
+            -0.8367
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        },
+        {
+          "range": [
+            -0.8367,
+            12.0679
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        },
+        {
+          "range": [
+            12.0679,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        }
+      ]
+    }
+  },
+  "tomahawk/takeoff-ground-roll-flaps-21/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.8161,
+    "max_underprediction": 1.8161,
+    "max_overprediction": 1.8161,
+    "domain": {
+      "takeoff-ground-roll-flaps-21-altitude": [
+        -264.2985,
+        -45.5621
+      ],
+      "headwind": [
+        0.0,
+        15.0
+      ]
+    },
+    "bins": {
+      "takeoff-ground-roll-flaps-21-altitude": [
+        {
+          "range": [
+            -264.2985,
+            -233.8535
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        },
+        {
+          "range": [
+            -233.8535,
+            -191.6536
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        },
+        {
+          "range": [
+            -191.6536,
+            -155.3312
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        },
+        {
+          "range": [
+            -155.3312,
+            -119.0088
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        },
+        {
+          "range": [
+            -119.0088,
+            -45.5621
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        },
+        {
+          "range": [
+            5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        },
+        {
+          "range": [
+            10.0,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8161
+        }
+      ]
+    }
+  },
+  "tomahawk/takeoff-ground-roll-flaps-21/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "takeoff-ground-roll-flaps-21-headwind": [
+        -264.2985,
+        -46.0571
+      ],
+      "tailwind": [
+        0.0,
+        5.0
+      ]
+    },
+    "bins": {
+      "takeoff-ground-roll-flaps-21-headwind": [
+        {
+          "range": [
+            -264.2985,
+            -210.528
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            -210.528,
+            -189.81051999999997
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            -189.81051999999997,
+            -182.4382
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            -182.4382,
+            -119.9556
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            -119.9556,
+            -46.0571
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            1.0037
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            1.0037,
+            1.5056
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            1.5056,
+            1.882
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            1.882,
+            2.0075
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            2.0075,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "tomahawk/takeoff-distance-flaps-21/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.819,
+    "max_underprediction": 1.819,
+    "max_overprediction": 1.819,
+    "domain": {
+      "altitude": [
+        0.0,
+        7000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        },
+        {
+          "range": [
+            1000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        },
+        {
+          "range": [
+            3000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        },
+        {
+          "range": [
+            4000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        },
+        {
+          "range": [
+            5000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        },
+        {
+          "range": [
+            -20.0,
+            0.4458
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        },
+        {
+          "range": [
+            0.4458,
+            5.8198
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        },
+        {
+          "range": [
+            5.8198,
+            17.4999
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        },
+        {
+          "range": [
+            17.4999,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        }
+      ]
+    }
+  },
+  "tomahawk/takeoff-distance-flaps-21/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.819,
+    "max_underprediction": 1.819,
+    "max_overprediction": 1.819,
+    "domain": {
+      "takeoff-distance-flaps-21-altitude": [
+        -243.1781,
+        -56.4953
+      ],
+      "headwind": [
+        0.0,
+        15.0
+      ]
+    },
+    "bins": {
+      "takeoff-distance-flaps-21-altitude": [
+        {
+          "range": [
+            -243.1781,
+            -202.4857
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        },
+        {
+          "range": [
+            -202.4857,
+            -168.2581
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        },
+        {
+          "range": [
+            -168.2581,
+            -131.2196
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        },
+        {
+          "range": [
+            -131.2196,
+            -113.1482
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        },
+        {
+          "range": [
+            -113.1482,
+            -56.4953
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        },
+        {
+          "range": [
+            5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        },
+        {
+          "range": [
+            10.0,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.819
+        }
+      ]
+    }
+  },
+  "tomahawk/takeoff-distance-flaps-21/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 20.0,
+    "max_underprediction": 20.0,
+    "max_overprediction": 20.0,
+    "domain": {
+      "takeoff-distance-flaps-21-headwind": [
+        -238.9544,
+        -56.8753
+      ],
+      "tailwind": [
+        0.0,
+        5.0
+      ]
+    },
+    "bins": {
+      "takeoff-distance-flaps-21-headwind": [
+        {
+          "range": [
+            -238.9544,
+            -214.5955
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        },
+        {
+          "range": [
+            -214.5955,
+            -192.0444
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        },
+        {
+          "range": [
+            -192.0444,
+            -169.51204
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        },
+        {
+          "range": [
+            -169.51204,
+            -129.7246
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        },
+        {
+          "range": [
+            -129.7246,
+            -56.8753
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            2.045440000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        },
+        {
+          "range": [
+            2.045440000000002,
+            2.5568
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        },
+        {
+          "range": [
+            2.5568,
+            4.5275
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        },
+        {
+          "range": [
+            4.5275,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 20.0
+        }
+      ]
+    }
+  },
+  "tomahawk/climb-rate/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.8373,
+    "max_underprediction": 1.8373,
+    "max_overprediction": 1.8373,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8373
+        },
+        {
+          "range": [
+            2000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8373
+        },
+        {
+          "range": [
+            5000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8373
+        },
+        {
+          "range": [
+            7000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8373
+        },
+        {
+          "range": [
+            10000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8373
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -20.5118
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8373
+        },
+        {
+          "range": [
+            -20.5118,
+            -5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8373
+        },
+        {
+          "range": [
+            -5.0,
+            0.3666
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8373
+        },
+        {
+          "range": [
+            0.3666,
+            11.7947
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8373
+        },
+        {
+          "range": [
+            11.7947,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8373
+        }
+      ]
+    }
+  },
+  "tomahawk/climb-rate/rate": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "climb-rate-altitude": [
+        -333.2101,
+        -41.5569
+      ]
+    },
+    "bins": {
+      "climb-rate-altitude": [
+        {
+          "range": [
+            -333.2101,
+            -292.24108
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            -292.24108,
+            -222.28275999999997
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            -222.28275999999997,
+            -152.32434000000003
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            -152.32434000000003,
+            -82.36595999999996
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            -82.36595999999996,
+            -41.5569
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "tomahawk/climb-time/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.8187,
+    "max_underprediction": 1.8187,
+    "max_overprediction": 1.8187,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            4000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            7000.0,
+            9000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            9000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -17.0969
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            -17.0969,
+            3.125
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            3.125,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            10.0,
+            31.5311
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            31.5311,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        }
+      ]
+    }
+  },
+  "tomahawk/climb-time/time": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.5,
+    "max_underprediction": 0.5,
+    "max_overprediction": 0.5,
+    "domain": {
+      "climb-time-altitude": [
+        -334.9056,
+        -61.0259
+      ]
+    },
+    "bins": {
+      "climb-time-altitude": [
+        {
+          "range": [
+            -334.9056,
+            -274.60068
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -274.60068,
+            -218.83473999999995
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -218.83473999999995,
+            -133.14566
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -133.14566,
+            -94.38162
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -94.38162,
+            -61.0259
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ]
+    }
+  },
+  "tomahawk/climb-fuel/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.8202,
+    "max_underprediction": 1.8202,
+    "max_overprediction": 1.8202,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8202
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8202
+        },
+        {
+          "range": [
+            4000.0,
+            6599.9999999999945
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8202
+        },
+        {
+          "range": [
+            6599.9999999999945,
+            9000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8202
+        },
+        {
+          "range": [
+            9000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8202
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -19.4626
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8202
+        },
+        {
+          "range": [
+            -19.4626,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8202
+        },
+        {
+          "range": [
+            5.0,
+            10.7762
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8202
+        },
+        {
+          "range": [
+            10.7762,
+            31.5311
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8202
+        },
+        {
+          "range": [
+            31.5311,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8202
+        }
+      ]
+    }
+  },
+  "tomahawk/climb-fuel/fuel": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.1,
+    "max_underprediction": 0.1,
+    "max_overprediction": 0.1,
+    "domain": {
+      "climb-fuel-altitude": [
+        -335.0004,
+        -61.0259
+      ]
+    },
+    "bins": {
+      "climb-fuel-altitude": [
+        {
+          "range": [
+            -335.0004,
+            -295.09026
+          ],
+          "rmse": 0.0,
+          "max_error": 0.1
+        },
+        {
+          "range": [
+            -295.09026,
+            -229.79322
+          ],
+          "rmse": 0.0,
+          "max_error": 0.1
+        },
+        {
+          "range": [
+            -229.79322,
+            -164.49608
+          ],
+          "rmse": 0.0,
+          "max_error": 0.1
+        },
+        {
+          "range": [
+            -164.49608,
+            -99.19903999999997
+          ],
+          "rmse": 0.0,
+          "max_error": 0.1
+        },
+        {
+          "range": [
+            -99.19903999999997,
+            -61.0259
+          ],
+          "rmse": 0.0,
+          "max_error": 0.1
+        }
+      ]
+    }
+  },
+  "tomahawk/climb-distance/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.8187,
+    "max_underprediction": 1.8187,
+    "max_overprediction": 1.8187,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            4000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            7000.0,
+            9000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            9000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -17.0969
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            -17.0969,
+            3.125
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            3.125,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            10.0,
+            31.5311
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        },
+        {
+          "range": [
+            31.5311,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8187
+        }
+      ]
+    }
+  },
+  "tomahawk/climb-distance/distance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.5,
+    "max_underprediction": 0.5,
+    "max_overprediction": 0.5,
+    "domain": {
+      "climb-distance-altitude": [
+        -334.4443,
+        -61.0259
+      ]
+    },
+    "bins": {
+      "climb-distance-altitude": [
+        {
+          "range": [
+            -334.4443,
+            -294.60356
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -294.60356,
+            -243.00222
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -243.00222,
+            -164.24228
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -164.24228,
+            -112.64093999999999
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -112.64093999999999,
+            -61.0259
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ]
+    }
+  },
+  "tomahawk/landing-ground-roll/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.803,
+    "max_underprediction": 1.803,
+    "max_overprediction": 1.803,
+    "domain": {
+      "altitude": [
+        0.0,
+        7000.0
+      ],
+      "temperature": [
+        -20.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        },
+        {
+          "range": [
+            1000.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        },
+        {
+          "range": [
+            4000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        },
+        {
+          "range": [
+            5000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -20.0,
+            -10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        },
+        {
+          "range": [
+            -10.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        },
+        {
+          "range": [
+            10.0,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        },
+        {
+          "range": [
+            20.0,
+            30.266780000000004
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        },
+        {
+          "range": [
+            30.266780000000004,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        }
+      ]
+    }
+  },
+  "tomahawk/landing-ground-roll/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.803,
+    "max_underprediction": 1.803,
+    "max_overprediction": 1.803,
+    "domain": {
+      "landing-ground-roll-altitude": [
+        -245.0128,
+        -63.7036
+      ],
+      "headwind": [
+        0.0,
+        10.0
+      ]
+    },
+    "bins": {
+      "landing-ground-roll-altitude": [
+        {
+          "range": [
+            -245.0128,
+            -236.5444
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        },
+        {
+          "range": [
+            -236.5444,
+            -199.097
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        },
+        {
+          "range": [
+            -199.097,
+            -171.0084
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        },
+        {
+          "range": [
+            -171.0084,
+            -142.6639
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        },
+        {
+          "range": [
+            -142.6639,
+            -63.7036
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        },
+        {
+          "range": [
+            5.0,
+            7.3619
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        },
+        {
+          "range": [
+            7.3619,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.803
+        }
+      ]
+    }
+  },
+  "tomahawk/landing-ground-roll/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 2.5,
+    "max_underprediction": 2.5,
+    "max_overprediction": 2.5,
+    "domain": {
+      "landing-ground-roll-headwind": [
+        -243.9449,
+        -63.7036
+      ],
+      "tailwind": [
+        0.0,
+        4.0706
+      ]
+    },
+    "bins": {
+      "landing-ground-roll-headwind": [
+        {
+          "range": [
+            -243.9449,
+            -171.8249
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -171.8249,
+            -140.76
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -140.76,
+            -110.3146
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -110.3146,
+            -108.5116
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -108.5116,
+            -63.7036
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            0.6249600000000015
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            0.6249600000000015,
+            1.0416
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            1.0416,
+            2.176020000000003
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            2.176020000000003,
+            4.0706
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ]
+    }
+  },
+  "tomahawk/landing-ground-roll-outboard-inboard/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.8162,
+    "max_underprediction": 1.8162,
+    "max_overprediction": 1.8162,
+    "domain": {
+      "altitude": [
+        0.0,
+        8000.0
+      ],
+      "temperature": [
+        -20.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -20.0,
+            -10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        },
+        {
+          "range": [
+            -10.0,
+            6.719680000000006
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        },
+        {
+          "range": [
+            6.719680000000006,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        },
+        {
+          "range": [
+            10.0,
+            28.7427
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        },
+        {
+          "range": [
+            28.7427,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        }
+      ]
+    }
+  },
+  "tomahawk/landing-ground-roll-outboard-inboard/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.8162,
+    "max_underprediction": 1.8162,
+    "max_overprediction": 1.8162,
+    "domain": {
+      "landing-ground-roll-outboard-inboard-altitude": [
+        -183.878,
+        -65.482
+      ],
+      "headwind": [
+        0.0,
+        15.0
+      ]
+    },
+    "bins": {
+      "landing-ground-roll-outboard-inboard-altitude": [
+        {
+          "range": [
+            -183.878,
+            -174.5144
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        },
+        {
+          "range": [
+            -174.5144,
+            -154.9742
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        },
+        {
+          "range": [
+            -154.9742,
+            -138.13
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        },
+        {
+          "range": [
+            -138.13,
+            -120.0102
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        },
+        {
+          "range": [
+            -120.0102,
+            -65.482
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        },
+        {
+          "range": [
+            5.0,
+            8.8846
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        },
+        {
+          "range": [
+            8.8846,
+            11.8862
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        },
+        {
+          "range": [
+            11.8862,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8162
+        }
+      ]
+    }
+  },
+  "tomahawk/landing-ground-roll-outboard-inboard/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "landing-ground-roll-outboard-inboard-headwind": [
+        -174.561,
+        -65.482
+      ],
+      "tailwind": [
+        0.0,
+        4.6522
+      ]
+    },
+    "bins": {
+      "landing-ground-roll-outboard-inboard-headwind": [
+        {
+          "range": [
+            -174.561,
+            -138.13
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            -138.13,
+            -118.9382
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            -118.9382,
+            -102.8826
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            -102.8826,
+            -101.0664
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            -101.0664,
+            -65.482
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            1.0709
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            1.0709,
+            3.4021
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            3.4021,
+            4.6522
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "tomahawk/landing-distance/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.716,
+    "max_underprediction": 1.716,
+    "max_overprediction": 1.716,
+    "domain": {
+      "altitude": [
+        0.0,
+        7000.0
+      ],
+      "temperature": [
+        -20.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            1000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            3000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            6000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -20.0,
+            -16.6386
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            -16.6386,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            5.0,
+            10.6402
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            10.6402,
+            15.1216
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            15.1216,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        }
+      ]
+    }
+  },
+  "tomahawk/landing-distance/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.716,
+    "max_underprediction": 1.716,
+    "max_overprediction": 1.716,
+    "domain": {
+      "landing-distance-altitude": [
+        -290.8108,
+        -84.2142
+      ],
+      "headwind": [
+        0.0,
+        10.0
+      ]
+    },
+    "bins": {
+      "landing-distance-altitude": [
+        {
+          "range": [
+            -290.8108,
+            -270.6123
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            -270.6123,
+            -228.9442
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            -228.9442,
+            -222.1708
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            -222.1708,
+            -194.941
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            -194.941,
+            -84.2142
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            4.88
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            4.88,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            5.0,
+            6.8276
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            6.8276,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        }
+      ]
+    }
+  },
+  "tomahawk/landing-distance/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 2.5,
+    "max_underprediction": 2.5,
+    "max_overprediction": 2.5,
+    "domain": {
+      "landing-distance-headwind": [
+        -290.8108,
+        -84.8118
+      ],
+      "tailwind": [
+        0.0,
+        2.482
+      ]
+    },
+    "bins": {
+      "landing-distance-headwind": [
+        {
+          "range": [
+            -290.8108,
+            -230.7007
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -230.7007,
+            -195.75923999999998
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -195.75923999999998,
+            -155.1123
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -155.1123,
+            -153.70982
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -153.70982,
+            -84.8118
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            1.0663
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            1.0663,
+            2.482
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ]
+    }
+  },
+  "tomahawk/landing-distance-outboard-inboard/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.8234,
+    "max_underprediction": 1.8234,
+    "max_overprediction": 1.8234,
+    "domain": {
+      "altitude": [
+        0.0,
+        8000.0
+      ],
+      "temperature": [
+        -20.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -20.0,
+            -16.5
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        },
+        {
+          "range": [
+            -16.5,
+            -10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        },
+        {
+          "range": [
+            -10.0,
+            3.8991
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        },
+        {
+          "range": [
+            3.8991,
+            22.911800000000007
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        },
+        {
+          "range": [
+            22.911800000000007,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        }
+      ]
+    }
+  },
+  "tomahawk/landing-distance-outboard-inboard/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.8234,
+    "max_underprediction": 1.8234,
+    "max_overprediction": 1.8234,
+    "domain": {
+      "landing-distance-outboard-inboard-altitude": [
+        -211.182,
+        -64.9477
+      ],
+      "headwind": [
+        0.0,
+        15.0
+      ]
+    },
+    "bins": {
+      "landing-distance-outboard-inboard-altitude": [
+        {
+          "range": [
+            -211.182,
+            -187.2917
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        },
+        {
+          "range": [
+            -187.2917,
+            -174.714
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        },
+        {
+          "range": [
+            -174.714,
+            -149.7183
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        },
+        {
+          "range": [
+            -149.7183,
+            -132.6918
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        },
+        {
+          "range": [
+            -132.6918,
+            -64.9477
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        },
+        {
+          "range": [
+            5.0,
+            9.481
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        },
+        {
+          "range": [
+            9.481,
+            10.333980000000004
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        },
+        {
+          "range": [
+            10.333980000000004,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8234
+        }
+      ]
+    }
+  },
+  "tomahawk/landing-distance-outboard-inboard/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "landing-distance-outboard-inboard-headwind": [
+        -211.182,
+        -65.071
+      ],
+      "tailwind": [
+        0.0,
+        3.1158
+      ]
+    },
+    "bins": {
+      "landing-distance-outboard-inboard-headwind": [
+        {
+          "range": [
+            -211.182,
+            -157.32648
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            -157.32648,
+            -137.20266
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            -137.20266,
+            -117.0548
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            -117.0548,
+            -115.2314
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            -115.2314,
+            -65.071
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            0.17832000000000095
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            0.17832000000000095,
+            0.8916
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            0.8916,
+            1.671
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            1.671,
+            3.1158
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "tomahawk/takeoff-speeds-flaps-0/liftoff": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "tomahawk/takeoff-speeds-flaps-0/obstacle": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "tomahawk/takeoff-speeds-flaps-21/liftoff": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "tomahawk/takeoff-speeds-flaps-21/obstacle": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "tomahawk/climb-speed/best-rate": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "tomahawk/approach-speed/flaps-34-outboard": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "tomahawk/approach-speed/flaps-34-outboard-inboard": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "tomahawk/cruise/engine rpm": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "altitude": [
+        0.0,
+        12000.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            65.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ],
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            2000.0,
+            5600.000000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            5600.000000000002,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            8000.0,
+            9526.437120000002
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            9526.437120000002,
+            12000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "tomahawk/speed-power-best-power/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.7184,
+    "max_underprediction": 1.7184,
+    "max_overprediction": 1.7184,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            3000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            5000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            8000.0,
+            11000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            11000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -28.9355
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            -28.9355,
+            -24.357
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            -24.357,
+            0.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            0.0,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            20.0,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        }
+      ]
+    }
+  },
+  "tomahawk/cruise/best power/true airspeed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.5,
+    "max_underprediction": 0.5,
+    "max_overprediction": 0.5,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "speed-power-best-power-altitude": [
+        -325.846,
+        -66.9017
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            65.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ],
+      "speed-power-best-power-altitude": [
+        {
+          "range": [
+            -325.846,
+            -257.60832
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -257.60832,
+            -216.67333999999997
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -216.67333999999997,
+            -145.0372
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -145.0372,
+            -83.63477999999995
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -83.63477999999995,
+            -66.9017
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ]
+    }
+  },
+  "tomahawk/full-throttle-best-power/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.7184,
+    "max_underprediction": 1.7184,
+    "max_overprediction": 1.7184,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            3000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            5000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            8000.0,
+            11000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            11000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -28.9355
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            -28.9355,
+            -24.357
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            -24.357,
+            0.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            0.0,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        },
+        {
+          "range": [
+            20.0,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7184
+        }
+      ]
+    }
+  },
+  "tomahawk/cruise/full throttle/true airspeed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.5,
+    "max_underprediction": 0.5,
+    "max_overprediction": 0.5,
+    "domain": {
+      "full-throttle-best-power-altitude": [
+        -325.6601,
+        -67.3217
+      ]
+    },
+    "bins": {
+      "full-throttle-best-power-altitude": [
+        {
+          "range": [
+            -325.6601,
+            -295.90258
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -295.90258,
+            -255.11826
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -255.11826,
+            -206.68698
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -206.68698,
+            -125.11843999999998
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -125.11843999999998,
+            -67.3217
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ]
+    }
+  },
+  "tomahawk/speed-power-best-economy/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.7298,
+    "max_underprediction": 1.7298,
+    "max_overprediction": 1.7298,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7298
+        },
+        {
+          "range": [
+            2000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7298
+        },
+        {
+          "range": [
+            5000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7298
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7298
+        },
+        {
+          "range": [
+            10000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7298
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -30.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7298
+        },
+        {
+          "range": [
+            -30.0,
+            -12.5
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7298
+        },
+        {
+          "range": [
+            -12.5,
+            1.7394
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7298
+        },
+        {
+          "range": [
+            1.7394,
+            11.638
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7298
+        },
+        {
+          "range": [
+            11.638,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7298
+        }
+      ]
+    }
+  },
+  "tomahawk/cruise/best economy/true airspeed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.5,
+    "max_underprediction": 0.5,
+    "max_overprediction": 0.5,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "speed-power-best-economy-altitude": [
+        -287.2377,
+        -54.5652
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            65.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ],
+      "speed-power-best-economy-altitude": [
+        {
+          "range": [
+            -287.2377,
+            -230.4423
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -230.4423,
+            -193.8109
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -193.8109,
+            -125.0381
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -125.0381,
+            -56.2653
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -56.2653,
+            -54.5652
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ]
+    }
+  },
+  "tomahawk/range-best-power-45-min/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.716,
+    "max_underprediction": 1.716,
+    "max_overprediction": 1.716,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            3000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            5000.0,
+            7400.0000000000055
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            7400.0000000000055,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            10000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -27.8982
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            -27.8982,
+            -19.0782
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            -19.0782,
+            0.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            0.0,
+            11.51
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            11.51,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        }
+      ]
+    }
+  },
+  "tomahawk/cruise/best power/45 min reserve/range": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 2.5,
+    "max_underprediction": 2.5,
+    "max_overprediction": 2.5,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "range-best-power-45-min-altitude": [
+        -324.0032,
+        -67.4766
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            65.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ],
+      "range-best-power-45-min-altitude": [
+        {
+          "range": [
+            -324.0032,
+            -266.40963999999997
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -266.40963999999997,
+            -220.6917
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -220.6917,
+            -154.65456000000006
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -154.65456000000006,
+            -93.6973
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -93.6973,
+            -67.4766
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ]
+    }
+  },
+  "tomahawk/range-best-power-no-reserve/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.716,
+    "max_underprediction": 1.716,
+    "max_overprediction": 1.716,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            3000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            5000.0,
+            7400.0000000000055
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            7400.0000000000055,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            10000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -27.8982
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            -27.8982,
+            -19.0782
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            -19.0782,
+            0.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            0.0,
+            11.51
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            11.51,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        }
+      ]
+    }
+  },
+  "tomahawk/cruise/best power/no reserve/range": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 2.5,
+    "max_underprediction": 2.5,
+    "max_overprediction": 2.5,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "range-best-power-no-reserve-altitude": [
+        -325.6236,
+        -67.4766
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            65.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ],
+      "range-best-power-no-reserve-altitude": [
+        {
+          "range": [
+            -325.6236,
+            -267.75304
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -267.75304,
+            -221.8084
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -221.8084,
+            -155.44392000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -155.44392000000005,
+            -94.1843
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -94.1843,
+            -67.4766
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ]
+    }
+  },
+  "tomahawk/range-best-economy-45-min/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.722,
+    "max_underprediction": 1.722,
+    "max_overprediction": 1.722,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.722
+        },
+        {
+          "range": [
+            3000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.722
+        },
+        {
+          "range": [
+            5000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.722
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.722
+        },
+        {
+          "range": [
+            10000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.722
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -30.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.722
+        },
+        {
+          "range": [
+            -30.0,
+            -20.4186
+          ],
+          "rmse": 0.0,
+          "max_error": 1.722
+        },
+        {
+          "range": [
+            -20.4186,
+            -9.6495
+          ],
+          "rmse": 0.0,
+          "max_error": 1.722
+        },
+        {
+          "range": [
+            -9.6495,
+            11.7099
+          ],
+          "rmse": 0.0,
+          "max_error": 1.722
+        },
+        {
+          "range": [
+            11.7099,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.722
+        }
+      ]
+    }
+  },
+  "tomahawk/cruise/best economy/45 min reserve/range": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 2.5,
+    "max_underprediction": 2.5,
+    "max_overprediction": 2.5,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "range-best-economy-45-min-altitude": [
+        -314.8337,
+        -55.4477
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            65.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ],
+      "range-best-economy-45-min-altitude": [
+        {
+          "range": [
+            -314.8337,
+            -235.8125
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -235.8125,
+            -210.0461
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -210.0461,
+            -132.7469
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -132.7469,
+            -81.2141
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -81.2141,
+            -55.4477
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ]
+    }
+  },
+  "tomahawk/range-best-economy-no-reserve/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.716,
+    "max_underprediction": 1.716,
+    "max_overprediction": 1.716,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            3000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            5000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            10000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -30.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            -30.0,
+            -20.4186
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            -20.4186,
+            -9.6495
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            -9.6495,
+            11.7099
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        },
+        {
+          "range": [
+            11.7099,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.716
+        }
+      ]
+    }
+  },
+  "tomahawk/cruise/best economy/no reserve/range": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 2.5,
+    "max_underprediction": 2.5,
+    "max_overprediction": 2.5,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "range-best-economy-no-reserve-altitude": [
+        -314.019,
+        -55.2771
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            65.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ],
+      "range-best-economy-no-reserve-altitude": [
+        {
+          "range": [
+            -314.019,
+            -250.6168
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -250.6168,
+            -183.7901
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -183.7901,
+            -145.2362
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -145.2362,
+            -80.9797
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            -80.9797,
+            -55.2771
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ]
+    }
+  },
+  "tomahawk/endurance-best-power-45-min/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.713,
+    "max_underprediction": 1.713,
+    "max_overprediction": 1.713,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.713
+        },
+        {
+          "range": [
+            2000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.713
+        },
+        {
+          "range": [
+            5000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.713
+        },
+        {
+          "range": [
+            7000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.713
+        },
+        {
+          "range": [
+            10000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.713
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -24.3008
+          ],
+          "rmse": 0.0,
+          "max_error": 1.713
+        },
+        {
+          "range": [
+            -24.3008,
+            -14.576
+          ],
+          "rmse": 0.0,
+          "max_error": 1.713
+        },
+        {
+          "range": [
+            -14.576,
+            -0.4074
+          ],
+          "rmse": 0.0,
+          "max_error": 1.713
+        },
+        {
+          "range": [
+            -0.4074,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.713
+        },
+        {
+          "range": [
+            20.0,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.713
+        }
+      ]
+    }
+  },
+  "tomahawk/cruise/best power/45 min reserve/endurance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.05,
+    "max_underprediction": 0.05,
+    "max_overprediction": 0.05,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "endurance-best-power-45-min-altitude": [
+        -325.8415,
+        -68.0687
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            65.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        }
+      ],
+      "endurance-best-power-45-min-altitude": [
+        {
+          "range": [
+            -325.8415,
+            -247.6092
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -247.6092,
+            -222.1027
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -222.1027,
+            -145.5834
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -145.5834,
+            -94.5705
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -94.5705,
+            -68.0687
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        }
+      ]
+    }
+  },
+  "tomahawk/endurance-best-power-no-reserve/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.71,
+    "max_underprediction": 1.71,
+    "max_overprediction": 1.71,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.71
+        },
+        {
+          "range": [
+            2000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.71
+        },
+        {
+          "range": [
+            5000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.71
+        },
+        {
+          "range": [
+            7000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.71
+        },
+        {
+          "range": [
+            10000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.71
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -24.3008
+          ],
+          "rmse": 0.0,
+          "max_error": 1.71
+        },
+        {
+          "range": [
+            -24.3008,
+            -14.576
+          ],
+          "rmse": 0.0,
+          "max_error": 1.71
+        },
+        {
+          "range": [
+            -14.576,
+            -0.4074
+          ],
+          "rmse": 0.0,
+          "max_error": 1.71
+        },
+        {
+          "range": [
+            -0.4074,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.71
+        },
+        {
+          "range": [
+            20.0,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.71
+        }
+      ]
+    }
+  },
+  "tomahawk/cruise/best power/no reserve/endurance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.05,
+    "max_underprediction": 0.05,
+    "max_overprediction": 0.05,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "endurance-best-power-no-reserve-altitude": [
+        -327.2469,
+        -68.0687
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            65.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        }
+      ],
+      "endurance-best-power-no-reserve-altitude": [
+        {
+          "range": [
+            -327.2469,
+            -248.7384
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -248.7384,
+            -202.65919999999997
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -202.65919999999997,
+            -146.3403
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -146.3403,
+            -79.78149999999997
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -79.78149999999997,
+            -68.0687
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        }
+      ]
+    }
+  },
+  "tomahawk/endurance-best-economy-45-min/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.698,
+    "max_underprediction": 1.698,
+    "max_overprediction": 1.698,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.698
+        },
+        {
+          "range": [
+            2000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.698
+        },
+        {
+          "range": [
+            5000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.698
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.698
+        },
+        {
+          "range": [
+            10000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.698
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -28.3582
+          ],
+          "rmse": 0.0,
+          "max_error": 1.698
+        },
+        {
+          "range": [
+            -28.3582,
+            -15.0215
+          ],
+          "rmse": 0.0,
+          "max_error": 1.698
+        },
+        {
+          "range": [
+            -15.0215,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.698
+        },
+        {
+          "range": [
+            5.0,
+            20.787
+          ],
+          "rmse": 0.0,
+          "max_error": 1.698
+        },
+        {
+          "range": [
+            20.787,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.698
+        }
+      ]
+    }
+  },
+  "tomahawk/cruise/best economy/45 min reserve/endurance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.05,
+    "max_underprediction": 0.05,
+    "max_overprediction": 0.05,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "endurance-best-economy-45-min-altitude": [
+        -315.4491,
+        -54.1322
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            65.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        }
+      ],
+      "endurance-best-economy-45-min-altitude": [
+        {
+          "range": [
+            -315.4491,
+            -256.79278
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -256.79278,
+            -210.1905
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -210.1905,
+            -142.87618000000006
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -142.87618000000006,
+            -80.7399
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -80.7399,
+            -54.1322
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        }
+      ]
+    }
+  },
+  "tomahawk/endurance-best-economy-no-reserve/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.7004,
+    "max_underprediction": 1.7004,
+    "max_overprediction": 1.7004,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7004
+        },
+        {
+          "range": [
+            2000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7004
+        },
+        {
+          "range": [
+            5000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7004
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7004
+        },
+        {
+          "range": [
+            10000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7004
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -28.3582
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7004
+        },
+        {
+          "range": [
+            -28.3582,
+            -15.0215
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7004
+        },
+        {
+          "range": [
+            -15.0215,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7004
+        },
+        {
+          "range": [
+            5.0,
+            20.787
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7004
+        },
+        {
+          "range": [
+            20.787,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7004
+        }
+      ]
+    }
+  },
+  "tomahawk/cruise/best economy/no reserve/endurance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.05,
+    "max_underprediction": 0.05,
+    "max_overprediction": 0.05,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "endurance-best-economy-no-reserve-altitude": [
+        -313.6897,
+        -54.1322
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            65.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        }
+      ],
+      "endurance-best-economy-no-reserve-altitude": [
+        {
+          "range": [
+            -313.6897,
+            -234.54896000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -234.54896000000002,
+            -196.5341
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -196.5341,
+            -158.049
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -158.049,
+            -86.2102399999999
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -86.2102399999999,
+            -54.1322
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        }
+      ]
+    }
+  },
+  "tomahawk/descent-time/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.7136,
+    "max_underprediction": 1.7136,
+    "max_overprediction": 1.7136,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            3000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            5000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            8000.0,
+            11000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            11000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -27.5773
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            -27.5773,
+            -18.9723
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            -18.9723,
+            -8.3418
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            -8.3418,
+            11.342
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            11.342,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        }
+      ]
+    }
+  },
+  "tomahawk/descent/time": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.5,
+    "max_underprediction": 0.5,
+    "max_overprediction": 0.5,
+    "domain": {
+      "descent-time-altitude": [
+        -326.079,
+        -66.9636
+      ]
+    },
+    "bins": {
+      "descent-time-altitude": [
+        {
+          "range": [
+            -326.079,
+            -288.47443999999996
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -288.47443999999996,
+            -226.947
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -226.947,
+            -165.41962
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -165.41962,
+            -103.89225999999996
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -103.89225999999996,
+            -66.9636
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ]
+    }
+  },
+  "tomahawk/descent-fuel/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.704,
+    "max_underprediction": 1.704,
+    "max_overprediction": 1.704,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.704
+        },
+        {
+          "range": [
+            3000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.704
+        },
+        {
+          "range": [
+            5000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.704
+        },
+        {
+          "range": [
+            8000.0,
+            11000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.704
+        },
+        {
+          "range": [
+            11000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.704
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -29.4734
+          ],
+          "rmse": 0.0,
+          "max_error": 1.704
+        },
+        {
+          "range": [
+            -29.4734,
+            -20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.704
+        },
+        {
+          "range": [
+            -20.0,
+            -8.3418
+          ],
+          "rmse": 0.0,
+          "max_error": 1.704
+        },
+        {
+          "range": [
+            -8.3418,
+            11.342
+          ],
+          "rmse": 0.0,
+          "max_error": 1.704
+        },
+        {
+          "range": [
+            11.342,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.704
+        }
+      ]
+    }
+  },
+  "tomahawk/descent/fuel": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.05,
+    "max_underprediction": 0.05,
+    "max_overprediction": 0.05,
+    "domain": {
+      "descent-fuel-altitude": [
+        -323.232,
+        -66.9636
+      ]
+    },
+    "bins": {
+      "descent-fuel-altitude": [
+        {
+          "range": [
+            -323.232,
+            -285.99394
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -285.99394,
+            -225.07847999999998
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -225.07847999999998,
+            -164.163
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -164.163,
+            -103.24749999999996
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            -103.24749999999996,
+            -66.9636
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        }
+      ]
+    }
+  },
+  "tomahawk/descent-distance/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.7136,
+    "max_underprediction": 1.7136,
+    "max_overprediction": 1.7136,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            3000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            5000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            8000.0,
+            11000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            11000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -27.5773
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            -27.5773,
+            -18.9723
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            -18.9723,
+            -8.3418
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            -8.3418,
+            11.342
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        },
+        {
+          "range": [
+            11.342,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7136
+        }
+      ]
+    }
+  },
+  "tomahawk/descent/distance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.5,
+    "max_underprediction": 0.5,
+    "max_overprediction": 0.5,
+    "domain": {
+      "descent-distance-altitude": [
+        -326.1902,
+        -66.9636
+      ]
+    },
+    "bins": {
+      "descent-distance-altitude": [
+        {
+          "range": [
+            -326.1902,
+            -288.55498
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -288.55498,
+            -226.97516
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -226.97516,
+            -165.39536
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -165.39536,
+            -103.81557999999997
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -103.81557999999997,
+            -66.9636
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ]
+    }
+  },
+  "tomahawk/glide-distance/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.8144,
+    "max_underprediction": 1.8144,
+    "max_overprediction": 1.8144,
+    "domain": {
+      "altitude": [
+        -1000.0,
+        15000.0
+      ],
+      "temperature": [
+        -40.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            -1000.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8144
+        },
+        {
+          "range": [
+            2000.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8144
+        },
+        {
+          "range": [
+            5000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8144
+        },
+        {
+          "range": [
+            7000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8144
+        },
+        {
+          "range": [
+            10000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8144
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -27.7587
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8144
+        },
+        {
+          "range": [
+            -27.7587,
+            -3.87099999999978
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8144
+        },
+        {
+          "range": [
+            -3.87099999999978,
+            11.0755
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8144
+        },
+        {
+          "range": [
+            11.0755,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8144
+        },
+        {
+          "range": [
+            20.0,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.8144
+        }
+      ]
+    }
+  },
+  "tomahawk/descent/glide distance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.25,
+    "max_underprediction": 0.25,
+    "max_overprediction": 0.25,
+    "domain": {
+      "glide-distance-altitude": [
+        -340.766,
+        -52.254
+      ]
+    },
+    "bins": {
+      "glide-distance-altitude": [
+        {
+          "range": [
+            -340.766,
+            -294.6087
+          ],
+          "rmse": 0.0,
+          "max_error": 0.25
+        },
+        {
+          "range": [
+            -294.6087,
+            -219.80928
+          ],
+          "rmse": 0.0,
+          "max_error": 0.25
+        },
+        {
+          "range": [
+            -219.80928,
+            -156.5174
+          ],
+          "rmse": 0.0,
+          "max_error": 0.25
+        },
+        {
+          "range": [
+            -156.5174,
+            -98.97939999999998
+          ],
+          "rmse": 0.0,
+          "max_error": 0.25
+        },
+        {
+          "range": [
+            -98.97939999999998,
+            -52.254
+          ],
+          "rmse": 0.0,
+          "max_error": 0.25
+        }
+      ]
+    }
+  },
+  "tomahawk/cruise/best power/fuel flow": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "speed-power-best-power-altitude": [
+        -325.846,
+        -66.9017
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            61.66666666666667
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            61.66666666666667,
+            68.33333333333334
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            68.33333333333334,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "speed-power-best-power-altitude": [
+        {
+          "range": [
+            -325.846,
+            -300.1284
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            -300.1284,
+            -243.6732
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            -243.6732,
+            -67.0146
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            -67.0146,
+            -66.9017
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "tomahawk/cruise/best economy/fuel flow": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "speed-power-best-economy-altitude": [
+        -312.7957,
+        -54.5652
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            61.66666666666667
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            61.66666666666667,
+            68.33333333333334
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            68.33333333333334,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "speed-power-best-economy-altitude": [
+        {
+          "range": [
+            -312.7957,
+            -287.2377
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            -287.2377,
+            -230.4423
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            -230.4423,
+            -54.9561
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            -54.9561,
+            -54.7787
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            -54.7787,
+            -54.5652
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "tomahawk/descent/airspeed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "tomahawk/descent/descent rate": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "tomahawk/descent/best glide speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "tomahawk/climb-speed/best-angle": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "tomahawk/approach-speed/initial": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  }
+}

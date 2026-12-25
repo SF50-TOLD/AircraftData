@@ -1,0 +1,37 @@
+{
+  "version": "1.0",
+  "name": "landing-distance-tailwind-factor-flaps50ice",
+  "type": "piecewise",
+  "variables": [
+    "weight"
+  ],
+  "uncertainty_key": null,
+  "equation": {
+    "breakpoints": [
+      {
+        "condition": {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 5550.0
+        },
+        "result": {
+          "type": "linear",
+          "slope": -9.523809523809532e-06,
+          "intercept": 0.3828571428571429
+        }
+      },
+      {
+        "condition": {
+          "variable": "weight",
+          "operator": ">",
+          "value": 5550.0
+        },
+        "result": {
+          "type": "linear",
+          "slope": -9.523809523809532e-06,
+          "intercept": 0.3828571428571429
+        }
+      }
+    ]
+  }
+}

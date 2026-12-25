@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "name": "climb-time",
+  "type": "polynomial",
+  "variables": [
+    "altitude"
+  ],
+  "uncertainty_key": "g3-wing/climb/time fuel distance/time",
+  "equation": {
+    "intercept": -0.19237944638651072,
+    "terms": [
+      {
+        "coefficient": 0.0009640939122457053,
+        "powers": [
+          1
+        ]
+      },
+      {
+        "coefficient": -3.597336177213491e-08,
+        "powers": [
+          2
+        ]
+      },
+      {
+        "coefficient": 3.2746545555467806e-12,
+        "powers": [
+          3
+        ]
+      }
+    ]
+  }
+}

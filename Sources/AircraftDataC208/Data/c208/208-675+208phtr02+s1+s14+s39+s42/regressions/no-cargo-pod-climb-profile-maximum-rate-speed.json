@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "name": "no-cargo-pod-climb-profile-maximum-rate-speed",
+  "type": "polynomial",
+  "variables": [
+    "weight",
+    "altitude"
+  ],
+  "uncertainty_key": "208-675/no cargo pod/climb profile/maximum rate/speed",
+  "equation": {
+    "intercept": 102.63737910518329,
+    "terms": [
+      {
+        "coefficient": 2.2015672902581348e-05,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": -6.598413058610355e-05,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 6.591881786614026e-08,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": -1.1611061148192567e-07,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": -3.7986255131745664e-08,
+        "powers": [
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": 1.123674173392523e-11,
+        "powers": [
+          2,
+          1
+        ]
+      },
+      {
+        "coefficient": -3.430681363071844e-13,
+        "powers": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficient": 7.267741966682691e-13,
+        "powers": [
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

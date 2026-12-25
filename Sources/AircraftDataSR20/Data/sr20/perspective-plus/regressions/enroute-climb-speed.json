@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "name": "enroute-climb-speed",
+  "type": "polynomial",
+  "variables": [
+    "weight",
+    "altitude"
+  ],
+  "uncertainty_key": "perspective-plus/enroute climb/speed",
+  "equation": {
+    "intercept": 96.67249312316683,
+    "terms": [
+      {
+        "coefficient": 0.0001257450411116711,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": -0.0004913489851582132,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": -6.28292304462522e-08,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": 3.883971211927064e-08,
+        "powers": [
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": 4.325915661536824e-12,
+        "powers": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficient": -2.4483409856604535e-12,
+        "powers": [
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

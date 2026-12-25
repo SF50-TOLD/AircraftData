@@ -1,0 +1,6296 @@
+{
+  "format": 3,
+  "features": [
+    "undirected-inputs"
+  ],
+  "generator": "afm-extraction 3.0.0",
+  "aircraft": {
+    "name": "pa30",
+    "title": "Piper PA-30 Twin Comanche"
+  },
+  "equation_format": "1.0",
+  "documents": {
+    "owners-handbook": {
+      "title": "TWIN COMANCHE PA-30 Owner's Handbook",
+      "kind": "base",
+      "part_number": "753 644",
+      "revision": "Pages 700505, revised pages 753 664 731112",
+      "applies_to": [],
+      "excludes": [],
+      "sha256": "297a4582dfa30458b2fbed2abc5f86bf6eeb30cbc3b14b69b7690db56fa5537f",
+      "effectivity": [
+        {
+          "text": "PA-30",
+          "sources": [
+            "owners-handbook PDF p.3, title page"
+          ],
+          "models": [
+            "PA-30"
+          ],
+          "serials": [],
+          "model_years": [],
+          "requires": [],
+          "excludes": [],
+          "serial_suffix": "significant"
+        }
+      ],
+      "pages": null,
+      "status": "unapproved",
+      "statuses": [
+        "unapproved"
+      ],
+      "errata": []
+    }
+  },
+  "configurations": {
+    "owners-handbook": {
+      "base": "owners-handbook",
+      "supplements": [],
+      "tables": {
+        "approach-speed/base-leg.csv": "owners-handbook",
+        "approach-speed/downwind.csv": "owners-handbook",
+        "approach-speed/final.csv": "owners-handbook",
+        "approach-speed/normal.csv": "owners-handbook",
+        "approach-speed/single-engine.csv": "owners-handbook",
+        "climb-speed/best-angle.csv": "owners-handbook",
+        "climb-speed/en-route.csv": "owners-handbook",
+        "climb/absolute ceiling.csv": "owners-handbook",
+        "climb/service ceiling.csv": "owners-handbook",
+        "climb/single engine absolute ceiling.csv": "owners-handbook",
+        "climb/single engine service ceiling.csv": "owners-handbook",
+        "cruise/45 min reserve/range.csv": "owners-handbook",
+        "cruise/altitude capability.csv": "owners-handbook",
+        "cruise/best power/engine fuel flow.csv": "owners-handbook",
+        "cruise/engine rpm.csv": "owners-handbook",
+        "cruise/fuel flow.csv": "owners-handbook",
+        "cruise/full throttle 2400 rpm/true airspeed.csv": "owners-handbook",
+        "cruise/full throttle 2700 rpm/true airspeed.csv": "owners-handbook",
+        "cruise/full throttle altitude.csv": "owners-handbook",
+        "cruise/manifold pressure.csv": "owners-handbook",
+        "cruise/no reserve/range.csv": "owners-handbook",
+        "cruise/true airspeed.csv": "owners-handbook",
+        "lift-off-speed/short-field.csv": "owners-handbook",
+        "obstacle-speed/short-field.csv": "owners-handbook",
+        "pa30-altitude-conversion/density-altitude.csv": "owners-handbook",
+        "pa30-climb/rate-gear-extended.csv": "owners-handbook",
+        "pa30-climb/rate.csv": "owners-handbook",
+        "pa30-climb/speed.csv": "owners-handbook",
+        "pa30-landing-distance/altitude.csv": "owners-handbook",
+        "pa30-landing-distance/headwind.csv": "owners-handbook",
+        "pa30-landing-distance/weight.csv": "owners-handbook",
+        "pa30-landing-ground-run/altitude.csv": "owners-handbook",
+        "pa30-landing-ground-run/headwind.csv": "owners-handbook",
+        "pa30-landing-ground-run/weight.csv": "owners-handbook",
+        "pa30-single-engine-climb/rate.csv": "owners-handbook",
+        "pa30-single-engine-climb/speed.csv": "owners-handbook",
+        "pa30-takeoff-distance/altitude.csv": "owners-handbook",
+        "pa30-takeoff-distance/headwind.csv": "owners-handbook",
+        "pa30-takeoff-distance/weight.csv": "owners-handbook",
+        "pa30-takeoff-ground-run/altitude.csv": "owners-handbook",
+        "pa30-takeoff-ground-run/headwind.csv": "owners-handbook",
+        "pa30-takeoff-ground-run/weight.csv": "owners-handbook",
+        "takeoff-speed/prior-to-climb.csv": "owners-handbook",
+        "takeoff/engine fuel flow.csv": "owners-handbook",
+        "touchdown-speed/normal.csv": "owners-handbook"
+      },
+      "notes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "limits": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "refusals": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    }
+  },
+  "notes": [
+    {
+      "subject": "document status",
+      "sources": [
+        "owners-handbook PDF p.1, cover",
+        "owners-handbook PDF p.2",
+        "owners-handbook PDF p.3, title page",
+        "owners-handbook PDF p.4, Notice",
+        "owners-handbook PDF p.8, page footers",
+        "owners-handbook PDF p.34, page footers",
+        "owners-handbook PDF p.37, page footers",
+        "owners-handbook PDF p.49, page footers",
+        "owners-handbook PDF p.59 to p.62, page footers",
+        "owners-handbook PDF p.84, page footers",
+        "owners-handbook PDF p.49 (printed 42), landing check list"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "effectivity",
+      "sources": [
+        "owners-handbook PDF p.3, title page",
+        "owners-handbook PDF p.8 (printed 2), Specifications (cont), Power Plant"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "climb configuration",
+      "sources": [
+        "owners-handbook PDF p.66 (printed 58), Multi-Engine Climb Rate and Speed vs Density Altitude and Weight"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "climb specification checks",
+      "sources": [
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance",
+        "owners-handbook PDF p.38 (printed 31), Take-off and Climb",
+        "owners-handbook PDF p.39 (printed 32), Short and Soft Field Take-offs",
+        "owners-handbook PDF p.41 (printed 34), Approach Vmc With Caution (cont)",
+        "owners-handbook PDF p.66 (printed 58), Multi-Engine Climb Rate and Speed vs Density Altitude and Weight",
+        "owners-handbook PDF p.68 (printed 60), Altitude Conversion Chart"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "single engine climb conditions",
+      "sources": [
+        "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight",
+        "owners-handbook PDF p.52 (printed 45), Recommended Practice",
+        "owners-handbook PDF p.52 (printed 45), Emergency Procedures, Single Engine Approach (cont)",
+        "owners-handbook PDF p.53 (printed 46), Emergency Procedures, Feathering and Unfeathering"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "single engine service ceiling and specification checks",
+      "sources": [
+        "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight",
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance",
+        "owners-handbook PDF p.50 (printed 43), Emergency Procedures, Engine Failure, During Take-off Or After Lift-off",
+        "owners-handbook PDF p.52 (printed 45), Recommended Practice",
+        "owners-handbook PDF p.53 (printed 46), Emergency Procedures, Feathering and Unfeathering"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "takeoff chart conditions",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance",
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.38 (printed 31), Take-off and Climb",
+        "owners-handbook PDF p.39 (printed 32), Short and Soft Field Take-offs",
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance",
+        "owners-handbook PDF p.40 (printed 33), Vmc"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "takeoff procedure",
+      "sources": [
+        "owners-handbook PDF p.38 (printed 31), Take-off and Climb",
+        "owners-handbook PDF p.39 (printed 32), Short and Soft Field Take-offs"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "landing chart conditions",
+      "sources": [
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.47 (printed 40), Approach and Landing (cont)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "landing procedure",
+      "sources": [
+        "owners-handbook PDF p.46 (printed 39), Approach and Landing",
+        "owners-handbook PDF p.47 (printed 40), Approach and Landing (cont)",
+        "owners-handbook PDF p.48 (printed 41), Approach and Landing (cont)",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "specification checks",
+      "sources": [
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance",
+        "owners-handbook PDF p.8 (printed 2), Section I Specifications (cont), Performance",
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance",
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.47 (printed 40), Approach and Landing (cont)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "weights",
+      "sources": [
+        "owners-handbook PDF p.8 (printed 2), Specifications (cont), Weights",
+        "owners-handbook PDF p.17 (printed 11), Fuel System",
+        "owners-handbook PDF p.58 (printed 51), Loading and Weight and Balance"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "airspeeds",
+      "sources": [
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance",
+        "owners-handbook PDF p.40 (printed 33), Vmc",
+        "owners-handbook PDF p.52 (printed 45), Recommended Practice",
+        "owners-handbook PDF p.49 (printed 42), landing check list",
+        "owners-handbook PDF p.46 (printed 39), Approach and Landing",
+        "owners-handbook PDF p.48 (printed 41), Note"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "text speeds",
+      "sources": [
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance",
+        "owners-handbook PDF p.38 (printed 31), Take-off and Climb check list",
+        "owners-handbook PDF p.39 (printed 32), Take-off and Climb (cont)",
+        "owners-handbook PDF p.39 (printed 32), Short and Soft Field Take-offs",
+        "owners-handbook PDF p.40 (printed 33), Vmc",
+        "owners-handbook PDF p.41 (printed 34), Approach Vmc With Caution (cont)",
+        "owners-handbook PDF p.46 (printed 39), Approach and Landing",
+        "owners-handbook PDF p.47 (printed 40), Approach and Landing",
+        "owners-handbook PDF p.51 (printed 44), Emergency Procedures, (c) Single Engine Approach",
+        "owners-handbook PDF p.52 (printed 45), Recommended Practice"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "lighter weights",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance",
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.66 (printed 58), Multi-Engine Climb Rate and Speed vs Density Altitude and Weight",
+        "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight",
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "ceilings",
+      "sources": [
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance",
+        "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight",
+        "owners-handbook PDF p.66 (printed 58), Multi-Engine Climb Rate and Speed vs Density Altitude and Weight",
+        "owners-handbook PDF p.53 (printed 46), Emergency Procedures, Feathering and Unfeathering"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "cruise fuel flow",
+      "sources": [
+        "owners-handbook PDF p.69 (printed 61), Range vs Density Altitude",
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance",
+        "owners-handbook PDF p.43 (printed 36), Cruising"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "cruise power",
+      "sources": [
+        "owners-handbook PDF p.43 (printed 36), Cruising",
+        "owners-handbook PDF p.44 (printed 37), Cruising (cont)",
+        "owners-handbook PDF p.70 (printed 62), True Airspeed vs Density Altitude"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "power setting table",
+      "sources": [
+        "owners-handbook PDF p.74 (printed 66), Power Setting Table"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "full throttle altitudes",
+      "sources": [
+        "owners-handbook PDF p.74 (printed 66), Power Setting Table",
+        "owners-handbook PDF p.70 (printed 62), True Airspeed vs Density Altitude",
+        "owners-handbook PDF p.43 (printed 36), Cruising"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "low engine speeds",
+      "sources": [
+        "owners-handbook PDF p.44 (printed 37), Cruising (cont)",
+        "owners-handbook PDF p.74 (printed 66), Power Setting Table"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "fuel flow indicator",
+      "sources": [
+        "owners-handbook PDF p.73 (printed 65), Fuel Flow Indicator",
+        "owners-handbook PDF p.44 (printed 37), Cruising (cont)",
+        "owners-handbook PDF p.69 (printed 61), Range vs Density Altitude"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "coverage",
+      "sources": [
+        "owners-handbook PDF p.63, Section IV Performance Charts contents",
+        "owners-handbook PDF p.84, Index (cont)"
+      ],
+      "conditions": {}
+    }
+  ],
+  "limits": [
+    {
+      "name": "maximum-weight",
+      "value": 3600,
+      "unit": "lb",
+      "sources": [
+        "owners-handbook PDF p.8 (printed 2), Specifications (cont), Weights"
+      ],
+      "conditions": {},
+      "bounds": "weight",
+      "side": "maximum",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "takeoff/speed-liftoff",
+        "takeoff/speed-obstacle",
+        "landing/ground-roll",
+        "landing/distance-over-obstacle",
+        "landing/speed-touchdown",
+        "landing/speed-approach",
+        "climb/climb-rate",
+        "climb/speed-climb",
+        "single-engine-climb-rate",
+        "single-engine-climb-speed",
+        "climb/single-engine-service-ceiling"
+      ],
+      "where": [],
+      "requires": [],
+      "excludes": [
+        "tip-tanks"
+      ]
+    },
+    {
+      "name": "maximum-weight",
+      "value": 3725,
+      "unit": "lb",
+      "sources": [
+        "owners-handbook PDF p.58 (printed 51), Loading and Weight and Balance"
+      ],
+      "conditions": {},
+      "bounds": "weight",
+      "side": "maximum",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "takeoff/speed-liftoff",
+        "takeoff/speed-obstacle",
+        "landing/ground-roll",
+        "landing/distance-over-obstacle",
+        "landing/speed-touchdown",
+        "landing/speed-approach",
+        "climb/climb-rate",
+        "climb/speed-climb",
+        "single-engine-climb-rate",
+        "single-engine-climb-speed",
+        "climb/single-engine-service-ceiling"
+      ],
+      "where": [],
+      "requires": [
+        "tip-tanks"
+      ],
+      "excludes": []
+    },
+    {
+      "name": "maximum-weight-excluding-tip-tank-fuel",
+      "value": 3600,
+      "unit": "lb",
+      "sources": [
+        "owners-handbook PDF p.58 (printed 51), Loading and Weight and Balance"
+      ],
+      "conditions": {},
+      "unenforced": "This limit is recorded but not enforced.",
+      "bounds": null,
+      "side": null,
+      "identities": [],
+      "where": [],
+      "requires": [
+        "tip-tanks"
+      ],
+      "excludes": []
+    },
+    {
+      "name": "minimum-control-speed-air",
+      "value": 90,
+      "unit": "mph-cas",
+      "sources": [
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance",
+        "owners-handbook PDF p.40 (printed 33), Vmc"
+      ],
+      "conditions": {},
+      "bounds": null,
+      "side": null,
+      "identities": [],
+      "where": [],
+      "requires": [],
+      "excludes": []
+    },
+    {
+      "name": "minimum-single-engine-speed",
+      "value": 97,
+      "unit": "mph",
+      "sources": [
+        "owners-handbook PDF p.40 (printed 33), Vmc",
+        "owners-handbook PDF p.52 (printed 45), Recommended Practice"
+      ],
+      "conditions": {},
+      "bounds": null,
+      "side": null,
+      "identities": [],
+      "where": [],
+      "requires": [],
+      "excludes": []
+    },
+    {
+      "name": "maximum-ceiling-weight",
+      "value": 3600,
+      "unit": "lb",
+      "sources": [
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance"
+      ],
+      "conditions": {},
+      "bounds": "weight",
+      "side": "maximum",
+      "identities": [
+        "climb/service-ceiling",
+        "climb/absolute-ceiling",
+        "single-engine-absolute-ceiling"
+      ],
+      "where": [],
+      "requires": [],
+      "excludes": [],
+      "if_given": true
+    },
+    {
+      "name": "maximum-cruise-weight",
+      "value": 3600,
+      "unit": "lb",
+      "sources": [
+        "owners-handbook PDF p.70 (printed 62), True Airspeed vs Density Altitude",
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance"
+      ],
+      "conditions": {},
+      "bounds": "weight",
+      "side": "maximum",
+      "identities": [
+        "cruise/true-airspeed",
+        "cruise/range",
+        "cruise/altitude-capability"
+      ],
+      "where": [],
+      "requires": [],
+      "excludes": [],
+      "if_given": true
+    },
+    {
+      "name": "maximum-altitude-at-power",
+      "value": "cruise/altitude-capability",
+      "unit": "ft",
+      "sources": [
+        "owners-handbook PDF p.70 (printed 62), True Airspeed vs Density Altitude",
+        "owners-handbook PDF p.69 (printed 61), Range vs Density Altitude"
+      ],
+      "conditions": {
+        "cruise-power": "as-set"
+      },
+      "bounds": "density-altitude",
+      "side": "maximum",
+      "identities": [
+        "cruise/fuel-flow",
+        "cruise/engine-fuel-flow",
+        "cruise/engine-rpm"
+      ],
+      "where": [
+        {
+          "variable": "altitude",
+          "operator": ">=",
+          "value": 2000
+        }
+      ],
+      "requires": [],
+      "excludes": []
+    },
+    {
+      "name": "maximum-altitude-at-power-setting",
+      "value": "full-throttle-cruise-altitude",
+      "unit": "ft",
+      "sources": [
+        "owners-handbook PDF p.74 (printed 66), Power Setting Table"
+      ],
+      "conditions": {},
+      "bounds": "density-altitude",
+      "side": "maximum",
+      "identities": [
+        "cruise/manifold-pressure"
+      ],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0.5
+        }
+      ],
+      "requires": [],
+      "excludes": []
+    },
+    {
+      "name": "maximum-manifold-pressure-below-2000-rpm",
+      "value": 25,
+      "unit": "inHg",
+      "sources": [
+        "owners-handbook PDF p.44 (printed 37), Cruising (cont)"
+      ],
+      "conditions": {},
+      "unenforced": "This limit is recorded but not enforced.",
+      "bounds": null,
+      "side": null,
+      "identities": [],
+      "where": [],
+      "requires": [],
+      "excludes": []
+    },
+    {
+      "name": "maximum-engine-fuel-flow",
+      "value": 16,
+      "unit": "gal/h",
+      "sources": [
+        "owners-handbook PDF p.73 (printed 65), Fuel Flow Indicator"
+      ],
+      "conditions": {},
+      "unenforced": "This limit is recorded but not enforced.",
+      "bounds": null,
+      "side": null,
+      "identities": [],
+      "where": [],
+      "requires": [],
+      "excludes": []
+    }
+  ],
+  "refusals": [
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "wet"
+      },
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance",
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.39 (printed 32), Short and Soft Field Take-offs"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "water"
+      },
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance",
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "slush"
+      },
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance",
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "loose-snow"
+      },
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance",
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "compact-snow"
+      },
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance",
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "wet"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "water"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "slush"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "loose-snow"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "compact-snow"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "wet-grass"
+      },
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance",
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.39 (printed 32), Short and Soft Field Take-offs"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "wet-grass"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "inoperative-propeller": "windmilling"
+      },
+      "identities": [
+        "single-engine-climb-rate",
+        "climb/single-engine-service-ceiling",
+        "single-engine-absolute-ceiling"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.53 (printed 46), Emergency Procedures, Feathering and Unfeathering",
+        "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {},
+      "identities": [
+        "climb/service-ceiling",
+        "climb/absolute-ceiling",
+        "climb/single-engine-service-ceiling",
+        "single-engine-absolute-ceiling"
+      ],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": -0.5
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0.5
+            }
+          ]
+        }
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {},
+      "identities": [
+        "cruise/range"
+      ],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "headwind",
+              "operator": ">",
+              "value": 0
+            },
+            {
+              "variable": "tailwind",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.69 (printed 61), Range vs Density Altitude"
+      ]
+    },
+    {
+      "kind": "unselected",
+      "conditions": {
+        "mixture": null
+      },
+      "identities": [
+        "cruise/range",
+        "cruise/fuel-flow",
+        "cruise/engine-rpm",
+        "cruise/engine-fuel-flow"
+      ],
+      "reason": "This figure needs a selection that has not been made.",
+      "sources": [
+        "owners-handbook PDF p.69 (printed 61), Range vs Density Altitude",
+        "owners-handbook PDF p.44 (printed 37), Cruising (cont)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "mixture": "best-power"
+      },
+      "identities": [
+        "cruise/range",
+        "cruise/fuel-flow",
+        "cruise/engine-rpm"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.69 (printed 61), Range vs Density Altitude"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "mixture": "best-economy"
+      },
+      "identities": [
+        "cruise/engine-fuel-flow"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.69 (printed 61), Range vs Density Altitude"
+      ]
+    },
+    {
+      "kind": "unselected",
+      "conditions": {
+        "reserve": null
+      },
+      "identities": [
+        "cruise/range"
+      ],
+      "reason": "This figure needs a selection that has not been made.",
+      "sources": [
+        "owners-handbook PDF p.69 (printed 61), Range vs Density Altitude"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "cruise-power": "maximum"
+      },
+      "identities": [
+        "cruise/range",
+        "cruise/fuel-flow",
+        "cruise/engine-rpm",
+        "cruise/engine-fuel-flow",
+        "cruise/altitude-capability"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.70 (printed 62), True Airspeed vs Density Altitude"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "cruise-power": "maximum-2400"
+      },
+      "identities": [
+        "cruise/range",
+        "cruise/fuel-flow",
+        "cruise/engine-rpm",
+        "cruise/engine-fuel-flow",
+        "cruise/altitude-capability"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.70 (printed 62), True Airspeed vs Density Altitude"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "cruise-power": "maximum"
+      },
+      "identities": [
+        "cruise/manifold-pressure",
+        "full-throttle-cruise-altitude"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.70 (printed 62), True Airspeed vs Density Altitude"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "cruise-power": "maximum-2400"
+      },
+      "identities": [
+        "cruise/manifold-pressure",
+        "full-throttle-cruise-altitude"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.70 (printed 62), True Airspeed vs Density Altitude"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "takeoff-technique": "normal"
+      },
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "takeoff/speed-liftoff",
+        "takeoff/speed-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance",
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.38 (printed 31), Take-off and Climb",
+        "owners-handbook PDF p.39 (printed 32), Short and Soft Field Take-offs",
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-surface": "grass"
+      },
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "takeoff/speed-liftoff",
+        "takeoff/speed-obstacle",
+        "landing/*"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance",
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.39 (printed 32), Short and Soft Field Take-offs",
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "landing-flaps": "half"
+      },
+      "identities": [
+        "landing/*"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.47 (printed 40), Approach and Landing (cont)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "landing-flaps": "up"
+      },
+      "identities": [
+        "landing/*"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.47 (printed 40), Approach and Landing (cont)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "landing-technique": "short-field"
+      },
+      "identities": [
+        "landing/*"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.46 (printed 39), Approach and Landing",
+        "owners-handbook PDF p.47 (printed 40), Approach and Landing (cont)",
+        "owners-handbook PDF p.8 (printed 2), Section I Specifications (cont), Performance"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "fuel-tanks": "long-range"
+      },
+      "identities": [
+        "cruise/range"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "owners-handbook PDF p.69 (printed 61), Range vs Density Altitude",
+        "owners-handbook PDF p.17 (printed 11), Fuel System",
+        "owners-handbook PDF p.58 (printed 51), Loading and Weight and Balance"
+      ]
+    }
+  ],
+  "precedence": [],
+  "equations": {},
+  "modifications": {
+    "tip-tanks": {
+      "kind": "option",
+      "title": "Wing tip tanks, optional equipment",
+      "sources": [
+        "owners-handbook PDF p.17 (printed 11), Fuel System",
+        "owners-handbook PDF p.58 (printed 51), Loading and Weight and Balance"
+      ]
+    }
+  },
+  "variations": {
+    "takeoff-technique": {
+      "kind": "operational",
+      "baseline": null,
+      "description": "Takeoff technique",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance",
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.38 (printed 31), Take-off and Climb",
+        "owners-handbook PDF p.39 (printed 32), Short and Soft Field Take-offs",
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance"
+      ],
+      "order": [
+        "short-field",
+        "normal"
+      ],
+      "values": {
+        "short-field": {
+          "label": "Short and Soft Field Take-offs",
+          "effectivity": [],
+          "implies": {}
+        },
+        "normal": {
+          "label": "Take-off with wing flaps retracted",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "runway-surface": {
+      "kind": "operational",
+      "baseline": "paved",
+      "description": "Runway surface",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance",
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.39 (printed 32), Short and Soft Field Take-offs",
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle"
+      ],
+      "order": [
+        "paved",
+        "grass"
+      ],
+      "values": {
+        "paved": {
+          "label": "Paved Level Runway",
+          "effectivity": [],
+          "implies": {}
+        },
+        "grass": {
+          "label": "Soft, wet, rough or grassy field",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "landing-flaps": {
+      "kind": "operational",
+      "baseline": null,
+      "description": "Landing flaps",
+      "sources": [
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.47 (printed 40), Approach and Landing (cont)"
+      ],
+      "order": [
+        "27",
+        "half",
+        "up"
+      ],
+      "values": {
+        "27": {
+          "label": "Full wing flaps (27 degrees)",
+          "effectivity": [],
+          "implies": {}
+        },
+        "half": {
+          "label": "Half wing flaps",
+          "effectivity": [],
+          "implies": {}
+        },
+        "up": {
+          "label": "No wing flaps",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "landing-technique": {
+      "kind": "operational",
+      "baseline": null,
+      "description": "Landing technique",
+      "sources": [
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.46 (printed 39), Approach and Landing",
+        "owners-handbook PDF p.47 (printed 40), Approach and Landing (cont)",
+        "owners-handbook PDF p.8 (printed 2), Section I Specifications (cont), Performance"
+      ],
+      "order": [
+        "normal",
+        "short-field"
+      ],
+      "values": {
+        "normal": {
+          "label": "Normal, power off",
+          "effectivity": [],
+          "implies": {}
+        },
+        "short-field": {
+          "label": "Short, slow landing with partial power",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "climb-configuration": {
+      "kind": "operational",
+      "baseline": "gear-and-flaps-retracted",
+      "description": "Climb configuration",
+      "sources": [
+        "owners-handbook PDF p.66 (printed 58), Multi-Engine Climb Rate and Speed vs Density Altitude and Weight",
+        "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight"
+      ],
+      "order": [
+        "gear-and-flaps-retracted",
+        "gear-extended-flaps-15"
+      ],
+      "values": {
+        "gear-and-flaps-retracted": {
+          "label": "GEAR AND FLAPS RETRACTED",
+          "effectivity": [],
+          "implies": {}
+        },
+        "gear-extended-flaps-15": {
+          "label": "3600 LBS. GEAR EXTENDED - FLAPS 15\u00b0",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "fuel-tanks": {
+      "kind": "equipment",
+      "baseline": "standard",
+      "description": "Fuel tanks",
+      "sources": [
+        "owners-handbook PDF p.69 (printed 61), Range vs Density Altitude",
+        "owners-handbook PDF p.17 (printed 11), Fuel System",
+        "owners-handbook PDF p.58 (printed 51), Loading and Weight and Balance"
+      ],
+      "order": [
+        "standard",
+        "long-range"
+      ],
+      "values": {
+        "standard": {
+          "label": "Standard",
+          "effectivity": [],
+          "implies": {}
+        },
+        "long-range": {
+          "label": "With the fuel in the optional wing tip tanks",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "inoperative-propeller": {
+      "kind": "operational",
+      "baseline": "feathered",
+      "description": "Inoperative propeller",
+      "sources": [
+        "owners-handbook PDF p.53 (printed 46), Emergency Procedures, Feathering and Unfeathering",
+        "owners-handbook PDF p.52 (printed 45), Recommended Practice",
+        "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight"
+      ],
+      "order": [
+        "feathered",
+        "windmilling"
+      ],
+      "values": {
+        "feathered": {
+          "label": "Inoperative engine propeller feathered",
+          "effectivity": [],
+          "implies": {}
+        },
+        "windmilling": {
+          "label": "Inoperative engine propeller unfeathered",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "cruise-power": {
+      "kind": "operational",
+      "baseline": "as-set",
+      "description": "Cruise power",
+      "sources": [
+        "owners-handbook PDF p.70 (printed 62), True Airspeed vs Density Altitude"
+      ],
+      "order": [
+        "as-set",
+        "maximum",
+        "maximum-2400"
+      ],
+      "values": {
+        "as-set": {
+          "label": "As set",
+          "effectivity": [],
+          "implies": {}
+        },
+        "maximum": {
+          "label": "Maximum",
+          "effectivity": [],
+          "implies": {}
+        },
+        "maximum-2400": {
+          "label": "Full throttle, 2400 RPM",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "mixture": {
+      "kind": "operational",
+      "baseline": null,
+      "description": "Mixture",
+      "sources": [
+        "owners-handbook PDF p.69 (printed 61), Range vs Density Altitude",
+        "owners-handbook PDF p.44 (printed 37), Cruising (cont)"
+      ],
+      "order": [
+        "best-economy",
+        "best-power"
+      ],
+      "values": {
+        "best-economy": {
+          "label": "Leaned to best economy",
+          "effectivity": [],
+          "implies": {}
+        },
+        "best-power": {
+          "label": "Best power",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "reserve": {
+      "kind": "operational",
+      "baseline": null,
+      "description": "Reserve",
+      "sources": [
+        "owners-handbook PDF p.69 (printed 61), Range vs Density Altitude"
+      ],
+      "order": [
+        "none",
+        "45-min"
+      ],
+      "values": {
+        "none": {
+          "label": "NO RESERVE FUEL",
+          "effectivity": [],
+          "implies": {}
+        },
+        "45-min": {
+          "label": "45 MINUTE RESERVE FUEL AT CRUISE",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "runway-contamination": {
+      "kind": "operational",
+      "baseline": "dry",
+      "description": "Runway contamination",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance",
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance",
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle",
+        "owners-handbook PDF p.39 (printed 32), Short and Soft Field Take-offs"
+      ],
+      "order": [
+        "dry",
+        "wet",
+        "water",
+        "slush",
+        "loose-snow",
+        "compact-snow",
+        "wet-grass"
+      ],
+      "values": {
+        "dry": {
+          "label": "Dry runway",
+          "effectivity": [],
+          "implies": {}
+        },
+        "wet": {
+          "label": "Wet runway",
+          "effectivity": [],
+          "implies": {
+            "runway-surface": "paved"
+          }
+        },
+        "water": {
+          "label": "Standing water",
+          "effectivity": [],
+          "implies": {
+            "runway-surface": "paved"
+          }
+        },
+        "slush": {
+          "label": "Slush",
+          "effectivity": [],
+          "implies": {
+            "runway-surface": "paved"
+          }
+        },
+        "loose-snow": {
+          "label": "Loose snow",
+          "effectivity": [],
+          "implies": {
+            "runway-surface": "paved"
+          }
+        },
+        "compact-snow": {
+          "label": "Compacted snow",
+          "effectivity": [],
+          "implies": {
+            "runway-surface": "paved"
+          }
+        },
+        "wet-grass": {
+          "label": "Wet grass runway",
+          "effectivity": [],
+          "implies": {
+            "runway-surface": "grass"
+          }
+        }
+      }
+    }
+  },
+  "tables": {
+    "owners-handbook/pa30-takeoff-ground-run/altitude.csv": {
+      "identity": "pa30-takeoff-ground-run-altitude",
+      "phase": "takeoff",
+      "quantity": "ground-roll",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "temperature",
+          "unit": "degC"
+        },
+        {
+          "name": "altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Take-off Ground Run Distance",
+      "conditions": {
+        "takeoff-technique": "short-field",
+        "runway-surface": "paved"
+      },
+      "where": [],
+      "produces": "pa30-takeoff-ground-run-altitude",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 8.4171
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [
+              0,
+              2000,
+              4000,
+              6000,
+              8000
+            ]
+          },
+          "complete": true
+        }
+      ],
+      "provenance": {
+        "figure": "Take-off Ground Run Distance",
+        "pdf_pages": [
+          64
+        ],
+        "printed_pages": [
+          "56"
+        ],
+        "tolerance": 8.4171,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-takeoff-ground-run/weight.csv": {
+      "identity": "pa30-takeoff-ground-run-weight",
+      "phase": "takeoff",
+      "quantity": "ground-roll",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "pa30-takeoff-ground-run-altitude",
+          "unit": "pt"
+        },
+        {
+          "name": "weight",
+          "unit": "lb"
+        }
+      ],
+      "figure": "Take-off Ground Run Distance",
+      "conditions": {
+        "takeoff-technique": "short-field",
+        "runway-surface": "paved"
+      },
+      "where": [],
+      "produces": "pa30-takeoff-ground-run-weight",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 8.4171
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "Take-off Ground Run Distance",
+        "pdf_pages": [
+          64
+        ],
+        "printed_pages": [
+          "56"
+        ],
+        "tolerance": 8.4171,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-takeoff-ground-run/headwind.csv": {
+      "identity": "takeoff/ground-roll",
+      "phase": "takeoff",
+      "quantity": "ground-roll",
+      "unit": "ft",
+      "inputs": [
+        {
+          "name": "pa30-takeoff-ground-run-weight",
+          "unit": "pt"
+        },
+        {
+          "name": "headwind",
+          "unit": "kt"
+        }
+      ],
+      "figure": "Take-off Ground Run Distance",
+      "conditions": {
+        "takeoff-technique": "short-field",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 3600
+        },
+        {
+          "variable": "slope",
+          "operator": ">=",
+          "value": 0
+        },
+        {
+          "variable": "slope",
+          "operator": "<=",
+          "value": 0
+        },
+        {
+          "variable": "tailwind",
+          "operator": "<=",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 100
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "temperature": 15,
+            "altitude": 0,
+            "weight": 3600,
+            "headwind": 0,
+            "slope": 0,
+            "tailwind": 0
+          },
+          "conditions": {
+            "takeoff-technique": "short-field"
+          },
+          "expected": {
+            "takeoff/ground-roll": 1250
+          },
+          "tolerance": 100,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Take-off Run (short field, ft)",
+          "modifiers": true
+        },
+        {
+          "type": "ordering",
+          "lower": "takeoff/ground-roll",
+          "upper": "takeoff/distance-over-obstacle",
+          "over": {
+            "temperature": [
+              -17.77777777777778,
+              4.444444444444445,
+              15.0,
+              37.77777777777778
+            ],
+            "altitude": [
+              0.0,
+              2000.0,
+              4000.0,
+              6000.0,
+              8000.0
+            ],
+            "weight": [
+              2800.0,
+              3200.0,
+              3600.0
+            ],
+            "headwind": [
+              0.0,
+              8.68976241900648,
+              17.37952483801296
+            ],
+            "slope": [
+              0.0
+            ],
+            "tailwind": [
+              0.0
+            ]
+          },
+          "conditions": {
+            "takeoff-technique": "short-field"
+          }
+        }
+      ],
+      "provenance": {
+        "figure": "Take-off Ground Run Distance",
+        "pdf_pages": [
+          64
+        ],
+        "printed_pages": [
+          "56"
+        ],
+        "tolerance": 100.0,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-takeoff-distance/altitude.csv": {
+      "identity": "pa30-takeoff-distance-altitude",
+      "phase": "takeoff",
+      "quantity": "distance-over-obstacle",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "temperature",
+          "unit": "degC"
+        },
+        {
+          "name": "altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Take-off Distance Over 50-Foot Obstacle",
+      "conditions": {
+        "takeoff-technique": "short-field",
+        "runway-surface": "paved"
+      },
+      "where": [],
+      "produces": "pa30-takeoff-distance-altitude",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 8.4609
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [
+              0,
+              1000,
+              2000,
+              3000,
+              4000,
+              5000,
+              6000,
+              7000,
+              8000
+            ]
+          },
+          "complete": true
+        }
+      ],
+      "provenance": {
+        "figure": "Take-off Distance Over 50-Foot Obstacle",
+        "pdf_pages": [
+          65
+        ],
+        "printed_pages": [
+          "57"
+        ],
+        "tolerance": 8.4609,
+        "flags": [
+          {
+            "cell": {
+              "temperature": -17.7778,
+              "altitude": 1000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": -6.6667,
+              "altitude": 1000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 15.5556,
+              "altitude": 1000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 26.6667,
+              "altitude": 1000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 37.7778,
+              "altitude": 1000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 4.4444,
+              "altitude": 1000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": -17.7778,
+              "altitude": 3000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": -6.6667,
+              "altitude": 3000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 15.5556,
+              "altitude": 3000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 26.6667,
+              "altitude": 3000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 37.7778,
+              "altitude": 3000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 4.4444,
+              "altitude": 3000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": -17.7778,
+              "altitude": 5000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": -6.6667,
+              "altitude": 5000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 15.5556,
+              "altitude": 5000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 26.6667,
+              "altitude": 5000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 37.7778,
+              "altitude": 5000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 4.4444,
+              "altitude": 5000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": -17.7778,
+              "altitude": 7000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": -6.6667,
+              "altitude": 7000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 15.5556,
+              "altitude": 7000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 26.6667,
+              "altitude": 7000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 37.7778,
+              "altitude": 7000
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "temperature": 4.4444,
+              "altitude": 7000
+            },
+            "flag": "inferred"
+          }
+        ]
+      }
+    },
+    "owners-handbook/pa30-takeoff-distance/weight.csv": {
+      "identity": "pa30-takeoff-distance-weight",
+      "phase": "takeoff",
+      "quantity": "distance-over-obstacle",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "pa30-takeoff-distance-altitude",
+          "unit": "pt"
+        },
+        {
+          "name": "weight",
+          "unit": "lb"
+        }
+      ],
+      "figure": "Take-off Distance Over 50-Foot Obstacle",
+      "conditions": {
+        "takeoff-technique": "short-field",
+        "runway-surface": "paved"
+      },
+      "where": [],
+      "produces": "pa30-takeoff-distance-weight",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 8.4609
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "Take-off Distance Over 50-Foot Obstacle",
+        "pdf_pages": [
+          65
+        ],
+        "printed_pages": [
+          "57"
+        ],
+        "tolerance": 8.4609,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-takeoff-distance/headwind.csv": {
+      "identity": "takeoff/distance-over-obstacle",
+      "phase": "takeoff",
+      "quantity": "distance-over-obstacle",
+      "unit": "ft",
+      "inputs": [
+        {
+          "name": "pa30-takeoff-distance-weight",
+          "unit": "pt"
+        },
+        {
+          "name": "headwind",
+          "unit": "kt"
+        }
+      ],
+      "figure": "Take-off Distance Over 50-Foot Obstacle",
+      "conditions": {
+        "takeoff-technique": "short-field",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 3600
+        },
+        {
+          "variable": "slope",
+          "operator": ">=",
+          "value": 0
+        },
+        {
+          "variable": "slope",
+          "operator": "<=",
+          "value": 0
+        },
+        {
+          "variable": "tailwind",
+          "operator": "<=",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "obstacle": {
+        "height": 50.0,
+        "unit": "ft"
+      },
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 250
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "temperature": 15,
+            "altitude": 0,
+            "weight": 3600,
+            "headwind": 0,
+            "slope": 0,
+            "tailwind": 0
+          },
+          "conditions": {
+            "takeoff-technique": "short-field"
+          },
+          "expected": {
+            "takeoff/distance-over-obstacle": 2160
+          },
+          "tolerance": 250,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Take-off Distance Over 50-ft Barrier (ft)",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "Take-off Distance Over 50-Foot Obstacle",
+        "pdf_pages": [
+          65
+        ],
+        "printed_pages": [
+          "57"
+        ],
+        "tolerance": 250.0,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-landing-ground-run/altitude.csv": {
+      "identity": "pa30-landing-ground-run-altitude",
+      "phase": "landing",
+      "quantity": "ground-roll",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "temperature",
+          "unit": "degC"
+        },
+        {
+          "name": "altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Landing Ground Run Distance",
+      "conditions": {
+        "landing-flaps": "27",
+        "landing-technique": "normal",
+        "runway-surface": "paved"
+      },
+      "where": [],
+      "produces": "pa30-landing-ground-run-altitude",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 8.4574
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [
+              0,
+              2000,
+              4000,
+              6000,
+              8000
+            ]
+          },
+          "complete": true
+        }
+      ],
+      "provenance": {
+        "figure": "Landing Ground Run Distance",
+        "pdf_pages": [
+          71
+        ],
+        "printed_pages": [
+          "63"
+        ],
+        "tolerance": 8.4574,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-landing-ground-run/weight.csv": {
+      "identity": "pa30-landing-ground-run-weight",
+      "phase": "landing",
+      "quantity": "ground-roll",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "pa30-landing-ground-run-altitude",
+          "unit": "pt"
+        },
+        {
+          "name": "weight",
+          "unit": "lb"
+        }
+      ],
+      "figure": "Landing Ground Run Distance",
+      "conditions": {
+        "landing-flaps": "27",
+        "landing-technique": "normal",
+        "runway-surface": "paved"
+      },
+      "where": [],
+      "produces": "pa30-landing-ground-run-weight",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 8.4574
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "Landing Ground Run Distance",
+        "pdf_pages": [
+          71
+        ],
+        "printed_pages": [
+          "63"
+        ],
+        "tolerance": 8.4574,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-landing-ground-run/headwind.csv": {
+      "identity": "landing/ground-roll",
+      "phase": "landing",
+      "quantity": "ground-roll",
+      "unit": "ft",
+      "inputs": [
+        {
+          "name": "pa30-landing-ground-run-weight",
+          "unit": "pt"
+        },
+        {
+          "name": "headwind",
+          "unit": "kt"
+        }
+      ],
+      "figure": "Landing Ground Run Distance",
+      "conditions": {
+        "landing-flaps": "27",
+        "landing-technique": "normal",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 3600
+        },
+        {
+          "variable": "slope",
+          "operator": ">=",
+          "value": 0
+        },
+        {
+          "variable": "slope",
+          "operator": "<=",
+          "value": 0
+        },
+        {
+          "variable": "tailwind",
+          "operator": "<=",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 50
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "temperature": 15,
+            "altitude": 0,
+            "weight": 3600,
+            "headwind": 0,
+            "slope": 0,
+            "tailwind": 0
+          },
+          "conditions": {
+            "landing-flaps": "27",
+            "landing-technique": "normal"
+          },
+          "expected": {
+            "landing/ground-roll": 700
+          },
+          "tolerance": 50,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.8 (printed 2), Section I Specifications (cont), Performance, Landing Roll (short field, flaps down, ft)",
+          "modifiers": true
+        },
+        {
+          "type": "ordering",
+          "lower": "landing/ground-roll",
+          "upper": "landing/distance-over-obstacle",
+          "over": {
+            "temperature": [
+              -17.77777777777778,
+              4.444444444444445,
+              15.0,
+              37.77777777777778
+            ],
+            "altitude": [
+              0.0,
+              2000.0,
+              4000.0,
+              6000.0,
+              8000.0
+            ],
+            "weight": [
+              2800.0,
+              3200.0,
+              3600.0
+            ],
+            "headwind": [
+              0.0,
+              8.68976241900648,
+              17.37952483801296
+            ],
+            "slope": [
+              0.0
+            ],
+            "tailwind": [
+              0.0
+            ]
+          },
+          "conditions": {
+            "landing-flaps": "27",
+            "landing-technique": "normal"
+          }
+        }
+      ],
+      "provenance": {
+        "figure": "Landing Ground Run Distance",
+        "pdf_pages": [
+          71
+        ],
+        "printed_pages": [
+          "63"
+        ],
+        "tolerance": 50.0,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-landing-distance/altitude.csv": {
+      "identity": "pa30-landing-distance-altitude",
+      "phase": "landing",
+      "quantity": "distance-over-obstacle",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "temperature",
+          "unit": "degC"
+        },
+        {
+          "name": "altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Landing Distance Over 50-Foot Obstacle",
+      "conditions": {
+        "landing-flaps": "27",
+        "landing-technique": "normal",
+        "runway-surface": "paved"
+      },
+      "where": [],
+      "produces": "pa30-landing-distance-altitude",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 8.4343
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [
+              0,
+              2000,
+              4000,
+              6000,
+              8000
+            ]
+          },
+          "complete": true
+        }
+      ],
+      "provenance": {
+        "figure": "Landing Distance Over 50-Foot Obstacle",
+        "pdf_pages": [
+          72
+        ],
+        "printed_pages": [
+          "64"
+        ],
+        "tolerance": 8.4343,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-landing-distance/weight.csv": {
+      "identity": "pa30-landing-distance-weight",
+      "phase": "landing",
+      "quantity": "distance-over-obstacle",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "pa30-landing-distance-altitude",
+          "unit": "pt"
+        },
+        {
+          "name": "weight",
+          "unit": "lb"
+        }
+      ],
+      "figure": "Landing Distance Over 50-Foot Obstacle",
+      "conditions": {
+        "landing-flaps": "27",
+        "landing-technique": "normal",
+        "runway-surface": "paved"
+      },
+      "where": [],
+      "produces": "pa30-landing-distance-weight",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 8.4343
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "Landing Distance Over 50-Foot Obstacle",
+        "pdf_pages": [
+          72
+        ],
+        "printed_pages": [
+          "64"
+        ],
+        "tolerance": 8.4343,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-landing-distance/headwind.csv": {
+      "identity": "landing/distance-over-obstacle",
+      "phase": "landing",
+      "quantity": "distance-over-obstacle",
+      "unit": "ft",
+      "inputs": [
+        {
+          "name": "pa30-landing-distance-weight",
+          "unit": "pt"
+        },
+        {
+          "name": "headwind",
+          "unit": "kt"
+        }
+      ],
+      "figure": "Landing Distance Over 50-Foot Obstacle",
+      "conditions": {
+        "landing-flaps": "27",
+        "landing-technique": "normal",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 3600
+        },
+        {
+          "variable": "slope",
+          "operator": ">=",
+          "value": 0
+        },
+        {
+          "variable": "slope",
+          "operator": "<=",
+          "value": 0
+        },
+        {
+          "variable": "tailwind",
+          "operator": "<=",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "obstacle": {
+        "height": 50.0,
+        "unit": "ft"
+      },
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 100
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "temperature": 15,
+            "altitude": 0,
+            "weight": 3600,
+            "headwind": 0,
+            "slope": 0,
+            "tailwind": 0
+          },
+          "conditions": {
+            "landing-flaps": "27",
+            "landing-technique": "normal"
+          },
+          "expected": {
+            "landing/distance-over-obstacle": 2100
+          },
+          "tolerance": 100,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.8 (printed 2), Section I Specifications (cont), Performance, Landing Distance Over 50 ft Barrier (flaps down, ft)",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "Landing Distance Over 50-Foot Obstacle",
+        "pdf_pages": [
+          72
+        ],
+        "printed_pages": [
+          "64"
+        ],
+        "tolerance": 100.0,
+        "flags": []
+      }
+    },
+    "owners-handbook/lift-off-speed/short-field.csv": {
+      "identity": "takeoff/speed-liftoff",
+      "phase": "takeoff",
+      "quantity": "speed-liftoff",
+      "unit": "mph",
+      "inputs": [],
+      "figure": "Take-off Ground Run Distance, conditions",
+      "conditions": {
+        "takeoff-technique": "short-field",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 3600
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Take-off Ground Run Distance, conditions",
+        "pdf_pages": [
+          64
+        ],
+        "printed_pages": [
+          "56"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "owners-handbook/obstacle-speed/short-field.csv": {
+      "identity": "takeoff/speed-obstacle",
+      "phase": "takeoff",
+      "quantity": "speed-obstacle",
+      "unit": "mph",
+      "inputs": [],
+      "figure": "Take-off Distance Over 50-Foot Obstacle, conditions",
+      "conditions": {
+        "takeoff-technique": "short-field",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 3600
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Take-off Distance Over 50-Foot Obstacle, conditions",
+        "pdf_pages": [
+          65
+        ],
+        "printed_pages": [
+          "57"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "owners-handbook/touchdown-speed/normal.csv": {
+      "identity": "landing/speed-touchdown",
+      "phase": "landing",
+      "quantity": "speed-touchdown",
+      "unit": "mph",
+      "inputs": [],
+      "figure": "Landing Ground Run Distance, conditions",
+      "conditions": {
+        "landing-flaps": "27",
+        "landing-technique": "normal",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 3600
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Landing Ground Run Distance, conditions",
+        "pdf_pages": [
+          71
+        ],
+        "printed_pages": [
+          "63"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "owners-handbook/approach-speed/normal.csv": {
+      "identity": "landing/speed-approach",
+      "phase": "landing",
+      "quantity": "speed-approach",
+      "unit": "mph",
+      "inputs": [],
+      "figure": "Landing Distance Over 50-Foot Obstacle, conditions",
+      "conditions": {
+        "landing-flaps": "27",
+        "landing-technique": "normal",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 3600
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Landing Distance Over 50-Foot Obstacle, conditions",
+        "pdf_pages": [
+          72
+        ],
+        "printed_pages": [
+          "64"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "owners-handbook/climb-speed/best-angle.csv": {
+      "identity": "best-angle-climb-speed",
+      "phase": "climb",
+      "quantity": "speed-climb",
+      "unit": "mph-unstated",
+      "inputs": [],
+      "figure": "Section I Specifications, Performance; Short and Soft Field Take-offs; Approach Vmc With Caution (cont)",
+      "conditions": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 3600
+        },
+        {
+          "variable": "altitude",
+          "operator": ">=",
+          "value": 0
+        },
+        {
+          "variable": "altitude",
+          "operator": "<=",
+          "value": 0
+        }
+      ],
+      "produces": "best-angle-climb-speed",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600,
+            "altitude": 0
+          },
+          "conditions": {},
+          "expected": {
+            "best-angle-climb-speed": 90
+          },
+          "tolerance": 0,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.39 (printed 32), Short and Soft Field Take-offs; owners-handbook PDF p.41 (printed 34), Approach Vmc With Caution (cont)",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "Section I Specifications, Performance; Short and Soft Field Take-offs; Approach Vmc With Caution (cont)",
+        "pdf_pages": [
+          7,
+          39,
+          41
+        ],
+        "printed_pages": [
+          "1",
+          "32",
+          "34"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "owners-handbook/takeoff-speed/prior-to-climb.csv": {
+      "identity": "climb-initiation-speed",
+      "phase": "takeoff",
+      "quantity": "speed-climb",
+      "unit": "mph-unstated",
+      "inputs": [],
+      "figure": "Take-off and Climb check list; Short and Soft Field Take-offs",
+      "conditions": {},
+      "where": [],
+      "produces": "climb-initiation-speed",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {},
+          "conditions": {},
+          "expected": {
+            "climb-initiation-speed": 90
+          },
+          "tolerance": 0,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.39 (printed 32), Short and Soft Field Take-offs",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "Take-off and Climb check list; Short and Soft Field Take-offs",
+        "pdf_pages": [
+          38,
+          39
+        ],
+        "printed_pages": [
+          "31",
+          "32"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "owners-handbook/climb-speed/en-route.csv": {
+      "identity": "en-route-climb-speed",
+      "phase": "climb",
+      "quantity": "speed-climb",
+      "unit": "mph-unstated",
+      "inputs": [],
+      "figure": "Take-off and Climb (cont)",
+      "conditions": {},
+      "where": [],
+      "produces": "en-route-climb-speed",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Take-off and Climb (cont)",
+        "pdf_pages": [
+          39
+        ],
+        "printed_pages": [
+          "32"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "owners-handbook/approach-speed/downwind.csv": {
+      "identity": "downwind-speed",
+      "phase": "landing",
+      "quantity": "speed-approach",
+      "unit": "mph-unstated",
+      "inputs": [],
+      "figure": "Approach and Landing, Caution (owners-handbook PDF p.47 (printed 40))",
+      "conditions": {},
+      "where": [],
+      "produces": "downwind-speed",
+      "obstacle": null,
+      "datum": null,
+      "status": "lower-bound",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Approach and Landing, Caution (owners-handbook PDF p.47 (printed 40))",
+        "pdf_pages": [
+          46
+        ],
+        "printed_pages": [
+          "39"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "owners-handbook/approach-speed/base-leg.csv": {
+      "identity": "base-leg-speed",
+      "phase": "landing",
+      "quantity": "speed-approach",
+      "unit": "mph-unstated",
+      "inputs": [],
+      "figure": "Approach and Landing, Caution (owners-handbook PDF p.47 (printed 40))",
+      "conditions": {},
+      "where": [],
+      "produces": "base-leg-speed",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {},
+          "conditions": {},
+          "expected": {
+            "base-leg-speed": 110
+          },
+          "tolerance": 0,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.46 (printed 39), Approach and Landing; owners-handbook PDF p.47 (printed 40), Approach and Landing",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "Approach and Landing, Caution (owners-handbook PDF p.47 (printed 40))",
+        "pdf_pages": [
+          46
+        ],
+        "printed_pages": [
+          "39"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "owners-handbook/approach-speed/final.csv": {
+      "identity": "final-approach-speed",
+      "phase": "landing",
+      "quantity": "speed-approach",
+      "unit": "mph-unstated",
+      "inputs": [],
+      "figure": "Approach and Landing, Caution (owners-handbook PDF p.46 (printed 39))",
+      "conditions": {},
+      "where": [],
+      "produces": "final-approach-speed",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Approach and Landing, Caution (owners-handbook PDF p.46 (printed 39))",
+        "pdf_pages": [
+          47
+        ],
+        "printed_pages": [
+          "40"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "owners-handbook/approach-speed/single-engine.csv": {
+      "identity": "single-engine-final-approach-speed",
+      "phase": "landing",
+      "quantity": "speed-approach",
+      "unit": "mph-unstated",
+      "inputs": [],
+      "figure": "Emergency Procedures, (c) Single Engine Approach",
+      "conditions": {
+        "landing-flaps": "half"
+      },
+      "where": [],
+      "produces": "single-engine-final-approach-speed",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Emergency Procedures, (c) Single Engine Approach",
+        "pdf_pages": [
+          51
+        ],
+        "printed_pages": [
+          "44"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-altitude-conversion/density-altitude.csv": {
+      "identity": "density-altitude",
+      "phase": "climb",
+      "quantity": "density-altitude",
+      "unit": "ft",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "temperature",
+          "unit": "degC"
+        }
+      ],
+      "figure": "Altitude Conversion Chart",
+      "conditions": {},
+      "where": [],
+      "produces": "density-altitude",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 100
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Altitude Conversion Chart",
+        "pdf_pages": [
+          68
+        ],
+        "printed_pages": [
+          "60"
+        ],
+        "tolerance": 100.0,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-climb/rate.csv": {
+      "identity": "climb/climb-rate",
+      "phase": "climb",
+      "quantity": "climb-rate",
+      "unit": "ft/min",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "lb"
+        },
+        {
+          "name": "density-altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Multi-Engine Climb Rate and Speed vs Density Altitude and Weight",
+      "conditions": {
+        "climb-configuration": "gear-and-flaps-retracted"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 40
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "climb/climb-rate": 1460
+          },
+          "tolerance": 40,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Best Rate of Climb (ft per min)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 0
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600,
+            "altitude": 0,
+            "temperature": 15
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "climb/climb-rate": 1460
+          },
+          "tolerance": 40,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Best Rate of Climb (ft per min)",
+          "modifiers": true,
+          "unpublished": "The manual's own figure for this example cannot be calculated from its published data."
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "climb/climb-rate": 0
+          },
+          "tolerance": 40,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Absolute Ceiling (ft)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 20000
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "climb/climb-rate": 100
+          },
+          "tolerance": 40,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Service Ceiling (ft)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 18600
+          }
+        }
+      ],
+      "provenance": {
+        "figure": "Multi-Engine Climb Rate and Speed vs Density Altitude and Weight",
+        "pdf_pages": [
+          66
+        ],
+        "printed_pages": [
+          "58"
+        ],
+        "tolerance": 40.0,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-climb/rate-gear-extended.csv": {
+      "identity": "climb/climb-rate",
+      "phase": "climb",
+      "quantity": "climb-rate",
+      "unit": "ft/min",
+      "inputs": [
+        {
+          "name": "density-altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Multi-Engine Climb Rate and Speed vs Density Altitude and Weight, 3600 LBS. GEAR EXTENDED - FLAPS 15\u00b0",
+      "conditions": {
+        "climb-configuration": "gear-extended-flaps-15"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 3600
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 40
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Multi-Engine Climb Rate and Speed vs Density Altitude and Weight, 3600 LBS. GEAR EXTENDED - FLAPS 15\u00b0",
+        "pdf_pages": [
+          66
+        ],
+        "printed_pages": [
+          "58"
+        ],
+        "tolerance": 40.0,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-climb/speed.csv": {
+      "identity": "climb/speed-climb",
+      "phase": "climb",
+      "quantity": "speed-climb",
+      "unit": "mph-unstated",
+      "inputs": [
+        {
+          "name": "density-altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Multi-Engine Climb Rate and Speed vs Density Altitude and Weight, BEST RATE OF CLIMB SPEED MPH",
+      "conditions": {
+        "climb-configuration": "gear-and-flaps-retracted"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 3600
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 1
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "climb/speed-climb": 112
+          },
+          "tolerance": 1,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Best Rate of Climb Speed (mph)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 0
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "climb/speed-climb": 112
+          },
+          "tolerance": 1,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.38 (printed 31), Take-off and Climb check list",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 0
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "climb/speed-climb": 112
+          },
+          "tolerance": 1,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.39 (printed 32), Short and Soft Field Take-offs",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 0
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "climb/speed-climb": 112
+          },
+          "tolerance": 1,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.41 (printed 34), Approach Vmc With Caution (cont)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 0
+          }
+        }
+      ],
+      "provenance": {
+        "figure": "Multi-Engine Climb Rate and Speed vs Density Altitude and Weight, BEST RATE OF CLIMB SPEED MPH",
+        "pdf_pages": [
+          66
+        ],
+        "printed_pages": [
+          "58"
+        ],
+        "tolerance": 1.0,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-single-engine-climb/rate.csv": {
+      "identity": "single-engine-climb-rate",
+      "phase": "climb",
+      "quantity": "climb-rate",
+      "unit": "ft/min",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "lb"
+        },
+        {
+          "name": "density-altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Single Engine Rate of Climb vs Altitude and Weight",
+      "conditions": {
+        "climb-configuration": "gear-and-flaps-retracted"
+      },
+      "where": [],
+      "produces": "single-engine-climb-rate",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 25
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "single-engine-climb-rate": 260
+          },
+          "tolerance": 25,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Single Engine Rate of Climb (ft per min)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 0
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "single-engine-climb-rate": 0
+          },
+          "tolerance": 25,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Single Engine Absolute Ceiling (ft)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 7100
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "single-engine-climb-rate": 50
+          },
+          "tolerance": 25,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Single Engine Service Ceiling (ft)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 5800
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "single-engine-climb-rate": 50
+          },
+          "tolerance": 25,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.53 (printed 46), Emergency Procedures, Feathering and Unfeathering",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 5800
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 2800
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "single-engine-climb-rate": 50
+          },
+          "tolerance": 25,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight, SERVICE CEILING arrow",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 10420
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3200
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "single-engine-climb-rate": 50
+          },
+          "tolerance": 25,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight, SERVICE CEILING arrow",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 8020
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "single-engine-climb-rate": 50
+          },
+          "tolerance": 25,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight, SERVICE CEILING arrow",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 5720
+          }
+        }
+      ],
+      "provenance": {
+        "figure": "Single Engine Rate of Climb vs Altitude and Weight",
+        "pdf_pages": [
+          67
+        ],
+        "printed_pages": [
+          "59"
+        ],
+        "tolerance": 25.0,
+        "flags": []
+      }
+    },
+    "owners-handbook/pa30-single-engine-climb/speed.csv": {
+      "identity": "single-engine-climb-speed",
+      "phase": "climb",
+      "quantity": "speed-climb",
+      "unit": "mph-unstated",
+      "inputs": [
+        {
+          "name": "density-altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Single Engine Rate of Climb vs Altitude and Weight, BEST RATE OF CLIMB SPEED MPH",
+      "conditions": {
+        "climb-configuration": "gear-and-flaps-retracted"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 3600
+        }
+      ],
+      "produces": "single-engine-climb-speed",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 1
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "single-engine-climb-speed": 105
+          },
+          "tolerance": 1,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Best Single Engine Rate of Climb Speed (mph)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 0
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "single-engine-climb-speed": 105
+          },
+          "tolerance": 1,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.50 (printed 43), Emergency Procedures, Engine Failure, During Take-off Or After Lift-off",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 0
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "single-engine-climb-speed": 105
+          },
+          "tolerance": 1,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.52 (printed 45), Recommended Practice",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 0
+          }
+        }
+      ],
+      "provenance": {
+        "figure": "Single Engine Rate of Climb vs Altitude and Weight, BEST RATE OF CLIMB SPEED MPH",
+        "pdf_pages": [
+          67
+        ],
+        "printed_pages": [
+          "59"
+        ],
+        "tolerance": 1.0,
+        "flags": []
+      }
+    },
+    "owners-handbook/climb/service ceiling.csv": {
+      "identity": "climb/service-ceiling",
+      "phase": "climb",
+      "quantity": "service-ceiling",
+      "unit": "ft",
+      "inputs": [],
+      "figure": "Section I Specifications, Performance",
+      "conditions": {
+        "climb-configuration": "gear-and-flaps-retracted"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "weight",
+          "value": 3600,
+          "unit": "lb"
+        },
+        {
+          "name": "temperature",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [],
+      "provenance": {
+        "figure": "Section I Specifications, Performance",
+        "pdf_pages": [
+          7
+        ],
+        "printed_pages": [
+          "1"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "owners-handbook/climb/absolute ceiling.csv": {
+      "identity": "climb/absolute-ceiling",
+      "phase": "climb",
+      "quantity": "absolute-ceiling",
+      "unit": "ft",
+      "inputs": [],
+      "figure": "Section I Specifications, Performance",
+      "conditions": {
+        "climb-configuration": "gear-and-flaps-retracted"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "weight",
+          "value": 3600,
+          "unit": "lb"
+        },
+        {
+          "name": "temperature",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [],
+      "provenance": {
+        "figure": "Section I Specifications, Performance",
+        "pdf_pages": [
+          7
+        ],
+        "printed_pages": [
+          "1"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "owners-handbook/climb/single engine absolute ceiling.csv": {
+      "identity": "single-engine-absolute-ceiling",
+      "phase": "climb",
+      "quantity": "absolute-ceiling",
+      "unit": "ft",
+      "inputs": [],
+      "figure": "Section I Specifications, Performance",
+      "conditions": {
+        "climb-configuration": "gear-and-flaps-retracted"
+      },
+      "where": [],
+      "produces": "single-engine-absolute-ceiling",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "weight",
+          "value": 3600,
+          "unit": "lb"
+        },
+        {
+          "name": "temperature",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [],
+      "provenance": {
+        "figure": "Section I Specifications, Performance",
+        "pdf_pages": [
+          7
+        ],
+        "printed_pages": [
+          "1"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "owners-handbook/climb/single engine service ceiling.csv": {
+      "identity": "climb/single-engine-service-ceiling",
+      "phase": "climb",
+      "quantity": "single-engine-service-ceiling",
+      "unit": "ft",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "lb"
+        }
+      ],
+      "figure": "Single Engine Rate of Climb vs Altitude and Weight, SERVICE CEILING",
+      "conditions": {
+        "climb-configuration": "gear-and-flaps-retracted"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 100
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "assumptions": [
+        {
+          "name": "temperature",
+          "value": null,
+          "unit": null
+        },
+        {
+          "name": "cowl-flaps",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "climb/single-engine-service-ceiling": 5800
+          },
+          "tolerance": 100,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Single Engine Service Ceiling (ft)",
+          "modifiers": true
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 2800
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "climb/single-engine-service-ceiling": 10420
+          },
+          "tolerance": 110,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight, SERVICE CEILING arrow",
+          "modifiers": true
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3200
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "climb/single-engine-service-ceiling": 8020
+          },
+          "tolerance": 110,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight, SERVICE CEILING arrow",
+          "modifiers": true
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 3600
+          },
+          "conditions": {
+            "climb-configuration": "gear-and-flaps-retracted"
+          },
+          "expected": {
+            "climb/single-engine-service-ceiling": 5720
+          },
+          "tolerance": 110,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight, SERVICE CEILING arrow",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "Single Engine Rate of Climb vs Altitude and Weight, SERVICE CEILING",
+        "pdf_pages": [
+          67
+        ],
+        "printed_pages": [
+          "59"
+        ],
+        "tolerance": 100,
+        "flags": []
+      }
+    },
+    "owners-handbook/cruise/no reserve/range.csv": {
+      "identity": "cruise/range",
+      "phase": "cruise",
+      "quantity": "range",
+      "unit": "mi",
+      "inputs": [
+        {
+          "name": "percent-power",
+          "unit": "percent"
+        },
+        {
+          "name": "density-altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Range vs Density Altitude",
+      "conditions": {
+        "cruise-power": "as-set",
+        "mixture": "best-economy",
+        "reserve": "none"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 5
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "usable-fuel",
+          "value": 84,
+          "unit": "gal"
+        },
+        {
+          "name": "mixture",
+          "value": null,
+          "unit": null
+        },
+        {
+          "name": "reserve",
+          "value": 0,
+          "unit": "min"
+        }
+      ],
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "percent-power": 75
+          },
+          "conditions": {
+            "cruise-power": "as-set",
+            "mixture": "best-economy",
+            "reserve": "none"
+          },
+          "expected": {
+            "cruise/range": 948
+          },
+          "tolerance": 5,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.8 (printed 2), Section I Specifications (cont), Performance, Cruising Range (75% power at 8,000 ft) (mi)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 8000
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "percent-power": 65
+          },
+          "conditions": {
+            "cruise-power": "as-set",
+            "mixture": "best-economy",
+            "reserve": "none"
+          },
+          "expected": {
+            "cruise/range": 1025
+          },
+          "tolerance": 5,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.8 (printed 2), Section I Specifications (cont), Performance, Cruising Range (65% power at 12,000 ft)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 12000
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "percent-power": 45
+          },
+          "conditions": {
+            "cruise-power": "as-set",
+            "mixture": "best-economy",
+            "reserve": "none"
+          },
+          "expected": {
+            "cruise/range": 1116
+          },
+          "tolerance": 5,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.8 (printed 2), Section I Specifications (cont), Performance, Cruising Range (45% power at 16,000 ft)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 16000
+          }
+        }
+      ],
+      "provenance": {
+        "figure": "Range vs Density Altitude",
+        "pdf_pages": [
+          69
+        ],
+        "printed_pages": [
+          "61"
+        ],
+        "tolerance": 5.0,
+        "flags": []
+      },
+      "conservative": {
+        "percent-power": 1
+      }
+    },
+    "owners-handbook/cruise/45 min reserve/range.csv": {
+      "identity": "cruise/range",
+      "phase": "cruise",
+      "quantity": "range",
+      "unit": "mi",
+      "inputs": [
+        {
+          "name": "percent-power",
+          "unit": "percent"
+        },
+        {
+          "name": "density-altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Range vs Density Altitude",
+      "conditions": {
+        "cruise-power": "as-set",
+        "mixture": "best-economy",
+        "reserve": "45-min"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 5
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "usable-fuel",
+          "value": 84,
+          "unit": "gal"
+        },
+        {
+          "name": "mixture",
+          "value": null,
+          "unit": null
+        },
+        {
+          "name": "reserve",
+          "value": 45,
+          "unit": "min"
+        }
+      ],
+      "checks": [],
+      "provenance": {
+        "figure": "Range vs Density Altitude",
+        "pdf_pages": [
+          69
+        ],
+        "printed_pages": [
+          "61"
+        ],
+        "tolerance": 5.0,
+        "flags": []
+      },
+      "conservative": {
+        "percent-power": 1
+      }
+    },
+    "owners-handbook/cruise/true airspeed.csv": {
+      "identity": "cruise/true-airspeed",
+      "phase": "cruise",
+      "quantity": "true-airspeed",
+      "unit": "mph-tas",
+      "inputs": [
+        {
+          "name": "percent-power",
+          "unit": "percent"
+        },
+        {
+          "name": "density-altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "True Airspeed vs Density Altitude",
+      "conditions": {
+        "cruise-power": "as-set"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 1
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "weight",
+          "value": 3600,
+          "unit": "lb"
+        },
+        {
+          "name": "cowl-flaps",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "percent-power": 75
+          },
+          "conditions": {
+            "cruise-power": "as-set"
+          },
+          "expected": {
+            "cruise/true-airspeed": 194
+          },
+          "tolerance": 1,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Optimum Cruising Speed (75% power at 8,000) (mph)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 8000
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "percent-power": 65
+          },
+          "conditions": {
+            "cruise-power": "as-set"
+          },
+          "expected": {
+            "cruise/true-airspeed": 186
+          },
+          "tolerance": 1,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Cruising Speed (65% power at 12,000 ft) (mph)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 12000
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "percent-power": 75
+          },
+          "conditions": {
+            "cruise-power": "as-set"
+          },
+          "expected": {
+            "cruise/true-airspeed": 181
+          },
+          "tolerance": 1,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Sea Level Cruise Speed (75% power) (mph)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 0
+          }
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "percent-power": 65
+          },
+          "conditions": {
+            "cruise-power": "as-set"
+          },
+          "expected": {
+            "cruise/true-airspeed": 186
+          },
+          "tolerance": 1,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.43 (printed 36), Cruising",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 12000
+          }
+        }
+      ],
+      "provenance": {
+        "figure": "True Airspeed vs Density Altitude",
+        "pdf_pages": [
+          70
+        ],
+        "printed_pages": [
+          "62"
+        ],
+        "tolerance": 1.0,
+        "flags": []
+      },
+      "conservative": {
+        "percent-power": -1
+      }
+    },
+    "owners-handbook/cruise/full throttle 2700 rpm/true airspeed.csv": {
+      "identity": "cruise/true-airspeed",
+      "phase": "cruise",
+      "quantity": "true-airspeed",
+      "unit": "mph-tas",
+      "inputs": [
+        {
+          "name": "density-altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "True Airspeed vs Density Altitude, FULL THROTTLE 2700 RPM",
+      "conditions": {
+        "cruise-power": "maximum"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 1
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "weight",
+          "value": 3600,
+          "unit": "lb"
+        },
+        {
+          "name": "cowl-flaps",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {},
+          "conditions": {
+            "cruise-power": "maximum"
+          },
+          "expected": {
+            "cruise/true-airspeed": 205
+          },
+          "tolerance": 1,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Top Speed (mph)",
+          "modifiers": true,
+          "given": {
+            "density-altitude": 0
+          }
+        }
+      ],
+      "provenance": {
+        "figure": "True Airspeed vs Density Altitude, FULL THROTTLE 2700 RPM",
+        "pdf_pages": [
+          70
+        ],
+        "printed_pages": [
+          "62"
+        ],
+        "tolerance": 1.0,
+        "flags": []
+      }
+    },
+    "owners-handbook/cruise/full throttle 2400 rpm/true airspeed.csv": {
+      "identity": "cruise/true-airspeed",
+      "phase": "cruise",
+      "quantity": "true-airspeed",
+      "unit": "mph-tas",
+      "inputs": [
+        {
+          "name": "density-altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "True Airspeed vs Density Altitude, FULL THROTTLE 2400 RPM",
+      "conditions": {
+        "cruise-power": "maximum-2400"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 1
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "weight",
+          "value": 3600,
+          "unit": "lb"
+        },
+        {
+          "name": "cowl-flaps",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [],
+      "provenance": {
+        "figure": "True Airspeed vs Density Altitude, FULL THROTTLE 2400 RPM",
+        "pdf_pages": [
+          70
+        ],
+        "printed_pages": [
+          "62"
+        ],
+        "tolerance": 1.0,
+        "flags": []
+      }
+    },
+    "owners-handbook/cruise/altitude capability.csv": {
+      "identity": "cruise/altitude-capability",
+      "phase": "cruise",
+      "quantity": "altitude-capability",
+      "unit": "ft",
+      "inputs": [
+        {
+          "name": "percent-power",
+          "unit": "percent"
+        }
+      ],
+      "figure": "True Airspeed vs Density Altitude",
+      "conditions": {
+        "cruise-power": "as-set"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 200
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "True Airspeed vs Density Altitude",
+        "pdf_pages": [
+          70
+        ],
+        "printed_pages": [
+          "62"
+        ],
+        "tolerance": 200,
+        "flags": []
+      },
+      "conservative": {
+        "percent-power": 1
+      }
+    },
+    "owners-handbook/cruise/fuel flow.csv": {
+      "identity": "cruise/fuel-flow",
+      "phase": "cruise",
+      "quantity": "fuel-flow",
+      "unit": "gal/h",
+      "inputs": [
+        {
+          "name": "percent-power",
+          "unit": "percent"
+        }
+      ],
+      "figure": "Range vs Density Altitude, CRUISE FUEL CONSUMPTION box",
+      "conditions": {
+        "cruise-power": "as-set",
+        "mixture": "best-economy"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "mixture",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "percent-power": [
+              45,
+              55,
+              65,
+              75
+            ]
+          },
+          "complete": true
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "percent-power": 75,
+            "altitude": 0
+          },
+          "conditions": {
+            "cruise-power": "as-set",
+            "mixture": "best-economy"
+          },
+          "expected": {
+            "cruise/fuel-flow": 17.2
+          },
+          "tolerance": 0.05,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Fuel Consumption (75% power) (gph) (both engines)",
+          "modifiers": true
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "percent-power": 65,
+            "altitude": 0
+          },
+          "conditions": {
+            "cruise-power": "as-set",
+            "mixture": "best-economy"
+          },
+          "expected": {
+            "cruise/fuel-flow": 15.2
+          },
+          "tolerance": 0.05,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance, Fuel Consumption (65% power) (gph) (both engines)",
+          "modifiers": true
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "percent-power": 65,
+            "altitude": 0
+          },
+          "conditions": {
+            "cruise-power": "as-set",
+            "mixture": "best-economy"
+          },
+          "expected": {
+            "cruise/fuel-flow": 15.2
+          },
+          "tolerance": 0.05,
+          "mode": "interpolate",
+          "source": "owners-handbook PDF p.43 (printed 36), Cruising",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "Range vs Density Altitude, CRUISE FUEL CONSUMPTION box",
+        "pdf_pages": [
+          69
+        ],
+        "printed_pages": [
+          "61"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "percent-power": 1
+      }
+    },
+    "owners-handbook/cruise/engine rpm.csv": {
+      "identity": "cruise/engine-rpm",
+      "phase": "cruise",
+      "quantity": "engine-rpm",
+      "unit": "rpm",
+      "inputs": [
+        {
+          "name": "percent-power",
+          "unit": "percent"
+        }
+      ],
+      "figure": "Range vs Density Altitude, CRUISE FUEL CONSUMPTION box",
+      "conditions": {
+        "cruise-power": "as-set",
+        "mixture": "best-economy"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "mixture",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "percent-power": [
+              45,
+              55,
+              65,
+              75
+            ]
+          },
+          "complete": true
+        }
+      ],
+      "provenance": {
+        "figure": "Range vs Density Altitude, CRUISE FUEL CONSUMPTION box",
+        "pdf_pages": [
+          69
+        ],
+        "printed_pages": [
+          "61"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "owners-handbook/cruise/manifold pressure.csv": {
+      "identity": "cruise/manifold-pressure",
+      "phase": "cruise",
+      "quantity": "manifold-pressure",
+      "unit": "inHg",
+      "inputs": [
+        {
+          "name": "percent-power",
+          "unit": "percent"
+        },
+        {
+          "name": "engine-rpm",
+          "unit": "rpm"
+        },
+        {
+          "name": "altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Power Setting Table",
+      "conditions": {
+        "cruise-power": "as-set"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "temperature",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "percent-power": [],
+            "engine-rpm": [],
+            "altitude": []
+          },
+          "complete": true,
+          "cells": [
+            {
+              "percent-power": 55,
+              "engine-rpm": 2100,
+              "altitude": 0.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2100,
+              "altitude": 1000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2100,
+              "altitude": 2000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2100,
+              "altitude": 3000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2100,
+              "altitude": 4000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2100,
+              "altitude": 5000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2100,
+              "altitude": 6000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2100,
+              "altitude": 7000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2100,
+              "altitude": 8000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2100,
+              "altitude": 9000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2100,
+              "altitude": 10000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2100,
+              "altitude": 11000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2200,
+              "altitude": 0.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2200,
+              "altitude": 1000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2200,
+              "altitude": 2000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2200,
+              "altitude": 3000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2200,
+              "altitude": 4000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2200,
+              "altitude": 5000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2200,
+              "altitude": 6000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2200,
+              "altitude": 7000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2200,
+              "altitude": 8000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2200,
+              "altitude": 9000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2200,
+              "altitude": 10000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2200,
+              "altitude": 11000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2200,
+              "altitude": 12000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2300,
+              "altitude": 0.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2300,
+              "altitude": 1000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2300,
+              "altitude": 2000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2300,
+              "altitude": 3000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2300,
+              "altitude": 4000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2300,
+              "altitude": 5000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2300,
+              "altitude": 6000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2300,
+              "altitude": 7000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2300,
+              "altitude": 8000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2300,
+              "altitude": 9000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2300,
+              "altitude": 10000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2300,
+              "altitude": 11000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2300,
+              "altitude": 12000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2300,
+              "altitude": 13000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2400,
+              "altitude": 0.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2400,
+              "altitude": 1000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2400,
+              "altitude": 2000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2400,
+              "altitude": 3000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2400,
+              "altitude": 4000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2400,
+              "altitude": 5000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2400,
+              "altitude": 6000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2400,
+              "altitude": 7000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2400,
+              "altitude": 8000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2400,
+              "altitude": 9000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2400,
+              "altitude": 10000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2400,
+              "altitude": 11000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2400,
+              "altitude": 12000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2400,
+              "altitude": 13000.0
+            },
+            {
+              "percent-power": 55,
+              "engine-rpm": 2400,
+              "altitude": 14000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2100,
+              "altitude": 0.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2100,
+              "altitude": 1000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2100,
+              "altitude": 2000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2100,
+              "altitude": 3000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2100,
+              "altitude": 4000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2100,
+              "altitude": 5000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2100,
+              "altitude": 6000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2200,
+              "altitude": 0.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2200,
+              "altitude": 1000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2200,
+              "altitude": 2000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2200,
+              "altitude": 3000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2200,
+              "altitude": 4000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2200,
+              "altitude": 5000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2200,
+              "altitude": 6000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2200,
+              "altitude": 7000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2200,
+              "altitude": 8000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2300,
+              "altitude": 0.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2300,
+              "altitude": 1000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2300,
+              "altitude": 2000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2300,
+              "altitude": 3000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2300,
+              "altitude": 4000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2300,
+              "altitude": 5000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2300,
+              "altitude": 6000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2300,
+              "altitude": 7000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2300,
+              "altitude": 8000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2300,
+              "altitude": 9000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2400,
+              "altitude": 0.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2400,
+              "altitude": 1000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2400,
+              "altitude": 2000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2400,
+              "altitude": 3000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2400,
+              "altitude": 4000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2400,
+              "altitude": 5000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2400,
+              "altitude": 6000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2400,
+              "altitude": 7000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2400,
+              "altitude": 8000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2400,
+              "altitude": 9000.0
+            },
+            {
+              "percent-power": 65,
+              "engine-rpm": 2400,
+              "altitude": 10000.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2200,
+              "altitude": 0.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2200,
+              "altitude": 1000.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2200,
+              "altitude": 2000.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2200,
+              "altitude": 3000.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2200,
+              "altitude": 4000.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2300,
+              "altitude": 0.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2300,
+              "altitude": 1000.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2300,
+              "altitude": 2000.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2300,
+              "altitude": 3000.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2300,
+              "altitude": 4000.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2300,
+              "altitude": 5000.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2400,
+              "altitude": 0.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2400,
+              "altitude": 1000.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2400,
+              "altitude": 2000.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2400,
+              "altitude": 3000.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2400,
+              "altitude": 4000.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2400,
+              "altitude": 5000.0
+            },
+            {
+              "percent-power": 75,
+              "engine-rpm": 2400,
+              "altitude": 6000.0
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "figure": "Power Setting Table",
+        "pdf_pages": [
+          74
+        ],
+        "printed_pages": [
+          "66"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "altitude": null
+      }
+    },
+    "owners-handbook/cruise/full throttle altitude.csv": {
+      "identity": "full-throttle-cruise-altitude",
+      "phase": "cruise",
+      "quantity": "altitude-capability",
+      "unit": "ft",
+      "inputs": [
+        {
+          "name": "percent-power",
+          "unit": "percent"
+        },
+        {
+          "name": "engine-rpm",
+          "unit": "rpm"
+        }
+      ],
+      "figure": "Power Setting Table",
+      "conditions": {
+        "cruise-power": "as-set"
+      },
+      "where": [],
+      "produces": "full-throttle-cruise-altitude",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "temperature",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [],
+      "provenance": {
+        "figure": "Power Setting Table",
+        "pdf_pages": [
+          74
+        ],
+        "printed_pages": [
+          "66"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "percent-power": 1,
+        "engine-rpm": -1
+      }
+    },
+    "owners-handbook/cruise/best power/engine fuel flow.csv": {
+      "identity": "cruise/engine-fuel-flow",
+      "phase": "cruise",
+      "quantity": "engine-fuel-flow",
+      "unit": "gal/h",
+      "inputs": [
+        {
+          "name": "percent-power",
+          "unit": "percent"
+        }
+      ],
+      "figure": "Fuel Flow Indicator, CRUISE",
+      "conditions": {
+        "cruise-power": "as-set",
+        "mixture": "best-power"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approximate",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.1
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Fuel Flow Indicator, CRUISE",
+        "pdf_pages": [
+          73
+        ],
+        "printed_pages": [
+          "65"
+        ],
+        "tolerance": 0.1,
+        "flags": []
+      },
+      "conservative": {
+        "percent-power": 1
+      }
+    },
+    "owners-handbook/takeoff/engine fuel flow.csv": {
+      "identity": "takeoff/engine-fuel-flow",
+      "phase": "takeoff",
+      "quantity": "engine-fuel-flow",
+      "unit": "gal/h",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Fuel Flow Indicator, TAKE OFF ALT",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approximate",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.1
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Fuel Flow Indicator, TAKE OFF ALT",
+        "pdf_pages": [
+          73
+        ],
+        "printed_pages": [
+          "65"
+        ],
+        "tolerance": 0.1,
+        "flags": []
+      }
+    }
+  },
+  "modifiers": [
+    {
+      "name": "takeoff-ground-roll-held-below-2800-lb",
+      "target": "takeoff/ground-roll",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "takeoff-technique": "short-field",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 2800
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 2800 lb: upper bound"
+    },
+    {
+      "name": "takeoff-ground-roll-held-below-3600-lb-from-391.09-pt",
+      "target": "takeoff/ground-roll",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "takeoff-technique": "short-field",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "pa30-takeoff-ground-run-altitude",
+          "operator": ">=",
+          "value": 391.0903
+        },
+        {
+          "variable": "pa30-takeoff-ground-run-altitude",
+          "operator": "<=",
+          "value": 445.2732
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3600
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 3600 lb: upper bound"
+    },
+    {
+      "name": "takeoff-distance-over-obstacle-held-below-2800-lb",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "takeoff-technique": "short-field",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 2800
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 2800 lb: upper bound"
+    },
+    {
+      "name": "takeoff-distance-over-obstacle-held-below-3600-lb-from-388.609-pt",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "takeoff-technique": "short-field",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "pa30-takeoff-distance-altitude",
+          "operator": ">=",
+          "value": 388.6093
+        },
+        {
+          "variable": "pa30-takeoff-distance-altitude",
+          "operator": "<=",
+          "value": 414.0584
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3600
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 3600 lb: upper bound"
+    },
+    {
+      "name": "landing-ground-roll-held-below-2800-lb",
+      "target": "landing/ground-roll",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "landing-flaps": "27",
+        "landing-technique": "normal",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 2800
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 2800 lb: upper bound"
+    },
+    {
+      "name": "landing-ground-roll-held-below-3600-lb-from-267.473-pt",
+      "target": "landing/ground-roll",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "landing-flaps": "27",
+        "landing-technique": "normal",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "pa30-landing-ground-run-altitude",
+          "operator": ">=",
+          "value": 267.4733
+        },
+        {
+          "variable": "pa30-landing-ground-run-altitude",
+          "operator": "<=",
+          "value": 300.2679
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3600
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 3600 lb: upper bound"
+    },
+    {
+      "name": "landing-ground-roll-held-below-3600-lb-from-364.307-pt",
+      "target": "landing/ground-roll",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "landing-flaps": "27",
+        "landing-technique": "normal",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "pa30-landing-ground-run-altitude",
+          "operator": ">=",
+          "value": 364.3074
+        },
+        {
+          "variable": "pa30-landing-ground-run-altitude",
+          "operator": "<=",
+          "value": 436.6219
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3600
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 3600 lb: upper bound"
+    },
+    {
+      "name": "landing-distance-over-obstacle-held-below-2800-lb",
+      "target": "landing/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "landing-flaps": "27",
+        "landing-technique": "normal",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 2800
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 2800 lb: upper bound"
+    },
+    {
+      "name": "landing-distance-over-obstacle-held-below-3600-lb-from-338.359-pt",
+      "target": "landing/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "landing-flaps": "27",
+        "landing-technique": "normal",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "pa30-landing-distance-altitude",
+          "operator": ">=",
+          "value": 338.3591
+        },
+        {
+          "variable": "pa30-landing-distance-altitude",
+          "operator": "<=",
+          "value": 468.9018
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3600
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 3600 lb: upper bound"
+    },
+    {
+      "name": "takeoff-speed-liftoff-held-below-2800-lb",
+      "target": "takeoff/speed-liftoff",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "takeoff-technique": "short-field",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 2800
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.64 (printed 56), Take-off Ground Run Distance"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 2800 lb: upper bound"
+    },
+    {
+      "name": "takeoff-speed-obstacle-held-below-2800-lb",
+      "target": "takeoff/speed-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "takeoff-technique": "short-field",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 2800
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.65 (printed 57), Take-off Distance Over 50-Foot Obstacle"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 2800 lb: upper bound"
+    },
+    {
+      "name": "landing-speed-touchdown-held-below-2800-lb",
+      "target": "landing/speed-touchdown",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "landing-flaps": "27",
+        "landing-technique": "normal",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 2800
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.71 (printed 63), Landing Ground Run Distance"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 2800 lb: upper bound"
+    },
+    {
+      "name": "landing-speed-approach-held-below-2800-lb",
+      "target": "landing/speed-approach",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "landing-flaps": "27",
+        "landing-technique": "normal",
+        "runway-surface": "paved"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 2800
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.72 (printed 64), Landing Distance Over 50-Foot Obstacle"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 2800 lb: upper bound"
+    },
+    {
+      "name": "climb-climb-rate-held-below-2800-lb",
+      "target": "climb/climb-rate",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "climb-configuration": "gear-and-flaps-retracted"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 2800
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "lower-bound",
+      "sources": [
+        "owners-handbook PDF p.66 (printed 58), Multi-Engine Climb Rate and Speed vs Density Altitude and Weight"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 2800 lb: lower bound"
+    },
+    {
+      "name": "climb-climb-rate-held-below-3600-lb",
+      "target": "climb/climb-rate",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "climb-configuration": "gear-extended-flaps-15"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3600
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "lower-bound",
+      "sources": [
+        "owners-handbook PDF p.66 (printed 58), Multi-Engine Climb Rate and Speed vs Density Altitude and Weight"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 3600 lb: lower bound"
+    },
+    {
+      "name": "climb-speed-climb-held-below-2800-lb",
+      "target": "climb/speed-climb",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "climb-configuration": "gear-and-flaps-retracted"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 2800
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.66 (printed 58), Multi-Engine Climb Rate and Speed vs Density Altitude and Weight"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 2800 lb: upper bound"
+    },
+    {
+      "name": "single-engine-climb-rate-held-below-2800-lb",
+      "target": "single-engine-climb-rate",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "climb-configuration": "gear-and-flaps-retracted"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 2800
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "lower-bound",
+      "sources": [
+        "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 2800 lb: lower bound"
+    },
+    {
+      "name": "single-engine-climb-speed-held-below-2800-lb",
+      "target": "single-engine-climb-speed",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "climb-configuration": "gear-and-flaps-retracted"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 2800
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 2800 lb: upper bound"
+    },
+    {
+      "name": "best-angle-climb-speed-held-below-3600-lb",
+      "target": "best-angle-climb-speed",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3600
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "owners-handbook PDF p.7 (printed 1), Section I Specifications, Performance"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 3600 lb: upper bound"
+    },
+    {
+      "name": "climb-single-engine-service-ceiling-held-below-2800-lb",
+      "target": "climb/single-engine-service-ceiling",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "climb-configuration": "gear-and-flaps-retracted"
+      },
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 2800
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "lower-bound",
+      "sources": [
+        "owners-handbook PDF p.67 (printed 59), Single Engine Rate of Climb vs Altitude and Weight"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Weight below 2800 lb: lower bound"
+    },
+    {
+      "name": "cruise-altitude-capability-short-of-full-throttle",
+      "target": "cruise/altitude-capability",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {},
+      "where": [
+        {
+          "variable": "percent-power",
+          "operator": "<",
+          "value": 55
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "lower-bound",
+      "sources": [
+        "owners-handbook PDF p.70 (printed 62), True Airspeed vs Density Altitude"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "Percent power below 55%: lower bound"
+    },
+    {
+      "name": "manifold-pressure-temperature",
+      "target": "cruise/manifold-pressure",
+      "operation": "add",
+      "value": 0.17,
+      "driver": {
+        "variable": "isa-deviation",
+        "per": 5.555555555555555,
+        "pivot": 0,
+        "side": "both",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": "degC",
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {},
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": -0.5
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0.5
+            }
+          ]
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "owners-handbook PDF p.74 (printed 66), Power Setting Table"
+      ],
+      "documents": [
+        "owners-handbook"
+      ],
+      "label": "ISA deviation +0.17 inHg per 5.556\u00b0C"
+    }
+  ],
+  "combinations": [],
+  "variables": {
+    "altitude": {
+      "role": "input",
+      "units": [
+        "ft"
+      ],
+      "conservative": 1
+    },
+    "base-leg-speed": {
+      "role": "produced",
+      "units": [
+        "mph-unstated"
+      ],
+      "conservative": null
+    },
+    "best-angle-climb-speed": {
+      "role": "produced",
+      "units": [
+        "mph-unstated"
+      ],
+      "conservative": null
+    },
+    "climb-initiation-speed": {
+      "role": "produced",
+      "units": [
+        "mph-unstated"
+      ],
+      "conservative": null
+    },
+    "density-altitude": {
+      "role": "produced",
+      "units": [
+        "ft"
+      ],
+      "conservative": null
+    },
+    "downwind-speed": {
+      "role": "produced",
+      "units": [
+        "mph-unstated"
+      ],
+      "conservative": null
+    },
+    "en-route-climb-speed": {
+      "role": "produced",
+      "units": [
+        "mph-unstated"
+      ],
+      "conservative": null
+    },
+    "engine-rpm": {
+      "role": "input",
+      "units": [
+        "rpm"
+      ],
+      "conservative": null
+    },
+    "final-approach-speed": {
+      "role": "produced",
+      "units": [
+        "mph-unstated"
+      ],
+      "conservative": null
+    },
+    "full-throttle-cruise-altitude": {
+      "role": "produced",
+      "units": [
+        "ft"
+      ],
+      "conservative": null
+    },
+    "headwind": {
+      "role": "input",
+      "units": [
+        "kt"
+      ],
+      "conservative": -1,
+      "opposes": "tailwind",
+      "derivation": {
+        "rule": "headwind",
+        "of": [
+          "wind-speed",
+          "wind-angle"
+        ]
+      }
+    },
+    "isa-deviation": {
+      "role": "input",
+      "units": [
+        "degC"
+      ],
+      "conservative": 1,
+      "derivation": {
+        "rule": "isa-deviation",
+        "of": [
+          "temperature",
+          "altitude"
+        ]
+      }
+    },
+    "pa30-landing-distance-altitude": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "pa30-landing-distance-weight": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "pa30-landing-ground-run-altitude": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "pa30-landing-ground-run-weight": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "pa30-takeoff-distance-altitude": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "pa30-takeoff-distance-weight": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "pa30-takeoff-ground-run-altitude": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "pa30-takeoff-ground-run-weight": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "percent-power": {
+      "role": "input",
+      "units": [
+        "percent"
+      ],
+      "conservative": null
+    },
+    "runway-heading": {
+      "role": "input",
+      "units": [
+        "deg"
+      ],
+      "conservative": null
+    },
+    "single-engine-absolute-ceiling": {
+      "role": "produced",
+      "units": [
+        "ft"
+      ],
+      "conservative": null
+    },
+    "single-engine-climb-rate": {
+      "role": "produced",
+      "units": [
+        "ft/min"
+      ],
+      "conservative": null
+    },
+    "single-engine-climb-speed": {
+      "role": "produced",
+      "units": [
+        "mph-unstated"
+      ],
+      "conservative": null
+    },
+    "single-engine-final-approach-speed": {
+      "role": "produced",
+      "units": [
+        "mph-unstated"
+      ],
+      "conservative": null
+    },
+    "slope": {
+      "role": "input",
+      "units": [
+        "percent"
+      ],
+      "conservative": null
+    },
+    "tailwind": {
+      "role": "input",
+      "units": [
+        "kt"
+      ],
+      "conservative": 1,
+      "opposes": "headwind",
+      "derivation": {
+        "rule": "tailwind",
+        "of": [
+          "wind-speed",
+          "wind-angle"
+        ]
+      }
+    },
+    "temperature": {
+      "role": "input",
+      "units": [
+        "degC"
+      ],
+      "conservative": 1,
+      "derivation": {
+        "rule": "temperature",
+        "of": [
+          "isa-deviation",
+          "altitude"
+        ]
+      }
+    },
+    "weight": {
+      "role": "input",
+      "units": [
+        "lb"
+      ],
+      "conservative": 1
+    },
+    "wind-angle": {
+      "role": "input",
+      "units": [
+        "deg"
+      ],
+      "conservative": null,
+      "derivation": {
+        "rule": "relative-angle",
+        "of": [
+          "wind-direction",
+          "runway-heading"
+        ]
+      }
+    },
+    "wind-direction": {
+      "role": "input",
+      "units": [
+        "deg"
+      ],
+      "conservative": null
+    },
+    "wind-speed": {
+      "role": "input",
+      "units": [
+        "kt"
+      ],
+      "conservative": null
+    }
+  }
+}

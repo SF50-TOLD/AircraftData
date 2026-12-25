@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "name": "no-cargo-pod-takeoff-climb-flaps-20-rate-speed",
+  "type": "polynomial",
+  "variables": [
+    "weight",
+    "altitude"
+  ],
+  "uncertainty_key": "208-675/no cargo pod/takeoff climb/flaps 20/rate speed",
+  "equation": {
+    "intercept": 85.80746710630017,
+    "terms": [
+      {
+        "coefficient": -1.8658651972033212e-05,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": -0.0009093550529803858,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 1.0356736383592294e-07,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": 1.0150287737683627e-07,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": -3.027563030851604e-08,
+        "powers": [
+          0,
+          2
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "name": "no-cargo-pod-balked-landing-above-12000-ft-speed",
+  "type": "polynomial",
+  "variables": [
+    "weight",
+    "altitude"
+  ],
+  "uncertainty_key": "s42/no cargo pod/balked landing above 12000 ft/speed",
+  "equation": {
+    "intercept": 75.29279575070856,
+    "terms": [
+      {
+        "coefficient": 0.0015646760594368915,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": -0.0006986855465188955,
+        "powers": [
+          0,
+          1
+        ]
+      }
+    ]
+  }
+}

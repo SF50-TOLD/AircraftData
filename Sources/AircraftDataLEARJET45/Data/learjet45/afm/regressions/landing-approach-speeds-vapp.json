@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "name": "landing-approach-speeds-vapp",
+  "type": "polynomial",
+  "variables": [
+    "altitude",
+    "weight"
+  ],
+  "uncertainty_key": "afm/landing/approach speeds/vapp",
+  "equation": {
+    "intercept": 41.20300723115835,
+    "terms": [
+      {
+        "coefficient": 8.163789798675659e-05,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": 0.006537050879279324,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 8.277618275484337e-09,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": 1.3145859541659968e-08,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": -9.75568510109638e-08,
+        "powers": [
+          0,
+          2
+        ]
+      }
+    ]
+  }
+}

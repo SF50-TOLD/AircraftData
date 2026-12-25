@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "name": "climb-fuel",
+  "type": "polynomial",
+  "variables": [
+    "altitude"
+  ],
+  "uncertainty_key": "poh/climb/time fuel distance/fuel",
+  "equation": {
+    "intercept": -0.05170506972995126,
+    "terms": [
+      {
+        "coefficient": 0.000387349341336088,
+        "powers": [
+          1
+        ]
+      },
+      {
+        "coefficient": -1.7675503959513995e-08,
+        "powers": [
+          2
+        ]
+      },
+      {
+        "coefficient": 1.754606052114896e-12,
+        "powers": [
+          3
+        ]
+      }
+    ]
+  }
+}

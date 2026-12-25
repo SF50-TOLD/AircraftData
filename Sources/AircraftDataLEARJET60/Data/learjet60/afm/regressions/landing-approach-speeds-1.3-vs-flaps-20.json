@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "name": "landing-approach-speeds-1.3-vs-flaps-20",
+  "type": "polynomial",
+  "variables": [
+    "altitude",
+    "weight"
+  ],
+  "uncertainty_key": "afm/landing/approach speeds/1.3 vs flaps 20",
+  "equation": {
+    "intercept": 52.7884417286204,
+    "terms": [
+      {
+        "coefficient": -0.0007075220657468547,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": 0.006646375553954897,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 5.557599404306746e-08,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": 6.053886657074183e-09,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": -8.783520674016617e-08,
+        "powers": [
+          0,
+          2
+        ]
+      }
+    ]
+  }
+}

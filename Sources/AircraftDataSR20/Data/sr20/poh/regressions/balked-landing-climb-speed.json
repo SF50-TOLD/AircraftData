@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "name": "balked-landing-climb-speed",
+  "type": "polynomial",
+  "variables": [
+    "weight",
+    "altitude"
+  ],
+  "uncertainty_key": "poh/balked landing/speed",
+  "equation": {
+    "intercept": 74.99999999682545,
+    "terms": [
+      {
+        "coefficient": -2.1841935418190787e-17,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": -0.0004999999993650786,
+        "powers": [
+          0,
+          1
+        ]
+      }
+    ]
+  }
+}

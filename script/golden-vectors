@@ -1,0 +1,1934 @@
+#!/usr/bin/env python3
+"""Write golden vectors from Data-Extraction's reference evaluator, for the Swift reader to match.
+
+The vectors hold figures from licensed manuals and take over 700 MB, so write them somewhere private
+outside this repository. ``script/verify`` reads them from the folder ``GOLDEN_VECTORS`` names. Run
+this with Data-Extraction's Python environment, from its checkout, for every package or the ones named:
+
+    cd ../Data-Extraction && PYTHONPATH=src PYTHONHASHSEED=0 python -B -P \\
+        ../AircraftData/script/golden-vectors data OUTPUT_DIRECTORY [aircraft ...]
+
+The output directory holds one ``<aircraft>.json`` per package, ``INDEX.md``, which counts each
+package's values and refusals and names what never gave a value, and ``index.json``, by which the
+tests tell that the vectors are complete and of the data here:
+
+    {"commit": "<Data-Extraction's commit>", "vectors": {"<aircraft>": <number of vectors>}}
+
+The files are the same for the same packages, however many processes write them. A folder that isn't a
+Git checkout, such as a snapshot, needs its commit named with ``--commit``.
+
+File format
+-----------
+
+Each file is a JSON array of vectors, written one to a line. An unbounded figure is written as
+``Infinity``, so decode them as JSON5. A vector is one call of the reference evaluator:
+
+``aircraft``, ``configuration``
+    The package and its configuration.
+``identity`` or ``composite``
+    What is computed. A composite is computed part by part.
+``choices``
+    Axis to chosen value, or to a list of values, as the call states it. It may be empty, name an
+    unknown value, or give a list where one value is held, to be refused.
+``inputs``
+    Variable to value. The wind is given as components, or by ``wind-speed`` with ``wind-angle`` or
+    with ``wind-direction`` and ``runway-heading``; a variable the package derives may be omitted.
+``mode``
+    ``interpolate`` or ``grid``.
+``airframe``
+    Present when the call states anything of the airframe: any of ``model``, ``serial``,
+    ``model_year`` and ``embodied``, the last a list of modification ids. An absent field is unstated,
+    which differs from an empty ``embodied``.
+``start``
+    Present for a segment of a cumulative identity: the inputs that differ at its start.
+
+The result is one of three shapes:
+
+``value``, ``unit``, ``statuses``
+    A figure, its unit or null, and its statuses in the reference's order.
+``parts``
+    For a composite: role to ``{value, unit, statuses}``, or null where the part has no data.
+``refusal``, ``kind``
+    ``refusal`` is ``limit``, ``want-of-data``, ``selection`` or ``invalid``. ``kind`` is the kind of
+    the declared refusal that applied, ``unsupported``, ``unextracted``, ``ineffective`` or
+    ``unselected``; else for want of data, ``outside-envelope`` where the inputs lie outside a table
+    or a correction's limits and ``no-data`` where nothing gives a figure; else ``none``. A refusal for
+    a limit also has ``limit``, the limit's name.
+
+A refused vector also has ``unlimited``, in one of the same shapes, where a reader that warns of limits
+rather than refusing gives something else: a figure beyond a limit or one whose limit has no value, or
+another refusal. It is the result with no limit checked and no limit's value read, nor an identity a
+limit bounds needed to have a value. An input a limit bounds is still needed.
+
+Expected questions
+------------------
+
+A calculation asks for a choice where the reference evaluator gives a figure without one. The tests
+allow only the questions listed in ``Verification/Tests/VectorTests/Expected/questions.json``, which is
+kept by hand: an object from aircraft to axis to the number of that aircraft's vectors asked about.
+
+Sampling
+--------
+
+For each configuration and identity, the choices are those its declarations test for, each value of
+each axis it depends on, its refusals' conditions and some combinations. Inputs are drawn around the
+printed cells it reads and kept up to a quota for each outcome, then placed at table edges and each
+side of limits, tests, correction bounds and interpolation bands. Configurations whose declarations
+for an identity are identical are sampled in full once and lightly thereafter, and a calculation read
+from cruise and descent tables alone is sampled less than others. Where nothing else gives a value,
+printed cells are read on a standard day in still air. ``INDEX.md`` lists every cap that was
+reached.
+"""
+
+import argparse
+import itertools
+import json
+import math
+import multiprocessing
+import random
+import shutil
+import sys
+import tempfile
+from collections import Counter
+from collections.abc import Iterable, Iterator
+from contextlib import suppress
+from dataclasses import dataclass, field
+from functools import cache, cached_property
+from pathlib import Path
+from typing import Self
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from afm_extraction import wind
+from afm_extraction.effectivity import Airframe
+from afm_extraction.errors import (
+    EvaluationError,
+    LimitError,
+    NoDataError,
+    OutsideEnvelopeError,
+)
+from afm_extraction.evaluate import Evaluation, Package
+from afm_extraction.modifiers import (
+    RULE_INPUTS,
+    AnyOf,
+    Predicate,
+    Selected,
+    tested_axes,
+    tested_variables,
+)
+from afm_extraction.variations import (
+    IneffectiveSelectionError,
+    SelectionError,
+    UnextractedSelectionError,
+    UnselectedError,
+    UnsupportedSelectionError,
+    covers,
+)
+from provenance import checkout_commit
+
+
+@dataclass(frozen=True)
+class Effort:
+    """How much one configuration and identity is sampled.
+
+    Attributes:
+        values: Values kept for each set of choices.
+        refusals: Refusals kept of each class and kind for each set of choices.
+        attempts: Points tried for each set of choices.
+        choices: The most sets of choices tried.
+        bases: Vectors with a value from which edges, thresholds, segments and airframes are tried.
+        tables: The most tables whose edges are tried.
+        airframes: Stated airframes replayed.
+    """
+
+    values: int
+    refusals: int
+    attempts: int
+    choices: int
+    bases: int
+    tables: int
+    airframes: int
+
+
+FULL = Effort(
+    values=3, refusals=1, attempts=10, choices=60, bases=3, tables=8, airframes=6
+)
+"""For the first configuration with each distinct set of declarations for an identity."""
+
+LIGHT = Effort(
+    values=1, refusals=1, attempts=4, choices=4, bases=1, tables=0, airframes=1
+)
+"""For later configurations with the same declarations."""
+
+SPARSE = Effort(
+    values=2, refusals=1, attempts=6, choices=24, bases=2, tables=4, airframes=3
+)
+"""In place of ``FULL`` for a calculation read from cruise and descent tables alone, of which a
+package declares many."""
+
+SPARSE_LIGHT = Effort(
+    values=1, refusals=1, attempts=3, choices=3, bases=1, tables=0, airframes=1
+)
+"""In place of ``LIGHT`` for the same calculations."""
+
+SPARSE_PHASES = frozenset({"cruise", "descent"})
+
+GRID_EVERY = 4
+"""One in this many sampled points is also read in grid mode."""
+
+MARGIN = 0.15
+"""How far beyond a variable's printed range some samples reach, as a fraction of the range."""
+
+NUDGE = 1e-6
+"""How far inside and outside an edge or a threshold a sample sits, relative to its magnitude."""
+
+MAX_EXTENSIONS = 48
+"""The most combinations of unchosen axes' values tried for choices that give no value."""
+
+MAX_CONTRADICTIONS = 3
+"""The most contradictory sets of choices tried for an identity."""
+
+CELL_ATTEMPTS = 300
+"""Printed cells tried for a first value where sampling and seeking found none, fewer if lightly."""
+
+LIGHT_CELL_ATTEMPTS = 60
+
+AIR_AND_SLOPE = ("headwind", "tailwind", "crosswind", "slope", "gust", "isa-deviation")
+"""The starts of the names of variables zero in still air on a level runway on a standard day."""
+
+MAX_SOUGHT = 200
+"""The most sets of choices tried for a first value where sampling found none, half of them random."""
+
+CONVERSIONS = frozenset({"isa-deviation", "temperature"})
+"""The derivation rules by which a temperature and its ISA deviation give each other."""
+
+LIMIT_POINTS = 12
+"""Points tried to go beyond a limit that has refused nothing."""
+
+SOUGHT_POINTS = 8
+"""Points tried for each of them in each round, half of them plain."""
+
+SOUGHT_ROUNDS = 10
+"""Rounds of points tried for all of them."""
+
+CONFORMING = 0.7
+"""The share of sampled points moved inside every limit on an input that states a figure."""
+
+MAX_COMBINED = 16
+"""The most random combinations of values across axes tried for an identity."""
+
+WIND_COMPONENTS = wind.COMPONENTS
+CALM_OFTEN = frozenset({"headwind", "tailwind", "crosswind", "slope", "gust-factor"})
+"""Variables often given as zero."""
+
+DEFAULT_RANGES = {
+    "headwind": (0.0, 30.0),
+    "tailwind": (0.0, 15.0),
+    "crosswind": (0.0, 25.0),
+    "slope": (-3.0, 3.0),
+    "gust-factor": (0.0, 15.0),
+    "wind-speed": (0.0, 35.0),
+    "wind-angle": (-180.0, 180.0),
+    "wind-direction": (0.0, 360.0),
+    "runway-heading": (0.0, 360.0),
+    "runway-length": (1000.0, 12000.0),
+}
+"""Ranges for variables no table prints."""
+
+PROCESSES = 8
+
+KINDS = {
+    UnsupportedSelectionError: "unsupported",
+    UnextractedSelectionError: "unextracted",
+    IneffectiveSelectionError: "ineffective",
+    UnselectedError: "unselected",
+}
+
+
+def refusal(error: Exception) -> dict:
+    """The class and kind of a refusal, as the Swift reader classifies it."""
+    kind = KINDS.get(type(error), "none")
+    if isinstance(error, LimitError):
+        return {"refusal": "limit", "kind": kind, "limit": limit_named(error)}
+    if isinstance(error, OutsideEnvelopeError):
+        return {"refusal": "want-of-data", "kind": "outside-envelope"}
+    if isinstance(error, NoDataError):
+        return {
+            "refusal": "want-of-data",
+            "kind": "no-data" if kind == "none" else kind,
+        }
+    if isinstance(error, SelectionError):
+        return {"refusal": "selection", "kind": kind}
+    return {"refusal": "invalid", "kind": kind}
+
+
+def limit_named(error: LimitError) -> str:
+    return str(error).split(":", 1)[0]
+
+
+def figure(reading) -> dict | None:
+    if reading is None:
+        return None
+    return {
+        "value": reading.value,
+        "unit": reading.unit,
+        "statuses": list(reading.statuses),
+    }
+
+
+def called(package: Package, vector: dict, exceeded: set) -> dict:
+    """The reference evaluator's result for a vector's call, noting in ``exceeded`` the name of a
+    limit that refuses it."""
+    stated = dict(vector.get("airframe", {}))
+    if "embodied" in stated:
+        stated["embodied"] = frozenset(stated["embodied"])
+    arguments = {
+        "inputs": vector["inputs"],
+        "choices": vector["choices"],
+        "configuration": vector["configuration"],
+        "mode": vector["mode"],
+        "airframe": Airframe(**stated),
+    }
+    try:
+        if "composite" in vector:
+            parts = package.composite(vector["composite"], **arguments)
+            return {"parts": {role: figure(part) for role, part in parts.items()}}
+        if "start" in vector:
+            return figure(
+                package.segment_reading(
+                    vector["identity"], start=vector["start"], **arguments
+                )
+            )
+        return figure(package.reading(vector["identity"], **arguments))
+    except LimitError as error:
+        exceeded.add(limit_named(error))
+        return refusal(error)
+    except (EvaluationError, SelectionError) as error:
+        return refusal(error)
+
+
+def need_bounded(evaluation: Evaluation, identity: str) -> None:
+    """Stands in for `Evaluation.enforce`, comparing nothing with a limit: reads what each limit on
+    ``identity`` bounds, so that an input the call omits is still missed, but doesn't need a value of an
+    identity."""
+    if (identity, evaluation.mode) in evaluation.enforced:
+        return
+    evaluation.enforced.add((identity, evaluation.mode))
+    for limit in evaluation.package.limits.get(evaluation.configuration, ()):
+        if limit.bounds_result_of(identity) or limit.bounds_axis:
+            continue
+        with suppress(OutsideEnvelopeError, NoDataError, SelectionError):
+            if evaluation.bounding(limit, identity):
+                evaluation.variable(limit.bounds, {})
+
+
+def unchecked():
+    """A context in which the reference evaluator checks no limit."""
+    return mock.patch.multiple(
+        Evaluation,
+        enforce=need_bounded,
+        check_limit=lambda *_: None,
+    )
+
+
+def evaluated(package: Package, vector: dict, exceeded: set) -> dict:
+    """The vector with its result, and where it is refused and checking no limit gives anything else,
+    that result."""
+    found = called(package, vector, exceeded)
+    if "refusal" in found:
+        with unchecked():
+            unlimited = called(package, vector, exceeded)
+        if unlimited != found:
+            found["unlimited"] = unlimited
+    return {**vector, **found}
+
+
+def outcome(vector: dict) -> tuple[str, str]:
+    """What a vector's quota counts it as."""
+    if "refusal" in vector:
+        return vector["refusal"], vector["kind"]
+    return "value", ""
+
+
+@dataclass
+class Closure:
+    """The declarations a configuration's calculation of some identities can read.
+
+    Attributes:
+        tables: The configuration's tables of every identity read.
+        own: Those of the identities asked for, or where they have none, every table read.
+        variables: The users' inputs read, by name.
+        axes: The variation axes depended on.
+        tests: Numeric thresholds, as ``(variable, value)``.
+        limits: The limits that bound an identity read.
+        refusals: The refusals that cover an identity read.
+        targets: Each input a solution aims at, with the identity solved.
+        names: The names of the modifiers, combinations, solutions and bands read.
+    """
+
+    tables: list = field(default_factory=list)
+    own: list = field(default_factory=list)
+    variables: list[str] = field(default_factory=list)
+    axes: list[str] = field(default_factory=list)
+    tests: list[tuple[str, float]] = field(default_factory=list)
+    limits: list = field(default_factory=list)
+    refusals: list = field(default_factory=list)
+    targets: dict[str, str] = field(default_factory=dict)
+    names: list[str] = field(default_factory=list)
+
+
+class Aircraft:
+    """One package, with what sampling it needs."""
+
+    def __init__(self, root: Path):
+        self.name = root.name
+        self.package = Package.load(root)
+        self.manifest = json.loads((root / "manifest.json").read_text())
+        self.airframe_groups: dict[str, tuple[list[dict], list[dict]]] = {}
+
+    @cached_property
+    def identities(self) -> list[str]:
+        return sorted(self.package.identities)
+
+    @cached_property
+    def composites(self) -> dict:
+        return {entry.name: entry for entry in self.package.composites}
+
+    @cached_property
+    def targets(self) -> list[tuple[str, str]]:
+        """Everything computed, as ``("identity" | "composite", name)``."""
+        return [("identity", name) for name in self.identities] + [
+            ("composite", name) for name in sorted(self.composites)
+        ]
+
+    def asked(self, target: tuple[str, str]) -> list[str]:
+        kind, name = target
+        return (
+            [name]
+            if kind == "identity"
+            else sorted(self.composites[name].parts.values())
+        )
+
+    @cached_property
+    def printed(self) -> dict[str, tuple[float, float]]:
+        """The least and greatest value each variable is printed at, across every table."""
+        return ranges_of(self.package.tables)
+
+    def rows(self, table) -> tuple:
+        try:
+            return table.rows
+        except EvaluationError, OSError:
+            return ()
+
+    def tables_in(self, configuration: str, identity: str) -> list:
+        return self.sources_by_configuration[configuration].get(identity, [])
+
+    @cached_property
+    def sources_by_configuration(self) -> dict[str, dict[str, list]]:
+        found = {}
+        for configuration, sources in self.package.configurations.items():
+            by_identity = found[configuration] = {}
+            for table in self.package.tables:
+                if sources.get(table.path) == table.document:
+                    by_identity.setdefault(table.identity, []).append(table)
+        return found
+
+    @cached_property
+    def producers(self) -> dict[str, tuple[list, list, list, list]]:
+        """For each identity, the modifiers, combinations, solutions and bands that bear on it."""
+        found: dict[str, tuple[list, list, list, list]] = {
+            identity: ([], [], [], []) for identity in self.package.identities
+        }
+        empty = ([], [], [], [])
+        for modifier in self.package.modifiers:
+            for identity in {modifier.target_identity, modifier.produces} - {None}:
+                found.get(identity, empty)[0].append(modifier)
+        for combination in self.package.combinations:
+            found.get(combination.produces, empty)[1].append(combination)
+        for solution in self.package.solutions:
+            found.get(solution.produces, empty)[2].append(solution)
+        for band in self.package.interpolations:
+            found.get(band.identity, empty)[3].append(band)
+        return found
+
+    def closure(self, configuration: str, asked: list[str]) -> Closure:
+        package = self.package
+        found = Closure()
+        names, axes, tests, targets = set(), set(), set(), {}
+        documents = package.documents.get(configuration, frozenset())
+        axis_names = {axis.name for axis in package.variations_in(configuration)}
+        pending, seen = list(asked), set(asked)
+        declared_limits = package.limits.get(configuration, ())
+        declared_refusals = package.refusals.get(configuration, ())
+        limits, refusals = set(), set()
+
+        def read(*read_names):
+            for name in read_names:
+                if name is None:
+                    continue
+                if name in axis_names:
+                    axes.add(name)
+                elif name in package.identities:
+                    if name not in seen:
+                        seen.add(name)
+                        pending.append(name)
+                else:
+                    names.add(name)
+
+        def test(where):
+            read(*tested_variables(where))
+            axes.update(tested_axes(where))
+            for entry in where:
+                terms = entry.terms if isinstance(entry, AnyOf) else (entry,)
+                for term in terms:
+                    if isinstance(term, Predicate):
+                        tests.add((term.variable, term.value))
+                    elif isinstance(term, Selected):
+                        axes.add(term.axis)
+
+        while pending:
+            identity = pending.pop(0)
+            for table in self.tables_in(configuration, identity):
+                found.tables.append(table)
+                read(*table.inputs)
+                axes.update(table.conditions)
+                test(table.where)
+            modifiers, combinations, solutions, bands = self.producers[identity]
+            for modifier in modifiers:
+                if not documents.issuperset(modifier.with_documents):
+                    continue
+                found.names.append(modifier.name)
+                read(modifier.target_identity, modifier.value_table)
+                if modifier.driver is not None:
+                    read(modifier.driver.variable)
+                    tests.update(
+                        (modifier.driver.variable, bound)
+                        for bound in (*modifier.driver.limits, modifier.driver.pivot)
+                        if bound is not None and modifier.driver.per is not None
+                    )
+                if modifier.basis is not None:
+                    read(modifier.basis.table)
+                axes.update(modifier.when)
+                test(modifier.where)
+            for combination in combinations:
+                if not documents.issuperset(combination.with_documents):
+                    continue
+                found.names.append(combination.name)
+                read(*combination.of, *RULE_INPUTS.get(combination.rule, ()))
+                axes.update(combination.when)
+                axes.update(combination.under)
+                test(combination.where)
+            for solution in solutions:
+                found.names.append(solution.name)
+                read(solution.identity, solution.target_name, solution.variable)
+                read(*solution.binds.values())
+                axes.update(solution.when)
+                if solution.target_name not in {None, *package.identities}:
+                    targets[solution.target_name] = solution.identity
+            for band in bands:
+                if not band.applies_with(documents):
+                    continue
+                found.names.append(band.name)
+                read(band.variable)
+                axes.update(band.when)
+                tests.update((band.variable, value) for value in band.between)
+            for position, limit in enumerate(declared_limits):
+                if limit.bounds is None or identity not in limit.identities:
+                    continue
+                if position in limits:
+                    continue
+                limits.add(position)
+                axes.update(limit.conditions)
+                test(limit.where)
+                if limit.bounds_axis:
+                    axes.add(limit.bounds)
+                    continue
+                read(limit.bounds)
+                if isinstance(limit.value, str):
+                    read(limit.value)
+                elif limit.bounds not in package.identities:
+                    tests.add((limit.bounds, float(limit.value)))
+            for position, entry in enumerate(declared_refusals):
+                if position not in refusals and covers(
+                    entry.identities, entry.excepted, identity
+                ):
+                    refusals.add(position)
+                    axes.update(entry.conditions)
+                    axes.update(entry.several)
+                    test(entry.where)
+
+        found.limits = [declared_limits[position] for position in sorted(limits)]
+        found.refusals = [declared_refusals[position] for position in sorted(refusals)]
+        found.own = [
+            table for table in found.tables if table.identity in asked
+        ] or found.tables
+        found.variables = sorted(self.with_sources(names))
+        found.axes = sorted(self.implying(configuration, axes & axis_names))
+        found.tests = sorted(tests)
+        found.targets = dict(sorted(targets.items()))
+        return found
+
+    def sourced(
+        self, configuration: str, identity: str, seen: frozenset = frozenset()
+    ) -> bool:
+        """Whether a table of the configuration gives an identity, or gives what it is made from."""
+        if identity not in self.package.identities or identity in seen:
+            return identity not in self.package.identities
+        if self.tables_in(configuration, identity):
+            return True
+        documents = self.package.documents.get(configuration, frozenset())
+        modifiers, combinations, solutions, _ = self.producers[identity]
+        operands = [
+            (modifier.target_identity,)
+            for modifier in modifiers
+            if modifier.produces == identity
+            and documents.issuperset(modifier.with_documents)
+        ]
+        operands += [
+            combination.of
+            for combination in combinations
+            if documents.issuperset(combination.with_documents)
+        ]
+        operands += [(solution.identity,) for solution in solutions]
+        return any(
+            all(self.sourced(configuration, name, seen | {identity}) for name in names)
+            for names in operands
+        )
+
+    def with_sources(self, names: set[str]) -> set[str]:
+        """``names`` with everything that can stand in for or derive them."""
+        found = set()
+        pending = sorted(names)
+        while pending:
+            name = pending.pop()
+            if name in found or name in self.package.identities:
+                continue
+            found.add(name)
+            if derivation := self.package.derivation(name):
+                pending.extend(derivation["of"])
+            if name in WIND_COMPONENTS:
+                pending.extend(sorted(set(wind.GIVEN) & self.package.units.keys()))
+        return found
+
+    def implying(self, configuration: str, axes: set[str]) -> set[str]:
+        """``axes`` with those whose values imply one of theirs."""
+        return axes | {
+            axis.name
+            for axis in self.package.variations_in(configuration)
+            for value in axis.values
+            if set(value.implies) & axes
+        }
+
+    def phases(self, tables: list) -> set[str]:
+        return {self.manifest["tables"][table.key]["phase"] for table in tables}
+
+    def signature(self, configuration: str, target: tuple[str, str]) -> str:
+        """What distinguishes a configuration's calculation of a target from another's."""
+        closure = self.closure(configuration, self.asked(target))
+        axes = [
+            (axis.name, axis.baseline, axis.names)
+            for axis in self.package.variations_in(configuration)
+            if axis.name in closure.axes
+        ]
+        return repr(
+            (
+                [table.key for table in closure.tables],
+                closure.names,
+                [repr(limit) for limit in closure.limits],
+                [
+                    (entry.kind, sorted(entry.conditions.items()), entry.identities)
+                    for entry in closure.refusals
+                ],
+                axes,
+            )
+        )
+
+    @cached_property
+    def full(self) -> dict[tuple[str, str], str]:
+        """For each distinct signature of each target, the first configuration with it."""
+        found: dict[tuple, str] = {}
+        for configuration in sorted(self.package.configurations):
+            for target in self.targets:
+                found.setdefault(
+                    (target, self.signature(configuration, target)), configuration
+                )
+        return {
+            (configuration, target): signature
+            for (target, signature), configuration in found.items()
+        }
+
+    @cached_property
+    def airframes(self) -> list[dict]:
+        """Airframes meeting and contradicting each effectivity clause, and partly stated ones."""
+        package = self.package
+        clauses = [
+            clause for manual in package.manuals for clause in manual.effectivity
+        ]
+        axes = [
+            package.variations,
+            *(package.axes[name] for name in sorted(package.axes)),
+        ]
+        for variations in axes:
+            clauses += [
+                clause
+                for axis in variations
+                for value in axis.values
+                for clause in value.effectivity
+            ]
+        for configuration in sorted(package.limits):
+            for limit in package.limits[configuration]:
+                clauses += [*limit.effectivity, limit.own_modifications]
+        modifications = sorted(
+            {entry for clause in clauses for entry in clause.modifications}
+            | set(self.manifest.get("modifications", {}))
+        )
+        found = [{"embodied": []}]
+        if modifications:
+            found.append({"embodied": modifications})
+            found += [{"embodied": [entry]} for entry in modifications]
+        for clause in clauses:
+            meeting, contrary = {}, []
+            if clause.models:
+                meeting["model"] = min(clause.models)
+                contrary.append({"model": "OTHER"})
+            if clause.serials:
+                run = clause.serials[0]
+                meeting["serial"] = f"{run.prefix}{run.first}"
+                outside = run.first - 1 if run.first > 0 else (run.last or 0) + 1
+                contrary.append({"serial": f"{run.prefix}{outside}"})
+                contrary.append({"serial": f"{run.prefix}{run.first}A"})
+                if run.last is not None:
+                    contrary.append({"serial": f"{run.prefix}{run.last}"})
+                    contrary.append({"serial": f"{run.prefix}{run.last + 1}"})
+            if clause.model_years:
+                years = clause.model_years[0]
+                meeting["model_year"] = years.first
+                contrary.append({"model_year": years.first - 1})
+            if clause.modifications:
+                meeting["embodied"] = sorted(clause.requires)
+                if clause.excludes:
+                    contrary.append({"embodied": sorted(clause.excludes)})
+            if meeting:
+                found.append(meeting)
+                found += [{**meeting, **change} for change in contrary]
+                found += contrary
+        unique = {json.dumps(entry, sort_keys=True): entry for entry in found}
+        return [unique[key] for key in sorted(unique)]
+
+    def airframes_for(self, configuration: str) -> tuple[list[dict], list[dict]]:
+        """The airframes that can have a configuration as its baselines select it, and those that can't."""
+        if configuration not in self.airframe_groups:
+            groups: tuple[list, list] = ([], [])
+            for airframe in self.airframes:
+                groups[not self.can_have(configuration, airframe)].append(airframe)
+            self.airframe_groups[configuration] = groups
+        return self.airframe_groups[configuration]
+
+    def can_have(self, configuration: str, airframe: dict) -> bool:
+        stated = Airframe(
+            **{
+                name: frozenset(value) if name == "embodied" else value
+                for name, value in airframe.items()
+            }
+        )
+        try:
+            selection = self.package.resolve(configuration, {}, stated)
+            self.package.refuse_airframe(configuration, selection, stated)
+        except EvaluationError, SelectionError:
+            return False
+        return True
+
+
+def ranges_of(tables: Iterable) -> dict[str, tuple[float, float]]:
+    """The least and greatest value each variable is printed at in some tables."""
+    found: dict[str, tuple[float, float]] = {}
+    for table in tables:
+        try:
+            rows = table.rows
+        except EvaluationError, OSError:
+            continue
+        for index, name in enumerate(table.inputs):
+            values = [point[index] for point, _ in rows]
+            if name in table.categorical or not values:
+                continue
+            low, high = found.get(name, (values[0], values[0]))
+            found[name] = (min(low, *values), max(high, *values))
+    return found
+
+
+class Sampler:
+    """The vectors of one configuration's calculation of one identity or composite."""
+
+    def __init__(self, aircraft: Aircraft, configuration: str, target: tuple[str, str]):
+        self.aircraft = aircraft
+        self.package = aircraft.package
+        self.configuration = configuration
+        self.target = target
+        self.full = (configuration, target) in aircraft.full
+        self.closure = aircraft.closure(configuration, aircraft.asked(target))
+        self.effort = self.sampling_effort()
+        self.random = random.Random(f"{aircraft.name} {configuration} {target}")
+        self.axes = {
+            axis.name: axis for axis in self.package.variations_in(configuration)
+        }
+        self.found: dict[str, dict] = {}
+        self.bases: list[dict] = []
+        self.capped: Counter = Counter()
+        self.crashes: list[str] = []
+        self.exceeded: set[str] = set()
+        self.met: set[int] = set()
+        self.drawn = 0
+
+    def sampling_effort(self) -> Effort:
+        phases = self.aircraft.phases(self.closure.own)
+        if phases and phases <= SPARSE_PHASES:
+            return SPARSE if self.full else SPARSE_LIGHT
+        return FULL if self.full else LIGHT
+
+    def vectors(self) -> list[dict]:
+        for choices in self.choice_sets():
+            if not self.sample(choices):
+                self.extend(choices)
+        if not self.bases and self.sourced():
+            self.seek()
+        if not self.bases and self.sourced():
+            self.read_cells()
+        bases = self.spread(self.bases, self.effort.bases)
+        self.try_edges()
+        for base in bases:
+            self.try_thresholds(base)
+            self.try_segments(base)
+        self.try_airframes(bases)
+        self.try_refusals()
+        self.try_limits(bases)
+        return list(self.found.values())
+
+    def sourced(self) -> bool:
+        """Whether the configuration has a source for a part of the target."""
+        return any(
+            self.aircraft.sourced(self.configuration, name)
+            for name in self.aircraft.asked(self.target)
+        )
+
+    def vector(self, choices: dict, inputs: dict, mode="interpolate", **extra) -> dict:
+        kind, name = self.target
+        return {
+            "aircraft": self.aircraft.name,
+            "configuration": self.configuration,
+            kind: name,
+            "choices": choices,
+            "inputs": inputs,
+            "mode": mode,
+            **extra,
+        }
+
+    def run(self, vector: dict) -> dict | None:
+        """The vector with its result, or None where the reference evaluator crashes."""
+        try:
+            return evaluated(self.package, vector, self.exceeded)
+        except Exception as error:  # noqa: BLE001 - reported in the index
+            self.crashes.append(f"{self.target[1]}: {type(error).__name__}")
+            return None
+
+    def keep(self, result: dict) -> None:
+        key = json.dumps(
+            {
+                name: result[name]
+                for name in ("choices", "inputs", "mode", "airframe", "start")
+                if name in result
+            },
+            sort_keys=True,
+        )
+        self.found.setdefault(key, result)
+        if result.get("kind") in KINDS.values():
+            self.note_refusals(result)
+
+    def note_refusals(self, result: dict) -> None:
+        """Notes which of the configuration's declared refusals could have given a kept one."""
+        try:
+            selection = self.package.resolve(
+                self.configuration, result["choices"], Airframe()
+            )
+        except SelectionError:
+            return
+        asked = self.aircraft.asked(self.target)
+        for position, entry in enumerate(
+            self.package.refusals.get(self.configuration, ())
+        ):
+            if entry.kind == result["kind"] and (
+                entry in self.closure.refusals
+                and any(
+                    entry.concerns(name, selection)
+                    for name in [*asked, *self.closure_identities]
+                )
+            ):
+                self.met.add(position)
+
+    @property
+    def closure_identities(self) -> list[str]:
+        return sorted({table.identity for table in self.closure.tables})
+
+    def attempt(self, choices: dict, inputs: dict, mode="interpolate", **extra):
+        if (
+            result := self.run(self.vector(choices, inputs, mode, **extra))
+        ) is not None:
+            self.keep(result)
+        return result
+
+    def sample(self, choices: dict) -> bool:
+        """Keeps points under ``choices`` up to the quota of each outcome; whether any has a value."""
+        kept: Counter = Counter()
+        cells = self.cells(choices)
+        dead = 0
+        for index in range(self.effort.attempts):
+            inputs = self.point(choices, cells)
+            mode = "grid" if index % GRID_EVERY == GRID_EVERY - 1 else "interpolate"
+            result = self.run(self.vector(choices, inputs, mode))
+            if result is None:
+                continue
+            found = outcome(result)
+            quota = self.effort.values if found[0] == "value" else self.effort.refusals
+            if kept[found] < quota:
+                kept[found] += 1
+                self.keep(result)
+                if found[0] == "value":
+                    self.bases.append(result)
+            if found[0] == "selection" or found[1] in KINDS.values():
+                dead += 1
+                if dead == 3:
+                    break
+        return kept[("value", "")] > 0
+
+    def extend(self, choices: dict) -> None:
+        """Choose values on axes ``choices`` leaves unset, until a few combinations give a value."""
+        unset = [
+            self.axes[name]
+            for name in self.closure.axes
+            if name not in choices and self.axes[name].baseline is None
+        ]
+        if not unset or not self.full:
+            return
+        combinations = list(itertools.product(*(axis.names for axis in unset)))
+        if len(combinations) > MAX_EXTENSIONS:
+            self.capped["extensions"] += 1
+            combinations = self.random.sample(combinations, MAX_EXTENSIONS)
+        succeeded = 0
+        for values in combinations:
+            extended = dict(choices)
+            extended.update(
+                (axis.name, value) for axis, value in zip(unset, values, strict=True)
+            )
+            if not self.gives_value(extended, points=2):
+                continue
+            succeeded += self.sample(extended)
+            if succeeded == 3:
+                break
+
+    def seek(self) -> None:
+        """Looks for choices that give a value, sampling the first found."""
+        unset = [
+            self.axes[name]
+            for name in self.closure.axes
+            if self.axes[name].baseline is None
+        ]
+        declared = [*self.declared_choices(), *self.choice_sets()]
+        extended = [
+            {axis.name: self.random.choice(axis.names) for axis in unset}
+            | self.random.choice(declared)
+            for _ in range(MAX_SOUGHT)
+        ]
+        interleaved = itertools.chain.from_iterable(
+            itertools.zip_longest(declared, extended, fillvalue={})
+        )
+        unique = {
+            json.dumps(choices, sort_keys=True): choices for choices in interleaved
+        }
+        resolved = [choices for choices in unique.values() if self.resolves(choices)]
+        for _ in range(SOUGHT_ROUNDS):
+            for choices in resolved[:MAX_SOUGHT]:
+                if self.gives_value(choices, points=SOUGHT_POINTS, plain_every=2):
+                    self.sample(choices)
+                    return
+        self.capped["pairs no value was found for"] += 1
+
+    def read_cells(self) -> None:
+        """Keeps the first values found at printed cells on a standard day in still air, which a
+        figure printed for those alone needs."""
+        tables = [table for table in self.closure.own if self.aircraft.rows(table)]
+        if not tables:
+            return
+        declared = self.declared_choices() or [{}]
+        kept = 0
+        for _ in range(CELL_ATTEMPTS if self.full else LIGHT_CELL_ATTEMPTS):
+            table = self.random.choice(tables)
+            choices, point = self.at_cell(table, self.random.choice(declared))
+            result = self.run(self.vector(choices, point))
+            if result is not None and "refusal" not in result:
+                self.keep(result)
+                self.bases.append(result)
+                kept += 1
+                if kept == self.effort.values:
+                    return
+
+    def at_cell(self, table, declared: dict) -> tuple[dict, dict]:
+        """Choices and inputs that read one printed cell of a table."""
+        choices = {
+            name: self.random.choice(self.axes[name].names)
+            for name in self.closure.axes
+            if self.axes[name].baseline is None or self.random.random() < 0.2
+        }
+        choices |= declared
+        choices |= {
+            axis: value for axis, value in table.conditions.items() if axis in self.axes
+        }
+        point = self.point(choices, [], plain=True)
+        for name in self.closure.variables:
+            if name.startswith(AIR_AND_SLOPE) and name not in self.closure.targets:
+                point[name] = 0.0
+        if "isa-deviation" in point and "temperature" not in table.inputs:
+            point.pop("temperature", None)
+        cell, _ = self.random.choice(self.aircraft.rows(table))
+        for name, value in zip(table.inputs, cell, strict=True):
+            if name in table.categorical:
+                choices[name] = table.categorical[name][int(value)]
+                continue
+            point[name] = value
+            derivation = self.package.derivation(name)
+            if derivation and derivation["rule"] in CONVERSIONS:
+                point.pop(derivation["of"][0], None)
+        self.meet(point, table.where)
+        self.avoid_refusals(point)
+        return choices, point
+
+    def avoid_refusals(self, point: dict) -> None:
+        """Moves each variable a refusal's test holds for onto the figure it compares with."""
+        for entry in self.closure.refusals:
+            for test in entry.where:
+                for term in test.terms if isinstance(test, AnyOf) else (test,):
+                    if (
+                        isinstance(term, Predicate)
+                        and term.variable in point
+                        and term.holds(point[term.variable])
+                    ):
+                        point[term.variable] = term.value
+
+    def gives_value(self, choices: dict, points: int, plain_every: int = 1) -> bool:
+        """Keeps the first of some points under ``choices`` that gives a value, if any does, moving each
+        within the limit that refuses it; one in ``plain_every`` of them is plain."""
+        cells = self.cells(choices)
+        for index in range(points):
+            plain = index % plain_every == 0
+            vector = self.vector(choices, self.point(choices, cells, plain=plain))
+            result = self.run(vector)
+            if result is not None and "limit" in result:
+                self.return_within(choices, vector["inputs"], result["limit"])
+                result = self.run(vector)
+            if result is not None and "refusal" not in result:
+                self.keep(result)
+                self.bases.append(result)
+                return True
+        return False
+
+    def choice_sets(self) -> list[dict]:
+        """The sets of choices to sample, the most telling first."""
+        declared = self.declared_choices()
+        singles = [
+            {name: value}
+            for name in self.closure.axes
+            for value in self.axes[name].names
+        ]
+        refused = [
+            choices
+            for entry in self.closure.refusals
+            for choices in self.refused(entry)
+        ]
+        ordered = [
+            {},
+            *refused,
+            *declared,
+            *singles,
+            *self.several(),
+            *self.combined(),
+            *self.mistaken(),
+        ]
+        unique = {json.dumps(choices, sort_keys=True): choices for choices in ordered}
+        found = list(unique.values())
+        contradictory = [choices for choices in found if not self.resolves(choices)]
+        excess = contradictory[MAX_CONTRADICTIONS:]
+        found = [choices for choices in found if choices not in excess]
+        if len(found) <= self.effort.choices:
+            return found
+        if self.full:
+            self.capped["choices"] = 1
+            return found[: self.effort.choices // 2] + self.random.sample(
+                found[self.effort.choices // 2 :], self.effort.choices // 2
+            )
+        declared = [
+            choices for choices in self.declared_choices() if choices in found[1:]
+        ]
+        first = [{}, *declared[:1]]
+        rest = [choices for choices in found if choices not in first]
+        return first + self.random.sample(rest, self.effort.choices - len(first))
+
+    def resolves(self, choices: dict) -> bool:
+        """Whether the choices name known values and don't contradict each other."""
+        try:
+            self.package.resolve(self.configuration, choices, Airframe())
+        except SelectionError:
+            return False
+        return True
+
+    def declared_choices(self) -> list[dict]:
+        """The conditions of each table, combination and modifier read, with the values tests select."""
+        sources = [(table.conditions, table.where) for table in self.closure.own]
+        for name in self.aircraft.asked(self.target):
+            modifiers, combinations, _, _ = self.aircraft.producers[name]
+            sources += [
+                (entry.when, entry.where) for entry in (*combinations, *modifiers)
+            ]
+        found = []
+        for conditions, where in sources:
+            groups = [
+                [term for term in test.terms if isinstance(term, Selected)]
+                for test in where
+                if isinstance(test, AnyOf)
+            ]
+            known = {
+                axis: value for axis, value in conditions.items() if axis in self.axes
+            }
+            found.append(known)
+            for terms in itertools.product(*(group for group in groups if group)):
+                found.append(known | {term.axis: term.value for term in terms})
+        return found
+
+    def refused(self, entry) -> Iterator[dict]:
+        conditions = {
+            axis: value
+            for axis, value in entry.conditions.items()
+            if value is not None and axis in self.axes
+        }
+        several = {
+            axis: self.two_values(axis, conditions.get(axis))
+            for axis in entry.several
+            if axis in self.axes and len(self.axes[axis].names) > 1
+        }
+        yield conditions | several
+        unset = [
+            self.axes[name]
+            for name in self.closure.axes
+            if name not in entry.conditions and self.axes[name].baseline is None
+        ]
+        if unset:
+            yield (
+                conditions
+                | several
+                | {axis.name: self.random.choice(axis.names) for axis in unset}
+            )
+
+    def two_values(self, axis: str, first: str | None) -> list[str]:
+        """Two of an axis's values, one of them ``first`` when given."""
+        first = first or self.random.choice(self.axes[axis].names)
+        others = [name for name in self.axes[axis].names if name != first]
+        return [first, self.random.choice(others)]
+
+    def several(self) -> Iterator[dict]:
+        """Several values at once on each axis that holds them, and the refused mixtures."""
+        for name in self.closure.axes:
+            axis = self.axes[name]
+            if not axis.multiple:
+                continue
+            others = [value for value in axis.names if value != axis.baseline]
+            for size in (2, 3, len(others)):
+                if 1 < size <= len(others):
+                    for _ in range(3):
+                        yield {name: self.random.sample(others, size)}
+            yield {name: others[:1]}
+            yield {name: []}
+            if axis.baseline:
+                yield {name: [axis.baseline, others[0]]}
+
+    def combined(self) -> Iterator[dict]:
+        """Random combinations of values across the axes."""
+        if len(self.closure.axes) < 2:
+            return
+        for _ in range(MAX_COMBINED if self.full else 2):
+            names = self.random.sample(
+                self.closure.axes,
+                self.random.randint(2, len(self.closure.axes)),
+            )
+            yield {
+                name: self.random.choice(self.axes[name].names)
+                for name in sorted(names)
+            }
+
+    def mistaken(self) -> Iterator[dict]:
+        """Choices no package accepts, tried for the first identity of each configuration only."""
+        if self.target != self.aircraft.targets[0]:
+            return
+        yield {"no-such-axis": "none"}
+        for name, axis in sorted(self.axes.items()):
+            yield {name: "no-such-value"}
+            if not axis.multiple and len(axis.names) > 1:
+                yield {name: list(axis.names[:2])}
+
+    def cells(self, choices: dict) -> list:
+        """The tables read that could apply under ``choices``."""
+
+        def applies(table) -> bool:
+            return (
+                all(
+                    axis not in choices or value in as_values(choices[axis])
+                    for axis, value in table.conditions.items()
+                )
+                and bool(table.inputs or table.where)
+                and bool(self.aircraft.rows(table))
+            )
+
+        own = [table for table in self.closure.own if applies(table)]
+        return own or [table for table in self.closure.tables if applies(table)]
+
+    @cached_property
+    def ranges(self) -> dict[str, tuple[float, float]]:
+        found = dict(DEFAULT_RANGES)
+        for variable, value in self.closure.tests:
+            low, high = found.get(variable, (value, value))
+            found[variable] = (min(low, value * 0.5), max(high, value * 1.2))
+        found.update(self.aircraft.printed)
+        found.update(ranges_of(self.closure.tables))
+        for name, identity in self.closure.targets.items():
+            values = [
+                value
+                for table in self.aircraft.tables_in(self.configuration, identity)
+                for _, value in self.aircraft.rows(table)
+                if math.isfinite(value) and value > 0
+            ]
+            if values:
+                found[name] = (min(values) * 0.9, max(values) * 1.3)
+        return found
+
+    def draw(self, name: str, margin: float) -> float:
+        low, high = self.ranges.get(name, (0.0, 10.0))
+        span = (high - low) or abs(high) or 1.0
+        value = self.random.uniform(low - margin * span, high + margin * span)
+        if low >= 0:
+            value = max(value, 0.0) if self.random.random() < 0.95 else value
+        return round(value, 3)
+
+    def point(self, choices: dict, cells: list, plain=False) -> dict[str, float]:
+        """One input point, usually near a printed cell of a table read.
+
+        A ``plain`` point gives every variable within its range, with calm, level conditions."""
+        generator = self.random
+        self.drawn += 1
+        margin = 0.0 if plain or self.drawn % 2 else MARGIN
+        point = {name: self.draw(name, margin) for name in self.closure.variables}
+        for name in sorted(CALM_OFTEN & point.keys()):
+            if plain or generator.random() < 0.5:
+                point[name] = 0.0
+        if cells and (plain or generator.random() < 0.75):
+            self.near(point, generator.choice(cells))
+        self.satisfy_refusals(point, choices)
+        conforming = plain or generator.random() < CONFORMING
+        if conforming:
+            self.conform(point, choices)
+        self.choose_wind(point, plain)
+        self.choose_derived(
+            point, cells, plain, self.limited(choices) if conforming else set()
+        )
+        if not plain and point and generator.random() < 0.06:
+            del point[generator.choice(sorted(point))]
+        return point
+
+    def stated_limits(self, choices: dict) -> Iterator:
+        """The limits on an input that state a figure and could apply under ``choices``."""
+        for limit in self.closure.limits:
+            if (
+                not limit.bounds_axis
+                and not isinstance(limit.value, str)
+                and limit.bounds not in self.package.identities
+                and all(
+                    axis not in choices or value in as_values(choices[axis])
+                    for axis, value in limit.conditions.items()
+                )
+            ):
+                yield limit
+
+    def limited(self, choices: dict) -> set[str]:
+        return {limit.bounds for limit in self.stated_limits(choices)}
+
+    def conform(self, point: dict, choices: dict) -> None:
+        """Moves each input beyond a limit that states a figure to within it."""
+        for limit in self.stated_limits(choices):
+            name, bound = limit.bounds, float(limit.value)
+            if name not in point or limit.within(point[name], bound):
+                continue
+            low, high = self.ranges.get(name, (bound, bound))
+            other = low if limit.side == "maximum" else high
+            if not limit.within(other, bound):
+                other = bound * 0.8 if limit.side == "maximum" else bound * 1.2 + 1
+            point[name] = round(
+                bound + (other - bound) * self.random.uniform(0.01, 0.6), 3
+            )
+
+    def meet(self, point: dict, where: tuple) -> None:
+        """Moves each variable a table's numeric tests exclude to where they hold."""
+        bounds: dict[str, list] = {}
+        for test in where:
+            if isinstance(test, Predicate) and test.variable in point:
+                low_high = bounds.setdefault(test.variable, [None, None])
+                low_high[test.operator.startswith("<")] = test
+        for name, tests in bounds.items():
+            if all(test is None or test.holds(point[name]) for test in tests):
+                continue
+            low, high = (None if test is None else test.value for test in tests)
+            width = max(abs(high if low is None else low) * 0.2, 1.0)
+            low = high - width if low is None else low
+            high = low + width if high is None else high
+            inside = (
+                0.0 if low == high else (high - low) * self.random.uniform(0.01, 0.99)
+            )
+            point[name] = round(low + inside, 6)
+
+    def near(self, point: dict, table) -> None:
+        """Moves a table's inputs between one of its cells and the next printed value of each, and
+        what its tests exclude to where they hold."""
+        rows = self.aircraft.rows(table)
+        cell, _ = self.random.choice(rows)
+        on_cell = self.random.random() < 0.15
+        for index, name in enumerate(table.inputs):
+            if name in table.categorical or name not in point:
+                continue
+            printed = sorted({row[index] for row, _ in rows})
+            position = printed.index(cell[index])
+            neighbour = printed[min(position + 1, len(printed) - 1)]
+            share = 0.0 if on_cell else self.random.random()
+            point[name] = round(cell[index] + (neighbour - cell[index]) * share, 3)
+        self.meet(point, table.where)
+
+    def satisfy_refusals(self, point: dict, choices: dict) -> None:
+        """Sometimes moves a variable a refusal tests to where its test holds."""
+        for entry in self.closure.refusals:
+            for test in entry.where:
+                terms = test.terms if isinstance(test, AnyOf) else (test,)
+                for term in terms:
+                    if (
+                        isinstance(term, Predicate)
+                        and term.variable in point
+                        and self.random.random() < 0.4
+                    ):
+                        step = max(abs(term.value) * 0.05, 1.0)
+                        sign = 1 if term.operator.startswith(">") else -1
+                        point[term.variable] = round(term.value + sign * step, 3)
+
+    def choose_wind(self, point: dict, plain: bool) -> None:
+        """Gives the wind one way: as components, or by speed with an angle or a direction."""
+        components = [name for name in WIND_COMPONENTS if name in point]
+        if not components:
+            return
+        given = [name for name in wind.GIVEN if name in point]
+        style = 0.0 if plain or "wind-speed" not in given else self.random.random()
+        if style > 0.995:
+            return
+        if style > 0.55:
+            for name in components:
+                del point[name]
+            by_direction = {"wind-direction", "runway-heading"} <= set(given)
+            if style > 0.78 and by_direction:
+                point.pop("wind-angle", None)
+            elif "wind-angle" in point:
+                point.pop("wind-direction", None)
+                point.pop("runway-heading", None)
+            if self.random.random() < 0.15 and "wind-angle" in point:
+                point["wind-angle"] = float(self.random.choice([0, 90, 180, -90]))
+            return
+        for name in given:
+            del point[name]
+        if "headwind" in point and "tailwind" in point and self.random.random() < 0.98:
+            calm = "headwind" if self.random.random() < 0.4 else "tailwind"
+            if point["headwind"] and point["tailwind"]:
+                point[calm] = 0.0
+        if not plain and self.random.random() < 0.08:
+            point.pop(self.random.choice(components), None)
+
+    def choose_derived(
+        self, point: dict, cells: list, plain: bool, limited: set
+    ) -> None:
+        """Usually leaves out one of each pair of variables where one derives the other."""
+        read = {name for table in cells for name in table.inputs}
+        read |= {name for table in cells for name in tested_variables(table.where)}
+        for name in sorted(point):
+            derivation = self.package.derivation(name)
+            if derivation is None or name not in point or name in WIND_COMPONENTS:
+                continue
+            sources = derivation["of"]
+            if not all(source in point for source in sources):
+                continue
+            share = self.random.random()
+            if derivation["rule"] == "equal":
+                if plain or share < 0.6:
+                    del point[name]
+                else:
+                    point[name] = round(
+                        point[sources[0]] * self.random.uniform(0.9, 1.0), 3
+                    )
+            elif derivation["rule"] in CONVERSIONS:
+                if share < 0.1 and not plain:
+                    continue
+                prefer_name = name in read and sources[0] not in read
+                prefer_source = sources[0] in read and name not in read
+                drop_source = prefer_name or (not prefer_source and share < 0.55)
+                if name in limited and sources[0] not in limited:
+                    drop_source = True
+                elif sources[0] in limited and name not in limited:
+                    drop_source = False
+                del point[sources[0] if drop_source else name]
+            elif derivation["rule"] == "relative-angle" and share < 0.5:
+                del point[name]
+
+    def spread(self, bases: list[dict], count: int) -> list[dict]:
+        """Up to ``count`` vectors with a value, under as many different choices as there are."""
+        by_choices: dict[str, dict] = {}
+        for base in bases:
+            by_choices.setdefault(json.dumps(base["choices"], sort_keys=True), base)
+        found = list(by_choices.values())
+        if len(found) <= count:
+            return found
+        return [found[0], *self.random.sample(found[1:], count - 1)]
+
+    def try_edges(self) -> None:
+        """Reads each table's inputs at the ends of what it prints, and just and well beyond them."""
+        tables = [
+            table
+            for table in self.closure.own
+            if table.inputs and self.aircraft.rows(table)
+        ]
+        if len(tables) > self.effort.tables:
+            if self.effort.tables:
+                self.capped["edge tables"] += 1
+            tables = self.random.sample(tables, self.effort.tables)
+        for table in tables:
+            choices = {
+                axis: value
+                for axis, value in table.conditions.items()
+                if axis in self.axes
+            }
+            for name, value in self.selected_in(choices):
+                choices.setdefault(name, value)
+            self.try_table_edges(table, choices)
+
+    def selected_in(self, choices: dict) -> list[tuple[str, str]]:
+        """The values a vector with a value chose on axes ``choices`` leaves open."""
+        for base in self.bases:
+            if all(
+                base["choices"].get(axis, value) == value
+                for axis, value in choices.items()
+            ):
+                return sorted(base["choices"].items())
+        return []
+
+    def try_table_edges(self, table, choices: dict) -> None:
+        rows = self.aircraft.rows(table)
+        cell, _ = self.random.choice(rows)
+        for index, name in enumerate(table.inputs):
+            if name in table.categorical or name not in self.closure.variables:
+                continue
+            row = sorted(
+                {point[index] for point, _ in rows if point[:index] == cell[:index]}
+            )
+            point = self.point(choices, [], plain=True)
+            for position, other in enumerate(table.inputs):
+                if other in point and other not in table.categorical:
+                    point[other] = cell[position]
+                    derived = self.package.derivation(other)
+                    if derived and derived["rule"] in CONVERSIONS:
+                        point.pop(derived["of"][0], None)
+            self.meet(point, table.where)
+            for edge, outward in ((row[0], -1), (row[-1], 1)):
+                nudge = max(abs(edge), 1.0) * NUDGE
+                for value in (edge, edge - outward * nudge, edge + outward * nudge):
+                    self.attempt(choices, point | {name: value})
+                beyond = max(row[-1] - row[0], abs(edge), 1.0) * MARGIN
+                self.attempt(choices, point | {name: round(edge + outward * beyond, 3)})
+
+    def thresholds(self, base: dict) -> list[tuple[str, float]]:
+        """Each input's tested values, and those of limits an identity gives at ``base``."""
+        found = list(self.closure.tests)
+        for limit in self.closure.limits:
+            if limit.bounds_axis or not isinstance(limit.value, str):
+                continue
+            bound = self.bound_at(base["choices"], base["inputs"], limit)
+            if bound is not None:
+                found.append((limit.bounds, bound))
+        return sorted(set(found))
+
+    def try_thresholds(self, base: dict) -> None:
+        for name, value in self.thresholds(base):
+            if name not in self.closure.variables:
+                continue
+            inputs = dict(base["inputs"])
+            if name in WIND_COMPONENTS:
+                for other in wind.GIVEN:
+                    inputs.pop(other, None)
+                for other in ("headwind", "tailwind"):
+                    if other in inputs:
+                        inputs[other] = 0.0
+            derivation = self.package.derivation(name)
+            if derivation and derivation["rule"] in CONVERSIONS:
+                inputs.pop(derivation["of"][0], None)
+            nudge = max(abs(value), 1.0) * NUDGE
+            for at in (value - nudge, value, value + nudge):
+                self.attempt(base["choices"], inputs | {name: at})
+
+    def try_segments(self, base: dict) -> None:
+        """Segments of a cumulative identity that end at ``base``."""
+        kind, identity = self.target
+        if kind != "identity":
+            return
+        tables = [
+            table
+            for table in self.aircraft.tables_in(self.configuration, identity)
+            if table.datum and self.aircraft.rows(table)
+        ]
+        if not tables:
+            return
+        table = self.random.choice(tables)
+        names = [
+            name
+            for name in table.inputs
+            if name not in table.categorical and name in self.closure.variables
+        ]
+        ranges = ranges_of(tables)
+        inputs = base["inputs"]
+        for attempt in range(8 if self.full else 2):
+            changed = (
+                self.random.sample(names, self.random.randint(1, len(names)))
+                if names
+                else []
+            )
+            if attempt < 2:
+                changed = names[1:] or names
+            start = {}
+            for name in sorted(changed):
+                low, high = ranges[name]
+                end = inputs.get(name, high)
+                below = self.random.random() < 0.85
+                top = max(low, end) if below else high
+                start[name] = round(self.random.uniform(low, top), 3)
+            for name in sorted(start):
+                derivation = self.package.derivation(name)
+                if (
+                    derivation
+                    and derivation["rule"] in CONVERSIONS
+                    and derivation["of"][0] in inputs
+                ):
+                    start.pop(name)
+                    source = derivation["of"][0]
+                    start[source] = round(
+                        inputs[source] - self.random.uniform(0, 10), 3
+                    )
+            mode = "grid" if attempt == 3 else "interpolate"
+            self.attempt(base["choices"], inputs, mode, start=start)
+
+    def try_refusals(self) -> None:
+        """Meets each refusal read that no kept vector has met yet."""
+        declared = self.package.refusals.get(self.configuration, ())
+        for position, entry in enumerate(declared):
+            if position in self.met or entry not in self.closure.refusals:
+                continue
+            predicates, selected = terms_of(entry.where)
+            for choices in self.refused(entry):
+                stated = choices | {term.axis: term.value for term in selected}
+                point = self.point(stated, self.cells(stated), plain=True)
+                self.meet(point, predicates)
+                self.attempt(stated, point)
+                if position in self.met:
+                    break
+
+    def try_limits(self, bases: list[dict]) -> None:
+        """Goes beyond each limit read that has refused no vector yet."""
+        for limit in self.closure.limits:
+            if limit.name in self.exceeded:
+                continue
+            predicates, selected = terms_of(limit.where)
+            stated = {
+                axis: value
+                for axis, value in limit.conditions.items()
+                if axis in self.axes
+            }
+            stated |= {term.axis: term.value for term in selected}
+            if limit.bounds_axis:
+                barred = [
+                    value
+                    for value in self.axes[limit.bounds].names
+                    if value not in limit.value
+                ]
+                if not barred:
+                    continue
+                stated[limit.bounds] = barred[0]
+            starts = [base["choices"] for base in bases] or [{}]
+            for turn in range(LIMIT_POINTS):
+                choices = starts[turn % len(starts)] | stated
+                if not self.resolves(choices):
+                    choices = stated
+                point = self.point(choices, self.cells(choices), plain=True)
+                self.meet(point, predicates)
+                self.go_beyond(choices, point, limit)
+                self.attempt(choices, point)
+                if limit.name in self.exceeded:
+                    break
+
+    def go_beyond(self, choices: dict, point: dict, limit) -> None:
+        """Moves a limit's input beyond the figure it states, or that an identity gives there."""
+        name = limit.bounds
+        if limit.bounds_axis or name not in self.closure.variables:
+            return
+        bound = self.bound_at(choices, point, limit)
+        if bound is None:
+            return
+        sign = 1 if limit.side == "maximum" else -1
+        step = max(abs(bound), 1.0) * self.random.uniform(NUDGE, 0.05)
+        point[name] = round(bound + sign * step, 6)
+        derivation = self.package.derivation(name)
+        if derivation and derivation["rule"] in CONVERSIONS:
+            point.pop(derivation["of"][0], None)
+
+    def return_within(self, choices: dict, point: dict, name: str) -> None:
+        """Moves the input a limit of ``name`` bounds within the figure an identity gives it there."""
+        for limit in self.closure.limits:
+            if (
+                limit.name != name
+                or not isinstance(limit.value, str)
+                or limit.bounds not in point
+            ):
+                continue
+            bound = self.bound_at(choices, point, limit)
+            if bound is None or limit.within(point[limit.bounds], bound):
+                continue
+            low, high = self.ranges.get(limit.bounds, (bound, bound))
+            other = low if limit.side == "maximum" else high
+            share = self.random.uniform(0.01, 0.6)
+            point[limit.bounds] = round(bound + (other - bound) * share, 3)
+
+    def bound_at(self, choices: dict, point: dict, limit) -> float | None:
+        """A limit's figure, read with no limit checked where an identity gives it."""
+        if not isinstance(limit.value, str):
+            return float(limit.value)
+        vector = {
+            "identity": limit.value,
+            "configuration": self.configuration,
+            "choices": choices,
+            "inputs": point,
+            "mode": "interpolate",
+        }
+        with unchecked():
+            found = self.run(vector)
+        if found and "value" in found and math.isfinite(found["value"]):
+            return found["value"]
+        return None
+
+    def try_airframes(self, bases: list[dict]) -> None:
+        """Replays vectors with airframes stated, taking turns through every one the package suggests."""
+        admitted, barred = self.aircraft.airframes_for(self.configuration)
+        kind_index = self.aircraft.targets.index(self.target)
+        offset = kind_index * self.effort.airframes + sorted(
+            self.package.configurations
+        ).index(self.configuration)
+        points = [(base["choices"], base["inputs"]) for base in bases]
+        turns = self.effort.airframes if points else 1
+        if not points:
+            points = [({}, self.point({}, self.cells({}), plain=True))]
+        for turn in range(turns):
+            group = (
+                barred if barred and (offset + turn) % 3 == 2 else admitted or barred
+            )
+            airframe = group[(offset + turn) % len(group)]
+            choices, inputs = points[turn % len(points)]
+            if turn % 2:
+                choices = {
+                    axis: value
+                    for axis, value in choices.items()
+                    if axis not in self.axes or self.axes[axis].kind != "equipment"
+                }
+            self.attempt(choices, inputs, airframe=airframe)
+
+
+def terms_of(where: tuple) -> tuple[tuple, list]:
+    """The numeric tests and the selected values that make ``where`` hold, taking the first term of
+    each any-of group."""
+    terms = [test.terms[0] if isinstance(test, AnyOf) else test for test in where]
+    return (
+        tuple(term for term in terms if isinstance(term, Predicate)),
+        [term for term in terms if isinstance(term, Selected)],
+    )
+
+
+def as_values(choice) -> list[str]:
+    return [choice] if isinstance(choice, str) else list(choice)
+
+
+@dataclass
+class Tally:
+    """What the index says of one package, or of one configuration of it."""
+
+    outcomes: Counter = field(default_factory=Counter)
+    calls: Counter = field(default_factory=Counter)
+    valued: set = field(default_factory=set)
+    pairs: set = field(default_factory=set)
+    declared: set = field(default_factory=set)
+    valued_pairs: set = field(default_factory=set)
+    capped: Counter = field(default_factory=Counter)
+    crashes: Counter = field(default_factory=Counter)
+    choices: Counter = field(default_factory=Counter)
+    refused: set = field(default_factory=set)
+    exceeded: set = field(default_factory=set)
+
+    @property
+    def total(self) -> int:
+        """The number of vectors."""
+        return sum(
+            count
+            for name, count in self.outcomes.items()
+            if not name.startswith("kind ")
+        )
+
+    def count(self, vector: dict) -> None:
+        target = (
+            ("composite", vector["composite"])
+            if "composite" in vector
+            else ("identity", vector["identity"])
+        )
+        found, kind = outcome(vector)
+        self.outcomes[found] += 1
+        if kind and kind != "none":
+            self.outcomes[f"kind {kind}"] += 1
+        if "start" in vector:
+            self.calls[f"segment {found}"] += 1
+        if "composite" in vector:
+            self.calls[f"composite {found}"] += 1
+        if "airframe" in vector:
+            self.calls[f"airframe {found}"] += 1
+        if vector["mode"] == "grid":
+            self.calls[f"grid {found}"] += 1
+        if wind.GIVEN[0] in vector["inputs"]:
+            self.calls[f"wind by speed {found}"] += 1
+        if "unlimited" in vector:
+            self.calls[f"unlimited {outcome(vector['unlimited'])[0]}"] += 1
+        if found == "value":
+            self.valued.add(target)
+            self.valued_pairs.add((vector["configuration"], target))
+            for axis, choice in vector["choices"].items():
+                for value in as_values(choice):
+                    self.choices[(axis, value)] += 1
+
+    def add(self, other: Self) -> None:
+        for name in ("outcomes", "calls", "capped", "crashes", "choices"):
+            getattr(self, name).update(getattr(other, name))
+        for name in (
+            "valued",
+            "pairs",
+            "declared",
+            "valued_pairs",
+            "refused",
+            "exceeded",
+        ):
+            getattr(self, name).update(getattr(other, name))
+
+
+@cache
+def loaded(root: Path) -> Aircraft:
+    return Aircraft(root)
+
+
+def write_part(unit: tuple[Path, str, Path]) -> tuple[str, str, Tally]:
+    """Writes one configuration's vectors, one to a line, and tallies them."""
+    root, configuration, part = unit
+    aircraft = loaded(root)
+    tally = Tally()
+    with part.open("w") as file:
+        for target in aircraft.targets:
+            sampler = Sampler(aircraft, configuration, target)
+            tally.pairs.add((configuration, target))
+            if sampler.sourced():
+                tally.declared.add((configuration, target))
+            for vector in sampler.vectors():
+                tally.count(vector)
+                file.write(json.dumps(vector) + "\n")
+            tally.capped.update(sampler.capped)
+            tally.capped[
+                "pairs sampled in full" if sampler.full else "pairs sampled lightly"
+            ] += 1
+            tally.crashes.update(sampler.crashes)
+            tally.refused.update((configuration, position) for position in sampler.met)
+            tally.exceeded.update(sampler.exceeded)
+    return aircraft.name, configuration, tally
+
+
+def join(parts: list[Path], output: Path) -> None:
+    """Writes the parts' lines as one JSON array."""
+    with output.open("w") as file:
+        file.write("[\n")
+        separator = ""
+        for part in parts:
+            with part.open() as lines:
+                for line in lines:
+                    file.write(separator + line.rstrip("\n"))
+                    separator = ",\n"
+        file.write("\n]\n")
+
+
+def counted(counts: Counter) -> str:
+    return ", ".join(f"{name} {count}" for name, count in sorted(counts.items()))
+
+
+def index_entry(aircraft: Aircraft, tally: Tally) -> str:
+    """One package's section of the index."""
+    outcomes = tally.outcomes
+    classes = ", ".join(
+        f"{name} {outcomes[name]}"
+        for name in ("limit", "want-of-data", "selection", "invalid")
+    )
+    kinds = ", ".join(
+        f"{name} {outcomes[f'kind {name}']}"
+        for name in (*KINDS.values(), "outside-envelope", "no-data")
+    )
+    never = [
+        f"{name}" for kind, name in aircraft.targets if (kind, name) not in tally.valued
+    ]
+    never_pairs = len(tally.pairs - tally.valued_pairs)
+    never_declared = sorted(tally.declared - tally.valued_pairs)
+    named = ", ".join(
+        f"{configuration} {name}" for configuration, (_, name) in never_declared
+    )
+    runway = [
+        f"{axis.name}={value} {tally.choices[(axis.name, value)]}"
+        for axis in aircraft.package.variations
+        if axis.name.startswith(("runway", "braking", "contaminated"))
+        for value in axis.names
+    ]
+    package = aircraft.package
+    refusals = {
+        (configuration, position)
+        for configuration, entries in package.refusals.items()
+        for position in range(len(entries))
+    }
+    unhit = len(refusals - tally.refused)
+    limits = {
+        limit.name
+        for entries in package.limits.values()
+        for limit in entries
+        if limit.bounds is not None
+    }
+    unexceeded = sorted(limits - tally.exceeded)
+    lines = [
+        f"## {aircraft.name}",
+        "",
+        f"- vectors {tally.total}; values {outcomes['value']}",
+        f"- refusals by class: {classes}",
+        f"- refusals by kind: {kinds}",
+        (
+            f"- configurations {len(aircraft.package.configurations)}; identities and composites "
+            f"{len(aircraft.targets)}; configuration and identity pairs never valued {never_pairs} of "
+            f"{len(tally.pairs)}"
+        ),
+        f"- of those, pairs the configuration has a source for ({len(never_declared)}): {named or 'none'}",
+        f"- never gave a value ({len(never)}): {', '.join(never) or 'none'}",
+        f"- values with a runway value chosen: {', '.join(runway) or 'the package declares no runway axis'}",
+        f"- declared refusals, counted per configuration, that no vector met: {unhit} of {len(refusals)}",
+        (
+            f"- limits that bound something and refused no vector ({len(unexceeded)} of {len(limits)}): "
+            f"{', '.join(unexceeded) or 'none'}"
+        ),
+        f"- calls: {counted(tally.calls) or 'none'}",
+        f"- sampling: {counted(tally.capped)}",
+        f"- reference crashes: {counted(tally.crashes) or 'none'}",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def index_header() -> str:
+    return "\n".join(
+        [
+            "# Golden vectors",
+            "",
+            "Sampling per configuration and identity (`choices` counts sets of choices capped, `edge tables`",
+            "tables whose edges were capped, `extensions` combinations of unchosen axes capped):",
+            "",
+            f"- in full: {FULL}",
+            f"- in full, of cruise and descent tables alone: {SPARSE}",
+            f"- lightly, of cruise and descent tables alone: {SPARSE_LIGHT}",
+            f"- lightly, where an earlier configuration has identical declarations: {LIGHT}",
+            "",
+            "",
+        ]
+    )
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("data", type=Path, help="Data-Extraction's data directory")
+    parser.add_argument(
+        "output", type=Path, help="Directory to write to (never inside this repository)"
+    )
+    parser.add_argument(
+        "aircraft",
+        nargs="*",
+        help="Packages to sample; every package when none are named",
+    )
+    parser.add_argument(
+        "--commit", help="Data-Extraction's commit, where the data isn't in a checkout"
+    )
+    arguments = parser.parse_args()
+    commit = arguments.commit or checkout_commit(arguments.data.resolve().parent)
+    if not commit:
+        parser.error("the data isn't in a Git checkout: name its commit with --commit")
+    names = arguments.aircraft or sorted(
+        path.parent.name for path in arguments.data.glob("*/manifest.json")
+    )
+    arguments.output.mkdir(parents=True, exist_ok=True)
+    scratch = Path(tempfile.mkdtemp(dir=arguments.output))
+    try:
+        write(arguments.data.resolve(), arguments.output, names, scratch, commit)
+    finally:
+        shutil.rmtree(scratch)
+    return 0
+
+
+def write(
+    data: Path, output: Path, names: list[str], scratch: Path, commit: str
+) -> None:
+    units = []
+    for name in names:
+        manifest = json.loads((data / name / "manifest.json").read_text())
+        units += [
+            (data / name, configuration, scratch / f"{name}-{number:04}")
+            for number, configuration in enumerate(sorted(manifest["configurations"]))
+        ]
+    largest_first = sorted(
+        units,
+        key=lambda unit: -(unit[0] / "manifest.json").stat().st_size,
+    )
+    tallies = {name: Tally() for name in names}
+    remaining = Counter(unit[0].name for unit in units)
+    with multiprocessing.get_context("fork").Pool(PROCESSES) as pool:
+        for name, _, tally in pool.imap_unordered(write_part, largest_first):
+            tallies[name].add(tally)
+            remaining[name] -= 1
+            if not remaining[name]:
+                join(
+                    sorted(unit[2] for unit in units if unit[0].name == name),
+                    output / f"{name}.json",
+                )
+                print(
+                    f"{name}: {tallies[name].outcomes['value']} values", file=sys.stderr
+                )
+    entries = [index_entry(loaded(data / name), tallies[name]) for name in names]
+    (output / "INDEX.md").write_text(index_header() + "\n".join(entries))
+    counts = {name: tallies[name].total for name in names}
+    index = {"commit": commit, "vectors": counts}
+    (output / "index.json").write_text(json.dumps(index, indent=2) + "\n")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

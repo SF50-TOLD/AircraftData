@@ -1,0 +1,168 @@
+{
+  "version": "1.0",
+  "name": "takeoff-contaminated-wet-ice-flaps-8-anti-ice-on-v1",
+  "type": "polynomial",
+  "variables": [
+    "altitude",
+    "weight",
+    "temperature"
+  ],
+  "uncertainty_key": "contaminated-runway-data/takeoff/contaminated/wet ice/flaps 8/anti-ice on/v1",
+  "equation": {
+    "intercept": 106.79004340206667,
+    "terms": [
+      {
+        "coefficient": -0.0001602805944807458,
+        "powers": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": -5.377204195089093e-05,
+        "powers": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": 2.5982942512968975e-06,
+        "powers": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 1.2565030509425187e-08,
+        "powers": [
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": -1.1228798578575946e-08,
+        "powers": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": 1.6519942286417992e-06,
+        "powers": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": -1.9915982431630477e-09,
+        "powers": [
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": -3.726039061983219e-06,
+        "powers": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": -0.00032479569715243486,
+        "powers": [
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": 4.1375829863149145e-14,
+        "powers": [
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": -2.2642372322576843e-13,
+        "powers": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": -1.52891248677942e-11,
+        "powers": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 7.400769245391394e-13,
+        "powers": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": 5.7173732616397315e-11,
+        "powers": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": 4.274226808993581e-09,
+        "powers": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": 2.8397563957688566e-14,
+        "powers": [
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "coefficient": 1.504324370850861e-10,
+        "powers": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "coefficient": 2.5571778266107885e-08,
+        "powers": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "coefficient": 4.84330289923297e-07,
+        "powers": [
+          0,
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

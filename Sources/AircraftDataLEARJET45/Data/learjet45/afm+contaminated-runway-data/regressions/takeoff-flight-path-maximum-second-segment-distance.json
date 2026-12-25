@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "name": "takeoff-flight-path-maximum-second-segment-distance",
+  "type": "polynomial",
+  "variables": [
+    "altitude",
+    "temperature"
+  ],
+  "uncertainty_key": "afm/takeoff/flight path/maximum second segment distance",
+  "equation": {
+    "intercept": 7.401200634211363,
+    "terms": [
+      {
+        "coefficient": 0.00014368757825750574,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": 0.013059227349751738,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 7.613754144864646e-10,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": 9.534503428793715e-08,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": -1.6895899035434545e-05,
+        "powers": [
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": 3.714023957430501e-14,
+        "powers": [
+          3,
+          0
+        ]
+      },
+      {
+        "coefficient": 1.4760757441971952e-11,
+        "powers": [
+          2,
+          1
+        ]
+      },
+      {
+        "coefficient": 4.4341623892014957e-11,
+        "powers": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficient": 5.437138844469802e-07,
+        "powers": [
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

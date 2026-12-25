@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "name": "cargo-pod-takeoff-climb-flaps-up-gradient-speed",
+  "type": "polynomial",
+  "variables": [
+    "weight",
+    "altitude"
+  ],
+  "uncertainty_key": "208-675/cargo pod/takeoff climb/flaps up/gradient speed",
+  "equation": {
+    "intercept": 63.15489111260527,
+    "terms": [
+      {
+        "coefficient": 0.003415848583013101,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": -0.00023213385070852428,
+        "powers": [
+          0,
+          1
+        ]
+      }
+    ]
+  }
+}

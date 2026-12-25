@@ -1,0 +1,1437 @@
+{
+  "eaglet/takeoff/takeoff performance/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 2.5024,
+    "max_underprediction": 2.5024,
+    "max_overprediction": 2.5024,
+    "domain": {
+      "temperature": [
+        -29.0066,
+        34.9982
+      ],
+      "altitude": [
+        0.0,
+        7000.0
+      ]
+    },
+    "bins": {
+      "temperature": [
+        {
+          "range": [
+            -29.0066,
+            -19.0051
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        },
+        {
+          "range": [
+            -19.0051,
+            -10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        },
+        {
+          "range": [
+            -10.0,
+            13.999999999999986
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        },
+        {
+          "range": [
+            13.999999999999986,
+            22.9995
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        },
+        {
+          "range": [
+            22.9995,
+            34.9982
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        }
+      ],
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            1600.0000000000014
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        },
+        {
+          "range": [
+            1600.0000000000014,
+            3200.0000000000027
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        },
+        {
+          "range": [
+            3200.0000000000027,
+            4799.999999999997
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        },
+        {
+          "range": [
+            4799.999999999997,
+            6200.000000000003
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        },
+        {
+          "range": [
+            6200.000000000003,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        }
+      ]
+    }
+  },
+  "eaglet/takeoff/takeoff performance/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 2.5024,
+    "max_underprediction": 2.5024,
+    "max_overprediction": 2.5024,
+    "domain": {
+      "takeoff-performance-altitude": [
+        272.3781,
+        622.7207
+      ],
+      "weight": [
+        400.0,
+        600.0
+      ]
+    },
+    "bins": {
+      "takeoff-performance-altitude": [
+        {
+          "range": [
+            272.3781,
+            447.5494
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        },
+        {
+          "range": [
+            447.5494,
+            472.5739
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        },
+        {
+          "range": [
+            472.5739,
+            515.2763
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        },
+        {
+          "range": [
+            515.2763,
+            547.6473
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        },
+        {
+          "range": [
+            547.6473,
+            622.7207
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            400.0,
+            450.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        },
+        {
+          "range": [
+            450.0,
+            500.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        },
+        {
+          "range": [
+            500.0,
+            550.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        },
+        {
+          "range": [
+            550.0,
+            600.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5024
+        }
+      ]
+    }
+  },
+  "eaglet/takeoff/takeoff performance/ground roll": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "takeoff-performance-altitude": [
+        272.3781,
+        622.7207
+      ],
+      "weight": [
+        400.0,
+        600.0
+      ]
+    },
+    "bins": {
+      "takeoff-performance-altitude": [
+        {
+          "range": [
+            272.3781,
+            447.5494
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            447.5494,
+            472.5739
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            472.5739,
+            515.2763
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            515.2763,
+            547.6473
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            547.6473,
+            622.7207
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            400.0,
+            450.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            450.0,
+            500.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            500.0,
+            550.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            550.0,
+            600.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "eaglet/takeoff/takeoff performance/distance over obstacle": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "takeoff-performance-weight": [
+        272.3781,
+        622.7207
+      ],
+      "obstacle-height": [
+        0.0,
+        15.24
+      ]
+    },
+    "bins": {
+      "takeoff-performance-weight": [
+        {
+          "range": [
+            272.3781,
+            460.1001
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            460.1001,
+            504.6897
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            504.6897,
+            540.0302
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            540.0302,
+            573.45182
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            573.45182,
+            622.7207
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ],
+      "obstacle-height": [
+        {
+          "range": [
+            0.0,
+            5.08
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            5.08,
+            10.16
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            10.16,
+            15.24
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "eaglet/takeoff/rotation speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "eaglet/takeoff/lift-off speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "eaglet/takeoff/best angle of climb speed flaps 15": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "eaglet/normal procedures/takeoff climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "eaglet/landing/ground roll": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        600.0,
+        600.0
+      ],
+      "altitude": [
+        0.0,
+        7000.0
+      ],
+      "isa-deviation": [
+        0.0,
+        0.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            1400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1400.0,
+            2800.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2800.0000000000005,
+            4200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            4200.0,
+            5600.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            5600.000000000001,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "eaglet/landing/distance over 50 ft": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        600.0,
+        600.0
+      ],
+      "altitude": [
+        0.0,
+        7000.0
+      ],
+      "isa-deviation": [
+        0.0,
+        0.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            1400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1400.0,
+            2800.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2800.0000000000005,
+            4200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            4200.0,
+            5600.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            5600.000000000001,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "eaglet/landing/speed over 50 ft obstacle": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        600.0,
+        600.0
+      ]
+    },
+    "bins": {}
+  },
+  "eaglet/landing/no flaps speed over 50 ft obstacle": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        600.0,
+        600.0
+      ]
+    },
+    "bins": {}
+  },
+  "eaglet/normal procedures/touchdown speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "eaglet/climb/rate of climb/temperature": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.5917,
+    "max_underprediction": 1.5917,
+    "max_overprediction": 1.5917,
+    "domain": {
+      "temperature": [
+        -20.0,
+        30.0
+      ],
+      "altitude": [
+        -2000.0,
+        14000.0
+      ]
+    },
+    "bins": {
+      "temperature": [
+        {
+          "range": [
+            -20.0,
+            -11.7691
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5917
+        },
+        {
+          "range": [
+            -11.7691,
+            2.6204
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5917
+        },
+        {
+          "range": [
+            2.6204,
+            6.5781
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5917
+        },
+        {
+          "range": [
+            6.5781,
+            19.229
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5917
+        },
+        {
+          "range": [
+            19.229,
+            30.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5917
+        }
+      ],
+      "altitude": [
+        {
+          "range": [
+            -2000.0,
+            3521.49074
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5917
+        },
+        {
+          "range": [
+            3521.49074,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5917
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5917
+        },
+        {
+          "range": [
+            8000.0,
+            10744.867400000001
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5917
+        },
+        {
+          "range": [
+            10744.867400000001,
+            14000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5917
+        }
+      ]
+    }
+  },
+  "eaglet/climb/rate of climb/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "climb-rate-temperature": [
+        270.9377,
+        508.9999
+      ],
+      "weight": [
+        450.0,
+        600.0
+      ]
+    },
+    "bins": {
+      "climb-rate-temperature": [
+        {
+          "range": [
+            270.9377,
+            282.1081
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            282.1081,
+            342.993
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            342.993,
+            413.4567
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            413.4567,
+            474.52514
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            474.52514,
+            508.9999
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            450.0,
+            462.5
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            462.5,
+            500.0
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            500.0,
+            580.0
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            580.0,
+            600.0
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "eaglet/climb/climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "eaglet/airspeed limitations/best angle of climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "eaglet/airspeed limitations/best rate of climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "eaglet/normal procedures/cruise climb speed low": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "eaglet/normal procedures/cruise climb speed high": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "eaglet/go-around/rate of climb by isa deviation": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "weight": [
+        600.0,
+        600.0
+      ],
+      "altitude": [
+        0.0,
+        8000.0
+      ],
+      "isa-deviation": [
+        -30.0,
+        20.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            4000.0,
+            7005.232400000001
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            7005.232400000001,
+            7577.5294
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            7577.5294,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ],
+      "isa-deviation": [
+        {
+          "range": [
+            -30.0,
+            -15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            -15.0,
+            0.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            0.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            10.0,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "eaglet/go-around/climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        600.0,
+        600.0
+      ]
+    },
+    "bins": {}
+  },
+  "eaglet/normal procedures/balked landing speed full throttle": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "eaglet/normal procedures/balked landing speed takeoff flaps": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "eaglet/cruise/percent power": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        12000.0
+      ],
+      "engine-rpm": [
+        4600.0,
+        5200.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            1600.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1600.0000000000005,
+            3200.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            3200.000000000001,
+            4800.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            4800.000000000001,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            8000.0,
+            12000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "engine-rpm": [
+        {
+          "range": [
+            4600.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            5000.0,
+            5150.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            5150.0,
+            5200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "eaglet/cruise/true airspeed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        12000.0
+      ],
+      "engine-rpm": [
+        4600.0,
+        5200.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            1600.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1600.0000000000005,
+            3200.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            3200.000000000001,
+            4800.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            4800.000000000001,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            8000.0,
+            12000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "engine-rpm": [
+        {
+          "range": [
+            4600.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            5000.0,
+            5150.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            5150.0,
+            5200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "eaglet/cruise/fuel flow": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        12000.0
+      ],
+      "engine-rpm": [
+        4600.0,
+        5200.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            1600.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1600.0000000000005,
+            3200.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            3200.000000000001,
+            4800.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            4800.000000000001,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            8000.0,
+            12000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "engine-rpm": [
+        {
+          "range": [
+            4600.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            5000.0,
+            5150.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            5150.0,
+            5200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "eaglet/cruise/endurance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        12000.0
+      ],
+      "engine-rpm": [
+        4600.0,
+        5200.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            1600.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1600.0000000000005,
+            3200.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            3200.000000000001,
+            4800.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            4800.000000000001,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            8000.0,
+            12000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "engine-rpm": [
+        {
+          "range": [
+            4600.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            5000.0,
+            5150.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            5150.0,
+            5200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "eaglet/cruise/range": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        12000.0
+      ],
+      "engine-rpm": [
+        4600.0,
+        5200.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            1600.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1600.0000000000005,
+            3200.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            3200.000000000001,
+            4800.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            4800.000000000001,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            8000.0,
+            12000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "engine-rpm": [
+        {
+          "range": [
+            4600.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            5000.0,
+            5150.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            5150.0,
+            5200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "eaglet/climb/service ceiling": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "eaglet/descent/glide distance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "height-above-terrain": [
+        0.0,
+        12000.0
+      ]
+    },
+    "bins": {
+      "height-above-terrain": [
+        {
+          "range": [
+            0.0,
+            2400.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2400.0000000000005,
+            4800.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            4800.000000000001,
+            7199.999999999999
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            7199.999999999999,
+            9600.000000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            9600.000000000002,
+            12000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "eaglet/descent/best glide speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  }
+}

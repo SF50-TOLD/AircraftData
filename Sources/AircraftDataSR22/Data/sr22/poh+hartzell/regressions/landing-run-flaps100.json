@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "name": "landing-run-flaps100",
+  "type": "polynomial",
+  "variables": [
+    "altitude",
+    "temperature"
+  ],
+  "uncertainty_key": "poh/landing/100/ground run",
+  "equation": {
+    "intercept": 1101.9638071342201,
+    "terms": [
+      {
+        "coefficient": 0.035401435117405226,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": 0.06978824250644272,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 9.513538644421973e-07,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": 0.0005226321686036234,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": 0.16535302703169646,
+        "powers": [
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": 1.896685934786079e-11,
+        "powers": [
+          3,
+          0
+        ]
+      },
+      {
+        "coefficient": -3.5179169269196828e-09,
+        "powers": [
+          2,
+          1
+        ]
+      },
+      {
+        "coefficient": -6.783194639728589e-06,
+        "powers": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficient": -0.002007842075834547,
+        "powers": [
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

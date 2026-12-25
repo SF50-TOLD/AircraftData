@@ -1,0 +1,5981 @@
+{
+  "da40-180/takeoff/take-off distances/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.9843,
+    "max_underprediction": 1.9843,
+    "max_overprediction": 1.9843,
+    "domain": {
+      "temperature": [
+        -20.0,
+        50.0
+      ],
+      "altitude": [
+        0.0,
+        10000.0
+      ]
+    },
+    "bins": {
+      "temperature": [
+        {
+          "range": [
+            -20.0,
+            -1.999999999999993
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            -1.999999999999993,
+            12.625000000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            12.625000000000002,
+            17.5
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            17.5,
+            32.00000000000003
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            32.00000000000003,
+            50.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        }
+      ],
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        }
+      ]
+    }
+  },
+  "da40-180/takeoff/take-off distances/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.9843,
+    "max_underprediction": 1.9843,
+    "max_overprediction": 1.9843,
+    "domain": {
+      "take-off-distances-altitude": [
+        201.0162,
+        459.4751
+      ],
+      "weight": [
+        850.0,
+        1200.0
+      ]
+    },
+    "bins": {
+      "take-off-distances-altitude": [
+        {
+          "range": [
+            201.0162,
+            280.8853
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            280.8853,
+            340.4152
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            340.4152,
+            360.2585
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            360.2585,
+            399.9452
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            399.9452,
+            459.4751
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            850.0,
+            900.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            900.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            1000.0,
+            1100.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            1100.0,
+            1175.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            1175.0,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        }
+      ]
+    }
+  },
+  "da40-180/takeoff/take-off distances/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.9843,
+    "max_underprediction": 1.9843,
+    "max_overprediction": 1.9843,
+    "domain": {
+      "take-off-distances-weight": [
+        201.0162,
+        459.4751
+      ],
+      "headwind": [
+        0.0,
+        20.0
+      ]
+    },
+    "bins": {
+      "take-off-distances-weight": [
+        {
+          "range": [
+            201.0162,
+            300.7286
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            300.7286,
+            359.9131
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            359.9131,
+            394.0486
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            394.0486,
+            419.7885
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            419.7885,
+            459.4751
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            5.0,
+            8.101
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            8.101,
+            9.1346
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            9.1346,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            15.0,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        }
+      ]
+    }
+  },
+  "da40-180/takeoff/take-off distances/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.9843,
+    "max_underprediction": 1.9843,
+    "max_overprediction": 1.9843,
+    "domain": {
+      "take-off-distances-headwind": [
+        201.0162,
+        460.0316
+      ],
+      "tailwind": [
+        0.0,
+        5.0
+      ]
+    },
+    "bins": {
+      "take-off-distances-headwind": [
+        {
+          "range": [
+            201.0162,
+            293.0609
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            293.0609,
+            360.2585
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            360.2585,
+            398.8242
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            398.8242,
+            438.12844
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        },
+        {
+          "range": [
+            438.12844,
+            460.0316
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9843
+        }
+      ]
+    }
+  },
+  "da40-180/takeoff/ground roll": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "take-off-distances-tailwind": [
+        201.3615,
+        459.6256
+      ]
+    },
+    "bins": {
+      "take-off-distances-tailwind": [
+        {
+          "range": [
+            201.3615,
+            283.14043999999996
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            283.14043999999996,
+            338.72794
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            338.72794,
+            384.21628
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            384.21628,
+            432.03738000000004
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            432.03738000000004,
+            459.6256
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "da40-180/takeoff/distance over 50 ft": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "take-off-distances-tailwind": [
+        292.161,
+        453.7144
+      ]
+    },
+    "bins": {
+      "take-off-distances-tailwind": [
+        {
+          "range": [
+            292.161,
+            330.79062
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            330.79062,
+            363.60624
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            363.60624,
+            397.348
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            397.348,
+            425.91294
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            425.91294,
+            453.7144
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "da40-180/takeoff/rotation speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "da40-180/takeoff/lift-off speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "da40-180/takeoff/climb-out speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        1000.0,
+        1200.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            1000.0,
+            1100.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1100.0,
+            1166.6666666666667
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1166.6666666666667,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-180/takeoff/take-off climb/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.7491,
+    "max_underprediction": 1.7491,
+    "max_overprediction": 1.7491,
+    "domain": {
+      "altitude": [
+        0.0,
+        10000.0
+      ],
+      "temperature": [
+        -20.0,
+        50.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7491
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7491
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7491
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7491
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7491
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -20.0,
+            -5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7491
+        },
+        {
+          "range": [
+            -5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7491
+        },
+        {
+          "range": [
+            10.0,
+            25.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7491
+        },
+        {
+          "range": [
+            25.0,
+            35.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7491
+        },
+        {
+          "range": [
+            35.0,
+            50.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7491
+        }
+      ]
+    }
+  },
+  "da40-180/takeoff/rate of climb": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "take-off-climb-altitude": [
+        192.71,
+        472.55
+      ],
+      "weight": [
+        950.0,
+        1200.0
+      ]
+    },
+    "bins": {
+      "take-off-climb-altitude": [
+        {
+          "range": [
+            192.71,
+            242.6782
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            242.6782,
+            264.8914
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            264.8914,
+            299.46470000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            299.46470000000005,
+            332.6373
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            332.6373,
+            472.55
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            950.0,
+            987.5
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            987.5,
+            1012.5
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            1012.5,
+            1050.0
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            1050.0,
+            1150.0
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            1150.0,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "da40-180/climb/cruise climb/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.7231,
+    "max_underprediction": 1.7231,
+    "max_overprediction": 1.7231,
+    "domain": {
+      "altitude": [
+        0.0,
+        10000.0
+      ],
+      "temperature": [
+        -20.0,
+        50.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7231
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7231
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7231
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7231
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7231
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -20.0,
+            -5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7231
+        },
+        {
+          "range": [
+            -5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7231
+        },
+        {
+          "range": [
+            10.0,
+            25.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7231
+        },
+        {
+          "range": [
+            25.0,
+            39.587
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7231
+        },
+        {
+          "range": [
+            39.587,
+            50.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.7231
+        }
+      ]
+    }
+  },
+  "da40-180/climb/rate of climb": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "cruise-climb-altitude": [
+        195.1451,
+        470.8251
+      ],
+      "weight": [
+        950.0,
+        1200.0
+      ]
+    },
+    "bins": {
+      "cruise-climb-altitude": [
+        {
+          "range": [
+            195.1451,
+            239.52612000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            239.52612000000002,
+            264.0643
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            264.0643,
+            298.5263
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            298.5263,
+            332.6288
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            332.6288,
+            470.8251
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            950.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            1000.0,
+            1050.0
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            1050.0,
+            1150.0
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            1150.0,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "da40-180/takeoff/take-off climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        850.0,
+        1200.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            850.0,
+            962.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            962.5,
+            1075.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1075.0,
+            1162.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1162.5,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-180/climb/cruise climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        850.0,
+        1200.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            850.0,
+            962.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            962.5,
+            1075.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1075.0,
+            1162.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1162.5,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-180/cruise/manifold pressure": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        17000.0
+      ],
+      "percent-power": [
+        45.0,
+        75.0
+      ],
+      "engine-rpm": [
+        1800.0,
+        2400.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            4000.0,
+            6399.999999999992
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            6399.999999999992,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            10000.0,
+            17000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "percent-power": [
+        {
+          "range": [
+            45.0,
+            55.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            55.0,
+            62.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            62.5,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "engine-rpm": [
+        {
+          "range": [
+            1800.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2000.0,
+            2200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2200.0,
+            2400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-180/cruise/best economy/fuel flow": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        17000.0
+      ],
+      "percent-power": [
+        45.0,
+        75.0
+      ],
+      "engine-rpm": [
+        1800.0,
+        2400.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            4000.0,
+            6399.999999999992
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            6399.999999999992,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            10000.0,
+            17000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "percent-power": [
+        {
+          "range": [
+            45.0,
+            55.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            55.0,
+            62.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            62.5,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "engine-rpm": [
+        {
+          "range": [
+            1800.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2000.0,
+            2200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2200.0,
+            2400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-180/cruise/best power/fuel flow": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        17000.0
+      ],
+      "percent-power": [
+        45.0,
+        75.0
+      ],
+      "engine-rpm": [
+        2200.0,
+        2400.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            4000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            7000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            10000.0,
+            17000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "percent-power": [
+        {
+          "range": [
+            45.0,
+            55.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            55.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            65.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "engine-rpm": [
+        {
+          "range": [
+            2200.0,
+            2400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-180/cruise/percent power": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        17000.0
+      ],
+      "percent-power": [
+        45.0,
+        75.0
+      ],
+      "engine-rpm": [
+        1800.0,
+        2400.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            4000.0,
+            6399.999999999992
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            6399.999999999992,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            10000.0,
+            17000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "percent-power": [
+        {
+          "range": [
+            45.0,
+            55.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            55.0,
+            62.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            62.5,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "engine-rpm": [
+        {
+          "range": [
+            1800.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2000.0,
+            2200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2200.0,
+            2400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-180/cruise/cruising true airspeed/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.136,
+    "max_underprediction": 5.136,
+    "max_overprediction": 5.136,
+    "domain": {
+      "temperature": [
+        -20.0,
+        30.0
+      ],
+      "altitude": [
+        -2000.0,
+        14000.0
+      ]
+    },
+    "bins": {
+      "temperature": [
+        {
+          "range": [
+            -20.0,
+            -5.3515
+          ],
+          "rmse": 0.0,
+          "max_error": 5.136
+        },
+        {
+          "range": [
+            -5.3515,
+            8.4375
+          ],
+          "rmse": 0.0,
+          "max_error": 5.136
+        },
+        {
+          "range": [
+            8.4375,
+            15.2734
+          ],
+          "rmse": 0.0,
+          "max_error": 5.136
+        },
+        {
+          "range": [
+            15.2734,
+            24.375
+          ],
+          "rmse": 0.0,
+          "max_error": 5.136
+        },
+        {
+          "range": [
+            24.375,
+            30.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.136
+        }
+      ],
+      "altitude": [
+        {
+          "range": [
+            -2000.0,
+            2042.1681199999998
+          ],
+          "rmse": 0.0,
+          "max_error": 5.136
+        },
+        {
+          "range": [
+            2042.1681199999998,
+            4820.37204
+          ],
+          "rmse": 0.0,
+          "max_error": 5.136
+        },
+        {
+          "range": [
+            4820.37204,
+            7477.672580000001
+          ],
+          "rmse": 0.0,
+          "max_error": 5.136
+        },
+        {
+          "range": [
+            7477.672580000001,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.136
+        },
+        {
+          "range": [
+            10000.0,
+            14000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.136
+        }
+      ]
+    }
+  },
+  "da40-180/cruise/cruising true airspeed/true airspeed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.0,
+    "max_underprediction": 1.0,
+    "max_overprediction": 1.0,
+    "domain": {
+      "percent-power": [
+        45.0,
+        85.0
+      ],
+      "cruising-true-airspeed-altitude": [
+        270.3617,
+        462.1217
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            45.0,
+            55.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            55.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            65.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            75.0,
+            85.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        }
+      ],
+      "cruising-true-airspeed-altitude": [
+        {
+          "range": [
+            270.3617,
+            339.865
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            339.865,
+            383.9371
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            383.9371,
+            435.0017
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            435.0017,
+            449.9398
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            449.9398,
+            462.1217
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        }
+      ]
+    }
+  },
+  "da40-180/descent/glide distance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "height-above-terrain": [
+        0.0,
+        16000.0
+      ]
+    },
+    "bins": {
+      "height-above-terrain": [
+        {
+          "range": [
+            0.0,
+            3200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            3200.0,
+            6400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            6400.0,
+            9600.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            9600.0,
+            12800.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            12800.0,
+            16000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-180/descent/glide distance propeller stopped": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "height-above-terrain": [
+        0.0,
+        16000.0
+      ]
+    },
+    "bins": {
+      "height-above-terrain": [
+        {
+          "range": [
+            0.0,
+            3200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            3200.0,
+            6400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            6400.0,
+            9600.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            9600.0,
+            12800.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            12800.0,
+            16000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-180/descent/best glide speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        850.0,
+        1200.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            850.0,
+            962.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            962.5,
+            1075.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1075.0,
+            1162.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1162.5,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-180/landing/landing distances flaps ldg/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.9808,
+    "max_underprediction": 1.9808,
+    "max_overprediction": 1.9808,
+    "domain": {
+      "altitude": [
+        0.0,
+        10000.0
+      ],
+      "temperature": [
+        -20.0,
+        50.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -20.0,
+            -5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            -5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            10.0,
+            25.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            25.0,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            40.0,
+            50.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        }
+      ]
+    }
+  },
+  "da40-180/landing/landing distances flaps ldg/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.9808,
+    "max_underprediction": 1.9808,
+    "max_overprediction": 1.9808,
+    "domain": {
+      "landing-distances-flaps-ldg-altitude": [
+        188.9171,
+        446.4179
+      ],
+      "weight": [
+        850.0,
+        1200.0
+      ]
+    },
+    "bins": {
+      "landing-distances-flaps-ldg-altitude": [
+        {
+          "range": [
+            188.9171,
+            272.2054
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            272.2054,
+            303.0695
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            303.0695,
+            315.4531
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            315.4531,
+            333.615
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            333.615,
+            446.4179
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            850.0,
+            900.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            900.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            1000.0,
+            1100.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            1100.0,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        }
+      ]
+    }
+  },
+  "da40-180/landing/landing distances flaps ldg/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.9808,
+    "max_underprediction": 1.9808,
+    "max_overprediction": 1.9808,
+    "domain": {
+      "landing-distances-flaps-ldg-weight": [
+        188.9171,
+        446.4179
+      ],
+      "headwind": [
+        0.0,
+        20.0
+      ]
+    },
+    "bins": {
+      "landing-distances-flaps-ldg-weight": [
+        {
+          "range": [
+            188.9171,
+            287.9559
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            287.9559,
+            309.1643
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            309.1643,
+            341.549
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            341.549,
+            367.1869
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            367.1869,
+            446.4179
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            10.0,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        },
+        {
+          "range": [
+            15.0,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9808
+        }
+      ]
+    }
+  },
+  "da40-180/landing/distance over 50 ft flaps ldg": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "landing-distances-flaps-ldg-headwind": [
+        188.9171,
+        446.4179
+      ]
+    },
+    "bins": {
+      "landing-distances-flaps-ldg-headwind": [
+        {
+          "range": [
+            188.9171,
+            280.15582
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            280.15582,
+            318.01096
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            318.01096,
+            358.93978
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            358.93978,
+            404.39384
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            404.39384,
+            446.4179
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "da40-180/landing/ground roll flaps ldg": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "landing-distances-flaps-ldg-headwind": [
+        279.3635,
+        423.8494
+      ]
+    },
+    "bins": {
+      "landing-distances-flaps-ldg-headwind": [
+        {
+          "range": [
+            279.3635,
+            305.92343999999997
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            305.92343999999997,
+            329.7596
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            329.7596,
+            361.00156
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            361.00156,
+            389.75196000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            389.75196000000005,
+            423.8494
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "da40-180/landing/approach speed flaps ldg": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        850.0,
+        1200.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            850.0,
+            970.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            970.0,
+            1055.2
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1055.2,
+            1115.2
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1115.2,
+            1160.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1160.0,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-180/landing/landing distances flaps up/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.738,
+    "max_underprediction": 1.738,
+    "max_overprediction": 1.738,
+    "domain": {
+      "temperature": [
+        -20.0,
+        40.0
+      ],
+      "altitude": [
+        0.0,
+        10000.0
+      ]
+    },
+    "bins": {
+      "temperature": [
+        {
+          "range": [
+            -20.0,
+            -5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            -5.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            5.0,
+            16.9602
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            16.9602,
+            30.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            30.0,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        }
+      ],
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        }
+      ]
+    }
+  },
+  "da40-180/landing/landing distances flaps up/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.738,
+    "max_underprediction": 1.738,
+    "max_overprediction": 1.738,
+    "domain": {
+      "landing-distances-flaps-up-altitude": [
+        143.38,
+        356.14
+      ],
+      "weight": [
+        850.0,
+        1150.0
+      ]
+    },
+    "bins": {
+      "landing-distances-flaps-up-altitude": [
+        {
+          "range": [
+            143.38,
+            146.5657
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            146.5657,
+            195.7005
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            195.7005,
+            210.681
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            210.681,
+            232.3401
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            232.3401,
+            356.14
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            850.0,
+            900.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            900.0,
+            990.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            990.0,
+            1050.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            1050.0,
+            1100.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            1100.0,
+            1150.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        }
+      ]
+    }
+  },
+  "da40-180/landing/landing distances flaps up/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.738,
+    "max_underprediction": 1.738,
+    "max_overprediction": 1.738,
+    "domain": {
+      "landing-distances-flaps-up-weight": [
+        143.38,
+        356.14
+      ],
+      "headwind": [
+        0.0,
+        20.0
+      ]
+    },
+    "bins": {
+      "landing-distances-flaps-up-weight": [
+        {
+          "range": [
+            143.38,
+            146.5432
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            146.5432,
+            195.6877
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            195.6877,
+            232.332
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            232.332,
+            264.7811
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            264.7811,
+            356.14
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            10.0,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        },
+        {
+          "range": [
+            15.0,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.738
+        }
+      ]
+    }
+  },
+  "da40-180/landing/distance over 50 ft flaps up": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "landing-distances-flaps-up-headwind": [
+        155.79,
+        353.6637
+      ]
+    },
+    "bins": {
+      "landing-distances-flaps-up-headwind": [
+        {
+          "range": [
+            155.79,
+            207.67664000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            207.67664000000002,
+            242.60792
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            242.60792,
+            294.64446
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            294.64446,
+            320.48182
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            320.48182,
+            353.6637
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "da40-180/landing/ground roll flaps up": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "landing-distances-flaps-up-headwind": [
+        144.8088,
+        314.9991
+      ]
+    },
+    "bins": {
+      "landing-distances-flaps-up-headwind": [
+        {
+          "range": [
+            144.8088,
+            187.53976
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            187.53976,
+            224.73136
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            224.73136,
+            261.71744
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            261.71744,
+            297.02466
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            297.02466,
+            314.9991
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "da40-180/landing/approach speed flaps up": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        850.0,
+        1200.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            850.0,
+            962.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            962.5,
+            1075.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1075.0,
+            1162.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1162.5,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-180/landing/approach speed only flaps up or t-o available": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        850.0,
+        1200.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            850.0,
+            962.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            962.5,
+            1075.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1075.0,
+            1162.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1162.5,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-180/landing/approach speed only flaps up or t-o available flaps t-o": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        850.0,
+        1200.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            850.0,
+            962.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            962.5,
+            1075.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1075.0,
+            1162.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1162.5,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-180/go-around/gradient of climb": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        0.0
+      ],
+      "temperature": [
+        15.0,
+        15.0
+      ],
+      "weight": [
+        1150.0,
+        1150.0
+      ]
+    },
+    "bins": {}
+  },
+  "da40-180/go-around/climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        0.0
+      ],
+      "temperature": [
+        15.0,
+        15.0
+      ],
+      "weight": [
+        1150.0,
+        1150.0
+      ]
+    },
+    "bins": {}
+  },
+  "da40-180/go-around/gradient of climb mam 40-227": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        0.0
+      ],
+      "temperature": [
+        15.0,
+        15.0
+      ],
+      "weight": [
+        1200.0,
+        1200.0
+      ]
+    },
+    "bins": {}
+  },
+  "da40-180/go-around/climb speed mam 40-227": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        0.0
+      ],
+      "temperature": [
+        15.0,
+        15.0
+      ],
+      "weight": [
+        1200.0,
+        1200.0
+      ]
+    },
+    "bins": {}
+  },
+  "da40-180/go-around/procedure speed flaps t-o": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        850.0,
+        1200.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            850.0,
+            962.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            962.5,
+            1075.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1075.0,
+            1162.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1162.5,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-180/go-around/procedure speed flaps up above a safe height": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        850.0,
+        1200.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            850.0,
+            962.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            962.5,
+            1075.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1075.0,
+            1162.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1162.5,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-ng/takeoff/take-off distances/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.3826,
+    "max_underprediction": 1.3826,
+    "max_overprediction": 1.3826,
+    "domain": {
+      "altitude": [
+        0.0,
+        10000.0
+      ],
+      "temperature": [
+        -35.0,
+        49.6148
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            1200.0000000000027
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            1200.0000000000027,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -35.0,
+            -10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            -10.0,
+            13.75
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            13.75,
+            17.5
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            17.5,
+            33.2233
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            33.2233,
+            49.6148
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        }
+      ]
+    }
+  },
+  "da40-ng/takeoff/take-off distances/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.3826,
+    "max_underprediction": 1.3826,
+    "max_overprediction": 1.3826,
+    "domain": {
+      "ng-take-off-distances-altitude": [
+        166.1869,
+        428.8901
+      ],
+      "weight": [
+        940.0,
+        1280.0
+      ]
+    },
+    "bins": {
+      "ng-take-off-distances-altitude": [
+        {
+          "range": [
+            166.1869,
+            290.6253
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            290.6253,
+            332.1047
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            332.1047,
+            359.7577
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            359.7577,
+            387.4107
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            387.4107,
+            428.8901
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            940.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            1000.0,
+            1100.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            1100.0,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            1200.0,
+            1250.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            1250.0,
+            1280.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        }
+      ]
+    }
+  },
+  "da40-ng/takeoff/take-off distances/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.3826,
+    "max_underprediction": 1.3826,
+    "max_overprediction": 1.3826,
+    "domain": {
+      "ng-take-off-distances-weight": [
+        166.1869,
+        428.8901
+      ],
+      "headwind": [
+        0.0,
+        20.0
+      ]
+    },
+    "bins": {
+      "ng-take-off-distances-weight": [
+        {
+          "range": [
+            166.1869,
+            290.6253
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            290.6253,
+            332.1047
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            332.1047,
+            367.3661
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            367.3661,
+            401.2372
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            401.2372,
+            428.8901
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            10.0,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            15.0,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        }
+      ]
+    }
+  },
+  "da40-ng/takeoff/take-off distances/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.3826,
+    "max_underprediction": 1.3826,
+    "max_overprediction": 1.3826,
+    "domain": {
+      "ng-take-off-distances-headwind": [
+        166.1869,
+        428.8901
+      ],
+      "tailwind": [
+        0.0,
+        10.0
+      ]
+    },
+    "bins": {
+      "ng-take-off-distances-headwind": [
+        {
+          "range": [
+            166.1869,
+            278.5617
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            278.5617,
+            323.8088
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            323.8088,
+            367.1167
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            367.1167,
+            401.2372
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            401.2372,
+            428.8901
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        },
+        {
+          "range": [
+            5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.3826
+        }
+      ]
+    }
+  },
+  "da40-ng/takeoff/ground roll": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "ng-take-off-distances-tailwind": [
+        166.1869,
+        428.8901
+      ]
+    },
+    "bins": {
+      "ng-take-off-distances-tailwind": [
+        {
+          "range": [
+            166.1869,
+            236.32394
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            236.32394,
+            291.37307999999996
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            291.37307999999996,
+            343.1659
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            343.1659,
+            393.87448
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            393.87448,
+            428.8901
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "da40-ng/takeoff/distance over 50 ft": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "ng-take-off-distances-tailwind": [
+        239.7225,
+        426.7079
+      ]
+    },
+    "bins": {
+      "ng-take-off-distances-tailwind": [
+        {
+          "range": [
+            239.7225,
+            268.5029
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            268.5029,
+            315.51290000000006
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            315.51290000000006,
+            361.23714
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            361.23714,
+            396.32872
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            396.32872,
+            426.7079
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "da40-ng/takeoff/rotation speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        940.0,
+        1280.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            940.0,
+            988.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            988.0,
+            1060.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1060.0,
+            1140.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1140.0,
+            1216.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1216.0,
+            1280.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-ng/takeoff/take-off climb/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.5729,
+    "max_underprediction": 1.5729,
+    "max_overprediction": 1.5729,
+    "domain": {
+      "altitude": [
+        0.0,
+        16400.0
+      ],
+      "temperature": [
+        -35.0,
+        50.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5729
+        },
+        {
+          "range": [
+            2000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5729
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5729
+        },
+        {
+          "range": [
+            8000.0,
+            14000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5729
+        },
+        {
+          "range": [
+            14000.0,
+            16400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5729
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -35.0,
+            -20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5729
+        },
+        {
+          "range": [
+            -20.0,
+            0.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5729
+        },
+        {
+          "range": [
+            0.0,
+            17.64
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5729
+        },
+        {
+          "range": [
+            17.64,
+            25.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5729
+        },
+        {
+          "range": [
+            25.0,
+            50.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5729
+        }
+      ]
+    }
+  },
+  "da40-ng/climb/cruise climb/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.5604,
+    "max_underprediction": 1.5604,
+    "max_overprediction": 1.5604,
+    "domain": {
+      "altitude": [
+        0.0,
+        16400.0
+      ],
+      "temperature": [
+        -35.0,
+        50.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5604
+        },
+        {
+          "range": [
+            2000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5604
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5604
+        },
+        {
+          "range": [
+            8000.0,
+            14000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5604
+        },
+        {
+          "range": [
+            14000.0,
+            16400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5604
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -35.0,
+            -20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5604
+        },
+        {
+          "range": [
+            -20.0,
+            0.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5604
+        },
+        {
+          "range": [
+            0.0,
+            17.5997
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5604
+        },
+        {
+          "range": [
+            17.5997,
+            26.154
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5604
+        },
+        {
+          "range": [
+            26.154,
+            50.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5604
+        }
+      ]
+    }
+  },
+  "da40-ng/takeoff/take-off climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "da40-ng/climb/cruise climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "da40-ng/descent/glide distance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "height-above-terrain": [
+        0.0,
+        16000.0
+      ]
+    },
+    "bins": {
+      "height-above-terrain": [
+        {
+          "range": [
+            0.0,
+            3200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            3200.0,
+            6400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            6400.0,
+            9600.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            9600.0,
+            12800.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            12800.0,
+            16000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-ng/descent/best glide speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "da40-ng/landing/landing distances flaps ldg/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.9132,
+    "max_underprediction": 1.9132,
+    "max_overprediction": 1.9132,
+    "domain": {
+      "altitude": [
+        0.0,
+        10000.0
+      ],
+      "temperature": [
+        -35.0,
+        50.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            1200.0000000000027
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            1200.0000000000027,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -35.0,
+            -20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            -20.0,
+            0.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            0.0,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            20.0,
+            34.2423
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            34.2423,
+            50.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        }
+      ]
+    }
+  },
+  "da40-ng/landing/landing distances flaps ldg/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.9132,
+    "max_underprediction": 1.9132,
+    "max_overprediction": 1.9132,
+    "domain": {
+      "ng-landing-distances-flaps-ldg-altitude": [
+        173.8532,
+        441.6962
+      ],
+      "weight": [
+        940.0,
+        1280.0
+      ]
+    },
+    "bins": {
+      "ng-landing-distances-flaps-ldg-altitude": [
+        {
+          "range": [
+            173.8532,
+            307.7747
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            307.7747,
+            346.038
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            346.038,
+            383.3165
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            383.3165,
+            403.4329
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            403.4329,
+            441.6962
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            940.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            1000.0,
+            1100.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            1100.0,
+            1200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            1200.0,
+            1250.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            1250.0,
+            1280.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        }
+      ]
+    }
+  },
+  "da40-ng/landing/landing distances flaps ldg/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.9132,
+    "max_underprediction": 1.9132,
+    "max_overprediction": 1.9132,
+    "domain": {
+      "ng-landing-distances-flaps-ldg-weight": [
+        173.8532,
+        441.6962
+      ],
+      "headwind": [
+        0.0,
+        20.0
+      ]
+    },
+    "bins": {
+      "ng-landing-distances-flaps-ldg-weight": [
+        {
+          "range": [
+            173.8532,
+            307.7747
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            307.7747,
+            346.038
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            346.038,
+            386.2461
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            386.2461,
+            413.9352
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            413.9352,
+            441.6962
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            10.0,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            15.0,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        }
+      ]
+    }
+  },
+  "da40-ng/landing/distance over 50 ft flaps ldg": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "ng-landing-distances-flaps-ldg-tailwind": [
+        269.0911,
+        438.3558
+      ]
+    },
+    "bins": {
+      "ng-landing-distances-flaps-ldg-tailwind": [
+        {
+          "range": [
+            269.0911,
+            309.53854
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            309.53854,
+            351.08164
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            351.08164,
+            386.45304
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            386.45304,
+            417.81282
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            417.81282,
+            438.3558
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "da40-ng/landing/ground roll flaps ldg": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "ng-landing-distances-flaps-ldg-tailwind": [
+        173.8532,
+        441.6962
+      ]
+    },
+    "bins": {
+      "ng-landing-distances-flaps-ldg-tailwind": [
+        {
+          "range": [
+            173.8532,
+            260.45862000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            260.45862000000005,
+            309.53854
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            309.53854,
+            363.8651
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            363.8651,
+            411.71926
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            411.71926,
+            441.6962
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "da40-ng/landing/approach speed flaps ldg": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        940.0,
+        1280.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            940.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1000.0,
+            1080.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1080.0,
+            1160.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1160.0,
+            1216.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1216.0,
+            1280.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-ng/landing/landing distances flaps up/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.5217,
+    "max_underprediction": 1.5217,
+    "max_overprediction": 1.5217,
+    "domain": {
+      "altitude": [
+        0.0,
+        10000.0
+      ],
+      "temperature": [
+        -35.0,
+        50.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -35.0,
+            -20.25
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            -20.25,
+            3.000000000000007
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            3.000000000000007,
+            16.999999999999996
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            16.999999999999996,
+            30.06514
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            30.06514,
+            50.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        }
+      ]
+    }
+  },
+  "da40-ng/landing/landing distances flaps up/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.5217,
+    "max_underprediction": 1.5217,
+    "max_overprediction": 1.5217,
+    "domain": {
+      "ng-landing-distances-flaps-up-altitude": [
+        193.0565,
+        451.7402
+      ],
+      "weight": [
+        940.0,
+        1280.0
+      ]
+    },
+    "bins": {
+      "ng-landing-distances-flaps-up-altitude": [
+        {
+          "range": [
+            193.0565,
+            343.49392000000006
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            343.49392000000006,
+            375.6567
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            375.6567,
+            392.6532
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            392.6532,
+            413.2037
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            413.2037,
+            451.7402
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            940.0,
+            990.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            990.0,
+            1080.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            1080.0,
+            1169.9999999999995
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            1169.9999999999995,
+            1256.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            1256.0,
+            1280.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        }
+      ]
+    }
+  },
+  "da40-ng/landing/landing distances flaps up/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.5217,
+    "max_underprediction": 1.5217,
+    "max_overprediction": 1.5217,
+    "domain": {
+      "ng-landing-distances-flaps-up-weight": [
+        193.0565,
+        451.7402
+      ],
+      "headwind": [
+        0.0,
+        20.0
+      ]
+    },
+    "bins": {
+      "ng-landing-distances-flaps-up-weight": [
+        {
+          "range": [
+            193.0565,
+            336.3627
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            336.3627,
+            360.4401
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            360.4401,
+            397.3432
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            397.3432,
+            421.3068
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            421.3068,
+            451.7402
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            10.0,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            15.0,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        }
+      ]
+    }
+  },
+  "da40-ng/landing/distance over 50 ft flaps up": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "ng-landing-distances-flaps-up-tailwind": [
+        315.741,
+        445.462
+      ]
+    },
+    "bins": {
+      "ng-landing-distances-flaps-up-tailwind": [
+        {
+          "range": [
+            315.741,
+            326.96338000000003
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            326.96338000000003,
+            362.72688
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            362.72688,
+            396.11659999999995
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            396.11659999999995,
+            425.14076
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            425.14076,
+            445.462
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "da40-ng/landing/ground roll flaps up": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "ng-landing-distances-flaps-up-tailwind": [
+        193.0565,
+        451.7402
+      ]
+    },
+    "bins": {
+      "ng-landing-distances-flaps-up-tailwind": [
+        {
+          "range": [
+            193.0565,
+            272.18324
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            272.18324,
+            320.87668
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            320.87668,
+            374.14362
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            374.14362,
+            420.20806
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            420.20806,
+            451.7402
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "da40-ng/landing/approach speed flaps up": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        940.0,
+        1280.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            940.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1000.0,
+            1080.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1080.0,
+            1160.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1160.0,
+            1216.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1216.0,
+            1280.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-ng/go-around/procedure speed flaps t-o": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "da40-ng/go-around/procedure speed flaps up above a safe height": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "da40-ng/takeoff/initial climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        940.0,
+        1280.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            940.0,
+            988.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            988.0,
+            1060.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1060.0,
+            1140.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1140.0,
+            1216.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1216.0,
+            1280.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-ng/takeoff/take-off climb/rate of climb": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "ng-take-off-climb-altitude": [
+        172.8,
+        456.1579
+      ],
+      "weight": [
+        940.0,
+        1280.0
+      ]
+    },
+    "bins": {
+      "ng-take-off-climb-altitude": [
+        {
+          "range": [
+            172.8,
+            213.0853
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            213.0853,
+            251.6778
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            251.6778,
+            277.6966
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            277.6966,
+            314.5947
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            314.5947,
+            456.1579
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            940.0,
+            987.1113
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            987.1113,
+            1050.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            1050.0,
+            1150.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            1150.0,
+            1250.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            1250.0,
+            1280.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "da40-ng/takeoff/take-off climb/rate of climb at 100 percent power": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        0.0
+      ],
+      "isa-deviation": [
+        0.0,
+        0.0
+      ]
+    },
+    "bins": {}
+  },
+  "da40-ng/climb/cruise climb/rate of climb": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "ng-cruise-climb-altitude": [
+        186.36,
+        467.4324
+      ],
+      "weight": [
+        940.0,
+        1280.0
+      ]
+    },
+    "bins": {
+      "ng-cruise-climb-altitude": [
+        {
+          "range": [
+            186.36,
+            261.8851
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            261.8851,
+            295.7851
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            295.7851,
+            319.92
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            319.92,
+            342.598
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            342.598,
+            467.4324
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            940.0,
+            984.6095
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            984.6095,
+            1050.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            1050.0,
+            1150.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            1150.0,
+            1250.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            1250.0,
+            1280.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "da40-ng/takeoff/airspeed calibration/flaps to": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.5,
+    "max_underprediction": 0.5,
+    "max_overprediction": 0.5,
+    "domain": {
+      "indicated-airspeed": [
+        70.0,
+        107.339
+      ]
+    },
+    "bins": {
+      "indicated-airspeed": [
+        {
+          "range": [
+            70.0,
+            78.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            78.0,
+            86.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            86.0,
+            94.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            94.0,
+            101.4678
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            101.4678,
+            107.339
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ]
+    }
+  },
+  "da40-ng/climb/airspeed calibration/flaps up": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.0,
+    "max_underprediction": 1.0,
+    "max_overprediction": 1.0,
+    "domain": {
+      "indicated-airspeed": [
+        71.4496,
+        172.5159
+      ]
+    },
+    "bins": {
+      "indicated-airspeed": [
+        {
+          "range": [
+            71.4496,
+            92.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            92.0,
+            114.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            114.0,
+            136.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            136.0,
+            158.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            158.0,
+            172.5159
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        }
+      ]
+    }
+  },
+  "da40-ng/cruise/fuel flow": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.05,
+    "max_underprediction": 0.05,
+    "max_overprediction": 0.05,
+    "domain": {
+      "percent-power": [
+        30.0,
+        100.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            30.0,
+            46.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            46.0,
+            62.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            62.0,
+            78.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            78.0,
+            90.8
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        },
+        {
+          "range": [
+            90.8,
+            100.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.05
+        }
+      ]
+    }
+  },
+  "da40-ng/cruise/true airspeed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.5,
+    "max_underprediction": 0.5,
+    "max_overprediction": 0.5,
+    "domain": {
+      "percent-power": [
+        60.0,
+        92.0
+      ],
+      "isa-deviation": [
+        -10.0,
+        30.0
+      ],
+      "altitude": [
+        0.0,
+        16400.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            60.0,
+            70.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            70.0,
+            80.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            80.0,
+            92.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ],
+      "isa-deviation": [
+        {
+          "range": [
+            -10.0,
+            -2.0000000000000284
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -2.0000000000000284,
+            5.999999999999943
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            5.999999999999943,
+            14.000000000000057
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            14.000000000000057,
+            21.999999999999886
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            21.999999999999886,
+            30.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ],
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            3000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            6000.0,
+            9000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            9000.0,
+            13000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            13000.0,
+            16400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ]
+    }
+  },
+  "da40-ng/cruise/true airspeed at 92 percent load": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.5,
+    "max_underprediction": 0.5,
+    "max_overprediction": 0.5,
+    "domain": {
+      "isa-deviation": [
+        -10.0,
+        30.0
+      ],
+      "altitude": [
+        0.0,
+        16400.0
+      ]
+    },
+    "bins": {
+      "isa-deviation": [
+        {
+          "range": [
+            -10.0,
+            -1.999999999999993
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -1.999999999999993,
+            6.000000000000014
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            6.000000000000014,
+            13.999999999999986
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            13.999999999999986,
+            22.00000000000003
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            22.00000000000003,
+            30.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ],
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            3000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            7000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            10000.0,
+            14000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            14000.0,
+            16400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ]
+    }
+  },
+  "da40-ng/cruise/highest altitude by load": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.5,
+    "max_underprediction": 0.5,
+    "max_overprediction": 0.5,
+    "domain": {
+      "percent-power": [
+        60.0,
+        92.0
+      ],
+      "isa-deviation": [
+        -10.0,
+        30.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            60.0,
+            67.5
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            67.5,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            75.0,
+            83.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            83.0,
+            92.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ],
+      "isa-deviation": [
+        {
+          "range": [
+            -10.0,
+            -1.9999999999999973
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            -1.9999999999999973,
+            6.000000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            6.000000000000005,
+            14.000000000000004
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            14.000000000000004,
+            22.00000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            22.00000000000001,
+            30.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ]
+    }
+  },
+  "da40-ng/landing/landing distances flaps ldg/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.9132,
+    "max_underprediction": 1.9132,
+    "max_overprediction": 1.9132,
+    "domain": {
+      "ng-landing-distances-flaps-ldg-headwind": [
+        173.8532,
+        441.6962
+      ],
+      "tailwind": [
+        0.0,
+        10.0
+      ]
+    },
+    "bins": {
+      "ng-landing-distances-flaps-ldg-headwind": [
+        {
+          "range": [
+            173.8532,
+            300.3948
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            300.3948,
+            346.038
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            346.038,
+            384.3012
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            384.3012,
+            413.9235
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            413.9235,
+            441.6962
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        },
+        {
+          "range": [
+            5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.9132
+        }
+      ]
+    }
+  },
+  "da40-ng/landing/landing distances flaps up/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.5217,
+    "max_underprediction": 1.5217,
+    "max_overprediction": 1.5217,
+    "domain": {
+      "ng-landing-distances-flaps-up-headwind": [
+        193.0565,
+        451.7402
+      ],
+      "tailwind": [
+        0.0,
+        10.0
+      ]
+    },
+    "bins": {
+      "ng-landing-distances-flaps-up-headwind": [
+        {
+          "range": [
+            193.0565,
+            334.6642
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            334.6642,
+            360.4401
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            360.4401,
+            394.77748
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            394.77748,
+            421.3068
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            421.3068,
+            451.7402
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        },
+        {
+          "range": [
+            5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.5217
+        }
+      ]
+    }
+  },
+  "da40-ng/landing/approach speed only flaps up available": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        940.0,
+        1280.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            940.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1000.0,
+            1080.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1080.0,
+            1160.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1160.0,
+            1216.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1216.0,
+            1280.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-ng/landing/approach speed only flaps t-o available": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        940.0,
+        1280.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            940.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1000.0,
+            1080.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1080.0,
+            1160.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1160.0,
+            1216.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            1216.0,
+            1280.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "da40-ng/go-around/gradient of climb landing mass 1216 kg": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        0.0
+      ],
+      "temperature": [
+        15.0,
+        15.0
+      ],
+      "weight": [
+        1216.0,
+        1216.0
+      ]
+    },
+    "bins": {}
+  },
+  "da40-ng/go-around/rate of climb landing mass 1216 kg": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        0.0
+      ],
+      "temperature": [
+        15.0,
+        15.0
+      ],
+      "weight": [
+        1216.0,
+        1216.0
+      ]
+    },
+    "bins": {}
+  },
+  "da40-ng/go-around/climb speed landing mass 1216 kg": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        0.0
+      ],
+      "temperature": [
+        15.0,
+        15.0
+      ],
+      "weight": [
+        1216.0,
+        1216.0
+      ]
+    },
+    "bins": {}
+  },
+  "da40-ng/go-around/gradient of climb landing mass above 1216 kg up to 1280 kg": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        0.0
+      ],
+      "temperature": [
+        15.0,
+        15.0
+      ],
+      "weight": [
+        1280.0,
+        1280.0
+      ]
+    },
+    "bins": {}
+  },
+  "da40-ng/go-around/rate of climb landing mass above 1216 kg up to 1280 kg": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        0.0
+      ],
+      "temperature": [
+        15.0,
+        15.0
+      ],
+      "weight": [
+        1280.0,
+        1280.0
+      ]
+    },
+    "bins": {}
+  },
+  "da40-ng/go-around/climb speed landing mass above 1216 kg up to 1280 kg": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        0.0
+      ],
+      "temperature": [
+        15.0,
+        15.0
+      ],
+      "weight": [
+        1280.0,
+        1280.0
+      ]
+    },
+    "bins": {}
+  }
+}

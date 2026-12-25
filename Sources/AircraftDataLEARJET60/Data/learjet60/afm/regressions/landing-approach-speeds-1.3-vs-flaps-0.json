@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "name": "landing-approach-speeds-1.3-vs-flaps-0",
+  "type": "polynomial",
+  "variables": [
+    "altitude",
+    "weight"
+  ],
+  "uncertainty_key": "afm/landing/approach speeds/1.3 vs flaps 0",
+  "equation": {
+    "intercept": 32.05198628102261,
+    "terms": [
+      {
+        "coefficient": 0.0009572867406425167,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": 0.01034855714389129,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": -1.2690698449947353e-07,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": -1.0474802086412211e-08,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": -2.670378319667566e-07,
+        "powers": [
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": 6.282502098035473e-12,
+        "powers": [
+          3,
+          0
+        ]
+      },
+      {
+        "coefficient": 2.2527884009494276e-13,
+        "powers": [
+          2,
+          1
+        ]
+      },
+      {
+        "coefficient": 2.0150626508020842e-13,
+        "powers": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficient": 3.0540656603236822e-12,
+        "powers": [
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

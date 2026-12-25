@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "name": "takeoff-dry-flaps-20-apr-off-anti-ice-off-vr",
+  "type": "polynomial",
+  "variables": [
+    "altitude",
+    "weight"
+  ],
+  "uncertainty_key": "afm/takeoff/dry/flaps 20/apr off/anti-ice off/vr",
+  "equation": {
+    "intercept": 224.77799762789328,
+    "terms": [
+      {
+        "coefficient": -0.0011524839147686536,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": -0.018632036941952274,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": -2.153211481986922e-08,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": 1.2438294911602404e-07,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": 9.057313377462883e-07,
+        "powers": [
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": -4.880243553457994e-13,
+        "powers": [
+          3,
+          0
+        ]
+      },
+      {
+        "coefficient": 2.39957462009684e-12,
+        "powers": [
+          2,
+          1
+        ]
+      },
+      {
+        "coefficient": -3.3687737174644122e-12,
+        "powers": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficient": -1.2860408200648496e-11,
+        "powers": [
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

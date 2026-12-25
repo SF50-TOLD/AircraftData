@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "name": "landing-run-flaps100",
+  "type": "polynomial",
+  "variables": [
+    "altitude",
+    "temperature"
+  ],
+  "uncertainty_key": "perspective-touch-plus/landing/100/ground run",
+  "equation": {
+    "intercept": 1143.4341415870772,
+    "terms": [
+      {
+        "coefficient": 0.03543491195599201,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": 0.053251669380253185,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 1.020778913845781e-06,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": 0.0005429907479305337,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": 0.13599964079660576,
+        "powers": [
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": 2.170006391870152e-11,
+        "powers": [
+          3,
+          0
+        ]
+      },
+      {
+        "coefficient": -4.5564881520228955e-09,
+        "powers": [
+          2,
+          1
+        ]
+      },
+      {
+        "coefficient": -5.533091097184698e-06,
+        "powers": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficient": -0.0013148203614941273,
+        "powers": [
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

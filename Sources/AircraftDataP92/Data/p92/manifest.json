@@ -1,0 +1,3660 @@
+{
+  "format": 3,
+  "features": [
+    "undirected-inputs"
+  ],
+  "generator": "afm-extraction 3.0.0",
+  "aircraft": {
+    "name": "p92",
+    "title": "Tecnam P92 Eaglet"
+  },
+  "equation_format": "1.0",
+  "documents": {
+    "eaglet": {
+      "title": "Flight Manual US-LSA P92 Eaglet",
+      "kind": "base",
+      "part_number": "Doc n\u00b0 27-13-100-03",
+      "revision": "4.00 (06-12-2012)",
+      "applies_to": [],
+      "excludes": [],
+      "sha256": "27532bdf162670c579d94550a6ee2fdd305fa9faa543783a3c928912a4bc61d9",
+      "effectivity": [
+        {
+          "text": "P92 Eaglet",
+          "sources": [
+            "eaglet PDF p.1 (printed 1)"
+          ],
+          "models": [
+            "P92 Eaglet"
+          ],
+          "serials": [],
+          "model_years": [],
+          "requires": [],
+          "excludes": [],
+          "serial_suffix": "significant"
+        }
+      ],
+      "pages": null,
+      "status": "unapproved",
+      "statuses": [
+        "unapproved"
+      ],
+      "errata": []
+    }
+  },
+  "configurations": {
+    "eaglet": {
+      "base": "eaglet",
+      "supplements": [],
+      "tables": {
+        "airspeed limitations/best angle of climb speed.csv": "eaglet",
+        "airspeed limitations/best rate of climb speed.csv": "eaglet",
+        "climb/climb speed.csv": "eaglet",
+        "climb/rate of climb/temperature.csv": "eaglet",
+        "climb/rate of climb/weight.csv": "eaglet",
+        "climb/service ceiling.csv": "eaglet",
+        "cruise/endurance.csv": "eaglet",
+        "cruise/fuel flow.csv": "eaglet",
+        "cruise/percent power.csv": "eaglet",
+        "cruise/range.csv": "eaglet",
+        "cruise/true airspeed.csv": "eaglet",
+        "descent/best glide speed.csv": "eaglet",
+        "descent/glide distance.csv": "eaglet",
+        "go-around/climb speed.csv": "eaglet",
+        "go-around/rate of climb by isa deviation.csv": "eaglet",
+        "landing/distance over 50 ft.csv": "eaglet",
+        "landing/ground roll.csv": "eaglet",
+        "landing/no flaps speed over 50 ft obstacle.csv": "eaglet",
+        "landing/speed over 50 ft obstacle.csv": "eaglet",
+        "normal procedures/balked landing speed full throttle.csv": "eaglet",
+        "normal procedures/balked landing speed takeoff flaps.csv": "eaglet",
+        "normal procedures/cruise climb speed high.csv": "eaglet",
+        "normal procedures/cruise climb speed low.csv": "eaglet",
+        "normal procedures/takeoff climb speed.csv": "eaglet",
+        "normal procedures/touchdown speed.csv": "eaglet",
+        "takeoff/best angle of climb speed flaps 15.csv": "eaglet",
+        "takeoff/lift-off speed.csv": "eaglet",
+        "takeoff/rotation speed.csv": "eaglet",
+        "takeoff/takeoff performance/altitude.csv": "eaglet",
+        "takeoff/takeoff performance/distance over obstacle.csv": "eaglet",
+        "takeoff/takeoff performance/ground roll.csv": "eaglet",
+        "takeoff/takeoff performance/weight.csv": "eaglet"
+      },
+      "notes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "limits": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "refusals": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    }
+  },
+  "notes": [
+    {
+      "subject": "document status",
+      "sources": [
+        "eaglet PDF p.1 (printed 1)",
+        "eaglet PDF p.2 (printed 2)",
+        "eaglet PDF p.11 (printed 11)",
+        "eaglet PDF p.64 (printed 64)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "revision date",
+      "sources": [
+        "eaglet PDF p.2 (printed 2)",
+        "eaglet PDF p.3 (printed 3)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "model and engine",
+      "sources": [
+        "eaglet PDF p.1 (printed 1)",
+        "eaglet PDF p.13 (printed 13)",
+        "eaglet PDF p.27 (printed 27)",
+        "eaglet PDF p.44 (printed 44)",
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "propeller",
+      "sources": [
+        "eaglet PDF p.13 (printed 13)",
+        "eaglet PDF p.28 (printed 28)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "performance data",
+      "sources": [
+        "eaglet PDF p.39 (printed 39)",
+        "eaglet PDF p.11 (printed 11)",
+        "eaglet PDF p.9 (printed 9)",
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "standard temperature",
+      "sources": [
+        "eaglet PDF p.8 (printed 8)",
+        "eaglet PDF p.39 (printed 39)",
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "takeoff chart",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)",
+        "eaglet PDF p.14 (printed 14)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "takeoff example",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)",
+        "eaglet PDF p.9 (printed 9)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "takeoff obstacle height",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)",
+        "eaglet PDF p.9 (printed 9)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "takeoff corrections",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "takeoff speeds",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)",
+        "eaglet PDF p.60 (printed 60)",
+        "eaglet PDF p.26 (printed 26)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "landing table",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)",
+        "eaglet PDF p.9 (printed 9)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "landing corrections",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)",
+        "eaglet PDF p.44 (printed 44)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "landing without flaps",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)",
+        "eaglet PDF p.9 (printed 9)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "landing speeds",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)",
+        "eaglet PDF p.60 (printed 60)",
+        "eaglet PDF p.52 (printed 52)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "climb chart",
+      "sources": [
+        "eaglet PDF p.46 (printed 46)",
+        "eaglet PDF p.14 (printed 14)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "climb example",
+      "sources": [
+        "eaglet PDF p.46 (printed 46)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "balked landing chart",
+      "sources": [
+        "eaglet PDF p.48 (printed 48)",
+        "eaglet PDF p.8 (printed 8)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "balked landing example",
+      "sources": [
+        "eaglet PDF p.48 (printed 48)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "balked landing speeds",
+      "sources": [
+        "eaglet PDF p.48 (printed 48)",
+        "eaglet PDF p.61 (printed 61)",
+        "eaglet PDF p.45 (printed 45)",
+        "eaglet PDF p.44 (printed 44)",
+        "eaglet PDF p.26 (printed 26)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "airspeed limitations",
+      "sources": [
+        "eaglet PDF p.26 (printed 26)",
+        "eaglet PDF p.46 (printed 46)",
+        "eaglet PDF p.60 (printed 60)",
+        "eaglet PDF p.61 (printed 61)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "climb speeds",
+      "sources": [
+        "eaglet PDF p.60 (printed 60)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "limits",
+      "sources": [
+        "eaglet PDF p.29 (printed 29)",
+        "eaglet PDF p.14 (printed 14)",
+        "eaglet PDF p.27 (printed 27)",
+        "eaglet PDF p.31 (printed 31)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "crosswind",
+      "sources": [
+        "eaglet PDF p.31 (printed 31)",
+        "eaglet PDF p.43 (printed 43)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "rain and insects",
+      "sources": [
+        "eaglet PDF p.48 (printed 48)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "cruise",
+      "sources": [
+        "eaglet PDF p.47 (printed 47)",
+        "eaglet PDF p.28 (printed 28)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "glide",
+      "sources": [
+        "eaglet PDF p.51 (printed 51)"
+      ],
+      "conditions": {}
+    }
+  ],
+  "limits": [
+    {
+      "name": "maximum-takeoff-weight",
+      "value": 600,
+      "unit": "kg",
+      "sources": [
+        "eaglet PDF p.29 (printed 29)",
+        "eaglet PDF p.14 (printed 14)"
+      ],
+      "conditions": {},
+      "bounds": "weight",
+      "side": "maximum",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "takeoff/speed-vr",
+        "takeoff/speed-liftoff",
+        "takeoff-best-angle-climb-speed",
+        "takeoff/speed-climb",
+        "climb/climb-rate",
+        "climb/speed-climb",
+        "listed-best-angle-climb-speed",
+        "listed-best-rate-climb-speed",
+        "climb/speed-climb-range-low",
+        "climb/speed-climb-range-high"
+      ],
+      "where": [],
+      "requires": [],
+      "excludes": []
+    },
+    {
+      "name": "maximum-landing-weight",
+      "value": 600,
+      "unit": "kg",
+      "sources": [
+        "eaglet PDF p.29 (printed 29)",
+        "eaglet PDF p.14 (printed 14)"
+      ],
+      "conditions": {},
+      "bounds": "weight",
+      "side": "maximum",
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle",
+        "no-flaps-landing-distance",
+        "landing/speed-obstacle",
+        "no-flaps-landing-speed-obstacle",
+        "landing/speed-touchdown",
+        "go-around/climb-rate",
+        "go-around/speed-climb",
+        "balked-landing-speed-full-throttle",
+        "balked-landing-speed-takeoff-flaps"
+      ],
+      "where": [],
+      "requires": [],
+      "excludes": []
+    },
+    {
+      "name": "minimum-ambient-temperature",
+      "value": -25,
+      "unit": "degC",
+      "sources": [
+        "eaglet PDF p.27 (printed 27)"
+      ],
+      "conditions": {},
+      "bounds": "temperature",
+      "side": "minimum",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "landing/ground-roll",
+        "landing/distance-over-obstacle",
+        "no-flaps-landing-distance",
+        "go-around/climb-rate"
+      ],
+      "where": [],
+      "requires": [],
+      "excludes": []
+    },
+    {
+      "name": "maximum-ambient-temperature",
+      "value": 50,
+      "unit": "degC",
+      "sources": [
+        "eaglet PDF p.27 (printed 27)"
+      ],
+      "conditions": {},
+      "bounds": "temperature",
+      "side": "maximum",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "landing/ground-roll",
+        "landing/distance-over-obstacle",
+        "no-flaps-landing-distance",
+        "go-around/climb-rate"
+      ],
+      "where": [],
+      "requires": [],
+      "excludes": []
+    },
+    {
+      "name": "service-ceiling",
+      "value": 13110,
+      "unit": "ft",
+      "sources": [
+        "eaglet PDF p.31 (printed 31)"
+      ],
+      "conditions": {},
+      "bounds": null,
+      "side": null,
+      "identities": [],
+      "where": [],
+      "requires": [],
+      "excludes": []
+    },
+    {
+      "name": "maximum-flight-weight",
+      "value": 600,
+      "unit": "kg",
+      "sources": [
+        "eaglet PDF p.47 (printed 47)"
+      ],
+      "conditions": {},
+      "bounds": "weight",
+      "side": "maximum",
+      "identities": [
+        "cruise/true-airspeed",
+        "cruise/fuel-flow",
+        "cruise/endurance",
+        "cruise/range",
+        "cruise/percent-power",
+        "climb/service-ceiling",
+        "descent/glide-distance",
+        "descent/speed-best-glide"
+      ],
+      "where": [],
+      "requires": [],
+      "excludes": [],
+      "if_given": true
+    }
+  ],
+  "refusals": [
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "wet"
+      },
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "water"
+      },
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "slush"
+      },
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "loose-snow"
+      },
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "compact-snow"
+      },
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "wet"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle",
+        "no-flaps-landing-distance"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "water"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle",
+        "no-flaps-landing-distance"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "slush"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle",
+        "no-flaps-landing-distance"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "loose-snow"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle",
+        "no-flaps-landing-distance"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "compact-snow"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle",
+        "no-flaps-landing-distance"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "wet-grass"
+      },
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "wet-grass"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle",
+        "no-flaps-landing-distance"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {},
+      "identities": [
+        "cruise/true-airspeed",
+        "cruise/fuel-flow",
+        "cruise/endurance",
+        "cruise/range",
+        "cruise/percent-power"
+      ],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": -0.5
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0.5
+            }
+          ]
+        }
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "eaglet PDF p.47 (printed 47)",
+        "eaglet PDF p.39 (printed 39)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {},
+      "identities": [
+        "cruise/range"
+      ],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "headwind",
+              "operator": ">",
+              "value": 0
+            },
+            {
+              "variable": "tailwind",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "eaglet PDF p.47 (printed 47)",
+        "eaglet PDF p.39 (printed 39)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {},
+      "identities": [
+        "descent/glide-distance"
+      ],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "headwind",
+              "operator": ">",
+              "value": 0
+            },
+            {
+              "variable": "tailwind",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "eaglet PDF p.51 (printed 51)"
+      ]
+    }
+  ],
+  "precedence": [],
+  "equations": {},
+  "modifications": {},
+  "variations": {
+    "runway-surface": {
+      "kind": "operational",
+      "baseline": "grass",
+      "description": "Runway surface",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)",
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "order": [
+        "grass",
+        "paved"
+      ],
+      "values": {
+        "grass": {
+          "label": "Runway: dry, compact grass",
+          "effectivity": [],
+          "implies": {}
+        },
+        "paved": {
+          "label": "dry and paved runway",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "runway-contamination": {
+      "kind": "operational",
+      "baseline": "dry",
+      "description": "Runway contamination",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)",
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "order": [
+        "dry",
+        "wet",
+        "water",
+        "slush",
+        "loose-snow",
+        "compact-snow",
+        "wet-grass"
+      ],
+      "values": {
+        "dry": {
+          "label": "Dry runway",
+          "effectivity": [],
+          "implies": {}
+        },
+        "wet": {
+          "label": "Wet runway",
+          "effectivity": [],
+          "implies": {
+            "runway-surface": "paved"
+          }
+        },
+        "water": {
+          "label": "Standing water",
+          "effectivity": [],
+          "implies": {
+            "runway-surface": "paved"
+          }
+        },
+        "slush": {
+          "label": "Slush",
+          "effectivity": [],
+          "implies": {
+            "runway-surface": "paved"
+          }
+        },
+        "loose-snow": {
+          "label": "Loose snow",
+          "effectivity": [],
+          "implies": {
+            "runway-surface": "paved"
+          }
+        },
+        "compact-snow": {
+          "label": "Compacted snow",
+          "effectivity": [],
+          "implies": {
+            "runway-surface": "paved"
+          }
+        },
+        "wet-grass": {
+          "label": "Wet grass runway",
+          "effectivity": [],
+          "implies": {
+            "runway-surface": "grass"
+          }
+        }
+      }
+    }
+  },
+  "tables": {
+    "eaglet/takeoff/takeoff performance/altitude.csv": {
+      "identity": "takeoff-performance-altitude",
+      "phase": "takeoff",
+      "quantity": "ground-roll",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "temperature",
+          "unit": "degC"
+        },
+        {
+          "name": "altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance",
+      "conditions": {},
+      "where": [],
+      "produces": "takeoff-performance-altitude",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 2.5024
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance",
+        "pdf_pages": [
+          44
+        ],
+        "printed_pages": [
+          "44"
+        ],
+        "tolerance": 2.5024,
+        "flags": []
+      }
+    },
+    "eaglet/takeoff/takeoff performance/weight.csv": {
+      "identity": "takeoff-performance-weight",
+      "phase": "takeoff",
+      "quantity": "ground-roll",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "takeoff-performance-altitude",
+          "unit": "pt"
+        },
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance",
+      "conditions": {},
+      "where": [],
+      "produces": "takeoff-performance-weight",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 2.5024
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance",
+        "pdf_pages": [
+          44
+        ],
+        "printed_pages": [
+          "44"
+        ],
+        "tolerance": 2.5024,
+        "flags": []
+      }
+    },
+    "eaglet/takeoff/takeoff performance/ground roll.csv": {
+      "identity": "takeoff/ground-roll",
+      "phase": "takeoff",
+      "quantity": "ground-roll",
+      "unit": "m",
+      "inputs": [
+        {
+          "name": "takeoff-performance-altitude",
+          "unit": "pt"
+        },
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 5
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [
+        {
+          "type": "ordering",
+          "lower": "takeoff/ground-roll",
+          "upper": "takeoff/distance-over-obstacle",
+          "over": {
+            "temperature": [
+              -10.0,
+              0.0,
+              15.0,
+              25.0
+            ],
+            "altitude": [
+              0.0,
+              2000.0,
+              4000.0,
+              7000.0
+            ],
+            "weight": [
+              400.0,
+              500.0,
+              550.0,
+              600.0
+            ],
+            "obstacle-height": [
+              2.54,
+              7.62,
+              15.24
+            ],
+            "headwind": [
+              0.0
+            ],
+            "tailwind": [
+              0.0
+            ]
+          },
+          "conditions": {}
+        }
+      ],
+      "provenance": {
+        "figure": "Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance",
+        "pdf_pages": [
+          44
+        ],
+        "printed_pages": [
+          "44"
+        ],
+        "tolerance": 5.0,
+        "flags": []
+      }
+    },
+    "eaglet/takeoff/takeoff performance/distance over obstacle.csv": {
+      "identity": "takeoff/distance-over-obstacle",
+      "phase": "takeoff",
+      "quantity": "distance-over-obstacle",
+      "unit": "m",
+      "inputs": [
+        {
+          "name": "takeoff-performance-weight",
+          "unit": "pt"
+        },
+        {
+          "name": "obstacle-height",
+          "unit": "m"
+        }
+      ],
+      "figure": "Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": {
+        "input": "obstacle-height",
+        "unit": "m"
+      },
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 5
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "temperature": 15,
+            "altitude": 2900,
+            "weight": 450,
+            "obstacle-height": 15.24,
+            "headwind": 0,
+            "tailwind": 0
+          },
+          "conditions": {},
+          "expected": {
+            "takeoff/ground-roll": 117,
+            "takeoff/distance-over-obstacle": 253
+          },
+          "tolerance": 5,
+          "mode": "interpolate",
+          "source": "eaglet PDF p.44 (printed 44), Example",
+          "modifiers": true,
+          "unreproduced": "The printed result differs from this package's figure by more than the tolerance."
+        }
+      ],
+      "provenance": {
+        "figure": "Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance",
+        "pdf_pages": [
+          44
+        ],
+        "printed_pages": [
+          "44"
+        ],
+        "tolerance": 5.0,
+        "flags": []
+      }
+    },
+    "eaglet/takeoff/rotation speed.csv": {
+      "identity": "takeoff/speed-vr",
+      "phase": "takeoff",
+      "quantity": "speed-vr",
+      "unit": "kias",
+      "inputs": [],
+      "figure": "Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance",
+        "pdf_pages": [
+          44
+        ],
+        "printed_pages": [
+          "44"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/takeoff/lift-off speed.csv": {
+      "identity": "takeoff/speed-liftoff",
+      "phase": "takeoff",
+      "quantity": "speed-liftoff",
+      "unit": "kias",
+      "inputs": [],
+      "figure": "Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance",
+        "pdf_pages": [
+          44
+        ],
+        "printed_pages": [
+          "44"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/takeoff/best angle of climb speed flaps 15.csv": {
+      "identity": "takeoff-best-angle-climb-speed",
+      "phase": "takeoff",
+      "quantity": "speed-climb",
+      "unit": "kias",
+      "inputs": [],
+      "figure": "Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance",
+      "conditions": {},
+      "where": [],
+      "produces": "takeoff-best-angle-climb-speed",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance",
+        "pdf_pages": [
+          44
+        ],
+        "printed_pages": [
+          "44"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/normal procedures/takeoff climb speed.csv": {
+      "identity": "takeoff/speed-climb",
+      "phase": "takeoff",
+      "quantity": "speed-climb",
+      "unit": "kt",
+      "inputs": [],
+      "figure": "Section 6 item 6.2.1.8, Takeoff and Climb",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Section 6 item 6.2.1.8, Takeoff and Climb",
+        "pdf_pages": [
+          60
+        ],
+        "printed_pages": [
+          "60"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/landing/ground roll.csv": {
+      "identity": "landing/ground-roll",
+      "phase": "landing",
+      "quantity": "ground-roll",
+      "unit": "m",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        },
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "isa-deviation",
+          "unit": "degC"
+        }
+      ],
+      "figure": "Section 4 item 4.7, Landing Distance",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [
+        {
+          "type": "ordering",
+          "lower": "landing/ground-roll",
+          "upper": "landing/distance-over-obstacle"
+        },
+        {
+          "type": "grid",
+          "axes": {
+            "weight": [
+              600.0
+            ],
+            "altitude": [
+              0.0,
+              1000.0,
+              2000.0,
+              3000.0,
+              4000.0,
+              5000.0,
+              6000.0,
+              7000.0
+            ],
+            "isa-deviation": [
+              0.0
+            ]
+          },
+          "complete": true
+        }
+      ],
+      "provenance": {
+        "figure": "Section 4 item 4.7, Landing Distance",
+        "pdf_pages": [
+          45
+        ],
+        "printed_pages": [
+          "45"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/landing/distance over 50 ft.csv": {
+      "identity": "landing/distance-over-obstacle",
+      "phase": "landing",
+      "quantity": "distance-over-obstacle",
+      "unit": "m",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        },
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "isa-deviation",
+          "unit": "degC"
+        }
+      ],
+      "figure": "Section 4 item 4.7, Landing Distance",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": {
+        "height": 50.0,
+        "unit": "ft"
+      },
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "weight": [
+              600.0
+            ],
+            "altitude": [
+              0.0,
+              1000.0,
+              2000.0,
+              3000.0,
+              4000.0,
+              5000.0,
+              6000.0,
+              7000.0
+            ],
+            "isa-deviation": [
+              0.0
+            ]
+          },
+          "complete": true
+        }
+      ],
+      "provenance": {
+        "figure": "Section 4 item 4.7, Landing Distance",
+        "pdf_pages": [
+          45
+        ],
+        "printed_pages": [
+          "45"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/landing/speed over 50 ft obstacle.csv": {
+      "identity": "landing/speed-obstacle",
+      "phase": "landing",
+      "quantity": "speed-obstacle",
+      "unit": "kias",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "Section 4 item 4.7, Landing Distance",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "weight": [
+              600.0
+            ]
+          },
+          "complete": true
+        }
+      ],
+      "provenance": {
+        "figure": "Section 4 item 4.7, Landing Distance",
+        "pdf_pages": [
+          45
+        ],
+        "printed_pages": [
+          "45"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/landing/no flaps speed over 50 ft obstacle.csv": {
+      "identity": "no-flaps-landing-speed-obstacle",
+      "phase": "landing",
+      "quantity": "speed-obstacle",
+      "unit": "kias",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "Section 4 item 4.7, Landing Distance",
+      "conditions": {},
+      "where": [],
+      "produces": "no-flaps-landing-speed-obstacle",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "weight": [
+              600.0
+            ]
+          },
+          "complete": true
+        }
+      ],
+      "provenance": {
+        "figure": "Section 4 item 4.7, Landing Distance",
+        "pdf_pages": [
+          45
+        ],
+        "printed_pages": [
+          "45"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/normal procedures/touchdown speed.csv": {
+      "identity": "landing/speed-touchdown",
+      "phase": "landing",
+      "quantity": "speed-touchdown",
+      "unit": "kt",
+      "inputs": [],
+      "figure": "Section 6 item 6.2.1.10, Before Landing",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Section 6 item 6.2.1.10, Before Landing",
+        "pdf_pages": [
+          60
+        ],
+        "printed_pages": [
+          "60"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/climb/rate of climb/temperature.csv": {
+      "identity": "climb-rate-temperature",
+      "phase": "climb",
+      "quantity": "climb-rate",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "temperature",
+          "unit": "degC"
+        },
+        {
+          "name": "altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Section 4 item 4.8, Climb Performance, Fig. 5-5 CLIMB",
+      "conditions": {},
+      "where": [],
+      "produces": "climb-rate-temperature",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 1.5917
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Section 4 item 4.8, Climb Performance, Fig. 5-5 CLIMB",
+        "pdf_pages": [
+          46
+        ],
+        "printed_pages": [
+          "46"
+        ],
+        "tolerance": 1.5917,
+        "flags": []
+      }
+    },
+    "eaglet/climb/rate of climb/weight.csv": {
+      "identity": "climb/climb-rate",
+      "phase": "climb",
+      "quantity": "climb-rate",
+      "unit": "ft/min",
+      "inputs": [
+        {
+          "name": "climb-rate-temperature",
+          "unit": "pt"
+        },
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "Section 4 item 4.8, Climb Performance, Fig. 5-5 CLIMB",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 10
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "temperature": 17,
+            "altitude": 5600,
+            "weight": 580
+          },
+          "conditions": {},
+          "expected": {
+            "climb/climb-rate": 654
+          },
+          "tolerance": 10,
+          "mode": "interpolate",
+          "source": "eaglet PDF p.46 (printed 46), Example",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "Section 4 item 4.8, Climb Performance, Fig. 5-5 CLIMB",
+        "pdf_pages": [
+          46
+        ],
+        "printed_pages": [
+          "46"
+        ],
+        "tolerance": 10.0,
+        "flags": []
+      }
+    },
+    "eaglet/climb/climb speed.csv": {
+      "identity": "climb/speed-climb",
+      "phase": "climb",
+      "quantity": "speed-climb",
+      "unit": "kias",
+      "inputs": [],
+      "figure": "Section 4 item 4.8, Climb Performance, Fig. 5-5 CLIMB",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Section 4 item 4.8, Climb Performance, Fig. 5-5 CLIMB",
+        "pdf_pages": [
+          46
+        ],
+        "printed_pages": [
+          "46"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/airspeed limitations/best angle of climb speed.csv": {
+      "identity": "listed-best-angle-climb-speed",
+      "phase": "climb",
+      "quantity": "speed-climb",
+      "unit": "kias",
+      "inputs": [],
+      "figure": "Section 2 item 2.1.1, Airspeed Limitations",
+      "conditions": {},
+      "where": [],
+      "produces": "listed-best-angle-climb-speed",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Section 2 item 2.1.1, Airspeed Limitations",
+        "pdf_pages": [
+          26
+        ],
+        "printed_pages": [
+          "26"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/airspeed limitations/best rate of climb speed.csv": {
+      "identity": "listed-best-rate-climb-speed",
+      "phase": "climb",
+      "quantity": "speed-climb",
+      "unit": "kias",
+      "inputs": [],
+      "figure": "Section 2 item 2.1.1, Airspeed Limitations",
+      "conditions": {},
+      "where": [],
+      "produces": "listed-best-rate-climb-speed",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Section 2 item 2.1.1, Airspeed Limitations",
+        "pdf_pages": [
+          26
+        ],
+        "printed_pages": [
+          "26"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/normal procedures/cruise climb speed low.csv": {
+      "identity": "climb/speed-climb-range-low",
+      "phase": "climb",
+      "quantity": "speed-climb-range-low",
+      "unit": "kt",
+      "inputs": [],
+      "figure": "Section 6 item 6.2.1.8, Takeoff and Climb",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Section 6 item 6.2.1.8, Takeoff and Climb",
+        "pdf_pages": [
+          60
+        ],
+        "printed_pages": [
+          "60"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/normal procedures/cruise climb speed high.csv": {
+      "identity": "climb/speed-climb-range-high",
+      "phase": "climb",
+      "quantity": "speed-climb-range-high",
+      "unit": "kt",
+      "inputs": [],
+      "figure": "Section 6 item 6.2.1.8, Takeoff and Climb",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Section 6 item 6.2.1.8, Takeoff and Climb",
+        "pdf_pages": [
+          60
+        ],
+        "printed_pages": [
+          "60"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/go-around/rate of climb by isa deviation.csv": {
+      "identity": "go-around/climb-rate",
+      "phase": "go-around",
+      "quantity": "climb-rate",
+      "unit": "ft/min",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        },
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "isa-deviation",
+          "unit": "degC"
+        }
+      ],
+      "figure": "Section 4 item 4.10, Balked Landing, Fig.5-6. BALKED LANDING",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 5
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "weight": 600,
+            "altitude": 7000,
+            "isa-deviation": 0
+          },
+          "conditions": {},
+          "expected": {
+            "go-around/climb-rate": 230
+          },
+          "tolerance": 5,
+          "mode": "interpolate",
+          "source": "eaglet PDF p.48 (printed 48), Fig.5-6",
+          "modifiers": true,
+          "unreproduced": "The printed result differs from this package's figure by more than the tolerance."
+        },
+        {
+          "type": "grid",
+          "axes": {
+            "weight": [
+              600.0
+            ]
+          },
+          "complete": false
+        }
+      ],
+      "provenance": {
+        "figure": "Section 4 item 4.10, Balked Landing, Fig.5-6. BALKED LANDING",
+        "pdf_pages": [
+          48
+        ],
+        "printed_pages": [
+          "48"
+        ],
+        "tolerance": 5.0,
+        "flags": []
+      }
+    },
+    "eaglet/go-around/climb speed.csv": {
+      "identity": "go-around/speed-climb",
+      "phase": "go-around",
+      "quantity": "speed-climb",
+      "unit": "kias",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "Section 4 item 4.10, Balked Landing, Fig.5-6. BALKED LANDING",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "weight": [
+              600.0
+            ]
+          },
+          "complete": true
+        }
+      ],
+      "provenance": {
+        "figure": "Section 4 item 4.10, Balked Landing, Fig.5-6. BALKED LANDING",
+        "pdf_pages": [
+          48
+        ],
+        "printed_pages": [
+          "48"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/normal procedures/balked landing speed full throttle.csv": {
+      "identity": "balked-landing-speed-full-throttle",
+      "phase": "go-around",
+      "quantity": "speed-climb",
+      "unit": "kias",
+      "inputs": [],
+      "figure": "Section 6 item 6.2.1.11, Balked Landing",
+      "conditions": {},
+      "where": [],
+      "produces": "balked-landing-speed-full-throttle",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Section 6 item 6.2.1.11, Balked Landing",
+        "pdf_pages": [
+          61
+        ],
+        "printed_pages": [
+          "61"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/normal procedures/balked landing speed takeoff flaps.csv": {
+      "identity": "balked-landing-speed-takeoff-flaps",
+      "phase": "go-around",
+      "quantity": "speed-climb",
+      "unit": "kias",
+      "inputs": [],
+      "figure": "Section 6 item 6.2.1.11, Balked Landing",
+      "conditions": {},
+      "where": [],
+      "produces": "balked-landing-speed-takeoff-flaps",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Section 6 item 6.2.1.11, Balked Landing",
+        "pdf_pages": [
+          61
+        ],
+        "printed_pages": [
+          "61"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/cruise/percent power.csv": {
+      "identity": "cruise/percent-power",
+      "phase": "cruise",
+      "quantity": "percent-power",
+      "unit": "percent",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "engine-rpm",
+          "unit": "rpm"
+        }
+      ],
+      "figure": "Section 4 item 4.9, Cruise",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "weight",
+          "value": 600,
+          "unit": "kg"
+        }
+      ],
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [
+              0,
+              2000,
+              4000,
+              6000,
+              8000,
+              10000,
+              12000
+            ],
+            "engine-rpm": [
+              4600,
+              5000,
+              5150,
+              5200
+            ]
+          },
+          "complete": false
+        }
+      ],
+      "provenance": {
+        "figure": "Section 4 item 4.9, Cruise",
+        "pdf_pages": [
+          47
+        ],
+        "printed_pages": [
+          "47"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "altitude": null
+      }
+    },
+    "eaglet/cruise/true airspeed.csv": {
+      "identity": "cruise/true-airspeed",
+      "phase": "cruise",
+      "quantity": "true-airspeed",
+      "unit": "ktas",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "engine-rpm",
+          "unit": "rpm"
+        }
+      ],
+      "figure": "Section 4 item 4.9, Cruise",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "weight",
+          "value": 600,
+          "unit": "kg"
+        }
+      ],
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [
+              0,
+              2000,
+              4000,
+              6000,
+              8000,
+              10000,
+              12000
+            ],
+            "engine-rpm": [
+              4600,
+              5000,
+              5150,
+              5200
+            ]
+          },
+          "complete": false
+        }
+      ],
+      "provenance": {
+        "figure": "Section 4 item 4.9, Cruise",
+        "pdf_pages": [
+          47
+        ],
+        "printed_pages": [
+          "47"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "altitude": null,
+        "engine-rpm": -1
+      }
+    },
+    "eaglet/cruise/fuel flow.csv": {
+      "identity": "cruise/fuel-flow",
+      "phase": "cruise",
+      "quantity": "fuel-flow",
+      "unit": "gal/h",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "engine-rpm",
+          "unit": "rpm"
+        }
+      ],
+      "figure": "Section 4 item 4.9, Cruise",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "weight",
+          "value": 600,
+          "unit": "kg"
+        }
+      ],
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [
+              0,
+              2000,
+              4000,
+              6000,
+              8000,
+              10000,
+              12000
+            ],
+            "engine-rpm": [
+              4600,
+              5000,
+              5150,
+              5200
+            ]
+          },
+          "complete": false
+        }
+      ],
+      "provenance": {
+        "figure": "Section 4 item 4.9, Cruise",
+        "pdf_pages": [
+          47
+        ],
+        "printed_pages": [
+          "47"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "altitude": -1,
+        "engine-rpm": 1
+      }
+    },
+    "eaglet/cruise/endurance.csv": {
+      "identity": "cruise/endurance",
+      "phase": "cruise",
+      "quantity": "endurance",
+      "unit": "h",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "engine-rpm",
+          "unit": "rpm"
+        }
+      ],
+      "figure": "Section 4 item 4.9, Cruise",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approximate",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "weight",
+          "value": 600,
+          "unit": "kg"
+        },
+        {
+          "name": "usable-fuel",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [
+              0,
+              2000,
+              4000,
+              6000,
+              8000,
+              10000,
+              12000
+            ],
+            "engine-rpm": [
+              4600,
+              5000,
+              5150,
+              5200
+            ]
+          },
+          "complete": false
+        }
+      ],
+      "provenance": {
+        "figure": "Section 4 item 4.9, Cruise",
+        "pdf_pages": [
+          47
+        ],
+        "printed_pages": [
+          "47"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "altitude": -1,
+        "engine-rpm": 1
+      }
+    },
+    "eaglet/cruise/range.csv": {
+      "identity": "cruise/range",
+      "phase": "cruise",
+      "quantity": "range",
+      "unit": "NM",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "engine-rpm",
+          "unit": "rpm"
+        }
+      ],
+      "figure": "Section 4 item 4.9, Cruise",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approximate",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "weight",
+          "value": 600,
+          "unit": "kg"
+        },
+        {
+          "name": "usable-fuel",
+          "value": null,
+          "unit": null
+        },
+        {
+          "name": "wind",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [
+              0,
+              2000,
+              4000,
+              6000,
+              8000,
+              10000,
+              12000
+            ],
+            "engine-rpm": [
+              4600,
+              5000,
+              5150,
+              5200
+            ]
+          },
+          "complete": false
+        }
+      ],
+      "provenance": {
+        "figure": "Section 4 item 4.9, Cruise",
+        "pdf_pages": [
+          47
+        ],
+        "printed_pages": [
+          "47"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "altitude": null,
+        "engine-rpm": 1
+      }
+    },
+    "eaglet/climb/service ceiling.csv": {
+      "identity": "climb/service-ceiling",
+      "phase": "climb",
+      "quantity": "service-ceiling",
+      "unit": "ft",
+      "inputs": [],
+      "figure": "Section 2 item 2.1.25, Service Ceiling",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Section 2 item 2.1.25, Service Ceiling",
+        "pdf_pages": [
+          31
+        ],
+        "printed_pages": [
+          "31"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "eaglet/descent/glide distance.csv": {
+      "identity": "descent/glide-distance",
+      "phase": "descent",
+      "quantity": "glide-distance",
+      "unit": "NM",
+      "inputs": [
+        {
+          "name": "height-above-terrain",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Section 5 item 5.1.2.6, Engine Out Glide",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "airspeed",
+          "value": 68,
+          "unit": "kias"
+        },
+        {
+          "name": "flaps",
+          "value": null,
+          "unit": null
+        },
+        {
+          "name": "wind",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "height-above-terrain": [
+              0.0,
+              2000.0,
+              4000.0,
+              6000.0,
+              8000.0,
+              10000.0,
+              12000.0
+            ]
+          },
+          "complete": true
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "height-above-terrain": 1000
+          },
+          "conditions": {},
+          "expected": {
+            "descent/glide-distance": 2
+          },
+          "tolerance": 0.15,
+          "mode": "interpolate",
+          "source": "eaglet PDF p.51 (printed 51), Section 5 item 5.1.2.6, Engine Out Glide",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "Section 5 item 5.1.2.6, Engine Out Glide",
+        "pdf_pages": [
+          51
+        ],
+        "printed_pages": [
+          "51"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "height-above-terrain": -1
+      }
+    },
+    "eaglet/descent/best glide speed.csv": {
+      "identity": "descent/speed-best-glide",
+      "phase": "descent",
+      "quantity": "speed-best-glide",
+      "unit": "kias",
+      "inputs": [],
+      "figure": "Section 5 item 5.1.2.6, Engine Out Glide",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "flaps",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [],
+      "provenance": {
+        "figure": "Section 5 item 5.1.2.6, Engine Out Glide",
+        "pdf_pages": [
+          51
+        ],
+        "printed_pages": [
+          "51"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    }
+  },
+  "modifiers": [
+    {
+      "name": "eaglet-takeoff-ground-roll-headwind",
+      "target": "takeoff/ground-roll",
+      "operation": "fraction",
+      "value": -0.1,
+      "driver": {
+        "variable": "headwind",
+        "per": 10,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {},
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "advisory",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Headwind \u221210% per 10 kt"
+    },
+    {
+      "name": "eaglet-takeoff-ground-roll-tailwind",
+      "target": "takeoff/ground-roll",
+      "operation": "fraction",
+      "value": 0.2,
+      "driver": {
+        "variable": "tailwind",
+        "per": 10,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {},
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "advisory",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Tailwind +20% per 10 kt"
+    },
+    {
+      "name": "eaglet-takeoff-distance-headwind",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "fraction",
+      "value": -0.1,
+      "driver": {
+        "variable": "headwind",
+        "per": 10,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {},
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "advisory",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Headwind \u221210% per 10 kt"
+    },
+    {
+      "name": "eaglet-takeoff-distance-tailwind",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "fraction",
+      "value": 0.2,
+      "driver": {
+        "variable": "tailwind",
+        "per": 10,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {},
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "advisory",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Tailwind +20% per 10 kt"
+    },
+    {
+      "name": "eaglet-takeoff-ground-roll-paved",
+      "target": "takeoff/ground-roll",
+      "operation": "fraction",
+      "value": -0.06,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "runway-surface": "paved"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "advisory",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Runway surface paved \u22126%"
+    },
+    {
+      "name": "eaglet-takeoff-distance-paved",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "fraction",
+      "value": -0.06,
+      "driver": null,
+      "basis": {
+        "table": "takeoff/ground-roll",
+        "after_stage": null,
+        "pinned": {}
+      },
+      "stage": 1,
+      "when": {
+        "runway-surface": "paved"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Runway surface paved \u22126% of takeoff ground roll"
+    },
+    {
+      "name": "eaglet-landing-ground-roll-headwind",
+      "target": "landing/ground-roll",
+      "operation": "fraction",
+      "value": -0.1,
+      "driver": {
+        "variable": "headwind",
+        "per": 10,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {},
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "advisory",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Headwind \u221210% per 10 kt"
+    },
+    {
+      "name": "eaglet-landing-ground-roll-tailwind",
+      "target": "landing/ground-roll",
+      "operation": "fraction",
+      "value": 0.2,
+      "driver": {
+        "variable": "tailwind",
+        "per": 10,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {},
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "advisory",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Tailwind +20% per 10 kt"
+    },
+    {
+      "name": "eaglet-landing-distance-headwind",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": -0.1,
+      "driver": {
+        "variable": "headwind",
+        "per": 10,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {},
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "advisory",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Headwind \u221210% per 10 kt"
+    },
+    {
+      "name": "eaglet-landing-distance-tailwind",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": 0.2,
+      "driver": {
+        "variable": "tailwind",
+        "per": 10,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {},
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "advisory",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Tailwind +20% per 10 kt"
+    },
+    {
+      "name": "eaglet-landing-ground-roll-paved",
+      "target": "landing/ground-roll",
+      "operation": "fraction",
+      "value": 0.1,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "runway-surface": "paved"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "advisory",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Runway surface paved +10%"
+    },
+    {
+      "name": "eaglet-landing-distance-paved",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": 0.1,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": null,
+        "pinned": {}
+      },
+      "stage": 1,
+      "when": {
+        "runway-surface": "paved"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Runway surface paved +10% of landing ground roll"
+    },
+    {
+      "name": "eaglet-landing-ground-roll-held-below-600-kg",
+      "target": "landing/ground-roll",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Weight below 600 kg: upper bound"
+    },
+    {
+      "name": "eaglet-landing-distance-over-obstacle-held-below-600-kg",
+      "target": "landing/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Weight below 600 kg: upper bound"
+    },
+    {
+      "name": "eaglet-landing-speed-obstacle-held-below-600-kg",
+      "target": "landing/speed-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Weight below 600 kg: upper bound"
+    },
+    {
+      "name": "eaglet-no-flaps-landing-speed-obstacle-held-below-600-kg",
+      "target": "no-flaps-landing-speed-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Weight below 600 kg: upper bound"
+    },
+    {
+      "name": "eaglet-no-flaps-landing-distance-held-below-600-kg",
+      "target": "no-flaps-landing-distance",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "documents": [],
+      "label": "Weight below 600 kg: upper bound",
+      "with_documents": [
+        "eaglet"
+      ]
+    },
+    {
+      "name": "eaglet-go-around-climb-rate-held-below-600-kg",
+      "target": "go-around/climb-rate",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "lower-bound",
+      "sources": [
+        "eaglet PDF p.48 (printed 48)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Weight below 600 kg: lower bound"
+    },
+    {
+      "name": "eaglet-go-around-speed-climb-held-below-600-kg",
+      "target": "go-around/speed-climb",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "eaglet PDF p.48 (printed 48)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Weight below 600 kg: upper bound"
+    },
+    {
+      "name": "eaglet-takeoff-ground-roll-held-below-400-kg",
+      "target": "takeoff/ground-roll",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 400
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Weight below 400 kg: upper bound"
+    },
+    {
+      "name": "eaglet-takeoff-distance-over-obstacle-held-below-400-kg",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 400
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "eaglet PDF p.44 (printed 44)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Weight below 400 kg: upper bound"
+    },
+    {
+      "name": "eaglet-climb-climb-rate-held-below-450-kg",
+      "target": "climb/climb-rate",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 450
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "lower-bound",
+      "sources": [
+        "eaglet PDF p.46 (printed 46)"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Weight below 450 kg: lower bound"
+    },
+    {
+      "name": "eaglet-takeoff-distance-over-obstacle-held-below-600-kg-takeoff-takeoff-performance-weight-takeoff-performance-altitude-272.378-to-438.469",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 3,
+      "when": {},
+      "where": [
+        {
+          "variable": "takeoff-performance-altitude",
+          "operator": ">=",
+          "value": 272.3781
+        },
+        {
+          "variable": "takeoff-performance-altitude",
+          "operator": "<",
+          "value": 438.4685
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600.0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "eaglet PDF p.44 (printed 44), Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Weight below 600 kg: upper bound"
+    },
+    {
+      "name": "eaglet-takeoff-distance-over-obstacle-held-below-450-kg-takeoff-takeoff-performance-weight-takeoff-performance-altitude-558.457-to-560.96",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 3,
+      "when": {},
+      "where": [
+        {
+          "variable": "takeoff-performance-altitude",
+          "operator": ">",
+          "value": 558.4574
+        },
+        {
+          "variable": "takeoff-performance-altitude",
+          "operator": "<=",
+          "value": 560.9598
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 450.0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "eaglet PDF p.44 (printed 44), Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Weight below 450 kg: upper bound"
+    },
+    {
+      "name": "eaglet-takeoff-distance-over-obstacle-held-below-600-kg-takeoff-takeoff-performance-weight-takeoff-performance-altitude-560.96-to-622.721",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 3,
+      "when": {},
+      "where": [
+        {
+          "variable": "takeoff-performance-altitude",
+          "operator": ">",
+          "value": 560.9598
+        },
+        {
+          "variable": "takeoff-performance-altitude",
+          "operator": "<=",
+          "value": 622.7207
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600.0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "eaglet PDF p.44 (printed 44), Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Weight below 600 kg: upper bound"
+    },
+    {
+      "name": "eaglet-takeoff-ground-roll-held-below-600-kg-takeoff-takeoff-performance-ground-roll-takeoff-performance-altitude-272.378-to-438.469",
+      "target": "takeoff/ground-roll",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 3,
+      "when": {},
+      "where": [
+        {
+          "variable": "takeoff-performance-altitude",
+          "operator": ">=",
+          "value": 272.3781
+        },
+        {
+          "variable": "takeoff-performance-altitude",
+          "operator": "<",
+          "value": 438.4685
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600.0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "eaglet PDF p.44 (printed 44), Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Weight below 600 kg: upper bound"
+    },
+    {
+      "name": "eaglet-takeoff-ground-roll-held-below-450-kg-takeoff-takeoff-performance-ground-roll-takeoff-performance-altitude-558.457-to-560.96",
+      "target": "takeoff/ground-roll",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 3,
+      "when": {},
+      "where": [
+        {
+          "variable": "takeoff-performance-altitude",
+          "operator": ">",
+          "value": 558.4574
+        },
+        {
+          "variable": "takeoff-performance-altitude",
+          "operator": "<=",
+          "value": 560.9598
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 450.0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "eaglet PDF p.44 (printed 44), Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Weight below 450 kg: upper bound"
+    },
+    {
+      "name": "eaglet-takeoff-ground-roll-held-below-600-kg-takeoff-takeoff-performance-ground-roll-takeoff-performance-altitude-560.96-to-622.721",
+      "target": "takeoff/ground-roll",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 3,
+      "when": {},
+      "where": [
+        {
+          "variable": "takeoff-performance-altitude",
+          "operator": ">",
+          "value": 560.9598
+        },
+        {
+          "variable": "takeoff-performance-altitude",
+          "operator": "<=",
+          "value": 622.7207
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600.0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "eaglet PDF p.44 (printed 44), Section 4 item 4.6, Takeoff Performance, Fig. 5-4 Takeoff performance"
+      ],
+      "documents": [
+        "eaglet"
+      ],
+      "label": "Weight below 600 kg: upper bound"
+    }
+  ],
+  "combinations": [
+    {
+      "name": "eaglet-no-flaps-landing-distance",
+      "produces": "no-flaps-landing-distance",
+      "of": [
+        "landing/distance-over-obstacle"
+      ],
+      "rule": "product",
+      "coefficient": 1.4,
+      "status": "advisory",
+      "sources": [
+        "eaglet PDF p.45 (printed 45)"
+      ],
+      "label": "1.4 \u00d7 landing distance over obstacle",
+      "documents": [
+        "eaglet"
+      ]
+    }
+  ],
+  "composites": [
+    {
+      "name": "climb/speed-climb-range",
+      "kind": "range",
+      "parts": {
+        "low": "climb/speed-climb-range-low",
+        "high": "climb/speed-climb-range-high"
+      },
+      "label": "Cruise climb speed range"
+    }
+  ],
+  "standard_temperature": {
+    "sea_level": 15,
+    "gradient": -2,
+    "per": 1000,
+    "unit": "degC",
+    "altitude_unit": "ft",
+    "sources": [
+      "eaglet PDF p.8 (printed 8)"
+    ]
+  },
+  "variables": {
+    "altitude": {
+      "role": "input",
+      "units": [
+        "ft"
+      ],
+      "conservative": 1
+    },
+    "balked-landing-speed-full-throttle": {
+      "role": "produced",
+      "units": [
+        "kias"
+      ],
+      "conservative": null
+    },
+    "balked-landing-speed-takeoff-flaps": {
+      "role": "produced",
+      "units": [
+        "kias"
+      ],
+      "conservative": null
+    },
+    "climb-rate-temperature": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "engine-rpm": {
+      "role": "input",
+      "units": [
+        "rpm"
+      ],
+      "conservative": null
+    },
+    "headwind": {
+      "role": "input",
+      "units": [
+        "kt"
+      ],
+      "conservative": -1,
+      "opposes": "tailwind",
+      "derivation": {
+        "rule": "headwind",
+        "of": [
+          "wind-speed",
+          "wind-angle"
+        ]
+      }
+    },
+    "height-above-terrain": {
+      "role": "input",
+      "units": [
+        "ft"
+      ],
+      "conservative": null
+    },
+    "isa-deviation": {
+      "role": "input",
+      "units": [
+        "degC"
+      ],
+      "conservative": 1,
+      "derivation": {
+        "rule": "isa-deviation",
+        "of": [
+          "temperature",
+          "altitude"
+        ]
+      }
+    },
+    "listed-best-angle-climb-speed": {
+      "role": "produced",
+      "units": [
+        "kias"
+      ],
+      "conservative": null
+    },
+    "listed-best-rate-climb-speed": {
+      "role": "produced",
+      "units": [
+        "kias"
+      ],
+      "conservative": null
+    },
+    "no-flaps-landing-distance": {
+      "role": "produced",
+      "units": [],
+      "conservative": null
+    },
+    "no-flaps-landing-speed-obstacle": {
+      "role": "produced",
+      "units": [
+        "kias"
+      ],
+      "conservative": null
+    },
+    "obstacle-height": {
+      "role": "input",
+      "units": [
+        "m"
+      ],
+      "conservative": 1
+    },
+    "runway-heading": {
+      "role": "input",
+      "units": [
+        "deg"
+      ],
+      "conservative": null
+    },
+    "tailwind": {
+      "role": "input",
+      "units": [
+        "kt"
+      ],
+      "conservative": 1,
+      "opposes": "headwind",
+      "derivation": {
+        "rule": "tailwind",
+        "of": [
+          "wind-speed",
+          "wind-angle"
+        ]
+      }
+    },
+    "takeoff-best-angle-climb-speed": {
+      "role": "produced",
+      "units": [
+        "kias"
+      ],
+      "conservative": null
+    },
+    "takeoff-performance-altitude": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "takeoff-performance-weight": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "temperature": {
+      "role": "input",
+      "units": [
+        "degC"
+      ],
+      "conservative": 1,
+      "derivation": {
+        "rule": "temperature",
+        "of": [
+          "isa-deviation",
+          "altitude"
+        ]
+      }
+    },
+    "weight": {
+      "role": "input",
+      "units": [
+        "kg"
+      ],
+      "conservative": 1
+    },
+    "wind-angle": {
+      "role": "input",
+      "units": [
+        "deg"
+      ],
+      "conservative": null,
+      "derivation": {
+        "rule": "relative-angle",
+        "of": [
+          "wind-direction",
+          "runway-heading"
+        ]
+      }
+    },
+    "wind-direction": {
+      "role": "input",
+      "units": [
+        "deg"
+      ],
+      "conservative": null
+    },
+    "wind-speed": {
+      "role": "input",
+      "units": [
+        "kt"
+      ],
+      "conservative": null
+    }
+  }
+}

@@ -1,0 +1,4242 @@
+{
+  "malibu/takeoff-ground-roll-flaps-up/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.047,
+    "max_underprediction": 4.047,
+    "max_overprediction": 4.047,
+    "domain": {
+      "altitude": [
+        0.0,
+        10000.0
+      ],
+      "temperature": [
+        -38.0363,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -38.0363,
+            -21.3736
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            -21.3736,
+            -20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            -20.0,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            20.0,
+            27.9152
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            27.9152,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-ground-roll-flaps-up/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.047,
+    "max_underprediction": 4.047,
+    "max_overprediction": 4.047,
+    "domain": {
+      "takeoff-ground-roll-flaps-up-altitude": [
+        158.4769,
+        320.3569
+      ],
+      "weight": [
+        2800.0,
+        4100.0
+      ]
+    },
+    "bins": {
+      "takeoff-ground-roll-flaps-up-altitude": [
+        {
+          "range": [
+            158.4769,
+            174.6649
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            174.6649,
+            203.5117
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            203.5117,
+            239.4169
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            239.4169,
+            271.7929
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            271.7929,
+            320.3569
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            2800.0,
+            3200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            3200.0,
+            3600.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            3600.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            4000.0,
+            4100.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-ground-roll-flaps-up/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.047,
+    "max_underprediction": 4.047,
+    "max_overprediction": 4.047,
+    "domain": {
+      "takeoff-ground-roll-flaps-up-weight": [
+        158.1785,
+        320.3569
+      ],
+      "headwind": [
+        0.0,
+        15.0
+      ]
+    },
+    "bins": {
+      "takeoff-ground-roll-flaps-up-weight": [
+        {
+          "range": [
+            158.1785,
+            190.406
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            190.406,
+            223.2289
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            223.2289,
+            255.6049
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            255.6049,
+            287.9809
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            287.9809,
+            320.3569
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        },
+        {
+          "range": [
+            10.0,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.047
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-ground-roll-flaps-up/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 50.0,
+    "max_underprediction": 50.0,
+    "max_overprediction": 50.0,
+    "domain": {
+      "takeoff-ground-roll-flaps-up-headwind": [
+        158.1785,
+        320.3569
+      ],
+      "tailwind": [
+        0.0,
+        5.0
+      ]
+    },
+    "bins": {
+      "takeoff-ground-roll-flaps-up-headwind": [
+        {
+          "range": [
+            158.1785,
+            191.29546
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        },
+        {
+          "range": [
+            191.29546,
+            239.4169
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        },
+        {
+          "range": [
+            239.4169,
+            268.84337999999997
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        },
+        {
+          "range": [
+            268.84337999999997,
+            295.19818000000004
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        },
+        {
+          "range": [
+            295.19818000000004,
+            320.3569
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-ground-roll-flaps-20/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.0688,
+    "max_underprediction": 4.0688,
+    "max_overprediction": 4.0688,
+    "domain": {
+      "altitude": [
+        0.0,
+        10000.0
+      ],
+      "temperature": [
+        -36.9981,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -36.9981,
+            -26.2927
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            -26.2927,
+            -20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            -20.0,
+            20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            20.0,
+            24.1438
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            24.1438,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-ground-roll-flaps-20/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.0688,
+    "max_underprediction": 4.0688,
+    "max_overprediction": 4.0688,
+    "domain": {
+      "takeoff-ground-roll-flaps-20-altitude": [
+        106.627,
+        318.2042
+      ],
+      "weight": [
+        2800.0,
+        4100.0
+      ]
+    },
+    "bins": {
+      "takeoff-ground-roll-flaps-20-altitude": [
+        {
+          "range": [
+            106.627,
+            139.1774
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            139.1774,
+            172.1491
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            172.1491,
+            220.5532
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            220.5532,
+            269.3787
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            269.3787,
+            318.2042
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            2800.0,
+            3200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            3200.0,
+            3600.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            3600.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            4000.0,
+            4100.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-ground-roll-flaps-20/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.0688,
+    "max_underprediction": 4.0688,
+    "max_overprediction": 4.0688,
+    "domain": {
+      "takeoff-ground-roll-flaps-20-weight": [
+        106.627,
+        318.2042
+      ],
+      "headwind": [
+        0.0,
+        15.0
+      ]
+    },
+    "bins": {
+      "takeoff-ground-roll-flaps-20-weight": [
+        {
+          "range": [
+            106.627,
+            139.1774
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            139.1774,
+            171.58538000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            171.58538000000001,
+            204.5038
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            204.5038,
+            253.1035
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            253.1035,
+            318.2042
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            10.0,
+            12.6556
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        },
+        {
+          "range": [
+            12.6556,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0688
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-ground-roll-flaps-20/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 25.0,
+    "max_underprediction": 25.0,
+    "max_overprediction": 25.0,
+    "domain": {
+      "takeoff-ground-roll-flaps-20-headwind": [
+        106.627,
+        318.2042
+      ],
+      "tailwind": [
+        0.0,
+        5.0
+      ]
+    },
+    "bins": {
+      "takeoff-ground-roll-flaps-20-headwind": [
+        {
+          "range": [
+            106.627,
+            171.7277
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            171.7277,
+            220.5532
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            220.5532,
+            253.1035
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            253.1035,
+            291.9725400000001
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            291.9725400000001,
+            318.2042
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            1.5284
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            1.5284,
+            3.7681
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            3.7681,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-distance-flaps-up/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.0487,
+    "max_underprediction": 4.0487,
+    "max_overprediction": 4.0487,
+    "domain": {
+      "altitude": [
+        0.0,
+        10000.0
+      ],
+      "temperature": [
+        -38.565,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -38.565,
+            -22.7611
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            -22.7611,
+            -10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            -10.0,
+            11.618139999999988
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            11.618139999999988,
+            21.6645
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            21.6645,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-distance-flaps-up/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.0487,
+    "max_underprediction": 4.0487,
+    "max_overprediction": 4.0487,
+    "domain": {
+      "takeoff-distance-flaps-up-altitude": [
+        131.6296,
+        342.4286
+      ],
+      "weight": [
+        2800.0,
+        4100.0
+      ]
+    },
+    "bins": {
+      "takeoff-distance-flaps-up-altitude": [
+        {
+          "range": [
+            131.6296,
+            149.58884
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            149.58884,
+            180.4788
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            180.4788,
+            229.0637
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            229.0637,
+            261.4537
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            261.4537,
+            342.4286
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            2800.0,
+            3041.7503
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            3041.7503,
+            3200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            3200.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            4000.0,
+            4054.7092
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            4054.7092,
+            4100.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-distance-flaps-up/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.0487,
+    "max_underprediction": 4.0487,
+    "max_overprediction": 4.0487,
+    "domain": {
+      "takeoff-distance-flaps-up-weight": [
+        131.5865,
+        342.4286
+      ],
+      "headwind": [
+        0.0,
+        15.0
+      ]
+    },
+    "bins": {
+      "takeoff-distance-flaps-up-weight": [
+        {
+          "range": [
+            131.5865,
+            160.69744000000003
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            160.69744000000003,
+            196.50538
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            196.50538,
+            235.61075999999997
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            235.61075999999997,
+            280.83074000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            280.83074000000005,
+            342.4286
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            5.0,
+            6.756
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            6.756,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        },
+        {
+          "range": [
+            10.0,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0487
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-distance-flaps-up/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 50.0,
+    "max_underprediction": 50.0,
+    "max_overprediction": 50.0,
+    "domain": {
+      "takeoff-distance-flaps-up-headwind": [
+        131.6308,
+        342.4286
+      ],
+      "tailwind": [
+        0.0,
+        5.0
+      ]
+    },
+    "bins": {
+      "takeoff-distance-flaps-up-headwind": [
+        {
+          "range": [
+            131.6308,
+            197.66084
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        },
+        {
+          "range": [
+            197.66084,
+            230.7023
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        },
+        {
+          "range": [
+            230.7023,
+            271.69485999999995
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        },
+        {
+          "range": [
+            271.69485999999995,
+            310.0387
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        },
+        {
+          "range": [
+            310.0387,
+            342.4286
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-distance-flaps-20/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 3.9073,
+    "max_underprediction": 3.9073,
+    "max_overprediction": 3.9073,
+    "domain": {
+      "altitude": [
+        0.0,
+        10000.0
+      ],
+      "temperature": [
+        -33.1735,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -33.1735,
+            -24.0992
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            -24.0992,
+            -10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            -10.0,
+            17.0404
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            17.0404,
+            26.0508
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            26.0508,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-distance-flaps-20/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 3.9073,
+    "max_underprediction": 3.9073,
+    "max_overprediction": 3.9073,
+    "domain": {
+      "takeoff-distance-flaps-20-altitude": [
+        119.1002,
+        306.6484
+      ],
+      "weight": [
+        2800.0,
+        4100.0
+      ]
+    },
+    "bins": {
+      "takeoff-distance-flaps-20-altitude": [
+        {
+          "range": [
+            119.1002,
+            150.3582
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            150.3582,
+            181.6163
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            181.6163,
+            228.3818
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            228.3818,
+            259.2964
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            259.2964,
+            306.6484
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            2800.0,
+            3200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            3200.0,
+            3440.4043
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            3440.4043,
+            3600.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            3600.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            4000.0,
+            4100.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-distance-flaps-20/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 3.9073,
+    "max_underprediction": 3.9073,
+    "max_overprediction": 3.9073,
+    "domain": {
+      "takeoff-distance-flaps-20-weight": [
+        119.1002,
+        306.6484
+      ],
+      "headwind": [
+        0.0,
+        15.0
+      ]
+    },
+    "bins": {
+      "takeoff-distance-flaps-20-weight": [
+        {
+          "range": [
+            119.1002,
+            166.0441
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            166.0441,
+            197.6751
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            197.6751,
+            228.5033
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            228.5033,
+            266.3126600000001
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            266.3126600000001,
+            306.6484
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            10.0,
+            13.5314
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        },
+        {
+          "range": [
+            13.5314,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.9073
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-distance-flaps-20/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 50.0,
+    "max_underprediction": 50.0,
+    "max_overprediction": 50.0,
+    "domain": {
+      "takeoff-distance-flaps-20-headwind": [
+        119.1002,
+        306.6484
+      ],
+      "tailwind": [
+        0.0,
+        5.0
+      ]
+    },
+    "bins": {
+      "takeoff-distance-flaps-20-headwind": [
+        {
+          "range": [
+            119.1002,
+            169.5795
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        },
+        {
+          "range": [
+            169.5795,
+            198.1079
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        },
+        {
+          "range": [
+            198.1079,
+            244.1323
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        },
+        {
+          "range": [
+            244.1323,
+            275.3903
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        },
+        {
+          "range": [
+            275.3903,
+            306.6484
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 50.0
+        }
+      ]
+    }
+  },
+  "malibu/climb-rate/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.0441,
+    "max_underprediction": 4.0441,
+    "max_overprediction": 4.0441,
+    "domain": {
+      "altitude": [
+        0.0,
+        25000.0
+      ],
+      "temperature": [
+        -60.0,
+        46.4612
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0441
+        },
+        {
+          "range": [
+            6000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0441
+        },
+        {
+          "range": [
+            10000.0,
+            16000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0441
+        },
+        {
+          "range": [
+            16000.0,
+            20800.00000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0441
+        },
+        {
+          "range": [
+            20800.00000000001,
+            25000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0441
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -60.0,
+            -33.0811
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0441
+        },
+        {
+          "range": [
+            -33.0811,
+            -20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0441
+        },
+        {
+          "range": [
+            -20.0,
+            0.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0441
+        },
+        {
+          "range": [
+            0.0,
+            15.7594
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0441
+        },
+        {
+          "range": [
+            15.7594,
+            46.4612
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0441
+        }
+      ]
+    }
+  },
+  "malibu/climb-rate/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 25.0,
+    "max_underprediction": 25.0,
+    "max_overprediction": 25.0,
+    "domain": {
+      "climb-rate-altitude": [
+        120.6798,
+        348.6906
+      ],
+      "weight": [
+        3500.0,
+        4100.0
+      ]
+    },
+    "bins": {
+      "climb-rate-altitude": [
+        {
+          "range": [
+            120.6798,
+            161.82774
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            161.82774,
+            198.26432
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            198.26432,
+            243.81001999999995
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            243.81001999999995,
+            307.57396000000006
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            307.57396000000006,
+            348.6906
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            3500.0,
+            3700.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            3700.0000000000005,
+            3900.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            3900.000000000001,
+            4100.0
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        }
+      ]
+    }
+  },
+  "malibu/climb-profile-maximum-continuous-power/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.0286,
+    "max_underprediction": 4.0286,
+    "max_overprediction": 4.0286,
+    "domain": {
+      "altitude": [
+        0.0,
+        25000.0
+      ],
+      "temperature": [
+        -60.0,
+        50.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0286
+        },
+        {
+          "range": [
+            4000.0,
+            9200.000000000016
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0286
+        },
+        {
+          "range": [
+            9200.000000000016,
+            14000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0286
+        },
+        {
+          "range": [
+            14000.0,
+            20000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0286
+        },
+        {
+          "range": [
+            20000.0,
+            25000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0286
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -60.0,
+            -38.1032
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0286
+        },
+        {
+          "range": [
+            -38.1032,
+            -24.8065
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0286
+        },
+        {
+          "range": [
+            -24.8065,
+            0.14252000000000203
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0286
+        },
+        {
+          "range": [
+            0.14252000000000203,
+            17.802
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0286
+        },
+        {
+          "range": [
+            17.802,
+            50.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0286
+        }
+      ]
+    }
+  },
+  "malibu/climb-profile-maximum-continuous-power/fuel": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.25,
+    "max_underprediction": 1.25,
+    "max_overprediction": 1.25,
+    "domain": {
+      "climb-profile-maximum-continuous-power-altitude": [
+        113.8969,
+        321.069
+      ]
+    },
+    "bins": {
+      "climb-profile-maximum-continuous-power-altitude": [
+        {
+          "range": [
+            113.8969,
+            146.36556000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            146.36556000000002,
+            195.12002
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            195.12002,
+            243.87446
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            243.87446,
+            292.62888
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            292.62888,
+            321.069
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        }
+      ]
+    }
+  },
+  "malibu/climb-profile-maximum-continuous-power/time": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.25,
+    "max_underprediction": 1.25,
+    "max_overprediction": 1.25,
+    "domain": {
+      "climb-profile-maximum-continuous-power-altitude": [
+        114.1004,
+        321.0408
+      ]
+    },
+    "bins": {
+      "climb-profile-maximum-continuous-power-altitude": [
+        {
+          "range": [
+            114.1004,
+            146.53668
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            146.53668,
+            195.23548000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            195.23548000000002,
+            243.93434
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            243.93434,
+            292.63312
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            292.63312,
+            321.0408
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        }
+      ]
+    }
+  },
+  "malibu/climb-profile-maximum-continuous-power/distance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.25,
+    "max_underprediction": 1.25,
+    "max_overprediction": 1.25,
+    "domain": {
+      "climb-profile-maximum-continuous-power-altitude": [
+        114.2933,
+        321.0212
+      ]
+    },
+    "bins": {
+      "climb-profile-maximum-continuous-power-altitude": [
+        {
+          "range": [
+            114.2933,
+            134.53784
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            134.53784,
+            183.18568
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            183.18568,
+            235.88752
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            235.88752,
+            288.5893
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            288.5893,
+            321.0212
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        }
+      ]
+    }
+  },
+  "malibu/climb-profile-cruise-climb/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 3.7847,
+    "max_underprediction": 3.7847,
+    "max_overprediction": 3.7847,
+    "domain": {
+      "altitude": [
+        0.0,
+        25000.0
+      ],
+      "temperature": [
+        -60.0,
+        47.6215
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            3200.0000000000027
+          ],
+          "rmse": 0.0,
+          "max_error": 3.7847
+        },
+        {
+          "range": [
+            3200.0000000000027,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.7847
+        },
+        {
+          "range": [
+            8000.0,
+            14000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.7847
+        },
+        {
+          "range": [
+            14000.0,
+            20000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.7847
+        },
+        {
+          "range": [
+            20000.0,
+            25000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.7847
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -60.0,
+            -37.7244
+          ],
+          "rmse": 0.0,
+          "max_error": 3.7847
+        },
+        {
+          "range": [
+            -37.7244,
+            -24.7311
+          ],
+          "rmse": 0.0,
+          "max_error": 3.7847
+        },
+        {
+          "range": [
+            -24.7311,
+            0.0
+          ],
+          "rmse": 0.0,
+          "max_error": 3.7847
+        },
+        {
+          "range": [
+            0.0,
+            16.18636000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 3.7847
+        },
+        {
+          "range": [
+            16.18636000000001,
+            47.6215
+          ],
+          "rmse": 0.0,
+          "max_error": 3.7847
+        }
+      ]
+    }
+  },
+  "malibu/climb-profile-cruise-climb/fuel": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 2.5,
+    "max_underprediction": 2.5,
+    "max_overprediction": 2.5,
+    "domain": {
+      "climb-profile-cruise-climb-altitude": [
+        153.5618,
+        349.0423
+      ]
+    },
+    "bins": {
+      "climb-profile-cruise-climb-altitude": [
+        {
+          "range": [
+            153.5618,
+            188.01785999999998
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            188.01785999999998,
+            237.8588
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            237.8588,
+            287.69968
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            287.69968,
+            337.24456000000004
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            337.24456000000004,
+            349.0423
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ]
+    }
+  },
+  "malibu/climb-profile-cruise-climb/time": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 2.5,
+    "max_underprediction": 2.5,
+    "max_overprediction": 2.5,
+    "domain": {
+      "climb-profile-cruise-climb-altitude": [
+        153.5266,
+        349.0322
+      ]
+    },
+    "bins": {
+      "climb-profile-cruise-climb-altitude": [
+        {
+          "range": [
+            153.5266,
+            187.98666
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            187.98666,
+            237.83411999999998
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            237.83411999999998,
+            287.68158
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            287.68158,
+            337.23694
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            337.23694,
+            349.0322
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ]
+    }
+  },
+  "malibu/climb-profile-cruise-climb/distance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 2.5,
+    "max_underprediction": 2.5,
+    "max_overprediction": 2.5,
+    "domain": {
+      "climb-profile-cruise-climb-altitude": [
+        153.3934,
+        348.562
+      ]
+    },
+    "bins": {
+      "climb-profile-cruise-climb-altitude": [
+        {
+          "range": [
+            153.3934,
+            184.03202
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            184.03202,
+            230.06732000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            230.06732000000002,
+            276.10258
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            276.10258,
+            322.13794
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            322.13794,
+            348.562
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ]
+    }
+  },
+  "malibu/balked-landing-climb/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.0744,
+    "max_underprediction": 4.0744,
+    "max_overprediction": 4.0744,
+    "domain": {
+      "altitude": [
+        0.0,
+        18000.0
+      ],
+      "temperature": [
+        -49.8765,
+        46.4162
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0744
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0744
+        },
+        {
+          "range": [
+            6000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0744
+        },
+        {
+          "range": [
+            10000.0,
+            14000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0744
+        },
+        {
+          "range": [
+            14000.0,
+            18000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0744
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -49.8765,
+            -27.8742
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0744
+        },
+        {
+          "range": [
+            -27.8742,
+            -15.7843
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0744
+        },
+        {
+          "range": [
+            -15.7843,
+            7.6017
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0744
+        },
+        {
+          "range": [
+            7.6017,
+            27.1429
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0744
+        },
+        {
+          "range": [
+            27.1429,
+            46.4162
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0744
+        }
+      ]
+    }
+  },
+  "malibu/balked-landing-climb/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 12.5,
+    "max_underprediction": 12.5,
+    "max_overprediction": 12.5,
+    "domain": {
+      "balked-landing-climb-altitude": [
+        108.3036,
+        305.5992
+      ],
+      "weight": [
+        3000.0,
+        3900.0
+      ]
+    },
+    "bins": {
+      "balked-landing-climb-altitude": [
+        {
+          "range": [
+            108.3036,
+            127.9383
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        },
+        {
+          "range": [
+            127.9383,
+            186.8423
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        },
+        {
+          "range": [
+            186.8423,
+            226.1117
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        },
+        {
+          "range": [
+            226.1117,
+            285.0157
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        },
+        {
+          "range": [
+            285.0157,
+            305.5992
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            3000.0,
+            3225.0
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        },
+        {
+          "range": [
+            3225.0,
+            3450.0
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        },
+        {
+          "range": [
+            3450.0,
+            3675.0
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        },
+        {
+          "range": [
+            3675.0,
+            3900.0
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        }
+      ]
+    }
+  },
+  "malibu/landing-distance/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.2205,
+    "max_underprediction": 4.2205,
+    "max_overprediction": 4.2205,
+    "domain": {
+      "altitude": [
+        0.0,
+        10000.0
+      ],
+      "temperature": [
+        -39.0689,
+        38.0947
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -39.0689,
+            -25.4779
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            -25.4779,
+            -20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            -20.0,
+            15.7903
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            15.7903,
+            22.9041
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            22.9041,
+            38.0947
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        }
+      ]
+    }
+  },
+  "malibu/landing-distance/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.2205,
+    "max_underprediction": 4.2205,
+    "max_overprediction": 4.2205,
+    "domain": {
+      "landing-distance-altitude": [
+        178.6627,
+        347.4808
+      ],
+      "weight": [
+        2600.0,
+        3900.0
+      ]
+    },
+    "bins": {
+      "landing-distance-altitude": [
+        {
+          "range": [
+            178.6627,
+            208.8891
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            208.8891,
+            229.3081
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            229.3081,
+            263.0717
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            263.0717,
+            296.8354
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            296.8354,
+            347.4808
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            2600.0,
+            2833.5812
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            2833.5812,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            3000.0,
+            3400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            3400.0,
+            3900.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        }
+      ]
+    }
+  },
+  "malibu/landing-distance/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.2205,
+    "max_underprediction": 4.2205,
+    "max_overprediction": 4.2205,
+    "domain": {
+      "landing-distance-weight": [
+        178.6627,
+        347.4808
+      ],
+      "headwind": [
+        0.0,
+        15.0
+      ]
+    },
+    "bins": {
+      "landing-distance-weight": [
+        {
+          "range": [
+            178.6627,
+            211.5374
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            211.5374,
+            236.02910000000003
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            236.02910000000003,
+            263.2722
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            263.2722,
+            297.29996
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            297.29996,
+            347.4808
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        },
+        {
+          "range": [
+            10.0,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.2205
+        }
+      ]
+    }
+  },
+  "malibu/landing-distance/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 25.0,
+    "max_underprediction": 25.0,
+    "max_overprediction": 25.0,
+    "domain": {
+      "landing-distance-headwind": [
+        178.6627,
+        347.5733
+      ],
+      "tailwind": [
+        0.0,
+        5.0
+      ]
+    },
+    "bins": {
+      "landing-distance-headwind": [
+        {
+          "range": [
+            178.6627,
+            246.1899
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            246.1899,
+            283.5326
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            283.5326,
+            315.8112
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            315.8112,
+            346.90844
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            346.90844,
+            347.5733
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            1.1565
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            1.1565,
+            3.0613
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            3.0613,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        }
+      ]
+    }
+  },
+  "malibu/landing-ground-roll/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.0462,
+    "max_underprediction": 4.0462,
+    "max_overprediction": 4.0462,
+    "domain": {
+      "altitude": [
+        0.0,
+        10000.0
+      ],
+      "temperature": [
+        -39.5044,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            8000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -39.5044,
+            -26.4842
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            -26.4842,
+            -20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            -20.0,
+            17.7501
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            17.7501,
+            25.2526
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            25.2526,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        }
+      ]
+    }
+  },
+  "malibu/landing-ground-roll/weight": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.0462,
+    "max_underprediction": 4.0462,
+    "max_overprediction": 4.0462,
+    "domain": {
+      "landing-ground-roll-altitude": [
+        126.2999,
+        288.1472
+      ],
+      "weight": [
+        2600.0,
+        3900.0
+      ]
+    },
+    "bins": {
+      "landing-ground-roll-altitude": [
+        {
+          "range": [
+            126.2999,
+            142.4847
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            142.4847,
+            174.8541
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            174.8541,
+            209.0057
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            209.0057,
+            236.1584
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            236.1584,
+            288.1472
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        }
+      ],
+      "weight": [
+        {
+          "range": [
+            2600.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            3000.0,
+            3400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            3400.0,
+            3800.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            3800.0,
+            3900.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        }
+      ]
+    }
+  },
+  "malibu/landing-ground-roll/headwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.0462,
+    "max_underprediction": 4.0462,
+    "max_overprediction": 4.0462,
+    "domain": {
+      "landing-ground-roll-weight": [
+        126.2999,
+        288.1472
+      ],
+      "headwind": [
+        0.0,
+        15.0
+      ]
+    },
+    "bins": {
+      "landing-ground-roll-weight": [
+        {
+          "range": [
+            126.2999,
+            159.0907
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            159.0907,
+            191.0388
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            191.0388,
+            223.4083
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            223.4083,
+            255.7778
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            255.7778,
+            288.1472
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        }
+      ],
+      "headwind": [
+        {
+          "range": [
+            0.0,
+            0.9254
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            0.9254,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            5.0,
+            10.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        },
+        {
+          "range": [
+            10.0,
+            15.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0462
+        }
+      ]
+    }
+  },
+  "malibu/landing-ground-roll/tailwind": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 25.0,
+    "max_underprediction": 25.0,
+    "max_overprediction": 25.0,
+    "domain": {
+      "landing-ground-roll-headwind": [
+        126.2999,
+        288.1472
+      ],
+      "tailwind": [
+        0.0,
+        5.0
+      ]
+    },
+    "bins": {
+      "landing-ground-roll-headwind": [
+        {
+          "range": [
+            126.2999,
+            160.7503
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            160.7503,
+            191.6941
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            191.6941,
+            192.2674
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            192.2674,
+            255.7778
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            255.7778,
+            288.1472
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        }
+      ],
+      "tailwind": [
+        {
+          "range": [
+            0.0,
+            3.75
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            3.75,
+            4.375
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        },
+        {
+          "range": [
+            4.375,
+            5.0
+          ],
+          "rmse": 0.0,
+          "max_error": 25.0
+        }
+      ]
+    }
+  },
+  "malibu/takeoff-speeds-flaps-up/liftoff": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/takeoff-speeds-flaps-20/liftoff": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/takeoff-speeds-flaps-up/obstacle": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/takeoff-speeds-flaps-20/obstacle": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/climb-speeds-maximum-continuous-power/climb": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/climb-speeds-cruise-climb/climb-low": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/climb-speeds-cruise-climb/climb-high": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/climb-speeds-balked-landing/climb": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/landing-speeds-flaps-36/approach": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/climb-speeds-maximum-continuous-power/best-angle": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/landing-speeds-normal-technique/approach": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/climb-speeds-icing-conditions/climb": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/cruise/manifold pressure": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "engine-rpm": [
+        2200.0,
+        2500.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            58.333333333333336
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            58.333333333333336,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            65.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "engine-rpm": [
+        {
+          "range": [
+            2200.0,
+            2300.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2300.0,
+            2400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2400.0,
+            2425.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2425.0,
+            2500.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "malibu/cruise/fuel flow": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            61.666666666666664
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            61.666666666666664,
+            68.33333333333333
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            68.33333333333333,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "malibu/cruise/holding/manifold pressure": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/cruise/holding/engine rpm": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/cruise/holding/fuel flow": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/cruise/true airspeed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 2.5,
+    "max_underprediction": 2.5,
+    "max_overprediction": 2.5,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "altitude": [
+        0.0,
+        25000.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            61.66666666666668
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            61.66666666666668,
+            68.33333333333336
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            68.33333333333336,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ],
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            5000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            10000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            15000.0,
+            20000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            20000.0,
+            25000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ]
+    }
+  },
+  "malibu/cruise/maximum continuous/true airspeed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 2.5,
+    "max_underprediction": 2.5,
+    "max_overprediction": 2.5,
+    "domain": {
+      "altitude": [
+        0.0,
+        25000.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            5000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            10000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            15000.0,
+            20000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        },
+        {
+          "range": [
+            20000.0,
+            25000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.5
+        }
+      ]
+    }
+  },
+  "malibu/cruise/range": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 12.5,
+    "max_underprediction": 12.5,
+    "max_overprediction": 12.5,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "altitude": [
+        0.0,
+        25000.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            61.66666666666668
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        },
+        {
+          "range": [
+            61.66666666666668,
+            68.33333333333336
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        },
+        {
+          "range": [
+            68.33333333333336,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        }
+      ],
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        },
+        {
+          "range": [
+            5000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        },
+        {
+          "range": [
+            10000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        },
+        {
+          "range": [
+            15000.0,
+            20000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        },
+        {
+          "range": [
+            20000.0,
+            25000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 12.5
+        }
+      ]
+    }
+  },
+  "malibu/cruise/endurance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.125,
+    "max_underprediction": 0.125,
+    "max_overprediction": 0.125,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "altitude": [
+        0.0,
+        25000.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            61.66666666666668
+          ],
+          "rmse": 0.0,
+          "max_error": 0.125
+        },
+        {
+          "range": [
+            61.66666666666668,
+            68.33333333333336
+          ],
+          "rmse": 0.0,
+          "max_error": 0.125
+        },
+        {
+          "range": [
+            68.33333333333336,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.125
+        }
+      ],
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            5000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.125
+        },
+        {
+          "range": [
+            5000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.125
+        },
+        {
+          "range": [
+            10000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.125
+        },
+        {
+          "range": [
+            15000.0,
+            20000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.125
+        },
+        {
+          "range": [
+            20000.0,
+            25000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.125
+        }
+      ]
+    }
+  },
+  "malibu/descent-profile/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.0452,
+    "max_underprediction": 4.0452,
+    "max_overprediction": 4.0452,
+    "domain": {
+      "altitude": [
+        0.0,
+        25000.0
+      ],
+      "temperature": [
+        -60.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0452
+        },
+        {
+          "range": [
+            4000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0452
+        },
+        {
+          "range": [
+            10000.0,
+            14000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0452
+        },
+        {
+          "range": [
+            14000.0,
+            20000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0452
+        },
+        {
+          "range": [
+            20000.0,
+            25000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0452
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -60.0,
+            -38.6674
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0452
+        },
+        {
+          "range": [
+            -38.6674,
+            -20.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0452
+        },
+        {
+          "range": [
+            -20.0,
+            2.9889
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0452
+        },
+        {
+          "range": [
+            2.9889,
+            16.5836
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0452
+        },
+        {
+          "range": [
+            16.5836,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0452
+        }
+      ]
+    }
+  },
+  "malibu/descent/fuel": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.25,
+    "max_underprediction": 1.25,
+    "max_overprediction": 1.25,
+    "domain": {
+      "descent-profile-altitude": [
+        119.872,
+        322.8396
+      ]
+    },
+    "bins": {
+      "descent-profile-altitude": [
+        {
+          "range": [
+            119.872,
+            164.65982
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            164.65982,
+            209.44764
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            209.44764,
+            254.23546
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            254.23546,
+            299.02328
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            299.02328,
+            322.8396
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        }
+      ]
+    }
+  },
+  "malibu/descent/time": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.25,
+    "max_underprediction": 1.25,
+    "max_overprediction": 1.25,
+    "domain": {
+      "descent-profile-altitude": [
+        120.1088,
+        322.8396
+      ]
+    },
+    "bins": {
+      "descent-profile-altitude": [
+        {
+          "range": [
+            120.1088,
+            164.83172
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            164.83172,
+            209.55464
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            209.55464,
+            254.27756
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            254.27756,
+            299.00048
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            299.00048,
+            322.8396
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        }
+      ]
+    }
+  },
+  "malibu/descent/distance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.25,
+    "max_underprediction": 1.25,
+    "max_overprediction": 1.25,
+    "domain": {
+      "descent-profile-altitude": [
+        124.4686,
+        322.8396
+      ]
+    },
+    "bins": {
+      "descent-profile-altitude": [
+        {
+          "range": [
+            124.4686,
+            168.20120000000003
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            168.20120000000003,
+            211.93385999999998
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            211.93385999999998,
+            255.66644
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            255.66644,
+            299.39902
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            299.39902,
+            322.8396
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        }
+      ]
+    }
+  },
+  "malibu/glide/altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 4.0248,
+    "max_underprediction": 4.0248,
+    "max_overprediction": 4.0248,
+    "domain": {
+      "altitude": [
+        0.0,
+        25000.0
+      ],
+      "temperature": [
+        -60.0,
+        40.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0248
+        },
+        {
+          "range": [
+            4000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0248
+        },
+        {
+          "range": [
+            10000.0,
+            14000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0248
+        },
+        {
+          "range": [
+            14000.0,
+            20000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0248
+        },
+        {
+          "range": [
+            20000.0,
+            25000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0248
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -60.0,
+            -35.3288
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0248
+        },
+        {
+          "range": [
+            -35.3288,
+            -20.9377
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0248
+        },
+        {
+          "range": [
+            -20.9377,
+            0.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0248
+        },
+        {
+          "range": [
+            0.0,
+            15.3703
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0248
+        },
+        {
+          "range": [
+            15.3703,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 4.0248
+        }
+      ]
+    }
+  },
+  "malibu/descent/glide time": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.25,
+    "max_underprediction": 1.25,
+    "max_overprediction": 1.25,
+    "domain": {
+      "glide-altitude": [
+        137.2483,
+        339.3101
+      ]
+    },
+    "bins": {
+      "glide-altitude": [
+        {
+          "range": [
+            137.2483,
+            181.77586000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            181.77586000000002,
+            226.30338
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            226.30338,
+            270.83088
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            270.83088,
+            315.35844000000003
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            315.35844000000003,
+            339.3101
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        }
+      ]
+    }
+  },
+  "malibu/descent/glide distance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.25,
+    "max_underprediction": 1.25,
+    "max_overprediction": 1.25,
+    "domain": {
+      "glide-altitude": [
+        137.1803,
+        339.3101
+      ]
+    },
+    "bins": {
+      "glide-altitude": [
+        {
+          "range": [
+            137.1803,
+            181.70589999999999
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            181.70589999999999,
+            226.23160000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            226.23160000000001,
+            270.7573
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            270.7573,
+            315.283
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        },
+        {
+          "range": [
+            315.283,
+            339.3101
+          ],
+          "rmse": 0.0,
+          "max_error": 1.25
+        }
+      ]
+    }
+  },
+  "malibu/descent/descent speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/descent/best glide speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/descent/emergency descent speed smooth air low": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/descent/emergency descent speed smooth air high": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "malibu/descent/emergency descent speed rough air": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "weight": [
+        2450.0,
+        4100.0
+      ]
+    },
+    "bins": {
+      "weight": [
+        {
+          "range": [
+            2450.0,
+            3275.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            3275.0,
+            4100.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "malibu/climb/start taxi takeoff fuel": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  }
+}

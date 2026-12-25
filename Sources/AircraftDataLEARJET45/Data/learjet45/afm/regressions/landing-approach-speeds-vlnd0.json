@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "name": "landing-approach-speeds-vlnd0",
+  "type": "polynomial",
+  "variables": [
+    "altitude",
+    "weight"
+  ],
+  "uncertainty_key": "afm/landing/approach speeds/vlnd0",
+  "equation": {
+    "intercept": 36.093010788667286,
+    "terms": [
+      {
+        "coefficient": -0.00022879334623830162,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": 0.007391130324171129,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 3.883313345161887e-08,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": 3.783690609228998e-09,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": -1.1572900176429901e-07,
+        "powers": [
+          0,
+          2
+        ]
+      }
+    ]
+  }
+}

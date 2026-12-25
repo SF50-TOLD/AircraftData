@@ -1,0 +1,2240 @@
+{
+  "cherokee-archer/altitude conversion/density altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 100.0,
+    "max_underprediction": 100.0,
+    "max_overprediction": 100.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        16000.0
+      ],
+      "temperature": [
+        -40.0,
+        100.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            8000.0,
+            12000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            12000.0,
+            14000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            14000.0,
+            16000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -10.7702
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            -10.7702,
+            21.1442
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            21.1442,
+            40.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            40.0,
+            59.750000000000014
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            59.750000000000014,
+            100.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/takeoff/ground roll": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "density-altitude": [
+        0.0,
+        7000.0
+      ]
+    },
+    "bins": {
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            1400.0000000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            1400.0000000000002,
+            2800.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            2800.0000000000005,
+            4200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            4200.0,
+            5600.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            5600.000000000001,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/takeoff/distance over 50 ft": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 10.0,
+    "max_underprediction": 10.0,
+    "max_overprediction": 10.0,
+    "domain": {
+      "density-altitude": [
+        0.0,
+        7000.0
+      ]
+    },
+    "bins": {
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            1400.0000000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            1400.0000000000002,
+            2800.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            2800.0000000000005,
+            4200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            4200.0,
+            5600.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        },
+        {
+          "range": [
+            5600.000000000001,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 10.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/climb/rate of climb full rich": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "density-altitude": [
+        0.0,
+        6000.0
+      ]
+    },
+    "bins": {
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            1200.0000000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            1200.0000000000002,
+            2400.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            2400.0000000000005,
+            3599.9999999999995
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            3599.9999999999995,
+            4800.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            4800.000000000001,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/climb/rate of climb leaned": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "density-altitude": [
+        5000.0,
+        16524.6131
+      ]
+    },
+    "bins": {
+      "density-altitude": [
+        {
+          "range": [
+            5000.0,
+            7400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            7400.0,
+            9800.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            9800.0,
+            12200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            12200.0,
+            14600.000000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            14600.000000000002,
+            16524.6131
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/climb/best rate of climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-archer/climb/best angle of climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-archer/climb/en route climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-archer/takeoff/rotation speed, low end": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-archer/takeoff/rotation speed, high end": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-archer/landing/ground roll": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "density-altitude": [
+        0.0,
+        7000.0
+      ]
+    },
+    "bins": {
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            1400.0000000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            1400.0000000000002,
+            2800.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            2800.0000000000005,
+            4200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            4200.0,
+            5600.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            5600.000000000001,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/landing/distance over 50 ft": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "density-altitude": [
+        0.0,
+        7000.0
+      ]
+    },
+    "bins": {
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            1400.0000000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            1400.0000000000002,
+            2800.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            2800.0000000000005,
+            4200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            4200.0,
+            5600.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            5600.000000000001,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/landing/approach speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-archer/cruise/no reserve/range": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.0,
+    "max_underprediction": 1.0,
+    "max_overprediction": 1.0,
+    "domain": {
+      "percent-power": [
+        60.0,
+        75.0
+      ],
+      "density-altitude": [
+        0.0,
+        7000.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            60.0,
+            66.66666666666669
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            66.66666666666669,
+            71.66666666666669
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            71.66666666666669,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        }
+      ],
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            1000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            3000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            6000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/cruise/45 min reserve/range": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 1.0,
+    "max_underprediction": 1.0,
+    "max_overprediction": 1.0,
+    "domain": {
+      "percent-power": [
+        60.0,
+        75.0
+      ],
+      "density-altitude": [
+        0.0,
+        7000.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            60.0,
+            66.66666666666669
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            66.66666666666669,
+            71.66666666666669
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            71.66666666666669,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        }
+      ],
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            1000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            1000.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            3000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        },
+        {
+          "range": [
+            6000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 1.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/cruise/engine rpm": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "density-altitude": [
+        0.0,
+        11000.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            60.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            60.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            65.0,
+            70.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            70.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ],
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            3600.0000000000014
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            3600.0000000000014,
+            7164.783440000002
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            7164.783440000002,
+            7911.9586
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            7911.9586,
+            9170.3077
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            9170.3077,
+            11000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/cruise/true airspeed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.5,
+    "max_underprediction": 0.5,
+    "max_overprediction": 0.5,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "density-altitude": [
+        0.0,
+        15144.6763
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            60.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            60.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            65.0,
+            70.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            70.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ],
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            4200.000000000003
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            4200.000000000003,
+            9000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            9000.0,
+            10000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            10000.0,
+            12000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            12000.0,
+            15144.6763
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ]
+    }
+  },
+  "cherokee-archer/cruise/full throttle/true airspeed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.5,
+    "max_underprediction": 0.5,
+    "max_overprediction": 0.5,
+    "domain": {
+      "density-altitude": [
+        0.0,
+        16498.0012
+      ]
+    },
+    "bins": {
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            4000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            8000.0,
+            12000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            12000.0,
+            14500.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            14500.0,
+            16498.0012
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ]
+    }
+  },
+  "cherokee-archer/descent/glide distance": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.25,
+    "max_underprediction": 0.25,
+    "max_overprediction": 0.25,
+    "domain": {
+      "height-above-terrain": [
+        0.0,
+        18000.0
+      ]
+    },
+    "bins": {
+      "height-above-terrain": [
+        {
+          "range": [
+            0.0,
+            3600.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.25
+        },
+        {
+          "range": [
+            3600.0,
+            7200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.25
+        },
+        {
+          "range": [
+            7200.0,
+            10799.999999999998
+          ],
+          "rmse": 0.0,
+          "max_error": 0.25
+        },
+        {
+          "range": [
+            10799.999999999998,
+            14400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.25
+        },
+        {
+          "range": [
+            14400.0,
+            18000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.25
+        }
+      ]
+    }
+  },
+  "cherokee-archer/cruise/best power/altitude capability": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "percent-power": [
+        60.0,
+        75.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            60.0,
+            63.333333333333336
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            63.333333333333336,
+            68.33333333333333
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            68.33333333333333,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/cruise/best economy/altitude capability": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "percent-power": [
+        65.0,
+        75.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            65.0,
+            70.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            70.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/cruise/best economy/true airspeed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "percent-power": [
+        65.0,
+        75.0
+      ],
+      "altitude": [
+        9300.0,
+        12600.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            65.0,
+            70.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            70.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "altitude": [
+        {
+          "range": [
+            9300.0,
+            10950.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            10950.0,
+            12600.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/cruise/no reserve/best power/range": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "percent-power": [
+        65.0,
+        75.0
+      ],
+      "altitude": [
+        9300.0,
+        12800.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            65.0,
+            70.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            70.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "altitude": [
+        {
+          "range": [
+            9300.0,
+            11050.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            11050.0,
+            12800.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/cruise/no reserve/best economy/range": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "percent-power": [
+        65.0,
+        75.0
+      ],
+      "altitude": [
+        9300.0,
+        12600.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            65.0,
+            70.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            70.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "altitude": [
+        {
+          "range": [
+            9300.0,
+            10950.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            10950.0,
+            12600.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/cruise/fuel flow": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "percent-power": [
+        60.0,
+        75.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            60.0,
+            66.66666666666667
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            66.66666666666667,
+            71.66666666666667
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            71.66666666666667,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "cherokee-archer/climb/service ceiling": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-archer/climb/absolute ceiling": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-archer/descent/best glide speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-180e/altitude conversion/density altitude": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 100.0,
+    "max_underprediction": 100.0,
+    "max_overprediction": 100.0,
+    "domain": {
+      "altitude": [
+        0.0,
+        16000.0
+      ],
+      "temperature": [
+        -40.0,
+        100.0
+      ]
+    },
+    "bins": {
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            8000.0,
+            12000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            12000.0,
+            14000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            14000.0,
+            16000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        }
+      ],
+      "temperature": [
+        {
+          "range": [
+            -40.0,
+            -10.374999999999996
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            -10.374999999999996,
+            21.6132
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            21.6132,
+            50.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            50.0,
+            60.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            60.0,
+            100.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        }
+      ]
+    }
+  },
+  "cherokee-180e/climb/best rate of climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-180e/climb/best angle of climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-180e/climb/en route climb speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-180e/takeoff/rotation speed, low end": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-180e/takeoff/rotation speed, high end": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-180e/landing/ground roll": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "density-altitude": [
+        0.0,
+        7000.0
+      ]
+    },
+    "bins": {
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            1400.0000000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            1400.0000000000002,
+            2800.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            2800.0000000000005,
+            4200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            4200.0,
+            5600.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            5600.000000000001,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "cherokee-180e/landing/distance over 50 ft": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "density-altitude": [
+        0.0,
+        7000.0
+      ]
+    },
+    "bins": {
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            1400.0000000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            1400.0000000000002,
+            2800.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            2800.0000000000005,
+            4200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            4200.0,
+            5600.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            5600.000000000001,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "cherokee-180e/cruise/engine rpm": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "density-altitude": [
+        0.0,
+        11000.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            60.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            60.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            65.0,
+            70.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            70.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ],
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            496.5212
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            496.5212,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            4000.0,
+            8062.5
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            8062.5,
+            9075.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            9075.0,
+            11000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "cherokee-180e/cruise/true airspeed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.5,
+    "max_underprediction": 0.5,
+    "max_overprediction": 0.5,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "density-altitude": [
+        0.0,
+        13375.1522
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            60.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            60.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            65.0,
+            70.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            70.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ],
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            4000.0,
+            7793.1105
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            7793.1105,
+            9000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            9000.0,
+            10800.5785
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            10800.5785,
+            13375.1522
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ]
+    }
+  },
+  "cherokee-180e/cruise/full throttle/true airspeed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.5,
+    "max_underprediction": 0.5,
+    "max_overprediction": 0.5,
+    "domain": {
+      "density-altitude": [
+        0.0,
+        13363.9389
+      ]
+    },
+    "bins": {
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            2800.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            2800.0000000000005,
+            5600.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            5600.000000000001,
+            8400.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            8400.0,
+            11200.000000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        },
+        {
+          "range": [
+            11200.000000000002,
+            13363.9389
+          ],
+          "rmse": 0.0,
+          "max_error": 0.5
+        }
+      ]
+    }
+  },
+  "cherokee-180e/cruise/fuel flow": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            59.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            59.0,
+            63.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            63.0,
+            67.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            67.0,
+            71.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            71.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  },
+  "cherokee-180e/climb/service ceiling": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-180e/climb/absolute ceiling": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-180e/descent/best glide speed": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
+  "cherokee-180e/takeoff/ground run": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "density-altitude": [
+        0.0,
+        7000.0
+      ]
+    },
+    "bins": {
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            1400.0000000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            1400.0000000000002,
+            2800.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            2800.0000000000005,
+            4200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            4200.0,
+            5600.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            5600.000000000001,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "cherokee-180e/takeoff/distance over 50 ft barrier": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "density-altitude": [
+        0.0,
+        7000.0
+      ]
+    },
+    "bins": {
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            1400.0000000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            1400.0000000000002,
+            2800.0000000000005
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            2800.0000000000005,
+            4200.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            4200.0,
+            5600.000000000001
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            5600.000000000001,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "cherokee-180e/climb/rate of climb": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 5.0,
+    "max_underprediction": 5.0,
+    "max_overprediction": 5.0,
+    "domain": {
+      "density-altitude": [
+        0.0,
+        15000.0
+      ]
+    },
+    "bins": {
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            3000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            6000.0,
+            9000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            9000.0,
+            12000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        },
+        {
+          "range": [
+            12000.0,
+            15000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 5.0
+        }
+      ]
+    }
+  },
+  "cherokee-180e/cruise/range": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 2.0,
+    "max_underprediction": 2.0,
+    "max_overprediction": 2.0,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ],
+      "density-altitude": [
+        0.0,
+        11000.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            60.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.0
+        },
+        {
+          "range": [
+            60.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.0
+        },
+        {
+          "range": [
+            65.0,
+            70.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.0
+        },
+        {
+          "range": [
+            70.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.0
+        }
+      ],
+      "density-altitude": [
+        {
+          "range": [
+            0.0,
+            3000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.0
+        },
+        {
+          "range": [
+            3000.0,
+            7000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.0
+        },
+        {
+          "range": [
+            7000.0,
+            7500.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.0
+        },
+        {
+          "range": [
+            7500.0,
+            8600.000000000002
+          ],
+          "rmse": 0.0,
+          "max_error": 2.0
+        },
+        {
+          "range": [
+            8600.000000000002,
+            11000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 2.0
+        }
+      ]
+    }
+  },
+  "cherokee-180e/cruise/altitude capability": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 100.0,
+    "max_underprediction": 100.0,
+    "max_overprediction": 100.0,
+    "domain": {
+      "percent-power": [
+        55.0,
+        75.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            55.0,
+            59.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            59.0,
+            63.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            63.0,
+            67.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            67.0,
+            71.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        },
+        {
+          "range": [
+            71.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 100.0
+        }
+      ]
+    }
+  },
+  "cherokee-180e/cruise/power setting table engine rpm": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {
+      "percent-power": [
+        60.0,
+        75.0
+      ],
+      "altitude": [
+        0.0,
+        12000.0
+      ]
+    },
+    "bins": {
+      "percent-power": [
+        {
+          "range": [
+            60.0,
+            65.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            65.0,
+            70.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            70.0,
+            75.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ],
+      "altitude": [
+        {
+          "range": [
+            0.0,
+            2000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            2000.0,
+            4000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            4000.0,
+            6000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            6000.0,
+            8000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        },
+        {
+          "range": [
+            8000.0,
+            12000.0
+          ],
+          "rmse": 0.0,
+          "max_error": 0.0
+        }
+      ]
+    }
+  }
+}

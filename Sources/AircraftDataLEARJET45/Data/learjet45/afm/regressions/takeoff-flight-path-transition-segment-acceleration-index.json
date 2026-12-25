@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "name": "takeoff-flight-path-transition-segment-acceleration-index",
+  "type": "polynomial",
+  "variables": [
+    "gross-level-off-height",
+    "second-segment-climb-gradient"
+  ],
+  "uncertainty_key": "afm/takeoff/flight path/transition segment/acceleration index",
+  "equation": {
+    "intercept": -0.08784032004118014,
+    "terms": [
+      {
+        "coefficient": -0.0004813077322860835,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": 1.0679324834974153,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 2.237610440617306e-08,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": -6.210102803511207e-05,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": 0.002433894382159362,
+        "powers": [
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": 7.390732710582111e-14,
+        "powers": [
+          3,
+          0
+        ]
+      },
+      {
+        "coefficient": 3.328858156798904e-09,
+        "powers": [
+          2,
+          1
+        ]
+      },
+      {
+        "coefficient": -1.5920414117670657e-08,
+        "powers": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficient": -9.615729602073355e-05,
+        "powers": [
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Written by script/verify, and different for a checkout of the library and its release
+Verification/Package.resolved
+Verification/Tests/PackageTests/Library
+
+# Xcode user state
+xcuserdata/
+
+# SwiftLint remote config cache
+.swiftlint/RemoteConfigCache
+
+.claude/settings.local.json
+
+# Python
+__pycache__/
+.ruff_cache/
+
+.DS_Store

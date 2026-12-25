@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "name": "enroute-climb-speed-composite-propeller",
+  "type": "polynomial",
+  "variables": [
+    "weight",
+    "altitude"
+  ],
+  "uncertainty_key": "perspective-touch-plus/enroute climb - composite propeller/speed",
+  "equation": {
+    "intercept": 117.59201321871232,
+    "terms": [
+      {
+        "coefficient": -0.0020819922345071793,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": -0.0011918887276857614,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 2.0887544061653864e-07,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": 2.2993265311336877e-08,
+        "powers": [
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": -1.0613115915022677e-11,
+        "powers": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficient": 4.236851941182636e-13,
+        "powers": [
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

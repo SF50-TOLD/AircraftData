@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "name": "takeoff-contaminated-wet-ice-flaps-8-anti-ice-on-v2",
+  "type": "polynomial",
+  "variables": [
+    "altitude",
+    "weight"
+  ],
+  "uncertainty_key": "contaminated-runway-data/takeoff/contaminated/wet ice/flaps 8/anti-ice on/v2",
+  "equation": {
+    "intercept": 497.3697704952637,
+    "terms": [
+      {
+        "coefficient": -0.002796456770675439,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": -0.06503251976531312,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": -3.1462634824214235e-08,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": 3.075381602670527e-07,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": 3.58228816369588e-06,
+        "powers": [
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": -7.442264404590844e-13,
+        "powers": [
+          3,
+          0
+        ]
+      },
+      {
+        "coefficient": 3.783386704244245e-12,
+        "powers": [
+          2,
+          1
+        ]
+      },
+      {
+        "coefficient": -8.689193267245786e-12,
+        "powers": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficient": -6.288924400567406e-11,
+        "powers": [
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

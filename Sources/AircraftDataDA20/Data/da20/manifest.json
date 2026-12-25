@@ -1,0 +1,6827 @@
+{
+  "format": 3,
+  "features": [
+    "undirected-inputs"
+  ],
+  "generator": "afm-extraction 3.0.0",
+  "aircraft": {
+    "name": "da20",
+    "title": "Diamond DA20-C1"
+  },
+  "equation_format": "1.0",
+  "documents": {
+    "da20-c1": {
+      "title": "DA20-C1 Airplane Flight Manual",
+      "kind": "base",
+      "part_number": "DOC # DA202-C1",
+      "revision": "Rev 28 (February 28, 2014)",
+      "applies_to": [],
+      "excludes": [],
+      "sha256": "c0a5ae56b6b4664441523732a2be8411be925188a35839e185fdb61fe21cbbf1",
+      "effectivity": [
+        {
+          "text": "DA20-C1",
+          "sources": [
+            "da20-c1 PDF p.33 (printed 1-3)",
+            "da20-c1 PDF p.3 (printed 0-1)"
+          ],
+          "models": [
+            "DA20-C1"
+          ],
+          "serials": [],
+          "model_years": [],
+          "requires": [],
+          "excludes": [],
+          "serial_suffix": "significant"
+        }
+      ],
+      "pages": null,
+      "status": "approved",
+      "statuses": [
+        "approved"
+      ],
+      "errata": []
+    },
+    "mt-propeller": {
+      "title": "MT-Propeller Airplane Flight Manual Supplement for the DA 20-C1 with the MT 175 R 150 - 2Ca propeller",
+      "kind": "supplement",
+      "part_number": "E-1342",
+      "revision": "January 8, 2007",
+      "applies_to": [
+        "da20-c1"
+      ],
+      "excludes": [],
+      "sha256": "c0a5ae56b6b4664441523732a2be8411be925188a35839e185fdb61fe21cbbf1",
+      "effectivity": [
+        {
+          "text": "DA20-C1; with mt-175-r-150-2ca-propeller",
+          "sources": [
+            "mt-propeller PDF p.151, cover"
+          ],
+          "models": [
+            "DA20-C1"
+          ],
+          "serials": [],
+          "model_years": [],
+          "requires": [
+            "mt-175-r-150-2ca-propeller"
+          ],
+          "excludes": [],
+          "serial_suffix": "significant"
+        }
+      ],
+      "pages": [
+        151,
+        157
+      ],
+      "status": "approved",
+      "statuses": [
+        "approved"
+      ],
+      "errata": [],
+      "withdraws": [
+        "cruise/cruising performance/altitude.csv",
+        "cruise/cruising speed/altitude.csv",
+        "cruise/engine rpm.csv",
+        "cruise/fuel flow.csv",
+        "cruise/maximum true airspeed.csv",
+        "cruise/percent power.csv",
+        "cruise/true airspeed at power.csv",
+        "cruise/true airspeed.csv"
+      ]
+    }
+  },
+  "configurations": {
+    "da20-c1": {
+      "base": "da20-c1",
+      "supplements": [],
+      "tables": {
+        "climb/best angle of climb speed.csv": "da20-c1",
+        "climb/climb speed.csv": "da20-c1",
+        "climb/cruise climb/altitude.csv": "da20-c1",
+        "climb/rate of climb held below 800 kg.csv": "da20-c1",
+        "climb/rate of climb.csv": "da20-c1",
+        "cruise/cruising performance/altitude.csv": "da20-c1",
+        "cruise/cruising speed/altitude.csv": "da20-c1",
+        "cruise/engine rpm.csv": "da20-c1",
+        "cruise/fuel flow.csv": "da20-c1",
+        "cruise/maximum true airspeed.csv": "da20-c1",
+        "cruise/percent power.csv": "da20-c1",
+        "cruise/true airspeed at power.csv": "da20-c1",
+        "cruise/true airspeed.csv": "da20-c1",
+        "descent/best glide speed.csv": "da20-c1",
+        "descent/descent speed.csv": "da20-c1",
+        "descent/glide distance.csv": "da20-c1",
+        "go-around/balked landing climb/altitude.csv": "da20-c1",
+        "go-around/climb speed.csv": "da20-c1",
+        "go-around/procedure speed flaps t-o.csv": "da20-c1",
+        "go-around/rate of climb held below 800 kg.csv": "da20-c1",
+        "go-around/rate of climb.csv": "da20-c1",
+        "landing/approach speed.csv": "da20-c1",
+        "landing/distance over 50 ft held below 800 kg.csv": "da20-c1",
+        "landing/distance over 50 ft.csv": "da20-c1",
+        "landing/ground roll held below 800 kg.csv": "da20-c1",
+        "landing/ground roll.csv": "da20-c1",
+        "takeoff/best angle of climb speed.csv": "da20-c1",
+        "takeoff/best rate of climb speed.csv": "da20-c1",
+        "takeoff/climb speed over obstacle.csv": "da20-c1",
+        "takeoff/distance over obstacle.csv": "da20-c1",
+        "takeoff/lift-off speed.csv": "da20-c1",
+        "takeoff/rate of climb held below 800 kg.csv": "da20-c1",
+        "takeoff/rate of climb.csv": "da20-c1",
+        "takeoff/rotation speed.csv": "da20-c1",
+        "takeoff/take-off climb/altitude.csv": "da20-c1",
+        "takeoff/take-off distance/altitude.csv": "da20-c1",
+        "takeoff/take-off distance/headwind.csv": "da20-c1",
+        "takeoff/take-off distance/total take-off distance.csv": "da20-c1",
+        "takeoff/take-off distance/weight held below 600 kg.csv": "da20-c1",
+        "takeoff/take-off distance/weight.csv": "da20-c1"
+      },
+      "notes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "limits": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "refusals": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "variations": {
+        "propeller": {
+          "absent": [
+            "mt-175-r-150-2ca"
+          ]
+        }
+      }
+    },
+    "da20-c1+mt-propeller": {
+      "base": "da20-c1",
+      "supplements": [
+        "mt-propeller"
+      ],
+      "tables": {
+        "climb/best angle of climb speed.csv": "da20-c1",
+        "climb/climb speed.csv": "da20-c1",
+        "climb/cruise climb/altitude.csv": "da20-c1",
+        "climb/rate of climb held below 800 kg.csv": "da20-c1",
+        "climb/rate of climb.csv": "da20-c1",
+        "cruise/mt propeller/density altitude.csv": "mt-propeller",
+        "cruise/mt propeller/engine rpm.csv": "mt-propeller",
+        "cruise/mt propeller/fuel flow.csv": "mt-propeller",
+        "cruise/mt propeller/maximum true airspeed.csv": "mt-propeller",
+        "cruise/mt propeller/percent power.csv": "mt-propeller",
+        "cruise/mt propeller/true airspeed at power.csv": "mt-propeller",
+        "cruise/mt propeller/true airspeed.csv": "mt-propeller",
+        "descent/best glide speed.csv": "da20-c1",
+        "descent/descent speed.csv": "da20-c1",
+        "descent/glide distance.csv": "da20-c1",
+        "go-around/balked landing climb/altitude.csv": "da20-c1",
+        "go-around/climb speed.csv": "da20-c1",
+        "go-around/procedure speed flaps t-o.csv": "da20-c1",
+        "go-around/rate of climb held below 800 kg.csv": "da20-c1",
+        "go-around/rate of climb.csv": "da20-c1",
+        "landing/approach speed.csv": "da20-c1",
+        "landing/distance over 50 ft held below 800 kg.csv": "da20-c1",
+        "landing/distance over 50 ft.csv": "da20-c1",
+        "landing/ground roll held below 800 kg.csv": "da20-c1",
+        "landing/ground roll.csv": "da20-c1",
+        "takeoff/best angle of climb speed.csv": "da20-c1",
+        "takeoff/best rate of climb speed.csv": "da20-c1",
+        "takeoff/climb speed over obstacle.csv": "da20-c1",
+        "takeoff/distance over obstacle.csv": "da20-c1",
+        "takeoff/lift-off speed.csv": "da20-c1",
+        "takeoff/rate of climb held below 800 kg.csv": "da20-c1",
+        "takeoff/rate of climb.csv": "da20-c1",
+        "takeoff/rotation speed.csv": "da20-c1",
+        "takeoff/take-off climb/altitude.csv": "da20-c1",
+        "takeoff/take-off distance/altitude.csv": "da20-c1",
+        "takeoff/take-off distance/headwind.csv": "da20-c1",
+        "takeoff/take-off distance/total take-off distance.csv": "da20-c1",
+        "takeoff/take-off distance/weight held below 600 kg.csv": "da20-c1",
+        "takeoff/take-off distance/weight.csv": "da20-c1"
+      },
+      "notes": [
+        0,
+        1,
+        32,
+        33,
+        34,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "limits": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "refusals": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "variations": {
+        "propeller": {
+          "baseline": "mt-175-r-150-2ca",
+          "absent": [
+            "sensenich"
+          ]
+        }
+      }
+    }
+  },
+  "notes": [
+    {
+      "subject": "document approval",
+      "sources": [
+        "da20-c1 PDF p.1",
+        "da20-c1 PDF p.2",
+        "da20-c1 PDF p.3 (printed 0-1)",
+        "da20-c1 PDF p.8 (printed 0-6)",
+        "da20-c1 PDF p.9 (printed 0-7)",
+        "da20-c1 PDF p.21 (printed 0-19)",
+        "da20-c1 PDF p.33 (printed 1-3)",
+        "da20-c1 PDF p.135 (printed 5-3)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "effectivity",
+      "sources": [
+        "da20-c1 PDF p.3 (printed 0-1)",
+        "da20-c1 PDF p.33 (printed 1-3)",
+        "da20-c1 PDF p.246 (printed S1-16)",
+        "mt-propeller PDF p.151, cover"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "supplements",
+      "sources": [
+        "da20-c1 PDF p.228 (printed 9-4)",
+        "da20-c1 PDF p.229 (printed 9-5)",
+        "da20-c1 PDF p.246 (printed S1-16)",
+        "da20-c1 PDF p.249 (printed S2-3)",
+        "da20-c1 PDF p.250 (printed S2-4)",
+        "da20-c1 PDF p.255 (printed S8-3)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "winterization kit temperatures",
+      "sources": [
+        "da20-c1 PDF p.249 (printed S2-3)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "list of effective pages",
+      "sources": [
+        "da20-c1 PDF p.8 (printed 0-6)",
+        "da20-c1 PDF p.9 (printed 0-7)",
+        "da20-c1 PDF p.25 (printed 0-23)",
+        "da20-c1 PDF p.141 (printed 5-9)",
+        "da20-c1 PDF p.142 (printed 5-10)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "standard atmosphere",
+      "sources": [
+        "da20-c1 PDF p.135 (printed 5-3)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "engine and propellers",
+      "sources": [
+        "da20-c1 PDF p.51 (printed 2-5)",
+        "da20-c1 PDF p.52 (printed 2-6)",
+        "da20-c1 PDF p.135 (printed 5-3)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "ground idle speed",
+      "sources": [
+        "da20-c1 PDF p.52 (printed 2-6)",
+        "da20-c1 PDF p.149 (printed 5-17)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "weights",
+      "sources": [
+        "da20-c1 PDF p.40 (printed 1-10)",
+        "da20-c1 PDF p.54 (printed 2-8)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "demonstrated crosswind",
+      "sources": [
+        "da20-c1 PDF p.80 (printed 2-34)",
+        "da20-c1 PDF p.105 (printed 4-3)",
+        "da20-c1 PDF p.140 (printed 5-8)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "structural temperature",
+      "sources": [
+        "da20-c1 PDF p.80 (printed 2-34)",
+        "da20-c1 PDF p.106 (printed 4-4)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "kinds of operation",
+      "sources": [
+        "da20-c1 PDF p.58 (printed 2-12)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "take-off distance diagram",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9)",
+        "da20-c1 PDF p.142 (printed 5-10)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "take-off tailwind",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9)",
+        "da20-c1 PDF p.25 (printed 0-23)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "take-off distance examples",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9)",
+        "da20-c1 PDF p.142 (printed 5-10)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "take-off speeds",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9)",
+        "da20-c1 PDF p.142 (printed 5-10)",
+        "da20-c1 PDF p.123 (printed 4-21)",
+        "da20-c1 PDF p.105 (printed 4-3)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "rate of climb diagrams",
+      "sources": [
+        "da20-c1 PDF p.143 (printed 5-11)",
+        "da20-c1 PDF p.144 (printed 5-12)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "rate of climb examples",
+      "sources": [
+        "da20-c1 PDF p.143 (printed 5-11)",
+        "da20-c1 PDF p.144 (printed 5-12)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "wheel fairings",
+      "sources": [
+        "da20-c1 PDF p.143 (printed 5-11)",
+        "da20-c1 PDF p.144 (printed 5-12)",
+        "da20-c1 PDF p.148 (printed 5-16)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "balked landing climb",
+      "sources": [
+        "da20-c1 PDF p.148 (printed 5-16)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "balked landing speeds",
+      "sources": [
+        "da20-c1 PDF p.105 (printed 4-3)",
+        "da20-c1 PDF p.148 (printed 5-16)",
+        "da20-c1 PDF p.127 (printed 4-25)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "climb speeds",
+      "sources": [
+        "da20-c1 PDF p.105 (printed 4-3)",
+        "da20-c1 PDF p.124 (printed 4-22)",
+        "da20-c1 PDF p.143 (printed 5-11)",
+        "da20-c1 PDF p.144 (printed 5-12)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "cruising altitude and service ceiling",
+      "sources": [
+        "da20-c1 PDF p.143 (printed 5-11)",
+        "da20-c1 PDF p.43 (printed 1-13)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "cruise diagrams",
+      "sources": [
+        "da20-c1 PDF p.137 (printed 5-5)",
+        "da20-c1 PDF p.138 (printed 5-6)",
+        "da20-c1 PDF p.145 (printed 5-13)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "cruise performance table",
+      "sources": [
+        "da20-c1 PDF p.146 (printed 5-14)",
+        "da20-c1 PDF p.147 (printed 5-15)",
+        "da20-c1 PDF p.124 (printed 4-22)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "disagreement of the cruise diagrams and table",
+      "sources": [
+        "da20-c1 PDF p.137 (printed 5-5)",
+        "da20-c1 PDF p.145 (printed 5-13)",
+        "da20-c1 PDF p.146 (printed 5-14)",
+        "da20-c1 PDF p.147 (printed 5-15)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "wheel fairings in cruise",
+      "sources": [
+        "da20-c1 PDF p.145 (printed 5-13)",
+        "da20-c1 PDF p.146 (printed 5-14)",
+        "da20-c1 PDF p.147 (printed 5-15)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "glide",
+      "sources": [
+        "da20-c1 PDF p.83 (printed 3-3)",
+        "da20-c1 PDF p.89 (printed 3-9)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "fast descent",
+      "sources": [
+        "da20-c1 PDF p.125 (printed 4-23)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "emergency airspeeds",
+      "sources": [
+        "da20-c1 PDF p.83 (printed 3-3)",
+        "da20-c1 PDF p.88 (printed 3-8)",
+        "da20-c1 PDF p.89 (printed 3-9)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "landing distance table",
+      "sources": [
+        "da20-c1 PDF p.149 (printed 5-17)",
+        "da20-c1 PDF p.135 (printed 5-3)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "approach speed",
+      "sources": [
+        "da20-c1 PDF p.149 (printed 5-17)",
+        "da20-c1 PDF p.105 (printed 4-3)",
+        "da20-c1 PDF p.126 (printed 4-24)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "propeller supplement",
+      "sources": [
+        "mt-propeller PDF p.153 (printed 3 of 7)",
+        "mt-propeller PDF p.154 (printed 4 of 7)",
+        "mt-propeller PDF p.155 (printed 5 of 7)",
+        "mt-propeller PDF p.156 (printed 6 of 7)",
+        "mt-propeller PDF p.157 (printed 7 of 7)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "propeller supplement cruise charts",
+      "sources": [
+        "mt-propeller PDF p.154 (printed 4 of 7)",
+        "mt-propeller PDF p.155 (printed 5 of 7)",
+        "mt-propeller PDF p.156 (printed 6 of 7)"
+      ],
+      "conditions": {}
+    },
+    {
+      "subject": "propeller supplement cruise table",
+      "sources": [
+        "mt-propeller PDF p.157 (printed 7 of 7)",
+        "mt-propeller PDF p.155 (printed 5 of 7)",
+        "mt-propeller PDF p.156 (printed 6 of 7)"
+      ],
+      "conditions": {}
+    }
+  ],
+  "limits": [
+    {
+      "name": "maximum-takeoff-weight",
+      "value": 800,
+      "unit": "kg",
+      "sources": [
+        "da20-c1 PDF p.40 (printed 1-10)",
+        "da20-c1 PDF p.54 (printed 2-8)"
+      ],
+      "conditions": {},
+      "bounds": "weight",
+      "side": "maximum",
+      "identities": [
+        "takeoff/distance-over-obstacle",
+        "takeoff/speed-vr",
+        "takeoff/speed-liftoff",
+        "takeoff/speed-obstacle",
+        "climb/climb-rate",
+        "takeoff/climb-rate",
+        "climb/speed-climb",
+        "climb/speed-vx",
+        "takeoff/speed-vy",
+        "takeoff/speed-vx"
+      ],
+      "where": [],
+      "requires": [],
+      "excludes": []
+    },
+    {
+      "name": "maximum-cruise-weight",
+      "value": 800,
+      "unit": "kg",
+      "sources": [
+        "da20-c1 PDF p.40 (printed 1-10)",
+        "da20-c1 PDF p.54 (printed 2-8)"
+      ],
+      "conditions": {},
+      "bounds": "weight",
+      "side": "maximum",
+      "identities": [
+        "cruise/engine-rpm",
+        "cruise/percent-power",
+        "cruise/fuel-flow",
+        "cruise/true-airspeed",
+        "cruise/true-airspeed-at-power",
+        "descent/glide-distance",
+        "descent/speed-best-glide",
+        "descent/speed-descent"
+      ],
+      "where": [],
+      "requires": [],
+      "excludes": [],
+      "if_given": true
+    },
+    {
+      "name": "maximum-landing-weight",
+      "value": 800,
+      "unit": "kg",
+      "sources": [
+        "da20-c1 PDF p.40 (printed 1-10)",
+        "da20-c1 PDF p.54 (printed 2-8)"
+      ],
+      "conditions": {},
+      "bounds": "weight",
+      "side": "maximum",
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle",
+        "landing/speed-approach",
+        "go-around/climb-rate",
+        "go-around/speed-climb",
+        "go-around/speed-procedure-flaps-to"
+      ],
+      "where": [],
+      "requires": [],
+      "excludes": []
+    },
+    {
+      "name": "maximum-ramp-weight",
+      "value": 803,
+      "unit": "kg",
+      "sources": [
+        "da20-c1 PDF p.40 (printed 1-10)",
+        "da20-c1 PDF p.54 (printed 2-8)"
+      ],
+      "conditions": {},
+      "bounds": "ramp-weight",
+      "side": "maximum",
+      "identities": [
+        "takeoff/distance-over-obstacle",
+        "takeoff/speed-vr",
+        "takeoff/speed-liftoff",
+        "takeoff/speed-obstacle",
+        "takeoff/climb-rate",
+        "takeoff/speed-vy",
+        "takeoff/speed-vx"
+      ],
+      "where": [],
+      "requires": [],
+      "excludes": [],
+      "if_given": true
+    },
+    {
+      "name": "maximum-takeoff-temperature",
+      "value": 12.5,
+      "unit": "degC",
+      "sources": [
+        "da20-c1 PDF p.249 (printed S2-3)"
+      ],
+      "conditions": {
+        "winterization-baffles": "inlet-or-outlet"
+      },
+      "bounds": "temperature",
+      "side": "maximum",
+      "identities": [
+        "takeoff/distance-over-obstacle",
+        "takeoff/speed-vr",
+        "takeoff/speed-liftoff",
+        "takeoff/speed-obstacle"
+      ],
+      "where": [],
+      "requires": [],
+      "excludes": []
+    },
+    {
+      "name": "maximum-takeoff-temperature",
+      "value": 0,
+      "unit": "degC",
+      "sources": [
+        "da20-c1 PDF p.249 (printed S2-3)"
+      ],
+      "conditions": {
+        "winterization-baffles": "inlet-and-outlet"
+      },
+      "bounds": "temperature",
+      "side": "maximum",
+      "identities": [
+        "takeoff/distance-over-obstacle",
+        "takeoff/speed-vr",
+        "takeoff/speed-liftoff",
+        "takeoff/speed-obstacle"
+      ],
+      "where": [],
+      "requires": [],
+      "excludes": []
+    },
+    {
+      "name": "maximum-flaps-extended-speed-to",
+      "value": 100,
+      "unit": "kias",
+      "sources": [
+        "da20-c1 PDF p.50 (printed 2-4)",
+        "da20-c1 PDF p.105 (printed 4-3)"
+      ],
+      "conditions": {},
+      "bounds": null,
+      "side": null,
+      "identities": [],
+      "where": [],
+      "requires": [],
+      "excludes": []
+    },
+    {
+      "name": "maximum-flaps-extended-speed-ldg",
+      "value": 78,
+      "unit": "kias",
+      "sources": [
+        "da20-c1 PDF p.50 (printed 2-4)",
+        "da20-c1 PDF p.105 (printed 4-3)"
+      ],
+      "conditions": {},
+      "bounds": null,
+      "side": null,
+      "identities": [],
+      "where": [],
+      "requires": [],
+      "excludes": []
+    }
+  ],
+  "refusals": [
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "wet"
+      },
+      "identities": [
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9)",
+        "da20-c1 PDF p.142 (printed 5-10)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "water"
+      },
+      "identities": [
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9)",
+        "da20-c1 PDF p.142 (printed 5-10)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "slush"
+      },
+      "identities": [
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9)",
+        "da20-c1 PDF p.142 (printed 5-10)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "loose-snow"
+      },
+      "identities": [
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9)",
+        "da20-c1 PDF p.142 (printed 5-10)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "compact-snow"
+      },
+      "identities": [
+        "takeoff/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9)",
+        "da20-c1 PDF p.142 (printed 5-10)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "wet"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "da20-c1 PDF p.149 (printed 5-17)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "water"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "da20-c1 PDF p.149 (printed 5-17)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "slush"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "da20-c1 PDF p.149 (printed 5-17)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "loose-snow"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "da20-c1 PDF p.149 (printed 5-17)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-contamination": "compact-snow"
+      },
+      "identities": [
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "da20-c1 PDF p.149 (printed 5-17)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "approach-technique": "strong-wind"
+      },
+      "identities": [
+        "landing/speed-approach",
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "da20-c1 PDF p.126 (printed 4-24)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "wheel-pants": "removed",
+        "cruise-power": "as-set"
+      },
+      "identities": [
+        "cruise/true-airspeed"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "da20-c1 PDF p.146 (printed 5-14)",
+        "da20-c1 PDF p.147 (printed 5-15)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {},
+      "identities": [
+        "descent/glide-distance"
+      ],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "headwind",
+              "operator": ">",
+              "value": 0
+            },
+            {
+              "variable": "tailwind",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "da20-c1 PDF p.89 (printed 3-9)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "wheel-pants": "removed"
+      },
+      "identities": [
+        "descent/glide-distance"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "da20-c1 PDF p.89 (printed 3-9)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "propeller": "mt-175-r-150-2ca"
+      },
+      "identities": [
+        "cruise/percent-power",
+        "cruise/fuel-flow"
+      ],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": -0.5
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0.5
+            }
+          ]
+        }
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "mt-propeller PDF p.157 (printed 7 of 7)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "propeller": "mt-175-r-150-2ca",
+        "cruise-power": "as-set"
+      },
+      "identities": [
+        "cruise/true-airspeed"
+      ],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": -0.5
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0.5
+            }
+          ]
+        }
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "mt-propeller PDF p.157 (printed 7 of 7)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "propeller": "mt-175-r-150-2ca",
+        "wheel-pants": "removed"
+      },
+      "identities": [
+        "cruise/true-airspeed",
+        "cruise/true-airspeed-at-power"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "mt-propeller PDF p.156 (printed 6 of 7)",
+        "mt-propeller PDF p.157 (printed 7 of 7)"
+      ]
+    }
+  ],
+  "precedence": [],
+  "equations": {},
+  "modifications": {
+    "mt-175-r-150-2ca-propeller": {
+      "kind": "stc",
+      "title": "MT 175 r 150-2ca propeller",
+      "sources": [
+        "mt-propeller PDF p.151, cover"
+      ]
+    }
+  },
+  "variations": {
+    "wheel-pants": {
+      "kind": "equipment",
+      "baseline": "installed",
+      "description": "Wheel pants",
+      "sources": [
+        "da20-c1 PDF p.143 (printed 5-11)",
+        "da20-c1 PDF p.148 (printed 5-16)",
+        "da20-c1 PDF p.145 (printed 5-13)",
+        "da20-c1 PDF p.193"
+      ],
+      "order": [
+        "installed",
+        "removed"
+      ],
+      "values": {
+        "installed": {
+          "label": "OPTIONAL WHEEL FAIRINGS INSTALLED",
+          "effectivity": [],
+          "implies": {}
+        },
+        "removed": {
+          "label": "WITHOUT THE OPTIONAL WHEEL FAIRINGS INSTALLED",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "ground-idle-speed": {
+      "kind": "equipment",
+      "baseline": "not-1000-rpm",
+      "description": "Ground idle speed",
+      "sources": [
+        "da20-c1 PDF p.149 (printed 5-17)",
+        "da20-c1 PDF p.52 (printed 2-6)"
+      ],
+      "order": [
+        "not-1000-rpm",
+        "1000-rpm"
+      ],
+      "values": {
+        "not-1000-rpm": {
+          "label": "Not 1000 RPM",
+          "effectivity": [],
+          "implies": {}
+        },
+        "1000-rpm": {
+          "label": "1000 RPM",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "winterization-baffles": {
+      "kind": "operational",
+      "baseline": "none",
+      "description": "Winterization baffles",
+      "sources": [
+        "da20-c1 PDF p.249 (printed S2-3)",
+        "da20-c1 PDF p.250 (printed S2-4)"
+      ],
+      "order": [
+        "none",
+        "inlet-or-outlet",
+        "inlet-and-outlet"
+      ],
+      "values": {
+        "none": {
+          "label": "inlet baffles and outlet baffles removed",
+          "effectivity": [],
+          "implies": {}
+        },
+        "inlet-or-outlet": {
+          "label": "either inlet or outlet baffles installed",
+          "effectivity": [],
+          "implies": {}
+        },
+        "inlet-and-outlet": {
+          "label": "both inlet and outlet baffles installed",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "cruise-power": {
+      "kind": "operational",
+      "baseline": "as-set",
+      "description": "Cruise power",
+      "sources": [
+        "da20-c1 PDF p.145 (printed 5-13)",
+        "mt-propeller PDF p.156 (printed 6 of 7)"
+      ],
+      "order": [
+        "as-set",
+        "maximum"
+      ],
+      "values": {
+        "as-set": {
+          "label": "As set",
+          "effectivity": [],
+          "implies": {}
+        },
+        "maximum": {
+          "label": "MAX. AVAILABLE POWER",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "propeller": {
+      "kind": "equipment",
+      "baseline": "sensenich",
+      "description": "Propeller",
+      "sources": [
+        "da20-c1 PDF p.52 (printed 2-6)",
+        "mt-propeller PDF p.153 (printed 3 of 7)"
+      ],
+      "order": [
+        "sensenich",
+        "mt-175-r-150-2ca"
+      ],
+      "values": {
+        "sensenich": {
+          "label": "Sensenich W69EK7-63, W69EK7-63G or W69EK-63",
+          "effectivity": [],
+          "implies": {}
+        },
+        "mt-175-r-150-2ca": {
+          "label": "MT 175 R 150 - 2Ca",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "runway-contamination": {
+      "kind": "operational",
+      "baseline": "dry",
+      "description": "Runway contamination",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9)",
+        "da20-c1 PDF p.142 (printed 5-10)",
+        "da20-c1 PDF p.149 (printed 5-17)"
+      ],
+      "order": [
+        "dry",
+        "wet",
+        "water",
+        "slush",
+        "loose-snow",
+        "compact-snow"
+      ],
+      "values": {
+        "dry": {
+          "label": "Dry runway",
+          "effectivity": [],
+          "implies": {}
+        },
+        "wet": {
+          "label": "Wet runway",
+          "effectivity": [],
+          "implies": {}
+        },
+        "water": {
+          "label": "Standing water",
+          "effectivity": [],
+          "implies": {}
+        },
+        "slush": {
+          "label": "Slush",
+          "effectivity": [],
+          "implies": {}
+        },
+        "loose-snow": {
+          "label": "Loose snow",
+          "effectivity": [],
+          "implies": {}
+        },
+        "compact-snow": {
+          "label": "Compacted snow",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "approach-technique": {
+      "kind": "operational",
+      "baseline": "normal",
+      "description": "Approach technique",
+      "sources": [
+        "da20-c1 PDF p.126 (printed 4-24)"
+      ],
+      "order": [
+        "normal",
+        "strong-wind"
+      ],
+      "values": {
+        "normal": {
+          "label": "Normal approach",
+          "effectivity": [],
+          "implies": {}
+        },
+        "strong-wind": {
+          "label": "Strong wind, windshear or turbulence",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    }
+  },
+  "tables": {
+    "da20-c1/takeoff/take-off distance/altitude.csv": {
+      "identity": "take-off-distance-sheet-1-altitude",
+      "phase": "takeoff",
+      "quantity": "distance-over-obstacle",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "temperature",
+          "unit": "degC"
+        }
+      ],
+      "figure": "5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)",
+      "conditions": {},
+      "where": [],
+      "produces": "take-off-distance-sheet-1-altitude",
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 2.8879
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)",
+        "pdf_pages": [
+          141
+        ],
+        "printed_pages": [
+          "5 - 9"
+        ],
+        "tolerance": 2.8879,
+        "flags": []
+      }
+    },
+    "da20-c1/takeoff/take-off distance/weight.csv": {
+      "identity": "take-off-distance-sheet-1-weight",
+      "phase": "takeoff",
+      "quantity": "distance-over-obstacle",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "take-off-distance-sheet-1-altitude",
+          "unit": "pt"
+        },
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)",
+      "conditions": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": ">=",
+          "value": 600
+        }
+      ],
+      "produces": "take-off-distance-sheet-1-weight",
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 2.8879
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)",
+        "pdf_pages": [
+          141
+        ],
+        "printed_pages": [
+          "5 - 9"
+        ],
+        "tolerance": 2.8879,
+        "flags": []
+      }
+    },
+    "da20-c1/takeoff/take-off distance/weight held below 600 kg.csv": {
+      "identity": "take-off-distance-sheet-1-weight",
+      "phase": "takeoff",
+      "quantity": "distance-over-obstacle",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "take-off-distance-sheet-1-altitude",
+          "unit": "pt"
+        },
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)",
+      "conditions": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600
+        }
+      ],
+      "produces": "take-off-distance-sheet-1-weight",
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 2.8879
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)",
+        "pdf_pages": [
+          141
+        ],
+        "printed_pages": [
+          "5 - 9"
+        ],
+        "tolerance": 2.8879,
+        "flags": []
+      }
+    },
+    "da20-c1/takeoff/take-off distance/headwind.csv": {
+      "identity": "take-off-distance-sheet-1-headwind",
+      "phase": "takeoff",
+      "quantity": "distance-over-obstacle",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "take-off-distance-sheet-1-weight",
+          "unit": "pt"
+        },
+        {
+          "name": "headwind",
+          "unit": "kt"
+        }
+      ],
+      "figure": "5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)",
+      "conditions": {},
+      "where": [],
+      "produces": "take-off-distance-sheet-1-headwind",
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 2.8879
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)",
+        "pdf_pages": [
+          141
+        ],
+        "printed_pages": [
+          "5 - 9"
+        ],
+        "tolerance": 2.8879,
+        "flags": []
+      }
+    },
+    "da20-c1/takeoff/take-off distance/total take-off distance.csv": {
+      "identity": "total-takeoff-distance",
+      "phase": "takeoff",
+      "quantity": "distance-over-obstacle",
+      "unit": "m",
+      "inputs": [
+        {
+          "name": "tailwind",
+          "unit": "kt"
+        },
+        {
+          "name": "take-off-distance-sheet-1-headwind",
+          "unit": "pt"
+        }
+      ],
+      "figure": "5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)",
+      "conditions": {},
+      "where": [],
+      "produces": "total-takeoff-distance",
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 10.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)",
+        "pdf_pages": [
+          141
+        ],
+        "printed_pages": [
+          "5 - 9"
+        ],
+        "tolerance": 10.0,
+        "flags": []
+      }
+    },
+    "da20-c1/takeoff/distance over obstacle.csv": {
+      "identity": "takeoff/distance-over-obstacle",
+      "phase": "takeoff",
+      "quantity": "distance-over-obstacle",
+      "unit": "m",
+      "inputs": [
+        {
+          "name": "total-takeoff-distance",
+          "unit": "m"
+        },
+        {
+          "name": "obstacle-height",
+          "unit": "m"
+        }
+      ],
+      "figure": "5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheets 1 and 2 of 2) (da20-c1 PDF p.141 (printed 5-9))",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": {
+        "input": "obstacle-height",
+        "unit": "m"
+      },
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 10
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "temperature": 22.22,
+            "altitude": 1000,
+            "weight": 725,
+            "headwind": 4,
+            "tailwind": 0,
+            "obstacle-height": 5
+          },
+          "conditions": {},
+          "expected": {
+            "takeoff/distance-over-obstacle": 341
+          },
+          "tolerance": 10,
+          "mode": "interpolate",
+          "source": "da20-c1 PDF p.141 (printed 5-9), Sheet 1 (Revision 28) EXAMPLE",
+          "modifiers": true,
+          "unreproduced": "The printed result differs from this package's figure by more than the tolerance."
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "temperature": 22.22,
+            "altitude": 1000,
+            "weight": 725,
+            "headwind": 4,
+            "tailwind": 0,
+            "obstacle-height": 5
+          },
+          "conditions": {},
+          "expected": {
+            "takeoff/distance-over-obstacle": 348
+          },
+          "tolerance": 10,
+          "mode": "interpolate",
+          "source": "da20-c1 PDF p.142 (printed 5-10), Sheet 2 (Revision 27) EXAMPLE",
+          "modifiers": true
+        },
+        {
+          "type": "ordering",
+          "lower": "total-takeoff-distance",
+          "upper": "takeoff/distance-over-obstacle",
+          "over": {
+            "temperature": [
+              -20.0,
+              0.0,
+              15.0,
+              30.0
+            ],
+            "altitude": [
+              0.0,
+              2000.0,
+              4000.0
+            ],
+            "weight": [
+              650.0,
+              725.0,
+              800.0
+            ],
+            "headwind": [
+              0.0,
+              10.0
+            ],
+            "tailwind": [
+              0.0,
+              5.0
+            ],
+            "obstacle-height": [
+              5.0,
+              15.0
+            ]
+          },
+          "conditions": {}
+        }
+      ],
+      "provenance": {
+        "figure": "5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheets 1 and 2 of 2) (da20-c1 PDF p.141 (printed 5-9))",
+        "pdf_pages": [
+          142
+        ],
+        "printed_pages": [
+          "5 - 10"
+        ],
+        "tolerance": 10.0,
+        "flags": []
+      }
+    },
+    "da20-c1/takeoff/rotation speed.csv": {
+      "identity": "takeoff/speed-vr",
+      "phase": "takeoff",
+      "quantity": "speed-vr",
+      "unit": "kias",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "4.4.7 Take-off",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "4.4.7 Take-off",
+        "pdf_pages": [
+          141,
+          142,
+          123,
+          105
+        ],
+        "printed_pages": [
+          "5 - 9",
+          "5 - 10",
+          "4 - 21",
+          "4 - 3"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "da20-c1/takeoff/lift-off speed.csv": {
+      "identity": "takeoff/speed-liftoff",
+      "phase": "takeoff",
+      "quantity": "speed-liftoff",
+      "unit": "kias",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "5.3.6 Take-off Distance, Figure 5.4 Conditions; 4.4.7 Take-off",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.6 Take-off Distance, Figure 5.4 Conditions; 4.4.7 Take-off",
+        "pdf_pages": [
+          141,
+          142,
+          123,
+          105
+        ],
+        "printed_pages": [
+          "5 - 9",
+          "5 - 10",
+          "4 - 21",
+          "4 - 3"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "da20-c1/takeoff/climb speed over obstacle.csv": {
+      "identity": "takeoff/speed-obstacle",
+      "phase": "takeoff",
+      "quantity": "speed-obstacle",
+      "unit": "kias",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "5.3.6 Take-off Distance, Figure 5.4 Conditions; 4.4.7 Take-off; 4.2 Airspeeds for Normal Flight Operation",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.6 Take-off Distance, Figure 5.4 Conditions; 4.4.7 Take-off; 4.2 Airspeeds for Normal Flight Operation",
+        "pdf_pages": [
+          141,
+          142,
+          123,
+          105
+        ],
+        "printed_pages": [
+          "5 - 9",
+          "5 - 10",
+          "4 - 21",
+          "4 - 3"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "da20-c1/climb/cruise climb/altitude.csv": {
+      "identity": "cruise-climb-altitude",
+      "phase": "climb",
+      "quantity": "climb-rate",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "temperature",
+          "unit": "degC"
+        }
+      ],
+      "figure": "5.3.7 Climb Performance /Cruising Altitudes, Figure 5.5 - Climb Performance / Cruising Altitudes",
+      "conditions": {},
+      "where": [],
+      "produces": "cruise-climb-altitude",
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 2.1563
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.7 Climb Performance /Cruising Altitudes, Figure 5.5 - Climb Performance / Cruising Altitudes",
+        "pdf_pages": [
+          143
+        ],
+        "printed_pages": [
+          "5 - 11"
+        ],
+        "tolerance": 2.1563,
+        "flags": [
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": -10
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": -20
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 0
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 10
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 20
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 30
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 34.4631
+            },
+            "flag": "inferred"
+          }
+        ]
+      }
+    },
+    "da20-c1/climb/rate of climb.csv": {
+      "identity": "climb/climb-rate",
+      "phase": "climb",
+      "quantity": "climb-rate",
+      "unit": "ft/min",
+      "inputs": [
+        {
+          "name": "cruise-climb-altitude",
+          "unit": "pt"
+        }
+      ],
+      "figure": "5.3.7 Climb Performance /Cruising Altitudes, Figure 5.5 - Climb Performance / Cruising Altitudes",
+      "conditions": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": ">=",
+          "value": 800
+        },
+        {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 800
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 10
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "temperature": 18.33,
+            "altitude": 2000,
+            "weight": 800
+          },
+          "conditions": {
+            "wheel-pants": "installed"
+          },
+          "expected": {
+            "climb/climb-rate": 800
+          },
+          "tolerance": 10,
+          "mode": "interpolate",
+          "source": "da20-c1 PDF p.143 (printed 5-11)",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "5.3.7 Climb Performance /Cruising Altitudes, Figure 5.5 - Climb Performance / Cruising Altitudes",
+        "pdf_pages": [
+          143
+        ],
+        "printed_pages": [
+          "5 - 11"
+        ],
+        "tolerance": 10.0,
+        "flags": []
+      }
+    },
+    "da20-c1/climb/rate of climb held below 800 kg.csv": {
+      "identity": "climb/climb-rate",
+      "phase": "climb",
+      "quantity": "climb-rate",
+      "unit": "ft/min",
+      "inputs": [
+        {
+          "name": "cruise-climb-altitude",
+          "unit": "pt"
+        }
+      ],
+      "figure": "5.3.7 Climb Performance /Cruising Altitudes, Figure 5.5 - Climb Performance / Cruising Altitudes",
+      "conditions": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 800
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "lower-bound",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 10
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.7 Climb Performance /Cruising Altitudes, Figure 5.5 - Climb Performance / Cruising Altitudes",
+        "pdf_pages": [
+          143
+        ],
+        "printed_pages": [
+          "5 - 11"
+        ],
+        "tolerance": 10.0,
+        "flags": []
+      }
+    },
+    "da20-c1/takeoff/take-off climb/altitude.csv": {
+      "identity": "take-off-climb-altitude",
+      "phase": "takeoff",
+      "quantity": "climb-rate",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "temperature",
+          "unit": "degC"
+        }
+      ],
+      "figure": "5.3.8 Climb Performance / Take off, Figure 5.6 - Climb Performance / Take off",
+      "conditions": {},
+      "where": [],
+      "produces": "take-off-climb-altitude",
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 2.1531
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.8 Climb Performance / Take off, Figure 5.6 - Climb Performance / Take off",
+        "pdf_pages": [
+          144
+        ],
+        "printed_pages": [
+          "5 - 12"
+        ],
+        "tolerance": 2.1531,
+        "flags": [
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": -10
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": -20
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 0
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 10
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 20
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 30
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 34.4632
+            },
+            "flag": "inferred"
+          }
+        ]
+      }
+    },
+    "da20-c1/takeoff/rate of climb.csv": {
+      "identity": "takeoff/climb-rate",
+      "phase": "takeoff",
+      "quantity": "climb-rate",
+      "unit": "ft/min",
+      "inputs": [
+        {
+          "name": "take-off-climb-altitude",
+          "unit": "pt"
+        }
+      ],
+      "figure": "5.3.8 Climb Performance / Take off, Figure 5.6 - Climb Performance / Take off",
+      "conditions": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": ">=",
+          "value": 800
+        },
+        {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 800
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 10
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "temperature": 18.33,
+            "altitude": 2000,
+            "weight": 800
+          },
+          "conditions": {
+            "wheel-pants": "installed"
+          },
+          "expected": {
+            "takeoff/climb-rate": 744
+          },
+          "tolerance": 10,
+          "mode": "interpolate",
+          "source": "da20-c1 PDF p.144 (printed 5-12)",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "5.3.8 Climb Performance / Take off, Figure 5.6 - Climb Performance / Take off",
+        "pdf_pages": [
+          144
+        ],
+        "printed_pages": [
+          "5 - 12"
+        ],
+        "tolerance": 10.0,
+        "flags": []
+      }
+    },
+    "da20-c1/takeoff/rate of climb held below 800 kg.csv": {
+      "identity": "takeoff/climb-rate",
+      "phase": "takeoff",
+      "quantity": "climb-rate",
+      "unit": "ft/min",
+      "inputs": [
+        {
+          "name": "take-off-climb-altitude",
+          "unit": "pt"
+        }
+      ],
+      "figure": "5.3.8 Climb Performance / Take off, Figure 5.6 - Climb Performance / Take off",
+      "conditions": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 800
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "lower-bound",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 10
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.8 Climb Performance / Take off, Figure 5.6 - Climb Performance / Take off",
+        "pdf_pages": [
+          144
+        ],
+        "printed_pages": [
+          "5 - 12"
+        ],
+        "tolerance": 10.0,
+        "flags": []
+      }
+    },
+    "da20-c1/go-around/balked landing climb/altitude.csv": {
+      "identity": "balked-landing-climb-altitude",
+      "phase": "go-around",
+      "quantity": "climb-rate",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "temperature",
+          "unit": "degC"
+        }
+      ],
+      "figure": "5.3.11 Climb Performance / Balked Landing, Figure 5.8 - Climb Performance / Balked Landing",
+      "conditions": {},
+      "where": [],
+      "produces": "balked-landing-climb-altitude",
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 2.1691
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.11 Climb Performance / Balked Landing, Figure 5.8 - Climb Performance / Balked Landing",
+        "pdf_pages": [
+          148
+        ],
+        "printed_pages": [
+          "5 - 16"
+        ],
+        "tolerance": 2.1691,
+        "flags": [
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": -10
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": -20
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 0
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 10
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 20
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 30
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 34.4629
+            },
+            "flag": "inferred"
+          }
+        ]
+      }
+    },
+    "da20-c1/go-around/rate of climb.csv": {
+      "identity": "go-around/climb-rate",
+      "phase": "go-around",
+      "quantity": "climb-rate",
+      "unit": "ft/min",
+      "inputs": [
+        {
+          "name": "balked-landing-climb-altitude",
+          "unit": "pt"
+        }
+      ],
+      "figure": "5.3.11 Climb Performance / Balked Landing, Figure 5.8 - Climb Performance / Balked Landing",
+      "conditions": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": ">=",
+          "value": 800
+        },
+        {
+          "variable": "weight",
+          "operator": "<=",
+          "value": 800
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 10
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "temperature": 21.11,
+            "altitude": 2000,
+            "weight": 800
+          },
+          "conditions": {
+            "wheel-pants": "installed"
+          },
+          "expected": {
+            "go-around/climb-rate": 374
+          },
+          "tolerance": 10,
+          "mode": "interpolate",
+          "source": "da20-c1 PDF p.148 (printed 5-16)",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "5.3.11 Climb Performance / Balked Landing, Figure 5.8 - Climb Performance / Balked Landing",
+        "pdf_pages": [
+          148
+        ],
+        "printed_pages": [
+          "5 - 16"
+        ],
+        "tolerance": 10.0,
+        "flags": []
+      }
+    },
+    "da20-c1/go-around/rate of climb held below 800 kg.csv": {
+      "identity": "go-around/climb-rate",
+      "phase": "go-around",
+      "quantity": "climb-rate",
+      "unit": "ft/min",
+      "inputs": [
+        {
+          "name": "balked-landing-climb-altitude",
+          "unit": "pt"
+        }
+      ],
+      "figure": "5.3.11 Climb Performance / Balked Landing, Figure 5.8 - Climb Performance / Balked Landing",
+      "conditions": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 800
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "lower-bound",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 10
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.11 Climb Performance / Balked Landing, Figure 5.8 - Climb Performance / Balked Landing",
+        "pdf_pages": [
+          148
+        ],
+        "printed_pages": [
+          "5 - 16"
+        ],
+        "tolerance": 10.0,
+        "flags": []
+      }
+    },
+    "da20-c1/climb/climb speed.csv": {
+      "identity": "climb/speed-climb",
+      "phase": "climb",
+      "quantity": "speed-climb",
+      "unit": "kias",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "5.3.7 Climb Performance /Cruising Altitudes; 4.2 Airspeeds for Normal Flight Operation; 4.4.8 Climb",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.7 Climb Performance /Cruising Altitudes; 4.2 Airspeeds for Normal Flight Operation; 4.4.8 Climb",
+        "pdf_pages": [
+          105,
+          143,
+          124
+        ],
+        "printed_pages": [
+          "4 - 3",
+          "5 - 11",
+          "4 - 22"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "da20-c1/climb/best angle of climb speed.csv": {
+      "identity": "climb/speed-vx",
+      "phase": "climb",
+      "quantity": "speed-vx",
+      "unit": "kias",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        },
+        {
+          "name": "altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "4.2 Airspeeds for Normal Flight Operation",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "4.2 Airspeeds for Normal Flight Operation",
+        "pdf_pages": [
+          105
+        ],
+        "printed_pages": [
+          "4 - 3"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "da20-c1/takeoff/best rate of climb speed.csv": {
+      "identity": "takeoff/speed-vy",
+      "phase": "takeoff",
+      "quantity": "speed-vy",
+      "unit": "kias",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "5.3.8 Climb Performance / Take off; 4.2 Airspeeds for Normal Flight Operation",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.8 Climb Performance / Take off; 4.2 Airspeeds for Normal Flight Operation",
+        "pdf_pages": [
+          105,
+          144
+        ],
+        "printed_pages": [
+          "4 - 3",
+          "5 - 12"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "da20-c1/takeoff/best angle of climb speed.csv": {
+      "identity": "takeoff/speed-vx",
+      "phase": "takeoff",
+      "quantity": "speed-vx",
+      "unit": "kias",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        },
+        {
+          "name": "altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "4.2 Airspeeds for Normal Flight Operation",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "4.2 Airspeeds for Normal Flight Operation",
+        "pdf_pages": [
+          105
+        ],
+        "printed_pages": [
+          "4 - 3"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "da20-c1/go-around/climb speed.csv": {
+      "identity": "go-around/speed-climb",
+      "phase": "go-around",
+      "quantity": "speed-climb",
+      "unit": "kias",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "5.3.11 Climb Performance / Balked Landing; 4.2 Airspeeds for Normal Flight Operation",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.11 Climb Performance / Balked Landing; 4.2 Airspeeds for Normal Flight Operation",
+        "pdf_pages": [
+          105,
+          148
+        ],
+        "printed_pages": [
+          "4 - 3",
+          "5 - 16"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "da20-c1/go-around/procedure speed flaps t-o.csv": {
+      "identity": "go-around/speed-procedure-flaps-to",
+      "phase": "go-around",
+      "quantity": "speed-procedure-flaps-to",
+      "unit": "kias",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "4.4.12 Balked Landing",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "4.4.12 Balked Landing",
+        "pdf_pages": [
+          127
+        ],
+        "printed_pages": [
+          "4 - 25"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "da20-c1/cruise/cruising performance/altitude.csv": {
+      "identity": "cruising-performance-altitude",
+      "phase": "cruise",
+      "quantity": "engine-rpm",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "temperature",
+          "unit": "degC"
+        }
+      ],
+      "figure": "5.3.2 Cruising Performance, Figure 5.1 - Cruising Performance",
+      "conditions": {
+        "propeller": "sensenich"
+      },
+      "where": [],
+      "produces": "cruising-performance-altitude",
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 3.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.2 Cruising Performance, Figure 5.1 - Cruising Performance",
+        "pdf_pages": [
+          137
+        ],
+        "printed_pages": [
+          "5 - 5"
+        ],
+        "tolerance": 3.0,
+        "flags": [
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": -10
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": -20
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 0
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 10
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 20
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 30
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 32.5252
+            },
+            "flag": "inferred"
+          }
+        ]
+      }
+    },
+    "da20-c1/cruise/engine rpm.csv": {
+      "identity": "cruise/engine-rpm",
+      "phase": "cruise",
+      "quantity": "engine-rpm",
+      "unit": "rpm",
+      "inputs": [
+        {
+          "name": "percent-power",
+          "unit": "percent"
+        },
+        {
+          "name": "cruising-performance-altitude",
+          "unit": "pt"
+        }
+      ],
+      "figure": "5.3.2 Cruising Performance, Figure 5.1 - Cruising Performance",
+      "conditions": {
+        "propeller": "sensenich",
+        "cruise-power": "as-set"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 12.5
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "temperature": 21.11,
+            "altitude": 5000,
+            "percent-power": 60
+          },
+          "conditions": {
+            "propeller": "sensenich",
+            "cruise-power": "as-set"
+          },
+          "expected": {
+            "cruise/engine-rpm": 2560
+          },
+          "tolerance": 12.5,
+          "mode": "interpolate",
+          "source": "da20-c1 PDF p.137 (printed 5-5)",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "5.3.2 Cruising Performance, Figure 5.1 - Cruising Performance",
+        "pdf_pages": [
+          137
+        ],
+        "printed_pages": [
+          "5 - 5"
+        ],
+        "tolerance": 12.5,
+        "flags": []
+      }
+    },
+    "da20-c1/cruise/cruising speed/altitude.csv": {
+      "identity": "cruising-speed-altitude",
+      "phase": "cruise",
+      "quantity": "true-airspeed-at-power",
+      "unit": "pt",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "temperature",
+          "unit": "degC"
+        }
+      ],
+      "figure": "5.3.9 Cruising Speed (True Airspeed), Figure 5.7 - Cruising Speed (True Airspeed)",
+      "conditions": {
+        "propeller": "sensenich"
+      },
+      "where": [],
+      "produces": "cruising-speed-altitude",
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 3.1813
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.9 Cruising Speed (True Airspeed), Figure 5.7 - Cruising Speed (True Airspeed)",
+        "pdf_pages": [
+          145
+        ],
+        "printed_pages": [
+          "5 - 13"
+        ],
+        "tolerance": 3.1813,
+        "flags": [
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": -10
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": -20
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 0
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 10
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 20
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 30
+            },
+            "flag": "inferred"
+          },
+          {
+            "cell": {
+              "altitude": 16000,
+              "temperature": 32.5248
+            },
+            "flag": "inferred"
+          }
+        ]
+      }
+    },
+    "da20-c1/cruise/true airspeed at power.csv": {
+      "identity": "cruise/true-airspeed-at-power",
+      "phase": "cruise",
+      "quantity": "true-airspeed-at-power",
+      "unit": "ktas",
+      "inputs": [
+        {
+          "name": "percent-power",
+          "unit": "percent"
+        },
+        {
+          "name": "cruising-speed-altitude",
+          "unit": "pt"
+        }
+      ],
+      "figure": "5.3.9 Cruising Speed (True Airspeed), Figure 5.7 - Cruising Speed (True Airspeed)",
+      "conditions": {
+        "propeller": "sensenich",
+        "cruise-power": "as-set"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 1.25
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "temperature": 21.11,
+            "altitude": 6000,
+            "percent-power": 65
+          },
+          "conditions": {
+            "propeller": "sensenich",
+            "cruise-power": "as-set",
+            "wheel-pants": "installed"
+          },
+          "expected": {
+            "cruise/true-airspeed-at-power": 121
+          },
+          "tolerance": 1.25,
+          "mode": "interpolate",
+          "source": "da20-c1 PDF p.145 (printed 5-13)",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "5.3.9 Cruising Speed (True Airspeed), Figure 5.7 - Cruising Speed (True Airspeed)",
+        "pdf_pages": [
+          145
+        ],
+        "printed_pages": [
+          "5 - 13"
+        ],
+        "tolerance": 1.25,
+        "flags": []
+      },
+      "conservative": {
+        "percent-power": -1
+      }
+    },
+    "da20-c1/cruise/maximum true airspeed.csv": {
+      "identity": "cruise/true-airspeed",
+      "phase": "cruise",
+      "quantity": "true-airspeed",
+      "unit": "ktas",
+      "inputs": [
+        {
+          "name": "cruising-speed-altitude",
+          "unit": "pt"
+        }
+      ],
+      "figure": "5.3.9 Cruising Speed (True Airspeed), Figure 5.7 - Cruising Speed (True Airspeed)",
+      "conditions": {
+        "propeller": "sensenich",
+        "cruise-power": "maximum"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 1.25
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.9 Cruising Speed (True Airspeed), Figure 5.7 - Cruising Speed (True Airspeed)",
+        "pdf_pages": [
+          145
+        ],
+        "printed_pages": [
+          "5 - 13"
+        ],
+        "tolerance": 1.25,
+        "flags": []
+      }
+    },
+    "da20-c1/cruise/percent power.csv": {
+      "identity": "cruise/percent-power",
+      "phase": "cruise",
+      "quantity": "percent-power",
+      "unit": "percent",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "isa-deviation",
+          "unit": "degC"
+        },
+        {
+          "name": "engine-rpm",
+          "unit": "rpm"
+        }
+      ],
+      "figure": "5.3.10 Maximum Flight Duration, Table 3 - Cruise Performance Table",
+      "conditions": {
+        "propeller": "sensenich",
+        "cruise-power": "as-set"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [],
+            "isa-deviation": [],
+            "engine-rpm": []
+          },
+          "complete": true,
+          "cells": [
+            {
+              "altitude": 2000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": -20,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": -20,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": -20,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 0,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 0,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 0,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 10,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 10,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 10,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": -20,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": -20,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": -20,
+              "engine-rpm": 2450
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 0,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 0,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 0,
+              "engine-rpm": 2450
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 10,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 10,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 10,
+              "engine-rpm": 2450
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": -20,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": -20,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 0,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 0,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 10,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 10,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": -20,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": -20,
+              "engine-rpm": 2550
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 0,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 0,
+              "engine-rpm": 2550
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 10,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 10,
+              "engine-rpm": 2550
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": -20,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": -20,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": -20,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 0,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 0,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 0,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 10,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 10,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 10,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": -20,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": -20,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 0,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 0,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 10,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 10,
+              "engine-rpm": 2650
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "figure": "5.3.10 Maximum Flight Duration, Table 3 - Cruise Performance Table",
+        "pdf_pages": [
+          146,
+          147
+        ],
+        "printed_pages": [
+          "5 - 14",
+          "5 - 15"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "altitude": null,
+        "isa-deviation": null
+      }
+    },
+    "da20-c1/cruise/true airspeed.csv": {
+      "identity": "cruise/true-airspeed",
+      "phase": "cruise",
+      "quantity": "true-airspeed",
+      "unit": "ktas",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "isa-deviation",
+          "unit": "degC"
+        },
+        {
+          "name": "engine-rpm",
+          "unit": "rpm"
+        }
+      ],
+      "figure": "5.3.10 Maximum Flight Duration, Table 3 - Cruise Performance Table",
+      "conditions": {
+        "propeller": "sensenich",
+        "cruise-power": "as-set"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [],
+            "isa-deviation": [],
+            "engine-rpm": []
+          },
+          "complete": true,
+          "cells": [
+            {
+              "altitude": 2000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": -20,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": -20,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": -20,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 0,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 0,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 0,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 10,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 10,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 10,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": -20,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": -20,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": -20,
+              "engine-rpm": 2450
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 0,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 0,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 0,
+              "engine-rpm": 2450
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 10,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 10,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 10,
+              "engine-rpm": 2450
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": -20,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": -20,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 0,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 0,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 10,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 10,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": -20,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": -20,
+              "engine-rpm": 2550
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 0,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 0,
+              "engine-rpm": 2550
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 10,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 10,
+              "engine-rpm": 2550
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": -20,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": -20,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": -20,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 0,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 0,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 0,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 10,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 10,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 10,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": -20,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": -20,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 0,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 0,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 10,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 10,
+              "engine-rpm": 2650
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "figure": "5.3.10 Maximum Flight Duration, Table 3 - Cruise Performance Table",
+        "pdf_pages": [
+          146,
+          147
+        ],
+        "printed_pages": [
+          "5 - 14",
+          "5 - 15"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "isa-deviation": -1,
+        "engine-rpm": -1
+      }
+    },
+    "da20-c1/cruise/fuel flow.csv": {
+      "identity": "cruise/fuel-flow",
+      "phase": "cruise",
+      "quantity": "fuel-flow",
+      "unit": "gal/h",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "isa-deviation",
+          "unit": "degC"
+        },
+        {
+          "name": "engine-rpm",
+          "unit": "rpm"
+        }
+      ],
+      "figure": "5.3.10 Maximum Flight Duration, Table 3 - Cruise Performance Table",
+      "conditions": {
+        "propeller": "sensenich",
+        "cruise-power": "as-set"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [],
+            "isa-deviation": [],
+            "engine-rpm": []
+          },
+          "complete": true,
+          "cells": [
+            {
+              "altitude": 2000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": -20,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": -20,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": -20,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 0,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 0,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 0,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 10,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 10,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 2000,
+              "isa-deviation": 10,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": -20,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": -20,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": -20,
+              "engine-rpm": 2450
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 0,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 0,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 0,
+              "engine-rpm": 2450
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 10,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 10,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 4000,
+              "isa-deviation": 10,
+              "engine-rpm": 2450
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": -20,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": -20,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 0,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 0,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 10,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 6000,
+              "isa-deviation": 10,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": -20,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": -20,
+              "engine-rpm": 2550
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 0,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 0,
+              "engine-rpm": 2550
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 10,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 8000,
+              "isa-deviation": 10,
+              "engine-rpm": 2550
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": -20,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": -20,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": -20,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 0,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 0,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 0,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 10,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 10,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 10000,
+              "isa-deviation": 10,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": -20,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": -20,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": -20,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": -20,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 0,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 0,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 0,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 0,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 10,
+              "engine-rpm": 2800
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 10,
+              "engine-rpm": 2750
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 10,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 12000,
+              "isa-deviation": 10,
+              "engine-rpm": 2650
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "figure": "5.3.10 Maximum Flight Duration, Table 3 - Cruise Performance Table",
+        "pdf_pages": [
+          146,
+          147
+        ],
+        "printed_pages": [
+          "5 - 14",
+          "5 - 15"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "altitude": -1,
+        "isa-deviation": -1,
+        "engine-rpm": 1
+      }
+    },
+    "da20-c1/descent/glide distance.csv": {
+      "identity": "descent/glide-distance",
+      "phase": "descent",
+      "quantity": "glide-distance",
+      "unit": "NM",
+      "inputs": [
+        {
+          "name": "height-above-terrain",
+          "unit": "ft"
+        }
+      ],
+      "figure": "3.3.2 Gliding",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "airspeed",
+          "value": 73,
+          "unit": "kias"
+        },
+        {
+          "name": "weight",
+          "value": 800,
+          "unit": "kg"
+        },
+        {
+          "name": "flaps",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "height-above-terrain": [
+              0.0,
+              2000.0,
+              4000.0,
+              6000.0,
+              8000.0,
+              10000.0,
+              12000.0,
+              14000.0,
+              16000.0
+            ]
+          },
+          "complete": true
+        },
+        {
+          "type": "worked-example",
+          "inputs": {
+            "height-above-terrain": 1000
+          },
+          "conditions": {},
+          "expected": {
+            "descent/glide-distance": 1.8
+          },
+          "tolerance": 0.05,
+          "mode": "interpolate",
+          "source": "da20-c1 PDF p.89 (printed 3-9)",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "3.3.2 Gliding",
+        "pdf_pages": [
+          89
+        ],
+        "printed_pages": [
+          "3 - 9"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "height-above-terrain": -1
+      }
+    },
+    "da20-c1/descent/best glide speed.csv": {
+      "identity": "descent/speed-best-glide",
+      "phase": "descent",
+      "quantity": "speed-best-glide",
+      "unit": "kias",
+      "inputs": [],
+      "figure": "3.2 Airspeeds during Emergency Procedures; 3.3.2 Gliding",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "weight",
+          "value": 800,
+          "unit": "kg"
+        },
+        {
+          "name": "flaps",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [],
+      "provenance": {
+        "figure": "3.2 Airspeeds during Emergency Procedures; 3.3.2 Gliding",
+        "pdf_pages": [
+          83,
+          89
+        ],
+        "printed_pages": [
+          "3 - 3",
+          "3 - 9"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "da20-c1/descent/descent speed.csv": {
+      "identity": "descent/speed-descent",
+      "phase": "descent",
+      "quantity": "speed-descent",
+      "unit": "kias",
+      "inputs": [],
+      "figure": "4.4.10 Descent",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "power",
+          "value": null,
+          "unit": null
+        },
+        {
+          "name": "flaps",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [],
+      "provenance": {
+        "figure": "4.4.10 Descent",
+        "pdf_pages": [
+          125
+        ],
+        "printed_pages": [
+          "4 - 23"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "da20-c1/landing/distance over 50 ft.csv": {
+      "identity": "landing/distance-over-obstacle",
+      "phase": "landing",
+      "quantity": "distance-over-obstacle",
+      "unit": "ft",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "weight",
+          "unit": "kg"
+        },
+        {
+          "name": "isa-deviation",
+          "unit": "degC"
+        }
+      ],
+      "figure": "5.3.12 Landing Distance, Table 4 - Landing and Rolling Distances for Heights Above MSL",
+      "conditions": {},
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": "<=",
+          "value": 0
+        },
+        {
+          "variable": "weight",
+          "operator": ">=",
+          "value": 800
+        }
+      ],
+      "produces": null,
+      "obstacle": {
+        "height": 50.0,
+        "unit": "ft"
+      },
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "altitude": 0,
+            "weight": 800,
+            "temperature": 15,
+            "headwind": 0,
+            "tailwind": 0
+          },
+          "conditions": {},
+          "expected": {
+            "landing/distance-over-obstacle": 1360,
+            "landing/ground-roll": 661
+          },
+          "tolerance": 0.5,
+          "mode": "interpolate",
+          "source": "da20-c1 PDF p.149 (printed 5-17), 5.3.12",
+          "modifiers": true
+        },
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [
+              0,
+              1000,
+              2000,
+              3000,
+              4000,
+              5000,
+              6000,
+              7000
+            ],
+            "weight": [
+              800
+            ],
+            "isa-deviation": [
+              0
+            ]
+          },
+          "complete": true
+        }
+      ],
+      "provenance": {
+        "figure": "5.3.12 Landing Distance, Table 4 - Landing and Rolling Distances for Heights Above MSL",
+        "pdf_pages": [
+          149
+        ],
+        "printed_pages": [
+          "5 - 17"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "da20-c1/landing/ground roll.csv": {
+      "identity": "landing/ground-roll",
+      "phase": "landing",
+      "quantity": "ground-roll",
+      "unit": "ft",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "weight",
+          "unit": "kg"
+        },
+        {
+          "name": "isa-deviation",
+          "unit": "degC"
+        }
+      ],
+      "figure": "5.3.12 Landing Distance, Table 4 - Landing and Rolling Distances for Heights Above MSL",
+      "conditions": {},
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": "<=",
+          "value": 0
+        },
+        {
+          "variable": "weight",
+          "operator": ">=",
+          "value": 800
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [
+              0,
+              1000,
+              2000,
+              3000,
+              4000,
+              5000,
+              6000,
+              7000
+            ],
+            "weight": [
+              800
+            ],
+            "isa-deviation": [
+              0
+            ]
+          },
+          "complete": true
+        },
+        {
+          "type": "ordering",
+          "lower": "landing/ground-roll",
+          "upper": "landing/distance-over-obstacle",
+          "over": {
+            "altitude": [
+              0,
+              1000,
+              2000,
+              3000,
+              4000,
+              5000,
+              6000,
+              7000
+            ],
+            "weight": [
+              800
+            ],
+            "isa-deviation": [
+              0
+            ],
+            "headwind": [
+              0
+            ],
+            "tailwind": [
+              0
+            ]
+          },
+          "conditions": {}
+        },
+        {
+          "type": "ordering",
+          "lower": "landing/ground-roll",
+          "upper": "landing/distance-over-obstacle",
+          "over": {
+            "altitude": [
+              0,
+              1000,
+              2000,
+              3000,
+              4000,
+              5000,
+              6000,
+              7000
+            ],
+            "weight": [
+              800
+            ],
+            "isa-deviation": [
+              0
+            ],
+            "headwind": [
+              0
+            ],
+            "tailwind": [
+              0
+            ]
+          },
+          "conditions": {
+            "ground-idle-speed": "1000-rpm"
+          }
+        }
+      ],
+      "provenance": {
+        "figure": "5.3.12 Landing Distance, Table 4 - Landing and Rolling Distances for Heights Above MSL",
+        "pdf_pages": [
+          149
+        ],
+        "printed_pages": [
+          "5 - 17"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "da20-c1/landing/distance over 50 ft held below 800 kg.csv": {
+      "identity": "landing/distance-over-obstacle",
+      "phase": "landing",
+      "quantity": "distance-over-obstacle",
+      "unit": "ft",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "weight",
+          "unit": "kg"
+        },
+        {
+          "name": "isa-deviation",
+          "unit": "degC"
+        }
+      ],
+      "figure": "5.3.12 Landing Distance, Table 4 - Landing and Rolling Distances for Heights Above MSL",
+      "conditions": {},
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": "<=",
+          "value": 0
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 800
+        }
+      ],
+      "produces": null,
+      "obstacle": {
+        "height": 50.0,
+        "unit": "ft"
+      },
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.12 Landing Distance, Table 4 - Landing and Rolling Distances for Heights Above MSL",
+        "pdf_pages": [
+          149
+        ],
+        "printed_pages": [
+          "5 - 17"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "da20-c1/landing/ground roll held below 800 kg.csv": {
+      "identity": "landing/ground-roll",
+      "phase": "landing",
+      "quantity": "ground-roll",
+      "unit": "ft",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "weight",
+          "unit": "kg"
+        },
+        {
+          "name": "isa-deviation",
+          "unit": "degC"
+        }
+      ],
+      "figure": "5.3.12 Landing Distance, Table 4 - Landing and Rolling Distances for Heights Above MSL",
+      "conditions": {},
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": "<=",
+          "value": 0
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 800
+        }
+      ],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [],
+      "provenance": {
+        "figure": "5.3.12 Landing Distance, Table 4 - Landing and Rolling Distances for Heights Above MSL",
+        "pdf_pages": [
+          149
+        ],
+        "printed_pages": [
+          "5 - 17"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "da20-c1/landing/approach speed.csv": {
+      "identity": "landing/speed-approach",
+      "phase": "landing",
+      "quantity": "speed-approach",
+      "unit": "kias",
+      "inputs": [
+        {
+          "name": "weight",
+          "unit": "kg"
+        }
+      ],
+      "figure": "5.3.12 Landing Distance, Conditions; 4.2 Airspeeds for Normal Flight Operation; 4.4.11 Landing Approach",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {
+        "weight": "below"
+      },
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "weight": [
+              800
+            ]
+          },
+          "complete": true
+        }
+      ],
+      "provenance": {
+        "figure": "5.3.12 Landing Distance, Conditions; 4.2 Airspeeds for Normal Flight Operation; 4.4.11 Landing Approach",
+        "pdf_pages": [
+          149,
+          105,
+          126
+        ],
+        "printed_pages": [
+          "5 - 17",
+          "4 - 3",
+          "4 - 24"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "mt-propeller/cruise/mt propeller/density altitude.csv": {
+      "identity": "density-altitude",
+      "phase": "cruise",
+      "quantity": "density-altitude",
+      "unit": "ft",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "temperature",
+          "unit": "degC"
+        }
+      ],
+      "figure": "Section 5, Figure 1: Density Altitude Chart",
+      "conditions": {
+        "propeller": "mt-175-r-150-2ca"
+      },
+      "where": [],
+      "produces": "density-altitude",
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 100
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "altitude": 6000,
+            "temperature": 15
+          },
+          "conditions": {
+            "propeller": "mt-175-r-150-2ca",
+            "cruise-power": "as-set"
+          },
+          "expected": {
+            "density-altitude": 7391
+          },
+          "tolerance": 100,
+          "mode": "interpolate",
+          "source": "mt-propeller PDF p.154 (printed 4 of 7), Example",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "Section 5, Figure 1: Density Altitude Chart",
+        "pdf_pages": [
+          154
+        ],
+        "printed_pages": [
+          "4 of 7"
+        ],
+        "tolerance": 100.0,
+        "flags": []
+      },
+      "conservative": {
+        "altitude": null,
+        "temperature": null
+      }
+    },
+    "mt-propeller/cruise/mt propeller/engine rpm.csv": {
+      "identity": "cruise/engine-rpm",
+      "phase": "cruise",
+      "quantity": "engine-rpm",
+      "unit": "rpm",
+      "inputs": [
+        {
+          "name": "percent-power",
+          "unit": "percent"
+        },
+        {
+          "name": "density-altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Section 5, Figure 2: Power Chart",
+      "conditions": {
+        "propeller": "mt-175-r-150-2ca",
+        "cruise-power": "as-set"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 10
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "altitude": 6000,
+            "temperature": 3.11,
+            "percent-power": 65
+          },
+          "conditions": {
+            "propeller": "mt-175-r-150-2ca",
+            "cruise-power": "as-set"
+          },
+          "expected": {
+            "cruise/engine-rpm": 2440
+          },
+          "tolerance": 10,
+          "mode": "interpolate",
+          "source": "mt-propeller PDF p.155 (printed 5 of 7), Example",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "Section 5, Figure 2: Power Chart",
+        "pdf_pages": [
+          155
+        ],
+        "printed_pages": [
+          "5 of 7"
+        ],
+        "tolerance": 10.0,
+        "flags": []
+      }
+    },
+    "mt-propeller/cruise/mt propeller/true airspeed at power.csv": {
+      "identity": "cruise/true-airspeed-at-power",
+      "phase": "cruise",
+      "quantity": "true-airspeed-at-power",
+      "unit": "ktas",
+      "inputs": [
+        {
+          "name": "percent-power",
+          "unit": "percent"
+        },
+        {
+          "name": "density-altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Section 5, Figure 3: Speed Power - Cruise Performance",
+      "conditions": {
+        "propeller": "mt-175-r-150-2ca",
+        "cruise-power": "as-set"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 1
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "weight",
+          "value": 800,
+          "unit": "kg"
+        },
+        {
+          "name": "mixture",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [
+        {
+          "type": "worked-example",
+          "inputs": {
+            "altitude": 6000,
+            "temperature": 3.11,
+            "percent-power": 65
+          },
+          "conditions": {
+            "propeller": "mt-175-r-150-2ca",
+            "cruise-power": "as-set"
+          },
+          "expected": {
+            "cruise/true-airspeed-at-power": 122
+          },
+          "tolerance": 1,
+          "mode": "interpolate",
+          "source": "mt-propeller PDF p.156 (printed 6 of 7), Example",
+          "modifiers": true
+        }
+      ],
+      "provenance": {
+        "figure": "Section 5, Figure 3: Speed Power - Cruise Performance",
+        "pdf_pages": [
+          156
+        ],
+        "printed_pages": [
+          "6 of 7"
+        ],
+        "tolerance": 1.0,
+        "flags": []
+      },
+      "conservative": {
+        "percent-power": -1
+      }
+    },
+    "mt-propeller/cruise/mt propeller/maximum true airspeed.csv": {
+      "identity": "cruise/true-airspeed",
+      "phase": "cruise",
+      "quantity": "true-airspeed",
+      "unit": "ktas",
+      "inputs": [
+        {
+          "name": "density-altitude",
+          "unit": "ft"
+        }
+      ],
+      "figure": "Section 5, Figure 3: Speed Power - Cruise Performance",
+      "conditions": {
+        "propeller": "mt-175-r-150-2ca",
+        "cruise-power": "maximum"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 1
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "assumptions": [
+        {
+          "name": "weight",
+          "value": 800,
+          "unit": "kg"
+        },
+        {
+          "name": "mixture",
+          "value": null,
+          "unit": null
+        }
+      ],
+      "checks": [],
+      "provenance": {
+        "figure": "Section 5, Figure 3: Speed Power - Cruise Performance",
+        "pdf_pages": [
+          156
+        ],
+        "printed_pages": [
+          "6 of 7"
+        ],
+        "tolerance": 1.0,
+        "flags": []
+      }
+    },
+    "mt-propeller/cruise/mt propeller/percent power.csv": {
+      "identity": "cruise/percent-power",
+      "phase": "cruise",
+      "quantity": "percent-power",
+      "unit": "percent",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "engine-rpm",
+          "unit": "rpm"
+        }
+      ],
+      "figure": "Section 5, Figure 4: Cruise Performance",
+      "conditions": {
+        "propeller": "mt-175-r-150-2ca",
+        "cruise-power": "as-set"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [],
+            "engine-rpm": []
+          },
+          "complete": true,
+          "cells": [
+            {
+              "altitude": 2000,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 2000,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 2000,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 2000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 2000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 2000,
+              "engine-rpm": 2200
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2200
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2200
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2200
+            },
+            {
+              "altitude": 10000,
+              "engine-rpm": 2550
+            },
+            {
+              "altitude": 10000,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 10000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 10000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 10000,
+              "engine-rpm": 2200
+            },
+            {
+              "altitude": 12000,
+              "engine-rpm": 2450
+            },
+            {
+              "altitude": 12000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 12000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 12000,
+              "engine-rpm": 2200
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "figure": "Section 5, Figure 4: Cruise Performance",
+        "pdf_pages": [
+          157
+        ],
+        "printed_pages": [
+          "Page 7 of 7"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "altitude": null
+      }
+    },
+    "mt-propeller/cruise/mt propeller/true airspeed.csv": {
+      "identity": "cruise/true-airspeed",
+      "phase": "cruise",
+      "quantity": "true-airspeed",
+      "unit": "ktas",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "engine-rpm",
+          "unit": "rpm"
+        }
+      ],
+      "figure": "Section 5, Figure 4: Cruise Performance",
+      "conditions": {
+        "propeller": "mt-175-r-150-2ca",
+        "cruise-power": "as-set"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [],
+            "engine-rpm": []
+          },
+          "complete": true,
+          "cells": [
+            {
+              "altitude": 2000,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 2000,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 2000,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 2000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 2000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 2000,
+              "engine-rpm": 2200
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2200
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2200
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2200
+            },
+            {
+              "altitude": 10000,
+              "engine-rpm": 2550
+            },
+            {
+              "altitude": 10000,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 10000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 10000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 10000,
+              "engine-rpm": 2200
+            },
+            {
+              "altitude": 12000,
+              "engine-rpm": 2450
+            },
+            {
+              "altitude": 12000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 12000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 12000,
+              "engine-rpm": 2200
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "figure": "Section 5, Figure 4: Cruise Performance",
+        "pdf_pages": [
+          157
+        ],
+        "printed_pages": [
+          "Page 7 of 7"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "engine-rpm": -1
+      }
+    },
+    "mt-propeller/cruise/mt propeller/fuel flow.csv": {
+      "identity": "cruise/fuel-flow",
+      "phase": "cruise",
+      "quantity": "fuel-flow",
+      "unit": "gal/h",
+      "inputs": [
+        {
+          "name": "altitude",
+          "unit": "ft"
+        },
+        {
+          "name": "engine-rpm",
+          "unit": "rpm"
+        }
+      ],
+      "figure": "Section 5, Figure 4: Cruise Performance",
+      "conditions": {
+        "propeller": "mt-175-r-150-2ca",
+        "cruise-power": "as-set"
+      },
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "advisory",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [
+        {
+          "type": "grid",
+          "axes": {
+            "altitude": [],
+            "engine-rpm": []
+          },
+          "complete": true,
+          "cells": [
+            {
+              "altitude": 2000,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 2000,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 2000,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 2000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 2000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 2000,
+              "engine-rpm": 2200
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 4000,
+              "engine-rpm": 2200
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2700
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 6000,
+              "engine-rpm": 2200
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2650
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2600
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 8000,
+              "engine-rpm": 2200
+            },
+            {
+              "altitude": 10000,
+              "engine-rpm": 2550
+            },
+            {
+              "altitude": 10000,
+              "engine-rpm": 2500
+            },
+            {
+              "altitude": 10000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 10000,
+              "engine-rpm": 2300
+            },
+            {
+              "altitude": 12000,
+              "engine-rpm": 2450
+            },
+            {
+              "altitude": 12000,
+              "engine-rpm": 2400
+            },
+            {
+              "altitude": 12000,
+              "engine-rpm": 2300
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "figure": "Section 5, Figure 4: Cruise Performance",
+        "pdf_pages": [
+          157
+        ],
+        "printed_pages": [
+          "Page 7 of 7"
+        ],
+        "tolerance": null,
+        "flags": []
+      },
+      "conservative": {
+        "altitude": null,
+        "engine-rpm": 1
+      }
+    }
+  },
+  "modifiers": [
+    {
+      "name": "climb-rate-wheel-fairings-removed",
+      "target": "climb/climb-rate",
+      "operation": "scale",
+      "value": 0.97,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "wheel-pants": "removed"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "da20-c1 PDF p.143 (printed 5-11)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Wheel pants removed \u00d7 0.97"
+    },
+    {
+      "name": "takeoff-climb-rate-wheel-fairings-removed",
+      "target": "takeoff/climb-rate",
+      "operation": "scale",
+      "value": 0.97,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "wheel-pants": "removed"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "da20-c1 PDF p.143 (printed 5-11)",
+        "da20-c1 PDF p.148 (printed 5-16)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Wheel pants removed \u00d7 0.97"
+    },
+    {
+      "name": "go-around-climb-rate-wheel-fairings-removed",
+      "target": "go-around/climb-rate",
+      "operation": "scale",
+      "value": 0.97,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "wheel-pants": "removed"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "da20-c1 PDF p.148 (printed 5-16)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Wheel pants removed \u00d7 0.97"
+    },
+    {
+      "name": "maximum-true-airspeed-wheel-fairings-removed",
+      "target": "cruise/true-airspeed",
+      "operation": "scale",
+      "value": 0.95,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "wheel-pants": "removed",
+        "cruise-power": "maximum",
+        "propeller": "sensenich"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "da20-c1 PDF p.145 (printed 5-13)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Wheel pants removed, cruise power maximum, propeller sensenich \u00d7 0.95"
+    },
+    {
+      "name": "true-airspeed-at-power-wheel-fairings-removed",
+      "target": "cruise/true-airspeed-at-power",
+      "operation": "scale",
+      "value": 0.95,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "wheel-pants": "removed",
+        "propeller": "sensenich"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "da20-c1 PDF p.145 (printed 5-13)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Wheel pants removed, propeller sensenich \u00d7 0.95"
+    },
+    {
+      "name": "fuel-flow-across-the-change-of-mixture",
+      "target": "cruise/fuel-flow",
+      "operation": "scale",
+      "value": 1,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "propeller": "sensenich"
+      },
+      "where": [
+        {
+          "variable": "cruise/percent-power",
+          "operator": ">",
+          "value": 68
+        },
+        {
+          "variable": "cruise/percent-power",
+          "operator": "<",
+          "value": 87
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "da20-c1 PDF p.146 (printed 5-14)",
+        "da20-c1 PDF p.147 (printed 5-15)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Cruise/percent power 68 to 87%: approximate"
+    },
+    {
+      "name": "landing-distance-ground-idle-1000-rpm",
+      "target": "landing/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.05,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "ground-idle-speed": "1000-rpm"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "da20-c1 PDF p.149 (printed 5-17)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Ground idle speed 1000 rpm \u00d7 1.05"
+    },
+    {
+      "name": "landing-ground-roll-ground-idle-1000-rpm",
+      "target": "landing/ground-roll",
+      "operation": "scale",
+      "value": 1.07,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "ground-idle-speed": "1000-rpm"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "da20-c1 PDF p.149 (printed 5-17)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Ground idle speed 1000 rpm \u00d7 1.07"
+    },
+    {
+      "name": "mt-propeller-fuel-flow-above-6000-ft-below-2300-rpm",
+      "target": "cruise/fuel-flow",
+      "operation": "scale",
+      "value": 1,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "propeller": "mt-175-r-150-2ca",
+        "cruise-power": "as-set"
+      },
+      "where": [
+        {
+          "variable": "altitude",
+          "operator": ">",
+          "value": 6000
+        },
+        {
+          "variable": "engine-rpm",
+          "operator": "<",
+          "value": 2300
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "mt-propeller PDF p.157 (printed 7 of 7)"
+      ],
+      "documents": [
+        "mt-propeller"
+      ],
+      "label": "Altitude above 6000 ft, engine rpm below 2300 rpm: approximate"
+    },
+    {
+      "name": "mt-propeller-fuel-flow-above-10000-ft-below-2400-rpm",
+      "target": "cruise/fuel-flow",
+      "operation": "scale",
+      "value": 1,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "propeller": "mt-175-r-150-2ca",
+        "cruise-power": "as-set"
+      },
+      "where": [
+        {
+          "variable": "altitude",
+          "operator": ">",
+          "value": 10000
+        },
+        {
+          "variable": "engine-rpm",
+          "operator": "<",
+          "value": 2400
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "mt-propeller PDF p.157 (printed 7 of 7)"
+      ],
+      "documents": [
+        "mt-propeller"
+      ],
+      "label": "Altitude above 10000 ft, engine rpm below 2400 rpm: approximate"
+    },
+    {
+      "name": "da20-c1-takeoff-distance-over-obstacle-held-below-675.085-kg-takeoff-take-off-distance-weight-take-off-distance-sheet-1-altitude-281.207-to-310.082",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": ">=",
+          "value": 600
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": ">",
+          "value": 281.2066
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": "<=",
+          "value": 310.0823
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 675.0845
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9), 5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Weight 600 to 675.1 kg: upper bound"
+    },
+    {
+      "name": "da20-c1-takeoff-distance-over-obstacle-held-below-680-kg-takeoff-take-off-distance-weight-take-off-distance-sheet-1-altitude-310.082-to-310.901",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": ">=",
+          "value": 600
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": ">",
+          "value": 310.0823
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": "<=",
+          "value": 310.9009
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 680.0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9), 5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Weight 600 to 680 kg: upper bound"
+    },
+    {
+      "name": "da20-c1-takeoff-distance-over-obstacle-held-below-700-kg-takeoff-take-off-distance-weight-take-off-distance-sheet-1-altitude-310.901-to-312.97",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": ">=",
+          "value": 600
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": ">",
+          "value": 310.9009
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": "<=",
+          "value": 312.9702
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 700.0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9), 5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Weight 600 to 700 kg: upper bound"
+    },
+    {
+      "name": "da20-c1-takeoff-distance-over-obstacle-held-below-800-kg-takeoff-take-off-distance-weight-take-off-distance-sheet-1-altitude-312.97-to-339.779",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": ">=",
+          "value": 600
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": ">",
+          "value": 312.9702
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": "<=",
+          "value": 339.7795
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 800.0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9), 5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Weight 600 to 800 kg: upper bound"
+    },
+    {
+      "name": "da20-c1-takeoff-distance-over-obstacle-held-below-600-kg-takeoff-take-off-distance-weight-held-below-600-kg",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600.0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9), 5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Weight below 600 kg and weight below 600 kg: upper bound"
+    },
+    {
+      "name": "da20-c1-takeoff-distance-over-obstacle-held-below-675.085-kg-takeoff-take-off-distance-weight-held-below-600-kg-take-off-distance-sheet-1-altitude-281.207-to-310.082",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": ">",
+          "value": 281.2066
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": "<=",
+          "value": 310.0823
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 675.0845
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9), 5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Weight below 600 kg and weight below 675.1 kg: upper bound"
+    },
+    {
+      "name": "da20-c1-takeoff-distance-over-obstacle-held-below-680-kg-takeoff-take-off-distance-weight-held-below-600-kg-take-off-distance-sheet-1-altitude-310.082-to-310.901",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": ">",
+          "value": 310.0823
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": "<=",
+          "value": 310.9009
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 680.0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9), 5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Weight below 600 kg and weight below 680 kg: upper bound"
+    },
+    {
+      "name": "da20-c1-takeoff-distance-over-obstacle-held-below-700-kg-takeoff-take-off-distance-weight-held-below-600-kg-take-off-distance-sheet-1-altitude-310.901-to-312.97",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": ">",
+          "value": 310.9009
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": "<=",
+          "value": 312.9702
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 700.0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9), 5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Weight below 600 kg and weight below 700 kg: upper bound"
+    },
+    {
+      "name": "da20-c1-takeoff-distance-over-obstacle-held-below-800-kg-takeoff-take-off-distance-weight-held-below-600-kg-take-off-distance-sheet-1-altitude-312.97-to-339.779",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 600
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": ">",
+          "value": 312.9702
+        },
+        {
+          "variable": "take-off-distance-sheet-1-altitude",
+          "operator": "<=",
+          "value": 339.7795
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 800.0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "da20-c1 PDF p.141 (printed 5-9), 5.3.6 Take-off Distance, Figure 5.4 - Take-off Distance (Sheet 1 of 2)"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Weight below 600 kg and weight below 800 kg: upper bound"
+    },
+    {
+      "name": "da20-c1-landing-distance-over-obstacle-held-below-800-kg-landing-distance-over-50-ft-held-below-800-kg",
+      "target": "landing/distance-over-obstacle",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": "<=",
+          "value": 0
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 800
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 800.0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "da20-c1 PDF p.149 (printed 5-17), 5.3.12 Landing Distance, Table 4 - Landing and Rolling Distances for Heights Above MSL"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Tailwind at most 0 kt, weight below 800 kg and weight below 800 kg: upper bound"
+    },
+    {
+      "name": "da20-c1-landing-ground-roll-held-below-800-kg-landing-ground-roll-held-below-800-kg",
+      "target": "landing/ground-roll",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 2,
+      "when": {},
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": "<=",
+          "value": 0
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 800
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 800.0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "da20-c1 PDF p.149 (printed 5-17), 5.3.12 Landing Distance, Table 4 - Landing and Rolling Distances for Heights Above MSL"
+      ],
+      "documents": [
+        "da20-c1"
+      ],
+      "label": "Tailwind at most 0 kt, weight below 800 kg and weight below 800 kg: upper bound"
+    }
+  ],
+  "combinations": [],
+  "variables": {
+    "altitude": {
+      "role": "input",
+      "units": [
+        "ft"
+      ],
+      "conservative": 1
+    },
+    "balked-landing-climb-altitude": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "cruise-climb-altitude": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "cruise/percent-power": {
+      "role": "produced",
+      "units": [
+        "percent"
+      ],
+      "conservative": null
+    },
+    "cruising-performance-altitude": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "cruising-speed-altitude": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "density-altitude": {
+      "role": "produced",
+      "units": [
+        "ft"
+      ],
+      "conservative": null
+    },
+    "engine-rpm": {
+      "role": "input",
+      "units": [
+        "rpm"
+      ],
+      "conservative": null
+    },
+    "headwind": {
+      "role": "input",
+      "units": [
+        "kt"
+      ],
+      "conservative": -1,
+      "opposes": "tailwind",
+      "derivation": {
+        "rule": "headwind",
+        "of": [
+          "wind-speed",
+          "wind-angle"
+        ]
+      }
+    },
+    "height-above-terrain": {
+      "role": "input",
+      "units": [
+        "ft"
+      ],
+      "conservative": null
+    },
+    "isa-deviation": {
+      "role": "input",
+      "units": [
+        "degC"
+      ],
+      "conservative": 1,
+      "derivation": {
+        "rule": "isa-deviation",
+        "of": [
+          "temperature",
+          "altitude"
+        ]
+      }
+    },
+    "obstacle-height": {
+      "role": "input",
+      "units": [
+        "m"
+      ],
+      "conservative": 1
+    },
+    "percent-power": {
+      "role": "input",
+      "units": [
+        "percent"
+      ],
+      "conservative": null
+    },
+    "ramp-weight": {
+      "role": "input",
+      "units": [
+        "kg"
+      ],
+      "conservative": null
+    },
+    "runway-heading": {
+      "role": "input",
+      "units": [
+        "deg"
+      ],
+      "conservative": null
+    },
+    "tailwind": {
+      "role": "input",
+      "units": [
+        "kt"
+      ],
+      "conservative": 1,
+      "opposes": "headwind",
+      "derivation": {
+        "rule": "tailwind",
+        "of": [
+          "wind-speed",
+          "wind-angle"
+        ]
+      }
+    },
+    "take-off-climb-altitude": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "take-off-distance-sheet-1-altitude": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "take-off-distance-sheet-1-headwind": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "take-off-distance-sheet-1-weight": {
+      "role": "carried",
+      "units": [
+        "pt"
+      ],
+      "conservative": null
+    },
+    "temperature": {
+      "role": "input",
+      "units": [
+        "degC"
+      ],
+      "conservative": 1,
+      "derivation": {
+        "rule": "temperature",
+        "of": [
+          "isa-deviation",
+          "altitude"
+        ]
+      }
+    },
+    "total-takeoff-distance": {
+      "role": "produced",
+      "units": [
+        "m"
+      ],
+      "conservative": null
+    },
+    "weight": {
+      "role": "input",
+      "units": [
+        "kg"
+      ],
+      "conservative": 1
+    },
+    "wind-angle": {
+      "role": "input",
+      "units": [
+        "deg"
+      ],
+      "conservative": null,
+      "derivation": {
+        "rule": "relative-angle",
+        "of": [
+          "wind-direction",
+          "runway-heading"
+        ]
+      }
+    },
+    "wind-direction": {
+      "role": "input",
+      "units": [
+        "deg"
+      ],
+      "conservative": null
+    },
+    "wind-speed": {
+      "role": "input",
+      "units": [
+        "kt"
+      ],
+      "conservative": null
+    }
+  }
+}

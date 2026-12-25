@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "name": "climb-fuel-ice-accumulation",
+  "type": "polynomial",
+  "variables": [
+    "altitude"
+  ],
+  "uncertainty_key": "perspective-touch-plus/climb/time fuel distance - ice accumulation/fuel",
+  "equation": {
+    "intercept": -0.02388527553458708,
+    "terms": [
+      {
+        "coefficient": 0.0007176963271152722,
+        "powers": [
+          1
+        ]
+      },
+      {
+        "coefficient": 4.855290968132305e-09,
+        "powers": [
+          2
+        ]
+      },
+      {
+        "coefficient": 1.7413740806870208e-13,
+        "powers": [
+          3
+        ]
+      }
+    ]
+  }
+}

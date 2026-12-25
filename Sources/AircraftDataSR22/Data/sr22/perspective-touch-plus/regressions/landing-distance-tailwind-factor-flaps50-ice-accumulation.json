@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "name": "landing-distance-tailwind-factor-flaps50-ice-accumulation",
+  "type": "constant",
+  "variables": [],
+  "uncertainty_key": null,
+  "equation": {
+    "value": 0.5
+  }
+}

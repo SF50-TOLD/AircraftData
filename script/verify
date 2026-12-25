@@ -1,0 +1,319 @@
+#!/usr/bin/env python3
+"""Runs the tests of ``Verification``, split by test and aircraft over several processes.
+
+    script/verify [--library CHECKOUT] [--jobs N] [--aircraft ID,ID] [--filter REGEX]
+
+The library is the checkout given or named by ``AIRCRAFT_PERFORMANCE_PATH``, or else its release.
+``GOLDEN_VECTORS`` names the folder of golden vectors, written by ``script/golden-vectors`` from the
+commit that ``SOURCE`` names; the tests that read them are skipped without it, and the summary says so.
+No other test may be skipped.
+
+Every test of the targets in ``PER_AIRCRAFT`` runs once for each aircraft, and every other test once. A
+run counts as passed only if its process ended cleanly, reported its end, and ran that one test to its end,
+for that one aircraft, with no issue. The output of each is kept in ``Verification/.build/verify``.
+
+``--setup`` stops once ``Verification`` is ready to build, for running ``swift test`` there by hand.
+"""
+
+import argparse
+import json
+import os
+import re
+import shutil
+import signal
+import subprocess
+import sys
+import time
+from collections import Counter
+from collections.abc import Iterable, Iterator, Sequence
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from dataclasses import dataclass, field
+from pathlib import Path
+
+sys.dont_write_bytecode = True
+
+from provenance import recorded
+
+ROOT = Path(__file__).resolve().parents[1]
+VERIFICATION = ROOT / "Verification"
+OUTPUT = VERIFICATION / ".build/verify"
+PRODUCTS = VERIFICATION / ".build/release"
+SHARED = VERIFICATION / "Tests/PackageTests/Library"
+"""A link to the test sources shared with the library, whose tests run them on its fixtures."""
+
+SHARED_IN_LIBRARY = "Tests/AircraftPerformanceTests/Shared"
+CONFIGURATION = ("-c", "release", "-Xswiftc", "-enable-testing")
+PER_AIRCRAFT = ("PackageTests", "VectorTests")
+ONCE = ("FigureTests",)
+
+READS_VECTORS = "VectorTests"
+"""The target whose tests each hold an aircraft's golden vectors in memory."""
+
+MOST_JOBS = 8
+
+
+@dataclass
+class Run:
+    """One test, for one aircraft or for none in particular, and what came of it."""
+
+    test: str
+    aircraft: str | None
+    problems: list[str] = field(default_factory=lambda: ["never ran"])
+    skipped: bool = False
+    warnings: int = 0
+    seconds: float = 0
+
+    @property
+    def target(self) -> str:
+        return self.test.split(".", 1)[0]
+
+    @property
+    def outcome(self) -> str:
+        return "failed" if self.problems else "skipped" if self.skipped else "passed"
+
+    @property
+    def log(self) -> Path:
+        words = re.sub(r"[^a-z0-9]+", "-", self.test.split("/", 1)[-1].lower()).strip("-")
+        return OUTPUT / self.target / f"{self.aircraft or 'once'} {words}.log"
+
+    def __str__(self) -> str:
+        return f"{self.aircraft}: {self.test}" if self.aircraft else self.test
+
+
+def swift(*arguments: str) -> subprocess.CompletedProcess[str]:
+    result = subprocess.run(["swift", *arguments], cwd=VERIFICATION, text=True, capture_output=True, check=False)
+    if result.returncode:
+        sys.exit(f"swift {' '.join(arguments)} failed:\n{result.stdout}{result.stderr}")
+    return result
+
+
+def library_checkout() -> Path:
+    """Where the library's sources are, once resolved."""
+    named = os.environ.get("AIRCRAFT_PERFORMANCE_PATH")
+    if named:
+        return Path(named)
+    swift("package", "resolve")
+    return VERIFICATION / ".build/checkouts/SF50-Performance"
+
+
+def link_shared_sources() -> None:
+    shared = library_checkout() / SHARED_IN_LIBRARY
+    if not shared.is_dir():
+        sys.exit(f"no test sources to share in {shared}")
+    SHARED.unlink(missing_ok=True)
+    SHARED.symlink_to(shared)
+
+
+def listed_tests() -> list[str]:
+    lines = swift("test", "list", "--skip-build", *CONFIGURATION).stdout.splitlines()
+    tests = [line for line in lines if line.startswith(tuple(f"{target}." for target in PER_AIRCRAFT + ONCE))]
+    empty = {*PER_AIRCRAFT, *ONCE} - {test.split(".", 1)[0] for test in tests}
+    if empty:
+        sys.exit(f"no tests listed in {', '.join(sorted(empty))}")
+    return tests
+
+
+def package_folders() -> dict[str, Path]:
+    return {manifest.parent.name: manifest.parent for manifest in ROOT.glob("Sources/*/Data/*/manifest.json")}
+
+
+def largest_first(folders: dict[str, Path]) -> list[str]:
+    def size(name: str) -> int:
+        return sum(path.stat().st_size for path in folders[name].rglob("*") if path.is_file())
+
+    return sorted(folders, key=size, reverse=True)
+
+
+def queues(tests: Sequence[str], aircraft: Sequence[str]) -> Iterator[list[Run]]:
+    """Runs to make one after the other. Those that hold the same golden vectors share a queue, so that
+    they aren't in memory more than once."""
+    for name in aircraft:
+        runs = [Run(test, name) for test in tests if test.startswith(tuple(f"{t}." for t in PER_AIRCRAFT))]
+        yield [run for run in runs if run.target == READS_VECTORS]
+        yield from ([run] for run in runs if run.target != READS_VECTORS)
+    yield from ([Run(test, None)] for test in tests if test.startswith(tuple(f"{t}." for t in ONCE)))
+
+
+def found(*tool: str) -> Path:
+    return Path(subprocess.run(["xcrun", *tool], check=True, capture_output=True, text=True).stdout.strip())
+
+
+class Runner:
+    """Runs a built test bundle as ``swift test`` does, but without its lock on the build folder."""
+
+    def __init__(self) -> None:
+        platform = found("--sdk", "macosx", "--show-sdk-platform-path")
+        self.helper = found("--find", "swift").parents[1] / "libexec/swift/pm/swiftpm-testing-helper"
+        self.environment = os.environ | {
+            "DYLD_FRAMEWORK_PATH": str(platform / "Developer/Library/Frameworks"),
+            "DYLD_LIBRARY_PATH": str(platform / "Developer/usr/lib"),
+            "NO_COLOR": "1",
+        }
+
+    def make(self, run: Run) -> None:
+        run.log.parent.mkdir(parents=True, exist_ok=True)
+        events = run.log.with_suffix(".jsonl")
+        bundle = str(PRODUCTS / f"{run.target}.xctest/Contents/MacOS/{run.target}")
+        pattern = "^" + re.sub(r"([\\^$.|?*+()\[\]{}/])", r"\\\1", run.test)
+        command = [self.helper, "--test-bundle-path", bundle, "--filter", pattern, bundle]
+        command += ["--testing-library", "swift-testing", "--event-stream-output-path", str(events)]
+        environment = self.environment | {"AIRCRAFT": run.aircraft or ""}
+        start = time.monotonic()
+        with run.log.open("w") as log:
+            status = subprocess.run(command, env=environment, stdout=log, stderr=log, check=False).returncode
+        run.seconds = time.monotonic() - start
+        judge(run, status, list(read_records(events)))
+        events.unlink(missing_ok=True)
+
+
+def read_records(path: Path) -> Iterator[dict]:
+    """What a process wrote of its tests and events, up to a line it was stopped in."""
+    if not path.exists():
+        return
+    for line in path.read_text().splitlines():
+        try:
+            yield json.loads(line)["payload"]
+        except json.JSONDecodeError:
+            return
+
+
+def is_failure(event: dict) -> bool:
+    issue = event.get("issue", {})
+    return issue.get("isFailure", issue.get("severity") != "warning" and not issue.get("isKnown"))
+
+
+def judge(run: Run, status: int, records: Sequence[dict]) -> None:
+    kinds = Counter(record["kind"] for record in records)
+    issues = [is_failure(record) for record in records if record["kind"] == "issueRecorded"]
+    run.warnings = issues.count(False)
+    run.skipped = kinds["testSkipped"] > 0 and not kinds["testCaseStarted"]
+    run.problems = list(problems(run, status, records, issues.count(True)))
+
+
+def problems(run: Run, status: int, records: Sequence[dict], failures: int) -> Iterator[str]:
+    if status < 0:
+        yield f"stopped by {signal.Signals(-status).name}"
+    elif status and not failures:
+        yield f"exit status {status}"
+    if not any(record["kind"] == "runEnded" for record in records):
+        yield "didn't reach its end"
+    if failures:
+        yield f"{failures} issues"
+    if not run.skipped:
+        yield from omissions(run, records)
+    elif run.target != READS_VECTORS or os.environ.get("GOLDEN_VECTORS"):
+        yield "skipped"
+
+
+def omissions(run: Run, records: Sequence[dict]) -> Iterator[str]:
+    """What a run left out of the one test it was for. A test over arguments ends without a case where it
+    has none."""
+    kinds = Counter(record["kind"] for record in records)
+    functions = [record for record in records if record["kind"] == "function"]
+    ended = [r for r in records if r["kind"] == "testEnded" and r["testID"].startswith(run.test)]
+    if len(functions) != 1 or len(ended) != 1:
+        yield f"ran {len(ended)} of {len(functions)} tests to their end"
+    cases = kinds["testCaseEnded"]
+    is_short = cases != 1 if run.aircraft else cases < 1 and any(f.get("isParameterized") for f in functions)
+    if is_short or cases != kinds["testCaseStarted"]:
+        yield f"ran {cases} of {kinds['testCaseStarted']} test cases to their end"
+
+
+def make_all(waiting: Sequence[Sequence[Run]], jobs: int) -> None:
+    runner = Runner()
+    total = sum(map(len, waiting))
+    done = 0
+
+    def make(queue: Sequence[Run]) -> Iterable[Run]:
+        for run in queue:
+            runner.make(run)
+        return queue
+
+    with ThreadPoolExecutor(jobs) as pool:
+        for future in as_completed([pool.submit(make, queue) for queue in waiting]):
+            for run in future.result():
+                done += 1
+                if run.problems or run.seconds > 60:
+                    detail = f" ({'; '.join(run.problems)})" if run.problems else ""
+                    print(f"[{done}/{total}] {run.outcome} in {run.seconds:.0f} s: {run}{detail}", flush=True)
+
+
+def summarize(runs: Sequence[Run], aircraft: int, seconds: float) -> int:
+    """Prints the outcome of every planned run by test, and gives the exit status."""
+    print(f"\n{'passed':>7}{'failed':>7}{'skipped':>8}{'planned':>8}{'warned':>7}  test")
+    for test in dict.fromkeys(run.test for run in runs):
+        of_test = [run for run in runs if run.test == test]
+        count = Counter(run.outcome for run in of_test)
+        warned = sum(run.warnings > 0 for run in of_test)
+        cells = f"{count['passed']:7}{count['failed']:7}{count['skipped']:8}{len(of_test):8}{warned:7}"
+        print(f"{cells}  {test}")
+    failed = [run for run in runs if run.problems]
+    for run in failed:
+        print(f"\nFAILED {run}: {'; '.join(run.problems)}\n  {run.log}")
+    count = Counter(run.outcome for run in runs)
+    print(
+        f"\n{aircraft} aircraft, {len(runs)} runs planned: {count['passed']} passed, {count['failed']} failed, "
+        f"{count['skipped']} skipped, in {seconds / 60:.1f} min"
+    )
+    if count["skipped"]:
+        print("GOLDEN_VECTORS isn't set: the skipped tests checked nothing.")
+    return 1 if failed else 0
+
+
+def arguments() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Run the tests that need the data, over every aircraft.")
+    parser.add_argument("--library", type=Path, help="a checkout of the library to test with")
+    parser.add_argument("--jobs", type=int, choices=range(1, MOST_JOBS + 1), default=MOST_JOBS)
+    parser.add_argument("--aircraft", help="the ids to test, separated by commas; otherwise every one")
+    parser.add_argument("--filter", default="", help="a regular expression that the tests' ids match")
+    parser.add_argument("--setup", action="store_true", help="only link what Verification takes from the library")
+    return parser.parse_args()
+
+
+def chosen_aircraft(named: str | None) -> list[str]:
+    folders = package_folders()
+    chosen = set(named.split(",")) if named else set(folders)
+    unknown = chosen - set(folders)
+    if unknown or not chosen:
+        sys.exit(f"no package: {', '.join(sorted(unknown))}")
+    return [name for name in largest_first(folders) if name in chosen]
+
+
+def golden_vectors(folder: Path, aircraft: Iterable[str]) -> Path:
+    """The folder of golden vectors, once its index says it has every aircraft's, of the data here."""
+    path = folder.resolve(strict=True)
+    try:
+        index = json.loads((path / "index.json").read_text())
+    except (OSError, ValueError) as error:
+        sys.exit(f"no index of the golden vectors: {error}")
+    if index["commit"] != recorded().get("commit"):
+        sys.exit(f"the golden vectors are of commit {index['commit']}, and SOURCE names {recorded().get('commit')}")
+    if missing := set(aircraft) - set(index["vectors"]):
+        sys.exit(f"no golden vectors for {', '.join(sorted(missing))}")
+    return path
+
+
+def main() -> int:
+    options = arguments()
+    if options.library:
+        os.environ["AIRCRAFT_PERFORMANCE_PATH"] = str(options.library.resolve())
+    aircraft = chosen_aircraft(options.aircraft)
+    if vectors := os.environ.get("GOLDEN_VECTORS"):
+        os.environ["GOLDEN_VECTORS"] = str(golden_vectors(Path(vectors), aircraft))
+    link_shared_sources()
+    if options.setup:
+        return 0
+    swift("build", "--build-tests", *CONFIGURATION)
+    tests = [test for test in listed_tests() if re.search(options.filter, test)]
+    waiting = [queue for queue in queues(tests, aircraft) if queue]
+    runs = [run for queue in waiting for run in queue]
+    if not runs:
+        sys.exit(f"no test matches {options.filter}")
+    shutil.rmtree(OUTPUT, ignore_errors=True)
+    start = time.monotonic()
+    make_all(waiting, options.jobs)
+    return summarize(runs, len(aircraft), time.monotonic() - start)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

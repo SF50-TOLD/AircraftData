@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "name": "landing-ground-roll",
+  "type": "polynomial",
+  "variables": [
+    "altitude",
+    "temperature"
+  ],
+  "uncertainty_key": "172r-rev9/landing/ground roll",
+  "equation": {
+    "intercept": 524.5191641221323,
+    "terms": [
+      {
+        "coefficient": 0.018623190984024745,
+        "powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "coefficient": 1.7327189726641097,
+        "powers": [
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": 5.021648994756233e-07,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": 8.797447826281707e-05,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": 0.0030036978803932397,
+        "powers": [
+          0,
+          2
+        ]
+      }
+    ]
+  }
+}
