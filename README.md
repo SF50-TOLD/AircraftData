@@ -134,4 +134,10 @@ another number of vectors.
 The files in the targets' `Expected` folders are kept by hand and belong to the data they were
 written for. Review them after a sync.
 
+## License
+
+MIT; see [LICENSE](LICENSE). Much of the data is extracted from flight manuals and supplements whose
+copyright belongs to their publishers. The license grants nothing in those manuals. Each package
+lists the ones it draws on, and cites the page a figure comes from.
+
 [library]: https://github.com/SF50-TOLD/SF50-Performance
