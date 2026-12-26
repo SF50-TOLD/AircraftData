@@ -16,7 +16,7 @@ dependencies: [
   .package(url: "https://github.com/SF50-TOLD/SF50-Performance.git", from: "3.0.0"),
   .package(
     url: "https://github.com/SF50-TOLD/AircraftData.git",
-    branch: "main",
+    from: "1.0.0",
     traits: ["SF50", "SR22"]
   )
 ],
