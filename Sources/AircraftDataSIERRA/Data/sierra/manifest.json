@@ -1,6 +1,7 @@
 {
   "format": 3,
   "features": [
+    "gradient-unit",
     "undirected-inputs"
   ],
   "generator": "afm-extraction 3.0.0",
@@ -249,7 +250,8 @@
         "c24r-poh PDF p.3 (printed Log of Temporary Changes, 1 of 1)",
         "c24r-poh PDF p.64 (printed Temporary Change 169-590025-15BTC1, 1 of 2) to p.65 (printed 2 of 2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -261,21 +263,24 @@
         "c24r-poh PDF p.25 (printed 1-9)",
         "c24r-poh PDF p.246 (printed 9-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "using the charts",
       "sources": [
         "c24r-poh PDF p.114 (printed 5-8) to p.115 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "engine cooling",
       "sources": [
         "c24r-poh PDF p.115 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "weights",
@@ -284,7 +289,12 @@
         "c24r-poh PDF p.26 (printed 1-10)",
         "c24r-poh PDF p.109 (printed 5-3) to p.110 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -297,7 +307,8 @@
         "c24r-poh PDF p.140 (printed 5-34)",
         "c24r-poh PDF p.44 (printed 2-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "fuel for take-off",
@@ -306,7 +317,11 @@
         "c24r-poh PDF p.44 (printed 2-7)",
         "c24r-poh PDF p.97 (printed 4-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "crosswind",
@@ -314,14 +329,20 @@
         "c24r-poh PDF p.90 (printed 4-3)",
         "c24r-poh PDF p.32 (printed 1-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard atmosphere",
       "sources": [
         "c24r-poh PDF p.30 (printed 1-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "take-off chart conditions",
@@ -332,7 +353,11 @@
         "c24r-poh PDF p.97 (printed 4-10)",
         "c24r-poh PDF p.25 (printed 1-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off speeds",
@@ -340,14 +365,22 @@
         "c24r-poh PDF p.124 (printed 5-18)",
         "c24r-poh PDF p.90 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off distance chart",
       "sources": [
         "c24r-poh PDF p.124 (printed 5-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off example",
@@ -355,7 +388,11 @@
         "c24r-poh PDF p.124 (printed 5-18)",
         "c24r-poh PDF p.109 (printed 5-3) to p.110 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "grass take-off chart conditions",
@@ -365,7 +402,11 @@
       ],
       "conditions": {
         "runway-surface": "grass"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "grass take-off speeds",
@@ -375,7 +416,11 @@
       ],
       "conditions": {
         "runway-surface": "grass"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "grass take-off distance chart",
@@ -385,7 +430,11 @@
       ],
       "conditions": {
         "runway-surface": "grass"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "grass take-off example",
@@ -394,7 +443,11 @@
       ],
       "conditions": {
         "runway-surface": "grass"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "climb chart conditions",
@@ -404,7 +457,11 @@
         "c24r-poh PDF p.97 (printed 4-10)",
         "c24r-poh PDF p.25 (printed 1-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb chart's example",
@@ -413,7 +470,11 @@
         "c24r-poh PDF p.114 (printed 5-8)",
         "c24r-poh PDF p.109 (printed 5-3) to p.110 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb fuel flow",
@@ -421,7 +482,11 @@
         "c24r-poh PDF p.126 (printed 5-20)",
         "c24r-poh PDF p.127 (printed 5-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -429,7 +494,11 @@
         "c24r-poh PDF p.126 (printed 5-20)",
         "c24r-poh PDF p.90 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb conditions",
@@ -438,7 +507,11 @@
         "c24r-poh PDF p.97 (printed 4-10)",
         "c24r-poh PDF p.90 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb from sea level",
@@ -446,7 +519,11 @@
         "c24r-poh PDF p.127 (printed 5-21)",
         "c24r-poh PDF p.111 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb fuel in pounds",
@@ -454,7 +531,11 @@
         "c24r-poh PDF p.127 (printed 5-21)",
         "c24r-poh PDF p.113 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb example",
@@ -463,7 +544,11 @@
         "c24r-poh PDF p.111 (printed 5-5)",
         "c24r-poh PDF p.113 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel for start, runup, taxi and take-off",
@@ -473,7 +558,12 @@
         "c24r-poh PDF p.135 (printed 5-29) to p.136 (printed 5-30)",
         "c24r-poh PDF p.137 (printed 5-31) to p.138 (printed 5-32)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "landing chart conditions",
@@ -486,7 +576,11 @@
       "conditions": {
         "runway-surface": "paved",
         "landing-flaps": "down"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing chart's example",
@@ -498,7 +592,11 @@
       "conditions": {
         "runway-surface": "paved",
         "landing-flaps": "down"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speeds",
@@ -510,7 +608,11 @@
       "conditions": {
         "runway-surface": "paved",
         "landing-flaps": "down"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -521,7 +623,11 @@
       ],
       "conditions": {
         "landing-flaps": "down"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "grass landing chart conditions",
@@ -532,7 +638,11 @@
       "conditions": {
         "runway-surface": "grass",
         "landing-flaps": "down"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "grass landing chart's example",
@@ -544,7 +654,11 @@
       "conditions": {
         "runway-surface": "grass",
         "landing-flaps": "down"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "grass landing speeds",
@@ -555,7 +669,11 @@
       "conditions": {
         "runway-surface": "grass",
         "landing-flaps": "down"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise power settings",
@@ -566,7 +684,11 @@
         "c24r-poh PDF p.112 (printed 5-6)",
         "c24r-poh PDF p.114 (printed 5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise mixture",
@@ -574,7 +696,11 @@
         "c24r-poh PDF p.128 (printed 5-22)",
         "c24r-poh PDF p.98 (printed 4-11) to p.99 (printed 4-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise speeds chart",
@@ -584,7 +710,11 @@
         "c24r-poh PDF p.135 (printed 5-29) to p.136 (printed 5-30)",
         "c24r-poh PDF p.137 (printed 5-31) to p.138 (printed 5-32)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -592,7 +722,11 @@
         "c24r-poh PDF p.135 (printed 5-29) to p.136 (printed 5-30)",
         "c24r-poh PDF p.137 (printed 5-31) to p.138 (printed 5-32)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "manifold pressure and rpm for cruise",
@@ -601,7 +735,11 @@
         "c24r-poh PDF p.43 (printed 2-6)",
         "c24r-poh PDF p.128 (printed 5-22) to p.132 (printed 5-26)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide and emergency descent",
@@ -609,21 +747,34 @@
         "c24r-poh PDF p.79 (printed 3-7)",
         "c24r-poh PDF p.75 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "landing without power",
       "sources": [
         "c24r-poh PDF p.75 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "descent and holding",
       "sources": [
         "c24r-poh PDF p.107 (printed 5-1) to p.108 (printed 5-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     }
   ],
   "limits": [
@@ -1035,7 +1186,8 @@
         "grass": {
           "label": "SHORT, DRY GRASS, LEVEL SURFACE",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         }
       }
     },
@@ -1102,7 +1254,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     },
@@ -3456,7 +3609,7 @@
       "identity": "climb/climb-gradient",
       "phase": "climb",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "climb-gradient-altitude",
@@ -4202,7 +4355,8 @@
         ],
         "tolerance": 1.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "c24r-poh/climb/climb profile speed.csv": {
       "identity": "climb-profile-speed",
@@ -5802,7 +5956,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -6027,7 +6182,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -6252,7 +6408,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -6512,7 +6669,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -6601,7 +6759,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -6690,7 +6849,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -6814,7 +6974,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -6903,7 +7064,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -6992,7 +7154,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -7116,7 +7279,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -7205,7 +7369,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -7311,7 +7476,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -7431,7 +7597,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -7516,7 +7683,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -7652,7 +7820,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -7772,7 +7941,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -7892,7 +8062,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -8072,7 +8243,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -8091,8 +8263,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         },
         {
           "name": "wind",
@@ -8114,7 +8286,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "c24r-poh/cruise/75 percent, 2700 rpm/range, 37 gallons.csv": {
       "identity": "cruise/range",
@@ -8158,7 +8331,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -8177,8 +8351,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         },
         {
           "name": "wind",
@@ -8200,7 +8374,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "c24r-poh/cruise/75 percent, 2500 rpm/range, 37 gallons.csv": {
       "identity": "cruise/range",
@@ -8244,7 +8419,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -8263,8 +8439,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         },
         {
           "name": "wind",
@@ -8286,7 +8462,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "c24r-poh/cruise/65 percent, 2400 rpm/range, 37 gallons.csv": {
       "identity": "cruise/range",
@@ -8330,7 +8507,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -8349,8 +8527,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         },
         {
           "name": "wind",
@@ -8372,7 +8550,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "c24r-poh/cruise/55 percent, 2400 rpm/range, 37 gallons.csv": {
       "identity": "cruise/range",
@@ -8416,7 +8595,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -8435,8 +8615,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         },
         {
           "name": "wind",
@@ -8458,7 +8638,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "c24r-poh/cruise/full throttle, 2700 rpm/endurance, 37 gallons.csv": {
       "identity": "cruise/endurance",
@@ -8502,7 +8683,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -8521,8 +8703,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         }
       ],
       "checks": [],
@@ -8583,7 +8765,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -8602,8 +8785,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         }
       ],
       "checks": [],
@@ -8664,7 +8847,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -8683,8 +8867,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         }
       ],
       "checks": [],
@@ -8745,7 +8929,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -8764,8 +8949,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         }
       ],
       "checks": [],
@@ -8826,7 +9011,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -8845,8 +9031,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         }
       ],
       "checks": [],
@@ -8904,7 +9090,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -8923,8 +9110,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         },
         {
           "name": "wind",
@@ -8946,7 +9133,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "c24r-poh/cruise/75 percent, 2700 rpm/range, 57 gallons.csv": {
       "identity": "cruise/range",
@@ -8990,7 +9178,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -9009,8 +9198,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         },
         {
           "name": "wind",
@@ -9032,7 +9221,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "c24r-poh/cruise/75 percent, 2500 rpm/range, 57 gallons.csv": {
       "identity": "cruise/range",
@@ -9076,7 +9266,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -9095,8 +9286,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         },
         {
           "name": "wind",
@@ -9118,7 +9309,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "c24r-poh/cruise/65 percent, 2400 rpm/range, 57 gallons.csv": {
       "identity": "cruise/range",
@@ -9162,7 +9354,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -9181,8 +9374,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         },
         {
           "name": "wind",
@@ -9204,7 +9397,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "c24r-poh/cruise/55 percent, 2400 rpm/range, 57 gallons.csv": {
       "identity": "cruise/range",
@@ -9248,7 +9442,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -9267,8 +9462,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         },
         {
           "name": "wind",
@@ -9290,7 +9485,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "c24r-poh/cruise/full throttle, 2700 rpm/endurance, 57 gallons.csv": {
       "identity": "cruise/endurance",
@@ -9334,7 +9530,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -9353,8 +9550,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         }
       ],
       "checks": [],
@@ -9415,7 +9612,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -9434,8 +9632,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         }
       ],
       "checks": [],
@@ -9496,7 +9694,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -9515,8 +9714,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         }
       ],
       "checks": [],
@@ -9577,7 +9776,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -9596,8 +9796,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         }
       ],
       "checks": [],
@@ -9658,7 +9858,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "start-taxi-takeoff",
@@ -9677,8 +9878,8 @@
         },
         {
           "name": "reserve-power",
-          "value": null,
-          "unit": null
+          "value": 55,
+          "unit": "percent"
         }
       ],
       "checks": [],
@@ -9718,17 +9919,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "low-rpm"
         }
       ],
       "checks": [],
@@ -9778,17 +9982,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "low-rpm"
         }
       ],
       "checks": [
@@ -9823,7 +10030,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "c24r-poh/descent/emergency descent speed.csv": {
       "identity": "descent/speed-emergency-descent",
@@ -9849,17 +10057,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         }
       ],
       "checks": [],

@@ -201,7 +201,12 @@
       "sources": [
         "dakota PDF p.101 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "extrapolation",
@@ -218,7 +223,12 @@
         "dakota PDF p.131 (printed 5-31), Figure 5-39",
         "dakota PDF p.132 (printed 5-32), Figure 5-41"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -237,7 +247,8 @@
         "dakota PDF p.103 (printed 5-3), 5.5(a) Aircraft Loading",
         "dakota PDF p.105 (printed 5-5), 5.5(c) Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff chart conditions",
@@ -251,7 +262,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "25\u00b0 flap takeoff chart conditions",
@@ -261,7 +276,11 @@
       ],
       "conditions": {
         "flaps": "25"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "25\u00b0 flap takeoff speeds",
@@ -274,7 +293,11 @@
       ],
       "conditions": {
         "flaps": "25"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "climb performance",
@@ -283,14 +306,22 @@
         "dakota PDF p.118 (printed 5-18), Figure 5-15",
         "dakota PDF p.92 (printed 4-20), 4.25 Climb and its footnote"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb rate segments",
       "sources": [
         "dakota PDF p.117 (printed 5-17), Figure 5-13"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -300,7 +331,11 @@
         "dakota PDF p.72 (printed 4-2), 4.3 Airspeeds for Safe Operations",
         "dakota PDF p.79 (printed 4-9), Climb checklist"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -309,7 +344,11 @@
         "dakota PDF p.105 (printed 5-5), 5.5(c) Climb",
         "dakota PDF p.117 (printed 5-17), Figure 5-13"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb example",
@@ -317,7 +356,11 @@
         "dakota PDF p.118 (printed 5-18), Figure 5-15",
         "dakota PDF p.105 (printed 5-5), 5.5(c) Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Section 4 climb speeds",
@@ -327,7 +370,11 @@
         "dakota PDF p.79 (printed 4-9), Climb checklist",
         "dakota PDF p.92 (printed 4-20), 4.25 Climb and its footnote"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -342,7 +389,13 @@
         "dakota PDF p.118 (printed 5-18), Figure 5-15",
         "dakota PDF p.92 (printed 4-20), 4.25 Climb and its footnote"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -359,7 +412,12 @@
         "dakota PDF p.115 (printed 5-15), Figure 5-9",
         "dakota PDF p.116 (printed 5-16), Figure 5-11"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff procedure speeds",
@@ -374,7 +432,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flight planning example",
@@ -387,7 +449,12 @@
         "dakota PDF p.129 (printed 5-29), Figure 5-35",
         "dakota PDF p.109 (printed 5-9), 5.7 Performance Graphs, List of Figures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "landing chart conditions",
@@ -401,7 +468,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing examples",
@@ -413,7 +484,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speed",
@@ -427,7 +502,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "demonstrated crosswind",
@@ -435,7 +514,12 @@
         "dakota PDF p.47 (printed 2-7), 2.21 Placards",
         "dakota PDF p.72 (printed 4-2), 4.3 Airspeeds for Safe Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "brakes",
@@ -444,14 +528,19 @@
         "dakota PDF p.162 (printed 6-24), 6.11 Equipment List (i) Landing Gear and Brakes (Optional Equipment), item 129",
         "dakota PDF p.133 (printed 6-i), Section 6 Table of Contents"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "document status",
       "sources": [
         "dakota PDF p.1 (printed title page)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "serial effectivity",
@@ -461,7 +550,8 @@
         "dakota PDF p.5 (printed iii)",
         "[PA-28-236 Dakota POH] PDF p.362 to p.366, Aeroclub de Colombia Anexo 5 Suplemento al manual de vuelo"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise charts",
@@ -474,7 +564,11 @@
         "dakota PDF p.125 (printed 5-25), Figure 5-27",
         "dakota PDF p.126 (printed 5-26), Figure 5-29"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise and descent weight",
@@ -482,7 +576,12 @@
         "dakota PDF p.124 (printed 5-24), Figure 5-25",
         "dakota PDF p.128 (printed 5-28), Figure 5-33"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "descent",
@@ -490,7 +589,11 @@
         "dakota PDF p.94 (printed 4-22), 4.28 Descent",
         "dakota PDF p.127 (printed 5-27), Figure 5-31"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "normal cruise power",
@@ -499,7 +602,11 @@
         "dakota PDF p.93 (printed 4-21), 4.27 Cruising",
         "dakota PDF p.79 (printed 4-9), Cruise checklist"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     }
   ],
   "limits": [
@@ -642,7 +749,9 @@
         "climb/climb-distance",
         "climb/speed-climb",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -663,7 +772,9 @@
         "climb/climb-distance",
         "climb/speed-climb",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -1515,7 +1626,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     },
@@ -4074,7 +4186,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "dakota/landing-distance-standard-brakes/altitude.csv": {
       "identity": "landing-distance-standard-brakes-altitude",
@@ -13662,7 +13775,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "dakota/cruise/best power/no reserve/range.csv": {
       "identity": "cruise/range",
@@ -13770,7 +13884,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "dakota/cruise/best economy/45 min reserve/range.csv": {
       "identity": "cruise/range",
@@ -13898,7 +14013,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "dakota/cruise/best economy/no reserve/range.csv": {
       "identity": "cruise/range",
@@ -14016,7 +14132,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "dakota/cruise/best power/45 min reserve/endurance.csv": {
       "identity": "cruise/endurance",
@@ -14449,7 +14566,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         }
       ],
       "checks": [
@@ -14586,7 +14704,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         }
       ],
       "checks": [
@@ -14723,7 +14842,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "wind",
@@ -14777,7 +14897,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "dakota/descent/glide distance.csv": {
       "identity": "descent/glide-distance",
@@ -14818,12 +14939,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "wind",
@@ -14877,7 +15000,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "dakota/cruise/best economy/fuel flow.csv": {
       "identity": "cruise/fuel-flow",
@@ -15153,7 +15277,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -16768,7 +16893,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -16776,7 +16916,8 @@
         "dakota PDF p.119 (printed 5-19), Figure 5-17"
       ],
       "documents": [],
-      "label": "ISA deviation +1% per 6\u00b0C"
+      "label": "ISA deviation +1% per 6\u00b0C",
+      "conservative": null
     },
     {
       "name": "dakota-range-warmer",
@@ -16818,7 +16959,8 @@
         "dakota PDF p.124 (printed 5-24), Figure 5-25"
       ],
       "documents": [],
-      "label": "ISA deviation +1 NM per 1\u00b0C"
+      "label": "ISA deviation +1 NM per 1\u00b0C",
+      "conservative": -1
     },
     {
       "name": "dakota-range-colder",
@@ -16860,7 +17002,8 @@
         "dakota PDF p.124 (printed 5-24), Figure 5-25"
       ],
       "documents": [],
-      "label": "ISA deviation +1.5 NM per 1\u00b0C"
+      "label": "ISA deviation +1.5 NM per 1\u00b0C",
+      "conservative": -1
     },
     {
       "name": "dakota-true-airspeed-wheel-fairings",

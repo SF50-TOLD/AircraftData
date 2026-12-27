@@ -309,7 +309,8 @@
         28,
         29,
         30,
-        31
+        31,
+        32
       ],
       "limits": [
         0,
@@ -445,13 +446,14 @@
         23,
         24,
         25,
-        32,
         26,
+        33,
         27,
         28,
         29,
         30,
-        31
+        31,
+        32
       ],
       "limits": [
         0,
@@ -587,13 +589,14 @@
         23,
         24,
         25,
-        33,
         26,
+        34,
         27,
         28,
         29,
         30,
-        31
+        31,
+        32
       ],
       "limits": [
         0,
@@ -730,14 +733,15 @@
         23,
         24,
         25,
-        32,
-        33,
         26,
+        33,
+        34,
         27,
         28,
         29,
         30,
-        31
+        31,
+        32
       ],
       "limits": [
         0,
@@ -783,7 +787,8 @@
         "poh PDF p.58, Temporary Revision RB050005-I TR06",
         "tr09 PDF p.139, RB050005-I TR09, Publication Affected to Date of Approval"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -792,7 +797,8 @@
         "poh PDF p.232 (printed 6B-10)",
         "poh PDF p.235 to p.236, WEIGHT & BALANCE RECORD, PAGE NO. 1 and 2"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "temporary revisions",
@@ -808,7 +814,11 @@
         "poh PDF p.143, Temporary Revision RB050005-I TR11",
         "poh PDF p.144"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "supplements",
@@ -820,7 +830,8 @@
         "poh PDF p.351 to p.388, Supplement No. 4, Page 1",
         "poh PDF p.375, Supplement No. 4, Page 25"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "standard temperature",
@@ -828,7 +839,8 @@
         "poh PDF p.32 (printed 1-8)",
         "poh PDF p.179 (printed 5-31)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "using the charts",
@@ -836,7 +848,8 @@
         "poh PDF p.151 (printed 5-3)",
         "poh PDF p.32 (printed 1-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "speedbrakes",
@@ -844,16 +857,27 @@
         "poh PDF p.154 (printed 5-6)",
         "poh PDF p.230 (printed 6B-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
-      "subject": "air conditioner on take-off",
+      "subject": "the air conditioner's compressor lengthens the takeoff distance",
       "sources": [
         "poh PDF p.181 (printed 5-33)"
       ],
       "conditions": {
         "air-conditioner": "on"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "unapplied": true
     },
     {
       "subject": "weights",
@@ -863,7 +887,12 @@
         "poh PDF p.157 (printed 5-9)",
         "poh PDF p.198 (printed 6-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
@@ -872,7 +901,12 @@
         "poh PDF p.33 (printed 1-9)",
         "poh PDF p.62 (printed 2-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "take-off chart",
@@ -882,7 +916,11 @@
         "poh PDF p.109 (printed 4-3)",
         "poh PDF p.179 (printed 5-31)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "maximum rate of climb",
@@ -891,7 +929,11 @@
         "poh PDF p.160 (printed 5-12)",
         "poh PDF p.198 (printed 6-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "best rate of climb speed",
@@ -901,7 +943,11 @@
         "poh PDF p.130 (printed 4-24)",
         "poh PDF p.159 (printed 5-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "air conditioner in the climb",
@@ -911,7 +957,12 @@
       ],
       "conditions": {
         "air-conditioner": "on"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -920,7 +971,25 @@
         "poh PDF p.46 (printed 1-22)",
         "poh PDF p.198 (printed 6-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
+    },
+    {
+      "subject": "a day warmer than standard lengthens the climb",
+      "sources": [
+        "poh PDF p.160 (printed 5-12)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/climb-time",
+        "climb/climb-fuel",
+        "climb/climb-distance"
+      ],
+      "unapplied": true
     },
     {
       "subject": "time, fuel and distance to climb examples",
@@ -929,7 +998,11 @@
         "poh PDF p.179 (printed 5-31)",
         "poh PDF p.46 (printed 1-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb profile against the maximum rate of climb",
@@ -938,7 +1011,11 @@
         "poh PDF p.159 (printed 5-11)",
         "poh PDF p.181 (printed 5-33)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing chart, 12\u00b0 flaps",
@@ -947,7 +1024,11 @@
       ],
       "conditions": {
         "landing-flaps": "12"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing chart's example, 12\u00b0 flaps",
@@ -958,7 +1039,11 @@
       ],
       "conditions": {
         "landing-flaps": "12"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing chart, 40\u00b0 flaps",
@@ -968,7 +1053,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing chart's example, 40\u00b0 flaps",
@@ -978,7 +1067,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -987,7 +1080,13 @@
         "poh PDF p.157 (printed 5-9)",
         "poh PDF p.177 (printed 5-29)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "best angle of climb speed",
@@ -998,7 +1097,11 @@
         "poh PDF p.118 (printed 4-12)",
         "poh PDF p.157 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal takeoff rotation speed",
@@ -1008,7 +1111,11 @@
         "poh PDF p.130 (printed 4-24)",
         "poh PDF p.157 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "balked landing speeds",
@@ -1018,7 +1125,11 @@
         "poh PDF p.138 (printed 4-28)",
         "poh PDF p.53 (printed 2-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "approach speeds",
@@ -1031,7 +1142,11 @@
         "poh PDF p.175 (printed 5-27)",
         "poh PDF p.177 (printed 5-29)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise performance tables",
@@ -1044,7 +1159,11 @@
         "poh PDF p.167 (printed 5-19)",
         "poh PDF p.168 (printed 5-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range, endurance and holding",
@@ -1054,21 +1173,33 @@
         "poh PDF p.173 (printed 5-25)",
         "poh PDF p.179 (printed 5-31)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "lean of peak",
       "sources": [
         "poh PDF p.170 (printed 5-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "speedbrakes in cruise",
       "sources": [
         "poh PDF p.154 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
@@ -1077,14 +1208,22 @@
         "poh PDF p.92 (printed 3-16)",
         "poh PDF p.94 (printed 3-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "cruise descent",
       "sources": [
         "poh PDF p.174 (printed 5-26)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "temporary revision TR08",
@@ -1094,7 +1233,11 @@
         "poh PDF p.120 (printed 4-14)",
         "poh PDF p.109 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "temporary revision TR09",
@@ -1104,7 +1247,11 @@
         "poh PDF p.138 (printed 4-28)",
         "poh PDF p.177 (printed 5-29)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     }
   ],
   "limits": [
@@ -1750,7 +1897,8 @@
         "grass": {
           "label": "Smooth mowed grass, wet or dry, no standing water",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": true
         }
       }
     },
@@ -1976,7 +2124,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     }
@@ -3819,7 +3968,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "poh/landing-12-ground-roll/altitude.csv": {
       "identity": "landing-12-ground-roll-altitude",
@@ -6502,7 +6652,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -6542,7 +6693,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "poh/cruise/full throttle range.csv": {
       "identity": "cruise/range",
@@ -6605,7 +6757,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -6644,7 +6797,8 @@
       },
       "conservative": {
         "density-altitude": -1
-      }
+      },
+      "still_air": true
     },
     "poh/cruise/endurance.csv": {
       "identity": "cruise/endurance",
@@ -6711,7 +6865,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -6809,7 +6964,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -6877,7 +7033,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         }
       ],
       "checks": [],
@@ -6928,7 +7085,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "lean-of-peak"
         }
       ],
       "checks": [],
@@ -6971,7 +7129,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "takeoff"
         }
       ],
       "checks": [],
@@ -7009,7 +7168,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "takeoff"
         },
         {
           "name": "airspeed",
@@ -7094,7 +7254,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -7149,7 +7310,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "reserve",
@@ -7172,7 +7334,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "poh/cruise/true airspeed at power.csv": {
       "identity": "cruise/true-airspeed-at-power",
@@ -7209,7 +7372,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -7277,7 +7441,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -7349,7 +7514,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -7456,7 +7622,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -7563,7 +7730,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -7639,7 +7807,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "poh/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -7670,7 +7839,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -7713,7 +7883,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -7756,12 +7927,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-glide"
         },
         {
           "name": "wind",
@@ -7783,7 +7956,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "tr08/section-4-speeds/approach speed range flaps 40 low.csv": {
       "identity": "landing/speed-approach-range-low",
@@ -8046,6 +8220,69 @@
       ],
       "documents": [],
       "label": "Air conditioner on \u221214 fpm"
+    },
+    {
+      "name": "climb-time-air-conditioner",
+      "target": "climb/climb-time",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "air-conditioner": "on"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "lower-bound",
+      "sources": [
+        "poh PDF p.181 (printed 5-33)"
+      ],
+      "documents": [],
+      "label": "Air conditioner on: lower bound"
+    },
+    {
+      "name": "climb-fuel-air-conditioner",
+      "target": "climb/climb-fuel",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "air-conditioner": "on"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "lower-bound",
+      "sources": [
+        "poh PDF p.181 (printed 5-33)"
+      ],
+      "documents": [],
+      "label": "Air conditioner on: lower bound"
+    },
+    {
+      "name": "climb-distance-air-conditioner",
+      "target": "climb/climb-distance",
+      "operation": "scale",
+      "value": 1.0,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "air-conditioner": "on"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "lower-bound",
+      "sources": [
+        "poh PDF p.181 (printed 5-33)"
+      ],
+      "documents": [],
+      "label": "Air conditioner on: lower bound"
     },
     {
       "name": "landing-12-ground-roll-grass",

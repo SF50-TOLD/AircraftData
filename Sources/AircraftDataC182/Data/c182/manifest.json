@@ -369,7 +369,8 @@
         32,
         33,
         34,
-        35
+        35,
+        36
       ],
       "limits": [
         0,
@@ -465,7 +466,6 @@
         "takeoff/total distance.csv": "t182t"
       },
       "notes": [
-        36,
         37,
         38,
         39,
@@ -500,7 +500,10 @@
         68,
         69,
         70,
-        71
+        71,
+        72,
+        73,
+        74
       ],
       "limits": [
         5,
@@ -593,9 +596,6 @@
         "takeoff/total distance.csv": "t182-1982"
       },
       "notes": [
-        72,
-        73,
-        74,
         75,
         76,
         77,
@@ -627,7 +627,12 @@
         103,
         104,
         105,
-        106
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
       ],
       "limits": [
         10,
@@ -721,11 +726,6 @@
         "takeoff/total distance.csv": "182q-1977"
       },
       "notes": [
-        107,
-        108,
-        109,
-        110,
-        111,
         112,
         113,
         114,
@@ -751,7 +751,13 @@
         134,
         135,
         136,
-        137
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
       ],
       "limits": [
         15,
@@ -785,6 +791,7 @@
         94,
         95,
         96,
+        97,
         26,
         27,
         72
@@ -831,12 +838,6 @@
         "takeoff/total to clear 50 ft.csv": "182p-1973"
       },
       "notes": [
-        138,
-        139,
-        140,
-        141,
-        142,
-        143,
         144,
         145,
         146,
@@ -860,7 +861,14 @@
         164,
         165,
         166,
-        167
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174
       ],
       "limits": [
         18,
@@ -870,7 +878,6 @@
       "refusals": [
         0,
         1,
-        97,
         98,
         99,
         100,
@@ -887,9 +894,10 @@
         111,
         112,
         113,
+        114,
         26,
         27,
-        114
+        115
       ]
     }
   },
@@ -901,7 +909,8 @@
         "182t-nav-iii PDF p.3 (printed i/ii)",
         "182t-nav-iii PDF p.13 (printed xi)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "approval of Section 5",
@@ -916,7 +925,8 @@
         "182t-nav-iii PDF p.199 (printed 5-37/5-38)",
         "182t-nav-iii PDF p.119 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "avionics",
@@ -927,7 +937,8 @@
         "182t-nav-iii PDF p.1 (printed cover)",
         "182t-nav-iii PDF p.19 (printed xvii/xviii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "reading the tables",
@@ -937,7 +948,12 @@
         "182t-nav-iii PDF p.166 (printed 5-4)",
         "182t-nav-iii PDF p.171 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weights",
@@ -947,7 +963,12 @@
         "182t-nav-iii PDF p.180 (printed 5-18)",
         "182t-nav-iii PDF p.167 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "deleted cells",
@@ -956,7 +977,11 @@
         "182t-nav-iii PDF p.179 (printed 5-17)",
         "182t-nav-iii PDF p.180 (printed 5-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "wind corrections",
@@ -968,7 +993,12 @@
         "182t-nav-iii PDF p.199 (printed 5-37/5-38)",
         "182t-nav-iii PDF p.171 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "dry grass and combining corrections",
@@ -978,7 +1008,12 @@
         "182t-nav-iii PDF p.180 (printed 5-18)",
         "182t-nav-iii PDF p.199 (printed 5-37/5-38)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
@@ -989,7 +1024,11 @@
         "182t-nav-iii PDF p.179 (printed 5-17)",
         "182t-nav-iii PDF p.180 (printed 5-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff technique",
@@ -999,7 +1038,11 @@
         "182t-nav-iii PDF p.180 (printed 5-18)",
         "182t-nav-iii PDF p.134 (printed 4-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "short field obstacle speed",
@@ -1011,7 +1054,11 @@
         "182t-nav-iii PDF p.179 (printed 5-17)",
         "182t-nav-iii PDF p.180 (printed 5-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "performance specifications",
@@ -1021,7 +1068,12 @@
         "182t-nav-iii PDF p.178 (printed 5-16)",
         "182t-nav-iii PDF p.199 (printed 5-37/5-38)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "landing",
@@ -1032,7 +1084,25 @@
         "182t-nav-iii PDF p.157 (printed 4-41)",
         "182t-nav-iii PDF p.67 (printed 2-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
+    },
+    {
+      "subject": "turbulent air calls for a higher approach speed",
+      "sources": [
+        "182t-nav-iii PDF p.157 (printed 4-41)"
+      ],
+      "conditions": {
+        "landing-flaps": "full"
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/speed-vref"
+      ],
+      "unapplied": true
     },
     {
       "subject": "maximum rate of climb",
@@ -1042,7 +1112,11 @@
         "182t-nav-iii PDF p.169 (printed 5-7)",
         "182t-nav-iii PDF p.119 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds and rates of climb",
@@ -1054,7 +1128,11 @@
         "182t-nav-iii PDF p.119 (printed 4-3)",
         "182t-nav-iii PDF p.149 (printed 4-33)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb temperature correction",
@@ -1063,7 +1141,11 @@
         "182t-nav-iii PDF p.183 (printed 5-21)",
         "182t-nav-iii PDF p.169 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb schedule",
@@ -1074,7 +1156,11 @@
         "182t-nav-iii PDF p.149 (printed 4-33)",
         "182t-nav-iii PDF p.169 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb",
@@ -1084,7 +1170,11 @@
         "182t-nav-iii PDF p.119 (printed 4-3)",
         "182t-nav-iii PDF p.195 (printed 5-33)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "sample problem's climb",
@@ -1092,7 +1182,11 @@
         "182t-nav-iii PDF p.169 (printed 5-7)",
         "182t-nav-iii PDF p.183 (printed 5-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -1101,7 +1195,13 @@
         "182t-nav-iii PDF p.135 (printed 4-19)",
         "182t-nav-iii PDF p.183 (printed 5-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "best angle of climb speed",
@@ -1110,7 +1210,11 @@
         "182t-nav-iii PDF p.119 (printed 4-3)",
         "182t-nav-iii PDF p.6 (printed iv)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "calibration and stall figures",
@@ -1124,7 +1228,8 @@
         "182t-nav-iii PDF p.195 (printed 5-33)",
         "182t-nav-iii PDF p.197 (printed 5-35)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "balked landing",
@@ -1133,7 +1238,11 @@
         "182t-nav-iii PDF p.138 (printed 4-22)",
         "182t-nav-iii PDF p.158 (printed 4-42)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "weight limits",
@@ -1141,14 +1250,20 @@
         "182t-nav-iii PDF p.60 (printed 2-8)",
         "182t-nav-iii PDF p.61 (printed 2-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard temperature",
       "sources": [
         "182t-nav-iii PDF p.32 (printed 1-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "crosswind",
@@ -1156,21 +1271,28 @@
         "182t-nav-iii PDF p.177 (printed 5-15)",
         "182t-nav-iii PDF p.119 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "demonstrated operating temperature",
       "sources": [
         "182t-nav-iii PDF p.171 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplements",
       "sources": [
         "182t-nav-iii PDF p.339 (printed 9-1/9-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise performance",
@@ -1187,21 +1309,33 @@
         "182t-nav-iii PDF p.193 (printed 5-31)",
         "182t-nav-iii PDF p.194 (printed 5-32)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise performance table",
       "sources": [
         "182t-nav-iii PDF p.151 (printed 4-35)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "weight in cruise",
       "sources": [
         "182t-nav-iii PDF p.151 (printed 4-35)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "best economy and fairings",
@@ -1209,7 +1343,11 @@
         "182t-nav-iii PDF p.154 (printed 4-38)",
         "182t-nav-iii PDF p.7 (printed v)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1219,7 +1357,11 @@
         "182t-nav-iii PDF p.197 (printed 5-35)",
         "182t-nav-iii PDF p.198 (printed 5-36)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum speed",
@@ -1229,7 +1371,11 @@
         "182t-nav-iii PDF p.196 (printed 5-34)",
         "182t-nav-iii PDF p.7 (printed v)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum glide",
@@ -1237,7 +1383,11 @@
         "182t-nav-iii PDF p.104 (printed 3-26)",
         "182t-nav-iii PDF p.83 (printed 3-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency speeds",
@@ -1245,7 +1395,8 @@
         "182t-nav-iii PDF p.108 (printed 3-30)",
         "182t-nav-iii PDF p.87 (printed 3-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "document",
@@ -1255,7 +1406,8 @@
         "t182t PDF p.10 (printed vi)",
         "t182t PDF p.1, Revision 2 transmittal sheet"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "approval of Section 5",
@@ -1267,7 +1419,8 @@
         "t182t PDF p.154 (printed 5-36)",
         "t182t PDF p.87 (printed 4-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "effectivity",
@@ -1277,7 +1430,8 @@
         "t182t PDF p.4, inside cover",
         "t182t PDF p.453"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "reading the tables",
@@ -1291,7 +1445,12 @@
         "t182t PDF p.135 (printed 5-17)",
         "t182t PDF p.154 (printed 5-36)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -1304,7 +1463,11 @@
         "t182t PDF p.96 (printed 4-14)",
         "t182t PDF p.106 (printed 4-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff technique",
@@ -1314,7 +1477,11 @@
         "t182t PDF p.135 (printed 5-17)",
         "t182t PDF p.96 (printed 4-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing",
@@ -1325,7 +1492,25 @@
         "t182t PDF p.114 (printed 4-32)",
         "t182t PDF p.53 (printed 2-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
+    },
+    {
+      "subject": "turbulent air calls for a higher approach speed",
+      "sources": [
+        "t182t PDF p.114 (printed 4-32)"
+      ],
+      "conditions": {
+        "landing-flaps": "full"
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/speed-vref"
+      ],
+      "unapplied": true
     },
     {
       "subject": "maximum rate of climb",
@@ -1336,7 +1521,11 @@
         "t182t PDF p.87 (printed 4-5)",
         "t182t PDF p.53 (printed 2-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds and rates of climb",
@@ -1349,7 +1538,11 @@
         "t182t PDF p.97 (printed 4-15)",
         "t182t PDF p.107 (printed 4-25)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb temperature correction",
@@ -1358,14 +1551,22 @@
         "t182t PDF p.124 (printed 5-6)",
         "t182t PDF p.27 (printed 1-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb distance and wind",
       "sources": [
         "t182t PDF p.124 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb",
@@ -1380,7 +1581,11 @@
         "t182t PDF p.152 (printed 5-34)",
         "t182t PDF p.153 (printed 5-35)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb temperature correction",
@@ -1389,7 +1594,11 @@
         "t182t PDF p.124 (printed 5-6)",
         "t182t PDF p.121 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "wind corrections",
@@ -1402,7 +1611,12 @@
         "t182t PDF p.154 (printed 5-36)",
         "t182t PDF p.126 (printed 5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "sample problem's wind note",
@@ -1412,7 +1626,11 @@
         "t182t PDF p.134 (printed 5-16)",
         "t182t PDF p.135 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "dry grass and combining corrections",
@@ -1422,7 +1640,12 @@
         "t182t PDF p.135 (printed 5-17)",
         "t182t PDF p.154 (printed 5-36)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
@@ -1433,7 +1656,11 @@
         "t182t PDF p.134 (printed 5-16)",
         "t182t PDF p.135 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "performance specifications",
@@ -1443,7 +1670,12 @@
         "t182t PDF p.133 (printed 5-15)",
         "t182t PDF p.154 (printed 5-36)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "limits",
@@ -1452,14 +1684,20 @@
         "t182t PDF p.52 (printed 2-8)",
         "t182t PDF p.53 (printed 2-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard temperature",
       "sources": [
         "t182t PDF p.27 (printed 1-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "crosswind",
@@ -1467,14 +1705,20 @@
         "t182t PDF p.132 (printed 5-14)",
         "t182t PDF p.87 (printed 4-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "demonstrated operating temperature",
       "sources": [
         "t182t PDF p.126 (printed 5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplements",
@@ -1497,7 +1741,28 @@
         "t182t PDF p.445 (printed S22-7/(S22-8 blank))",
         "t182t PDF p.452 (printed S23-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
+    },
+    {
+      "subject": "external antennas reduce cruise performance",
+      "sources": [
+        "t182t PDF p.287 (printed S1-15/(S1-16 Blank))",
+        "t182t PDF p.297 (printed S2-9/(S2-10 Blank))",
+        "t182t PDF p.320 (printed S6-12)",
+        "t182t PDF p.348 (printed S9-6)",
+        "t182t PDF p.415 (printed S19-17/(S19-18 blank))",
+        "t182t PDF p.428 (printed S20-12)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/true-airspeed",
+        "cruise/true-airspeed-at-power",
+        "cruise/range",
+        "cruise/specific-range"
+      ],
+      "unapplied": true
     },
     {
       "subject": "Section 4 airspeeds",
@@ -1508,7 +1773,13 @@
         "t182t PDF p.136 (printed 5-18)",
         "t182t PDF p.137 (printed 5-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "best angle of climb speed",
@@ -1516,7 +1787,11 @@
         "t182t PDF p.107 (printed 4-25)",
         "t182t PDF p.87 (printed 4-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -1527,7 +1802,11 @@
         "t182t PDF p.114 (printed 4-32)",
         "t182t PDF p.51 (printed 2-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "calibration and stall figures",
@@ -1541,7 +1820,8 @@
         "t182t PDF p.150 (printed 5-32)",
         "t182t PDF p.152 (printed 5-34)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "cruise performance",
@@ -1558,7 +1838,11 @@
         "t182t PDF p.148 (printed 5-30)",
         "t182t PDF p.149 (printed 5-31)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise power above 15,000 ft",
@@ -1576,28 +1860,44 @@
         "t182t PDF p.148 (printed 5-30)",
         "t182t PDF p.149 (printed 5-31)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise performance table",
       "sources": [
         "t182t PDF p.108 (printed 4-26)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "weight in cruise",
       "sources": [
         "t182t PDF p.108 (printed 4-26)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "best economy",
       "sources": [
         "t182t PDF p.110 (printed 4-28)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1607,7 +1907,11 @@
         "t182t PDF p.152 (printed 5-34)",
         "t182t PDF p.153 (printed 5-35)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum speed",
@@ -1615,7 +1919,11 @@
         "t182t PDF p.8 (printed iv)",
         "t182t PDF p.9 (printed v)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum glide",
@@ -1623,7 +1931,11 @@
         "t182t PDF p.73 (printed 3-15)",
         "t182t PDF p.61 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency speeds",
@@ -1631,7 +1943,8 @@
         "t182t PDF p.76 (printed 3-18)",
         "t182t PDF p.64 (printed 3-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "handbook",
@@ -1649,7 +1962,8 @@
         "t182-1982 PDF p.247",
         "t182-1982 PDF p.248"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "approval of Sections 4 and 5",
@@ -1661,7 +1975,8 @@
         "t182-1982 PDF p.83 (printed 5-15)",
         "t182-1982 PDF p.101 (printed 5-33/(5-34 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -1669,7 +1984,8 @@
         "t182-1982 PDF p.5 (printed iii)",
         "t182-1982 PDF p.1, title page"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "reading the takeoff tables",
@@ -1679,7 +1995,11 @@
         "t182-1982 PDF p.82 (printed 5-14)",
         "t182-1982 PDF p.83 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -1691,7 +2011,11 @@
         "t182-1982 PDF p.54 (printed 4-10)",
         "t182-1982 PDF p.61 (printed 4-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff technique",
@@ -1699,7 +2023,11 @@
         "t182-1982 PDF p.82 (printed 5-14)",
         "t182-1982 PDF p.83 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff wind and dry grass corrections",
@@ -1707,7 +2035,12 @@
         "t182-1982 PDF p.82 (printed 5-14)",
         "t182-1982 PDF p.73 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
@@ -1717,7 +2050,11 @@
         "t182-1982 PDF p.82 (printed 5-14)",
         "t182-1982 PDF p.83 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reading the landing table",
@@ -1727,7 +2064,11 @@
         "t182-1982 PDF p.76 (printed 5-7/(5-8 blank))",
         "t182-1982 PDF p.72 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing technique and speed",
@@ -1737,7 +2078,11 @@
         "t182-1982 PDF p.55 (printed 4-11)",
         "t182-1982 PDF p.65 (printed 4-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -1745,7 +2090,11 @@
         "t182-1982 PDF p.101 (printed 5-33/(5-34 blank))",
         "t182-1982 PDF p.76 (printed 5-7/(5-8 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing flaps",
@@ -1753,7 +2102,11 @@
         "t182-1982 PDF p.24 (printed 2-9)",
         "t182-1982 PDF p.101 (printed 5-33/(5-34 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "maximum rate of climb",
@@ -1764,7 +2117,11 @@
         "t182-1982 PDF p.47 (printed 4-3)",
         "t182-1982 PDF p.24 (printed 2-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds and rates of climb",
@@ -1776,7 +2133,11 @@
         "t182-1982 PDF p.54 (printed 4-10)",
         "t182-1982 PDF p.62 (printed 4-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb temperature correction",
@@ -1785,7 +2146,11 @@
         "t182-1982 PDF p.75 (printed 5-6)",
         "t182-1982 PDF p.14 (printed 1-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb",
@@ -1799,7 +2164,11 @@
         "t182-1982 PDF p.99 (printed 5-31)",
         "t182-1982 PDF p.100 (printed 5-32)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb temperature correction",
@@ -1808,7 +2177,11 @@
         "t182-1982 PDF p.74 (printed 5-5)",
         "t182-1982 PDF p.75 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb distance and wind",
@@ -1817,7 +2190,11 @@
         "t182-1982 PDF p.86 (printed 5-18)",
         "t182-1982 PDF p.75 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Section 4 speeds",
@@ -1829,21 +2206,33 @@
         "t182-1982 PDF p.56 (printed 4-12)",
         "t182-1982 PDF p.65 (printed 4-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 3 emergency speeds",
       "sources": [
         "t182-1982 PDF p.29 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "propeller and model names",
       "sources": [
         "t182-1982 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance specifications",
@@ -1852,7 +2241,12 @@
         "t182-1982 PDF p.82 (printed 5-14)",
         "t182-1982 PDF p.101 (printed 5-33/(5-34 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "limits",
@@ -1860,14 +2254,20 @@
         "t182-1982 PDF p.22 (printed 2-7)",
         "t182-1982 PDF p.24 (printed 2-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard temperature",
       "sources": [
         "t182-1982 PDF p.14 (printed 1-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "crosswind",
@@ -1875,14 +2275,20 @@
         "t182-1982 PDF p.81 (printed 5-13)",
         "t182-1982 PDF p.47 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "demonstrated operating temperature",
       "sources": [
         "t182-1982 PDF p.76 (printed 5-7/(5-8 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplements",
@@ -1901,7 +2307,39 @@
         "t182-1982 PDF p.236 (printed 6)",
         "t182-1982 PDF p.242, Supplement 30's last page"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
+    },
+    {
+      "subject": "strobe lights reduce cruise performance",
+      "sources": [
+        "t182-1982 PDF p.212 (printed 2)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/true-airspeed",
+        "cruise/true-airspeed-at-power",
+        "cruise/range",
+        "cruise/specific-range"
+      ],
+      "unapplied": true
+    },
+    {
+      "subject": "external antennas reduce cruise performance",
+      "sources": [
+        "t182-1982 PDF p.236 (printed 6)",
+        "t182-1982 PDF p.242, Supplement 30's last page"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/true-airspeed",
+        "cruise/true-airspeed-at-power",
+        "cruise/range",
+        "cruise/specific-range"
+      ],
+      "unapplied": true
     },
     {
       "subject": "calibration and stall figures",
@@ -1914,7 +2352,8 @@
         "t182-1982 PDF p.97 (printed 5-29)",
         "t182-1982 PDF p.99 (printed 5-31)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "cruise performance",
@@ -1930,21 +2369,33 @@
         "t182-1982 PDF p.95 (printed 5-27)",
         "t182-1982 PDF p.96 (printed 5-28)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise performance table",
       "sources": [
         "t182-1982 PDF p.63 (printed 4-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "best economy",
       "sources": [
         "t182-1982 PDF p.63 (printed 4-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1954,14 +2405,22 @@
         "t182-1982 PDF p.99 (printed 5-31)",
         "t182-1982 PDF p.100 (printed 5-32)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum speed",
       "sources": [
         "t182-1982 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum glide",
@@ -1969,7 +2428,11 @@
         "t182-1982 PDF p.37 (printed 3-11)",
         "t182-1982 PDF p.29 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency speeds",
@@ -1977,7 +2440,8 @@
         "t182-1982 PDF p.40 (printed 3-14)",
         "t182-1982 PDF p.31 (printed 3-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "handbook",
@@ -1985,7 +2449,8 @@
         "182q-1977 PDF p.1, title page",
         "182q-1977 PDF p.2 (printed A)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "approval of Sections 4 and 5",
@@ -1995,7 +2460,8 @@
         "182q-1977 PDF p.76 (printed 5-12)",
         "182q-1977 PDF p.77 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -2003,7 +2469,8 @@
         "182q-1977 PDF p.1, title page",
         "182q-1977 PDF p.17 (printed 2-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "reading the takeoff tables",
@@ -2013,7 +2480,11 @@
         "182q-1977 PDF p.76 (printed 5-12)",
         "182q-1977 PDF p.77 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -2022,7 +2493,11 @@
         "182q-1977 PDF p.77 (printed 5-13)",
         "182q-1977 PDF p.68 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff technique",
@@ -2030,7 +2505,11 @@
         "182q-1977 PDF p.76 (printed 5-12)",
         "182q-1977 PDF p.77 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff wind and dry grass corrections",
@@ -2038,7 +2517,12 @@
         "182q-1977 PDF p.76 (printed 5-12)",
         "182q-1977 PDF p.68 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
@@ -2048,7 +2532,11 @@
         "182q-1977 PDF p.76 (printed 5-12)",
         "182q-1977 PDF p.77 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "maximum rate of climb",
@@ -2058,7 +2546,11 @@
         "182q-1977 PDF p.50 (printed 4-8)",
         "182q-1977 PDF p.45 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds and rates of climb",
@@ -2071,7 +2563,11 @@
         "182q-1977 PDF p.57 (printed 4-15)",
         "182q-1977 PDF p.13 (printed 1-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb temperature correction",
@@ -2080,7 +2576,11 @@
         "182q-1977 PDF p.80 (printed 5-16)",
         "182q-1977 PDF p.70 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb",
@@ -2094,7 +2594,11 @@
         "182q-1977 PDF p.89 (printed 5-25)",
         "182q-1977 PDF p.90 (printed 5-26)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "sample problem climb",
@@ -2104,7 +2608,11 @@
         "182q-1977 PDF p.71 (printed 5-7)",
         "182q-1977 PDF p.80 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "reading the landing table",
@@ -2113,7 +2621,11 @@
         "182q-1977 PDF p.68 (printed 5-4)",
         "182q-1977 PDF p.71 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing technique and speed",
@@ -2123,7 +2635,11 @@
         "182q-1977 PDF p.51 (printed 4-9)",
         "182q-1977 PDF p.60 (printed 4-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -2131,7 +2647,11 @@
         "182q-1977 PDF p.91 (printed 5-27/(5-28 blank))",
         "182q-1977 PDF p.71 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing flaps",
@@ -2140,7 +2660,11 @@
         "182q-1977 PDF p.51 (printed 4-9)",
         "182q-1977 PDF p.91 (printed 5-27/(5-28 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "performance specifications",
@@ -2149,7 +2673,12 @@
         "182q-1977 PDF p.76 (printed 5-12)",
         "182q-1977 PDF p.91 (printed 5-27/(5-28 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "limits",
@@ -2158,21 +2687,32 @@
         "182q-1977 PDF p.21 (printed 2-7)",
         "182q-1977 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard temperature",
       "sources": [
         "182q-1977 PDF p.13 (printed 1-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "crosswind",
       "sources": [
         "182q-1977 PDF p.13 (printed 1-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 speeds",
@@ -2184,14 +2724,25 @@
         "182q-1977 PDF p.56 (printed 4-14)",
         "182q-1977 PDF p.57 (printed 4-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 3 emergency speeds",
       "sources": [
         "182q-1977 PDF p.29 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "supplements",
@@ -2217,7 +2768,34 @@
         "182q-1977 PDF p.256 (printed 6)",
         "182q-1977 PDF p.262 (printed 6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
+    },
+    {
+      "subject": "external antennas reduce cruise performance",
+      "sources": [
+        "182q-1977 PDF p.188 (printed 4)",
+        "182q-1977 PDF p.193 (printed 5/(6 blank))",
+        "182q-1977 PDF p.199 (printed 5/(6 blank))",
+        "182q-1977 PDF p.206 (printed 6)",
+        "182q-1977 PDF p.212 (printed 6)",
+        "182q-1977 PDF p.216 (printed 4)",
+        "182q-1977 PDF p.219 (printed 3/(4 blank))",
+        "182q-1977 PDF p.224 (printed 4)",
+        "182q-1977 PDF p.234 (printed 6)",
+        "182q-1977 PDF p.238 (printed 4)",
+        "182q-1977 PDF p.244 (printed 6)",
+        "182q-1977 PDF p.250 (printed 6)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/true-airspeed",
+        "cruise/true-airspeed-at-power",
+        "cruise/range",
+        "cruise/specific-range"
+      ],
+      "unapplied": true
     },
     {
       "subject": "cruise performance",
@@ -2229,21 +2807,33 @@
         "182q-1977 PDF p.85 (printed 5-21)",
         "182q-1977 PDF p.86 (printed 5-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise performance table",
       "sources": [
         "182q-1977 PDF p.58 (printed 4-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "best economy",
       "sources": [
         "182q-1977 PDF p.58 (printed 4-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -2251,9 +2841,14 @@
         "182q-1977 PDF p.87 (printed 5-23)",
         "182q-1977 PDF p.88 (printed 5-24)",
         "182q-1977 PDF p.89 (printed 5-25)",
-        "182q-1977 PDF p.90 (printed 5-26)"
+        "182q-1977 PDF p.90 (printed 5-26)",
+        "182q-1977 PDF p.69 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum speed",
@@ -2262,7 +2857,11 @@
         "182q-1977 PDF p.87 (printed 5-23)",
         "182q-1977 PDF p.88 (printed 5-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum glide",
@@ -2270,7 +2869,11 @@
         "182q-1977 PDF p.35 (printed 3-9)",
         "182q-1977 PDF p.29 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency speeds",
@@ -2278,7 +2881,8 @@
         "182q-1977 PDF p.37 (printed 3-11)",
         "182q-1977 PDF p.31 (printed 3-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "part number and printing",
@@ -2286,14 +2890,16 @@
         "182p-1973 PDF p.1, cover",
         "182p-1973 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "approval",
       "sources": [
         "182p-1973 PDF p.45 (printed 4-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "effectivity",
@@ -2302,7 +2908,8 @@
         "182p-1973 PDF p.45 (printed 4-1)",
         "182p-1973 PDF p.1, cover"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "Model 182 and Skylane",
@@ -2310,7 +2917,8 @@
         "182p-1973 PDF p.2, PERFORMANCE - SPECIFICATIONS",
         "182p-1973 PDF p.65 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff technique",
@@ -2319,7 +2927,11 @@
         "182p-1973 PDF p.13 (printed 1-5)",
         "182p-1973 PDF p.28 (printed 2-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
@@ -2328,7 +2940,11 @@
         "182p-1973 PDF p.29 (printed 2-13)",
         "182p-1973 PDF p.67 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reading the take-off data",
@@ -2337,28 +2953,41 @@
         "182p-1973 PDF p.65 (printed 6-1)",
         "182p-1973 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off temperature correction",
       "sources": [
         "182p-1973 PDF p.67 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off on dry grass",
       "sources": [
         "182p-1973 PDF p.67 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "standard temperature",
       "sources": [
         "182p-1973 PDF p.67 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "weight limits",
@@ -2366,14 +2995,20 @@
         "182p-1973 PDF p.45 (printed 4-1)",
         "182p-1973 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "flap speed limits",
       "sources": [
         "182p-1973 PDF p.46 (printed 4-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "service ceiling",
@@ -2381,7 +3016,11 @@
         "182p-1973 PDF p.2, PERFORMANCE - SPECIFICATIONS",
         "182p-1973 PDF p.67 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "reading the maximum rate of climb data",
@@ -2389,14 +3028,22 @@
         "182p-1973 PDF p.67 (printed 6-3)",
         "182p-1973 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb fuel allowance",
       "sources": [
         "182p-1973 PDF p.67 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb temperature",
@@ -2404,7 +3051,11 @@
         "182p-1973 PDF p.67 (printed 6-3)",
         "182p-1973 PDF p.65 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -2415,7 +3066,11 @@
         "182p-1973 PDF p.67 (printed 6-3)",
         "182p-1973 PDF p.13 (printed 1-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "best angle of climb speed",
@@ -2424,7 +3079,11 @@
         "182p-1973 PDF p.67 (printed 6-3)",
         "182p-1973 PDF p.28 (printed 2-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -2433,7 +3092,11 @@
         "182p-1973 PDF p.15 (printed 1-7)",
         "182p-1973 PDF p.32 (printed 2-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "emergency speeds",
@@ -2445,7 +3108,22 @@
         "182p-1973 PDF p.43 (printed 3-7)",
         "182p-1973 PDF p.44 (printed 3-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
+    },
+    {
+      "subject": "ice on the airframe raises the approach speed",
+      "sources": [
+        "182p-1973 PDF p.44 (printed 3-8)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/speed-approach-range-low",
+        "landing/speed-approach-range-high",
+        "landing/speed-vref"
+      ],
+      "unapplied": true
     },
     {
       "subject": "reading the landing distance table",
@@ -2454,7 +3132,11 @@
         "182p-1973 PDF p.65 (printed 6-1)",
         "182p-1973 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing approach speed",
@@ -2463,21 +3145,33 @@
         "182p-1973 PDF p.31 (printed 2-15)",
         "182p-1973 PDF p.14 (printed 1-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing headwind correction",
       "sources": [
         "182p-1973 PDF p.73 (printed 6-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing on dry grass",
       "sources": [
         "182p-1973 PDF p.73 (printed 6-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing flaps",
@@ -2486,21 +3180,33 @@
         "182p-1973 PDF p.46 (printed 4-2)",
         "182p-1973 PDF p.73 (printed 6-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "long range tanks",
       "sources": [
         "182p-1973 PDF p.75 (printed 7-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum speed",
       "sources": [
         "182p-1973 PDF p.2 (printed specifications)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum glide",
@@ -2508,7 +3214,11 @@
         "182p-1973 PDF p.74 (printed 6-10)",
         "182p-1973 PDF p.65 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency speeds",
@@ -2516,7 +3226,8 @@
         "182p-1973 PDF p.41 (printed 3-5)",
         "182p-1973 PDF p.40 (printed 3-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise",
@@ -2530,7 +3241,11 @@
         "182p-1973 PDF p.71 (printed 6-7)",
         "182p-1973 PDF p.72 (printed 6-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     }
   ],
   "limits": [
@@ -2649,6 +3364,7 @@
       "conditions": {
         "cruise-power": "as-set"
       },
+      "category": "recommended",
       "bounds": "cruise/percent-power",
       "side": "maximum",
       "identities": [
@@ -4759,24 +5475,38 @@
       ],
       "where": [
         {
-          "any_of": [
-            {
-              "variable": "headwind",
-              "operator": ">",
-              "value": 0
-            },
-            {
-              "variable": "tailwind",
-              "operator": ">",
-              "value": 0
-            }
-          ]
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
         }
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
         "182q-1977 PDF p.87 (printed 5-23)",
-        "182q-1977 PDF p.88 (printed 5-24)"
+        "182q-1977 PDF p.88 (printed 5-24)",
+        "182q-1977 PDF p.69 (printed 5-5)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "mixture": "best-economy"
+      },
+      "identities": [
+        "cruise/range"
+      ],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "182q-1977 PDF p.87 (printed 5-23)",
+        "182q-1977 PDF p.88 (printed 5-24)",
+        "182q-1977 PDF p.69 (printed 5-5)"
       ]
     },
     {
@@ -5468,7 +6198,8 @@
         "dry-grass": {
           "label": "dry, grass runway",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         }
       }
     },
@@ -5586,7 +6317,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "dry-grass"
-          }
+          },
+          "wet": true
         }
       }
     },
@@ -6967,7 +7699,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "182t-nav-iii/climb/normal climb/climb speed.csv": {
       "identity": "climb/speed-climb",
@@ -7358,7 +8091,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "182t-nav-iii/climb/start taxi takeoff fuel.csv": {
       "identity": "climb/start-taxi-takeoff-fuel",
@@ -8245,12 +8979,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -8563,12 +9299,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -8883,12 +9621,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -9189,7 +9929,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9223,7 +9964,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "182t-nav-iii/cruise/true airspeed at power.csv": {
       "identity": "cruise/true-airspeed-at-power",
@@ -9260,7 +10002,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9361,7 +10104,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9371,7 +10115,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -9389,7 +10134,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "182t-nav-iii/cruise/full throttle/range.csv": {
       "identity": "cruise/range",
@@ -9448,7 +10194,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9458,7 +10205,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -9475,7 +10223,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "182t-nav-iii/cruise/endurance.csv": {
       "identity": "cruise/endurance",
@@ -9538,7 +10287,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9548,7 +10298,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -9625,7 +10376,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9635,7 +10387,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -9715,7 +10468,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9725,7 +10479,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -9743,7 +10498,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "182t-nav-iii/cruise/long range tanks/full throttle/range.csv": {
       "identity": "cruise/range",
@@ -9802,7 +10558,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9812,7 +10569,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -9829,7 +10587,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "182t-nav-iii/cruise/long range tanks/endurance.csv": {
       "identity": "cruise/endurance",
@@ -9892,7 +10651,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9902,7 +10662,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -9979,7 +10740,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9989,7 +10751,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -10044,7 +10807,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -10095,12 +10859,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -10122,7 +10888,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "182t-nav-iii/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -10153,12 +10920,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -10209,7 +10978,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -11729,7 +12499,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "t182t/climb/normal climb/climb speed.csv": {
       "identity": "climb/speed-climb",
@@ -12146,7 +12917,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "t182t/climb/start taxi takeoff fuel.csv": {
       "identity": "climb/start-taxi-takeoff-fuel",
@@ -13063,12 +13835,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -13197,12 +13971,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -13332,12 +14108,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -13456,7 +14234,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -13512,7 +14291,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13546,7 +14326,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "t182t/cruise/true airspeed at power.csv": {
       "identity": "cruise/true-airspeed-at-power",
@@ -13583,7 +14364,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13686,7 +14468,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13696,7 +14479,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -13714,7 +14498,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "t182t/cruise/endurance.csv": {
       "identity": "cruise/endurance",
@@ -13777,7 +14562,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13787,7 +14573,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -13868,7 +14655,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13878,7 +14666,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -13896,7 +14685,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "t182t/cruise/long range tanks/endurance.csv": {
       "identity": "cruise/endurance",
@@ -13959,7 +14749,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13969,7 +14760,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -14018,12 +14810,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -14045,7 +14839,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "t182t/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -14076,12 +14871,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -14132,7 +14929,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -16972,12 +17770,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -17100,12 +17900,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -17229,12 +18031,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -17347,7 +18151,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -17401,7 +18206,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -17430,7 +18236,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "t182-1982/cruise/true airspeed at power.csv": {
       "identity": "cruise/true-airspeed-at-power",
@@ -17467,7 +18274,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -17563,7 +18371,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -17573,7 +18382,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -17591,7 +18401,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "t182-1982/cruise/endurance.csv": {
       "identity": "cruise/endurance",
@@ -17654,12 +18465,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -17739,7 +18552,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -17749,7 +18563,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -17767,7 +18582,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "t182-1982/cruise/long range tanks/endurance.csv": {
       "identity": "cruise/endurance",
@@ -17830,12 +18646,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -17883,12 +18701,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -17910,7 +18730,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "t182-1982/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -17941,12 +18762,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -18036,17 +18859,19 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "flaps",
-          "value": null,
-          "unit": null
+          "value": 10,
+          "unit": "deg"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         }
       ],
       "checks": [],
@@ -18093,17 +18918,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         }
       ],
       "checks": [
@@ -19477,7 +20305,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "182q-1977/climb/normal climb/climb speed.csv": {
       "identity": "climb/speed-climb",
@@ -19902,7 +20731,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "182q-1977/climb/start taxi takeoff fuel.csv": {
       "identity": "climb/start-taxi-takeoff-fuel",
@@ -20853,12 +21683,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -20973,12 +21805,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -21095,12 +21929,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -21204,7 +22040,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -21259,7 +22096,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -21288,7 +22126,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "182q-1977/cruise/true airspeed at power.csv": {
       "identity": "cruise/true-airspeed-at-power",
@@ -21325,7 +22164,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -21421,7 +22261,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -21431,7 +22272,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "reserve-power",
@@ -21513,7 +22355,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -21523,7 +22366,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "reserve-power",
@@ -21608,12 +22452,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "reserve-power",
@@ -21694,12 +22540,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "reserve-power",
@@ -21784,7 +22632,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -21794,7 +22643,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "reserve-power",
@@ -21876,7 +22726,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -21886,7 +22737,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "reserve-power",
@@ -21971,12 +22823,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "reserve-power",
@@ -22058,12 +22912,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "reserve-power",
@@ -22121,12 +22977,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -22155,7 +23013,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "182q-1977/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -22181,12 +23040,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -23570,7 +24431,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -23652,7 +24514,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -23753,7 +24616,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -23837,7 +24701,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -23958,7 +24823,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -24036,7 +24902,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "182p-1973/cruise/long range tanks/endurance.csv": {
       "identity": "cruise/endurance",
@@ -24083,7 +24950,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -24206,7 +25074,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -24287,7 +25156,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "182p-1973/cruise/maximum/true airspeed.csv": {
       "identity": "cruise/true-airspeed",
@@ -24451,7 +25321,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "182p-1973/cruise/maximum/endurance.csv": {
       "identity": "cruise/endurance",
@@ -24573,7 +25444,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "182p-1973/cruise/long range tanks/maximum/endurance.csv": {
       "identity": "cruise/endurance",
@@ -24726,17 +25598,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -24758,7 +25633,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "182p-1973/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -24784,12 +25660,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -24953,7 +25831,13 @@
       },
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -24996,7 +25880,13 @@
       },
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -25038,7 +25928,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -25093,7 +25989,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -25142,7 +26044,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -25197,7 +26105,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -25326,7 +26240,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -25370,7 +26290,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -25414,7 +26340,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -25461,7 +26393,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -25508,7 +26446,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -25555,7 +26499,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -25756,7 +26706,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -25798,7 +26754,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -25840,7 +26802,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -25882,7 +26850,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26053,7 +27027,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26095,7 +27075,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26137,7 +27123,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26179,7 +27171,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26272,7 +27270,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26315,7 +27319,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26358,7 +27368,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26403,7 +27419,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26442,7 +27464,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26481,7 +27509,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26520,7 +27554,13 @@
       "when": {
         "climb-schedule": "normal-climb"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26560,7 +27600,13 @@
       "when": {
         "climb-schedule": "normal-climb"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26600,7 +27646,13 @@
       "when": {
         "climb-schedule": "normal-climb"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26643,7 +27695,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26686,7 +27744,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26729,7 +27793,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26772,7 +27842,13 @@
       "when": {
         "climb-schedule": "normal-climb"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26816,7 +27892,13 @@
       "when": {
         "climb-schedule": "normal-climb"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26860,7 +27942,13 @@
       "when": {
         "climb-schedule": "normal-climb"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26899,7 +27987,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26936,7 +28030,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27025,7 +28125,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27062,7 +28168,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27099,7 +28211,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27186,9 +28304,21 @@
       "basis": null,
       "stage": 1,
       "when": {
-        "cruise-power": "as-set"
+        "cruise-power": "as-set",
+        "mixture": "recommended-lean"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "cruise/percent-power",
+          "operator": ">=",
+          "value": 55
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3100
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -27198,7 +28328,8 @@
       "documents": [
         "182t-nav-iii"
       ],
-      "label": "Weight below 3100 lb +1 ktas per 150 lb"
+      "label": "Weight below 3100 lb +1 ktas per 150 lb",
+      "conservative": 1
     },
     {
       "name": "cruise-airspeed-at-power-lighter-weight-182t-nav-iii",
@@ -27227,7 +28358,18 @@
       "when": {
         "cruise-power": "as-set"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "percent-power",
+          "operator": ">=",
+          "value": 55
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3100
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -27237,7 +28379,111 @@
       "documents": [
         "182t-nav-iii"
       ],
-      "label": "Weight below 3100 lb +1 ktas per 150 lb"
+      "label": "Weight below 3100 lb +1 ktas per 150 lb",
+      "conservative": 1
+    },
+    {
+      "name": "cruise-airspeed-lighter-weight-low-power-182t-nav-iii",
+      "target": "cruise/true-airspeed",
+      "operation": "add",
+      "value": 1,
+      "driver": {
+        "variable": "weight",
+        "per": -125,
+        "pivot": 3100,
+        "side": "below",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          1924,
+          null
+        ],
+        "unit": "lb",
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "cruise-power": "as-set",
+        "mixture": "recommended-lean"
+      },
+      "where": [
+        {
+          "variable": "cruise/percent-power",
+          "operator": "<",
+          "value": 55
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3100
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "182t-nav-iii PDF p.151 (printed 4-35)"
+      ],
+      "documents": [
+        "182t-nav-iii"
+      ],
+      "label": "Weight below 3100 lb +1 ktas per 125 lb",
+      "conservative": 1
+    },
+    {
+      "name": "cruise-airspeed-at-power-lighter-weight-low-power-182t-nav-iii",
+      "target": "cruise/true-airspeed-at-power",
+      "operation": "add",
+      "value": 1,
+      "driver": {
+        "variable": "weight",
+        "per": -125,
+        "pivot": 3100,
+        "side": "below",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          1924,
+          null
+        ],
+        "unit": "lb",
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "cruise-power": "as-set"
+      },
+      "where": [
+        {
+          "variable": "percent-power",
+          "operator": "<",
+          "value": 55
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3100
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "182t-nav-iii PDF p.151 (printed 4-35)"
+      ],
+      "documents": [
+        "182t-nav-iii"
+      ],
+      "label": "Weight below 3100 lb +1 ktas per 125 lb",
+      "conservative": 1
     },
     {
       "name": "cruise-airspeed-lighter-weight-t182t",
@@ -27272,6 +28518,11 @@
           "variable": "cruise/percent-power",
           "operator": ">=",
           "value": 70
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3100
         }
       ],
       "produces": null,
@@ -27283,7 +28534,8 @@
       "documents": [
         "t182t"
       ],
-      "label": "Weight below 3100 lb +1 ktas per 150 lb"
+      "label": "Weight below 3100 lb +1 ktas per 150 lb",
+      "conservative": 1
     },
     {
       "name": "cruise-airspeed-at-power-lighter-weight-t182t",
@@ -27317,6 +28569,11 @@
           "variable": "percent-power",
           "operator": ">=",
           "value": 70
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3100
         }
       ],
       "produces": null,
@@ -27328,7 +28585,8 @@
       "documents": [
         "t182t"
       ],
-      "label": "Weight below 3100 lb +1 ktas per 150 lb"
+      "label": "Weight below 3100 lb +1 ktas per 150 lb",
+      "conservative": 1
     },
     {
       "name": "cruise-airspeed-lighter-weight-low-power-t182t",
@@ -27363,6 +28621,11 @@
           "variable": "cruise/percent-power",
           "operator": "<",
           "value": 70
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3100
         }
       ],
       "produces": null,
@@ -27374,7 +28637,8 @@
       "documents": [
         "t182t"
       ],
-      "label": "Weight below 3100 lb +1 ktas per 125 lb"
+      "label": "Weight below 3100 lb +1 ktas per 125 lb",
+      "conservative": 1
     },
     {
       "name": "cruise-airspeed-at-power-lighter-weight-low-power-t182t",
@@ -27408,6 +28672,11 @@
           "variable": "percent-power",
           "operator": "<",
           "value": 70
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3100
         }
       ],
       "produces": null,
@@ -27419,7 +28688,8 @@
       "documents": [
         "t182t"
       ],
-      "label": "Weight below 3100 lb +1 ktas per 125 lb"
+      "label": "Weight below 3100 lb +1 ktas per 125 lb",
+      "conservative": 1
     },
     {
       "name": "cruise-airspeed-best-economy-t182t",
@@ -27521,7 +28791,13 @@
         "cruise-power": "as-set",
         "mixture": "best-economy"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3100
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -27531,7 +28807,8 @@
       "documents": [
         "t182t"
       ],
-      "label": "Weight below 3100 lb +1 ktas per 150 lb"
+      "label": "Weight below 3100 lb +1 ktas per 150 lb",
+      "conservative": 1
     },
     {
       "name": "cruise-airspeed-at-power-beyond-section-4-t182t",
@@ -27575,6 +28852,56 @@
         "t182t"
       ],
       "label": "Altitude below 5000 ft or percent power below 55% or percent power above 75% +0 ktas"
+    },
+    {
+      "name": "cruise-range-headwind-182q-1977",
+      "target": "cruise/range",
+      "operation": "fraction",
+      "value": 1,
+      "driver": {
+        "variable": "headwind",
+        "per": -1,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": {
+        "table": "cruise/endurance",
+        "after_stage": null,
+        "pinned": {}
+      },
+      "stage": 1,
+      "when": {},
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "advisory",
+      "sources": [
+        "182q-1977 PDF p.87 (printed 5-23)",
+        "182q-1977 PDF p.88 (printed 5-24)",
+        "182q-1977 PDF p.69 (printed 5-5)"
+      ],
+      "documents": [
+        "182q-1977"
+      ],
+      "label": "Headwind \u2212100% of cruise endurance per kt",
+      "conservative": 1
     },
     {
       "name": "cruise-airspeed-at-power-best-economy-182t-nav-iii",

@@ -2,6 +2,7 @@
   "format": 3,
   "features": [
     "embodied-selection",
+    "gradient-unit",
     "true-airspeed",
     "undirected-inputs"
   ],
@@ -159,7 +160,8 @@
         28,
         29,
         30,
-        31
+        31,
+        32
       ],
       "limits": [
         0,
@@ -276,7 +278,6 @@
         "takeoff/take-off distances/weight.csv": "da40-ng"
       },
       "notes": [
-        32,
         33,
         34,
         35,
@@ -306,7 +307,10 @@
         59,
         60,
         61,
-        62
+        62,
+        63,
+        64,
+        65
       ],
       "limits": [
         21,
@@ -367,7 +371,8 @@
         "da40-180 PDF p.18 (printed 0-16)",
         "da40-180 PDF p.23 (printed 1-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "modification level and powerplant",
@@ -377,7 +382,12 @@
         "da40-180 PDF p.45 (printed 2-5)",
         "da40-180 PDF p.46 (printed 2-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "supplements",
@@ -386,7 +396,8 @@
         "da40-180 PDF p.267 (printed 9-3)",
         "da40-180 PDF p.268 (printed 9-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "take-off distance conditions",
@@ -394,14 +405,22 @@
         "da40-180 PDF p.155 (printed 5-11)",
         "da40-180 PDF p.157 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off distance diagram",
       "sources": [
         "da40-180 PDF p.157 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "emergency and abnormal procedure speeds",
@@ -416,14 +435,33 @@
         "da40-180 PDF p.90 (printed 3-22)",
         "da40-180 PDF p.135 (printed 4B-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "take-off corrections",
       "sources": [
         "da40-180 PDF p.156 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
+    },
+    {
+      "subject": "rain lengthens the takeoff distance and lowers the cruise speed",
+      "sources": [
+        "da40-180 PDF p.130 (printed 4A-32)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "cruise/true-airspeed"
+      ],
+      "unapplied": true
     },
     {
       "subject": "landing distance conditions",
@@ -432,7 +470,11 @@
         "da40-180 PDF p.164 (printed 5-20)",
         "da40-180 PDF p.165 (printed 5-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance diagram",
@@ -440,14 +482,22 @@
         "da40-180 PDF p.163 (printed 5-19)",
         "da40-180 PDF p.165 (printed 5-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
       "sources": [
         "da40-180 PDF p.164 (printed 5-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speeds",
@@ -461,7 +511,11 @@
         "da40-180 PDF p.139 (printed 4B-7)",
         "da40-180 PDF p.72 (printed 3-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance conditions, flaps UP",
@@ -471,7 +525,11 @@
         "da40-180 PDF p.168 (printed 5-24)",
         "da40-180 PDF p.139 (printed 4B-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance diagram, flaps UP",
@@ -479,7 +537,11 @@
         "da40-180 PDF p.166 (printed 5-22)",
         "da40-180 PDF p.168 (printed 5-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing mass above 1150 kg, flaps UP",
@@ -487,14 +549,22 @@
         "da40-180 PDF p.166 (printed 5-22)",
         "da40-180 PDF p.52 (printed 2-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections, flaps UP",
       "sources": [
         "da40-180 PDF p.167 (printed 5-23)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "wind",
@@ -505,7 +575,12 @@
         "da40-180 PDF p.165 (printed 5-21)",
         "da40-180 PDF p.168 (printed 5-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "take-off speeds",
@@ -516,7 +591,11 @@
         "da40-180 PDF p.138 (printed 4B-6)",
         "da40-180 PDF p.139 (printed 4B-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "climb conditions",
@@ -526,7 +605,11 @@
         "da40-180 PDF p.160 (printed 5-16)",
         "da40-180 PDF p.161 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb diagrams",
@@ -534,7 +617,11 @@
         "da40-180 PDF p.159 (printed 5-15)",
         "da40-180 PDF p.161 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb diagram examples",
@@ -542,7 +629,11 @@
         "da40-180 PDF p.159 (printed 5-15)",
         "da40-180 PDF p.161 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -555,7 +646,11 @@
         "da40-180 PDF p.138 (printed 4B-6)",
         "da40-180 PDF p.139 (printed 4B-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "go-around gradient",
@@ -566,7 +661,11 @@
         "da40-180 PDF p.147 (printed 5-3)",
         "da40-180 PDF p.52 (printed 2-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "go-around speeds",
@@ -577,21 +676,33 @@
         "da40-180 PDF p.158 (printed 5-14)",
         "da40-180 PDF p.160 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "mixture",
       "sources": [
         "da40-180 PDF p.120 (printed 4A-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "ramp mass",
       "sources": [
         "da40-180 PDF p.53 (printed 2-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "maximum landing mass",
@@ -602,7 +713,11 @@
         "da40-180 PDF p.141 (printed 4B-9)",
         "da40-180 PDF p.165 (printed 5-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "operating altitude",
@@ -610,7 +725,8 @@
         "da40-180 PDF p.56 (printed 2-16)",
         "da40-ng PDF p.59 (printed 2-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "wheel fairings",
@@ -623,7 +739,11 @@
         "da40-180 PDF p.169 (printed 5-25)",
         "da40-180 PDF p.89 (printed 3-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "engine settings",
@@ -635,14 +755,22 @@
         "da40-180 PDF p.125 (printed 4A-27)",
         "da40-180 PDF p.126 (printed 4A-28)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruising true airspeed",
       "sources": [
         "da40-180 PDF p.162 (printed 5-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
@@ -651,14 +779,19 @@
         "da40-180 PDF p.88 (printed 3-20)",
         "da40-180 PDF p.89 (printed 3-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "standard atmosphere",
       "sources": [
         "da40-180 PDF p.147 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "document approval",
@@ -669,7 +802,8 @@
         "da40-ng PDF p.5 (printed 0-3)",
         "da40-ng PDF p.17 (printed 0-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity, modification level and supplements",
@@ -680,7 +814,8 @@
         "da40-ng PDF p.356 (printed 9-2)",
         "da40-ng PDF p.357 (printed 9-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "category",
@@ -688,7 +823,8 @@
         "da40-ng PDF p.57 (printed 2-17)",
         "da40-ng PDF p.1 (printed 0-0)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "take-off distance conditions",
@@ -698,7 +834,11 @@
         "da40-ng PDF p.240 (printed 5-14)",
         "da40-ng PDF p.241 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off distance diagram",
@@ -706,7 +846,11 @@
         "da40-ng PDF p.241 (printed 5-15)",
         "da40-ng PDF p.238 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off corrections",
@@ -715,7 +859,25 @@
         "da40-ng PDF p.240 (printed 5-14)",
         "da40-ng PDF p.193 (printed 4A-57)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
+    },
+    {
+      "subject": "rain lengthens the takeoff distance and lowers the cruise speed",
+      "sources": [
+        "da40-ng PDF p.193 (printed 4A-57)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "cruise/true-airspeed"
+      ],
+      "unapplied": true
     },
     {
       "subject": "take-off speeds",
@@ -726,7 +888,11 @@
         "da40-ng PDF p.140 (printed 4A-4)",
         "da40-ng PDF p.127 (printed 3-47)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "mass limits",
@@ -740,14 +906,20 @@
         "da40-ng PDF p.245 (printed 5-19)",
         "da40-ng PDF p.249 (printed 5-23)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "operating altitude and temperature",
       "sources": [
         "da40-ng PDF p.59 (printed 2-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "kinds of operation and runway surfaces",
@@ -759,7 +931,12 @@
         "da40-ng PDF p.247 (printed 5-21)",
         "da40-ng PDF p.248 (printed 5-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard atmosphere, wind and wheel fairings",
@@ -769,7 +946,8 @@
         "da40-ng PDF p.27 (printed 1-9)",
         "da40-ng PDF p.237 (printed 5-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "rate of climb at take-off power",
@@ -779,7 +957,12 @@
         "da40-ng PDF p.245 (printed 5-19)",
         "da40-ng PDF p.45 (printed 2-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel flow and cruising true airspeed",
@@ -789,14 +972,22 @@
         "da40-ng PDF p.171 (printed 4A-35)",
         "da40-ng PDF p.45 (printed 2-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "load altitudes",
       "sources": [
         "da40-ng PDF p.246 (printed 5-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
@@ -806,7 +997,11 @@
         "da40-ng PDF p.126 (printed 3-46)",
         "da40-ng PDF p.254 (printed 5-28)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -816,7 +1011,26 @@
         "da40-ng PDF p.140 (printed 4A-4)",
         "da40-ng PDF p.166 (printed 4A-30)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
+    },
+    {
+      "subject": "oil or coolant temperature in the yellow range during climb reduces the climb rate",
+      "sources": [
+        "da40-ng PDF p.166 (printed 4A-30)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/climb-rate",
+        "climb/climb-gradient",
+        "takeoff/climb-rate",
+        "takeoff/climb-gradient"
+      ],
+      "unapplied": true
     },
     {
       "subject": "take-off climb diagram",
@@ -824,7 +1038,11 @@
         "da40-ng PDF p.243 (printed 5-17)",
         "da40-ng PDF p.242 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise climb diagram",
@@ -832,7 +1050,11 @@
         "da40-ng PDF p.245 (printed 5-19)",
         "da40-ng PDF p.244 (printed 5-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb gradient formula",
@@ -840,7 +1062,11 @@
         "da40-ng PDF p.242 (printed 5-16)",
         "da40-ng PDF p.244 (printed 5-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing distance conditions",
@@ -850,14 +1076,22 @@
         "da40-ng PDF p.249 (printed 5-23)",
         "da40-ng PDF p.225 (printed 4B-31)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance diagram",
       "sources": [
         "da40-ng PDF p.249 (printed 5-23)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing values for ISA and MSL",
@@ -865,7 +1099,11 @@
         "da40-ng PDF p.247 (printed 5-21)",
         "da40-ng PDF p.249 (printed 5-23)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -873,7 +1111,11 @@
         "da40-ng PDF p.248 (printed 5-22)",
         "da40-ng PDF p.183 (printed 4A-47)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speeds",
@@ -886,7 +1128,11 @@
         "da40-ng PDF p.127 (printed 3-47)",
         "da40-ng PDF p.128 (printed 3-48)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "abnormal flap position landing distance conditions",
@@ -896,14 +1142,22 @@
         "da40-ng PDF p.252 (printed 5-26)",
         "da40-ng PDF p.214 (printed 4B-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "abnormal flap position landing distance diagram",
       "sources": [
         "da40-ng PDF p.252 (printed 5-26)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "abnormal flap position landing values for ISA and MSL",
@@ -911,14 +1165,22 @@
         "da40-ng PDF p.250 (printed 5-24)",
         "da40-ng PDF p.252 (printed 5-26)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "abnormal flap position landing corrections",
       "sources": [
         "da40-ng PDF p.251 (printed 5-25)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "abnormal flap position approach speeds",
@@ -929,7 +1191,11 @@
         "da40-ng PDF p.182 (printed 4A-46)",
         "da40-ng PDF p.128 (printed 3-48)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "go-around gradient of climb",
@@ -937,7 +1203,11 @@
         "da40-ng PDF p.253 (printed 5-27)",
         "da40-ng PDF p.228 (printed 5-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "go-around procedure speeds",
@@ -947,7 +1217,11 @@
         "da40-ng PDF p.189 (printed 4A-53)",
         "da40-ng PDF p.253 (printed 5-27)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     }
   ],
   "limits": [
@@ -1300,6 +1574,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "weight",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1319,6 +1595,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "weight",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1337,6 +1615,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "weight",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1395,6 +1675,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "airplane-temperature",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1411,6 +1693,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "airplane-temperature",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1446,6 +1730,8 @@
         "da40-180 PDF p.44 (printed 2-4)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1461,6 +1747,8 @@
         "da40-180 PDF p.44 (printed 2-4)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1664,6 +1952,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "airplane-temperature",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1705,6 +1995,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "weight",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1720,6 +2012,8 @@
         "da40-ng PDF p.43 (printed 2-3)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1735,6 +2029,8 @@
         "da40-ng PDF p.43 (printed 2-3)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2476,22 +2772,26 @@
         "grass-up-to-5-cm": {
           "label": "Grass up to 5 cm (2 in) long",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         },
         "grass-5-to-10-cm": {
           "label": "Grass 5 to 10 cm (2 to 4 in) long",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         },
         "grass-10-to-25-cm": {
           "label": "Grass longer than 10 cm (4 in), up to 25 cm (10 in)",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         },
         "grass-over-25-cm": {
           "label": "Grass longer than 25 cm (10 in)",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         }
       }
     },
@@ -2528,7 +2828,8 @@
         "wet-grass": {
           "label": "wet grass",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": true
         },
         "soft": {
           "label": "soft ground",
@@ -2538,7 +2839,8 @@
         "wet-soft-grass": {
           "label": "wet soft grass",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": true
         },
         "wet": {
           "label": "Wet runway",
@@ -6551,12 +6853,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -6596,7 +6900,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "da40-180/descent/glide distance propeller stopped.csv": {
       "identity": "descent/glide-distance",
@@ -6634,12 +6939,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "stationary"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -6679,7 +6986,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "da40-180/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -6710,7 +7018,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -7894,7 +8203,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -8028,7 +8337,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -10069,12 +10378,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -10114,7 +10425,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "da40-ng/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -10140,7 +10452,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -11320,7 +11633,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -11539,7 +11852,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -12596,7 +12909,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -12606,7 +12934,8 @@
       "documents": [
         "da40-180"
       ],
-      "label": "ISA deviation \u22123% per 15\u00b0C"
+      "label": "ISA deviation \u22123% per 15\u00b0C",
+      "conservative": null
     },
     {
       "name": "cruise-true-airspeed-wheel-fairings-removed",
@@ -16858,7 +17187,7 @@
         "da40-ng PDF p.242 (printed 5-16)"
       ],
       "label": "0.95 \u00d7 (takeoff climb rate \u00f7 takeoff climb true speed)",
-      "unit": "percent"
+      "unit": "percent-gradient"
     },
     {
       "name": "cruise-climb-true-speed",
@@ -16888,7 +17217,7 @@
         "da40-ng PDF p.244 (printed 5-18)"
       ],
       "label": "0.95 \u00d7 (climb rate \u00f7 cruise climb true speed)",
-      "unit": "percent"
+      "unit": "percent-gradient"
     }
   ],
   "variables": {

@@ -316,7 +316,8 @@
         16,
         17,
         18,
-        19
+        19,
+        20
       ],
       "limits": [
         0,
@@ -343,7 +344,10 @@
         4,
         5,
         6,
-        7
+        7,
+        8,
+        9,
+        10
       ],
       "variations": {
         "garmin-software": {
@@ -475,17 +479,18 @@
         7,
         8,
         9,
-        20,
-        11,
+        10,
+        21,
         12,
         13,
         14,
         15,
         16,
         17,
-        21,
         18,
-        19
+        22,
+        19,
+        20
       ],
       "limits": [
         15,
@@ -512,7 +517,10 @@
         4,
         5,
         6,
-        7
+        7,
+        8,
+        9,
+        10
       ]
     },
     "g2+": {
@@ -628,7 +636,7 @@
         "vref/up.csv": "g2"
       },
       "notes": [
-        22,
+        23,
         1,
         2,
         3,
@@ -638,18 +646,19 @@
         7,
         8,
         9,
-        20,
-        11,
+        10,
+        21,
         12,
         13,
         14,
         15,
         16,
         17,
-        21,
-        23,
         18,
-        19
+        22,
+        24,
+        19,
+        20
       ],
       "limits": [
         15,
@@ -676,7 +685,10 @@
         4,
         5,
         6,
-        7
+        7,
+        8,
+        9,
+        10
       ]
     }
   },
@@ -689,7 +701,8 @@
         "g1 PDF p.11 (printed 1 of 6)",
         "g1 PDF p.13 (printed 1 of 10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff and landing adjustments",
@@ -720,7 +733,26 @@
         "g2+ PDF p.26 (printed 26 of 46)",
         "g2+ PDF p.28 (printed 28 of 46)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
+    },
+    {
+      "subject": "rolling takeoff lengthens the takeoff distance",
+      "sources": [
+        "g1 PDF p.282 (printed 4-16)",
+        "g2 PDF p.248 (printed 4-18)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "unapplied": true
     },
     {
       "subject": "wet runway landing",
@@ -758,7 +790,11 @@
       ],
       "conditions": {
         "runway-contamination": "wet"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "unpaved runway",
@@ -770,7 +806,12 @@
       ],
       "conditions": {
         "runway-surface": "unpaved"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "contaminated runway landing",
@@ -780,7 +821,11 @@
         "g2 PDF p.435 (printed 5-179)",
         "g2 PDF p.436 (printed 5-180)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "temperatures and altitudes below a table",
@@ -790,7 +835,13 @@
         "g1 PDF p.299 (printed 5-7)",
         "g2 PDF p.263 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "balked landing climb gradient",
@@ -809,7 +860,11 @@
         "g2+ PDF p.26 (printed 26 of 46)",
         "g2+ PDF p.30 (printed 30 of 46)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "weights below a table",
@@ -817,7 +872,8 @@
         "g1 PDF p.297 (printed 5-5)",
         "g2 PDF p.261 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "ISA columns",
@@ -827,7 +883,12 @@
         "g1 PDF p.313 (printed 5-21)",
         "g2 PDF p.278 (printed 5-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "flaps UP landing",
@@ -835,7 +896,11 @@
         "g1 PDF p.429 (printed 5-137)",
         "g2 PDF p.404 (printed 5-148)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "VREF",
@@ -849,7 +914,11 @@
         "g1 PDF p.427 (printed 5-135)",
         "g1 PDF p.429 (printed 5-137)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "limits",
@@ -867,7 +936,12 @@
         "g1 PDF p.422 (printed 5-130)",
         "g2 PDF p.397 (printed 5-141)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speed",
@@ -878,7 +952,11 @@
         "g2 PDF p.251 (printed 4-21)",
         "g2 PDF p.250 (printed 4-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "enroute climb in icing",
@@ -893,7 +971,11 @@
         "g2 PDF p.303 (printed 5-47)",
         "g2 PDF p.319 (printed 5-63)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -904,14 +986,22 @@
         "g2 PDF p.331 (printed 5-75)",
         "g2 PDF p.342 (printed 5-86)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "runway condition code factors",
       "sources": [
         "ac91-79b PDF p.16 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "factored landing distances",
@@ -920,7 +1010,11 @@
         "g2 PDF p.411 (printed 5-155)",
         "g2+ PDF p.30 (printed 30 of 46)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -929,7 +1023,11 @@
         "g2 PDF p.343 (printed 5-87)",
         "g2 PDF p.388 (printed 5-132)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "descent data",
@@ -937,7 +1035,11 @@
         "g1 PDF p.421 (printed 5-129)",
         "g2 PDF p.396 (printed 5-140)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide and emergency descent",
@@ -949,7 +1051,11 @@
         "g2 PDF p.32 (printed 2-6)",
         "g2 PDF p.35 (printed 2-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "VREF",
@@ -964,14 +1070,22 @@
         "g2 PDF p.402 (printed 5-146)",
         "g2 PDF p.404 (printed 5-148)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise rows by Garmin software",
       "sources": [
         "g2 PDF p.378 (printed 5-122)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "Updated Thrust Schedule supplement",
@@ -988,7 +1102,8 @@
         "[Service Bulletin SB5X-72-01R7 (revised 30 Sep 2024)] PDF p.1",
         "[Service Bulletin SB5X-72-01R7 (revised 30 Sep 2024)] PDF p.3 (printed 3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise and descent with the updated thrust schedule",
@@ -996,7 +1111,12 @@
         "g2+ PDF p.3 (printed 3 of 46)",
         "g2+ PDF p.4 (printed 4 of 46)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     }
   ],
   "limits": [
@@ -1010,6 +1130,8 @@
       "conditions": {
         "flaps": "50"
       },
+      "category": "demonstrated",
+      "quantity": "crosswind",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1027,6 +1149,8 @@
       "conditions": {
         "flaps": "100"
       },
+      "category": "demonstrated",
+      "quantity": "crosswind",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1374,6 +1498,8 @@
       "conditions": {
         "flaps": "50"
       },
+      "category": "demonstrated",
+      "quantity": "crosswind",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1391,6 +1517,8 @@
       "conditions": {
         "flaps": "100"
       },
+      "category": "demonstrated",
+      "quantity": "crosswind",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1848,6 +1976,89 @@
         "g2+ PDF p.4 (printed 4 of 46)",
         "g2+ PDF p.6 (printed 6 of 46)",
         "g2+ PDF p.8 (printed 8 of 46)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-surface": "unpaved"
+      },
+      "identities": [
+        "takeoff/ground-roll"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "g1 PDF p.312 (printed 5-20)",
+        "g1 PDF p.314 (printed 5-22)",
+        "g1 PDF p.316 (printed 5-24)",
+        "g2 PDF p.277 (printed 5-21)",
+        "g2 PDF p.279 (printed 5-23)",
+        "g2 PDF p.281 (printed 5-25)",
+        "g2+ PDF p.4 (printed 4 of 46)",
+        "g2+ PDF p.6 (printed 6 of 46)",
+        "g2+ PDF p.8 (printed 8 of 46)",
+        "g1 PDF p.51 (printed 2-5)",
+        "g2 PDF p.32 (printed 2-6)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-surface": "unpaved"
+      },
+      "identities": [
+        "landing/ground-roll"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "g1 PDF p.423 (printed 5-131)",
+        "g1 PDF p.425 (printed 5-133)",
+        "g1 PDF p.427 (printed 5-135)",
+        "g1 PDF p.430 (printed 5-138)",
+        "g1 PDF p.432 (printed 5-140)",
+        "g1 PDF p.434 (printed 5-142)",
+        "g2 PDF p.398 (printed 5-142)",
+        "g2 PDF p.400 (printed 5-144)",
+        "g2 PDF p.402 (printed 5-146)",
+        "g2 PDF p.405 (printed 5-149)",
+        "g2 PDF p.407 (printed 5-151)",
+        "g2 PDF p.409 (printed 5-153)",
+        "g2+ PDF p.22 (printed 22 of 46)",
+        "g2+ PDF p.24 (printed 24 of 46)",
+        "g2+ PDF p.26 (printed 26 of 46)",
+        "g2+ PDF p.28 (printed 28 of 46)",
+        "g1 PDF p.51 (printed 2-5)",
+        "g2 PDF p.32 (printed 2-6)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "runway-surface": "unpaved"
+      },
+      "identities": [
+        "landing/factored-ground-roll"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "g1 PDF p.436 (printed 5-144)",
+        "g1 PDF p.440 (printed 5-148)",
+        "g1 PDF p.444 (printed 5-152)",
+        "g1 PDF p.448 (printed 5-156)",
+        "g1 PDF p.452 (printed 5-160)",
+        "g1 PDF p.456 (printed 5-164)",
+        "g2 PDF p.411 (printed 5-155)",
+        "g2 PDF p.415 (printed 5-159)",
+        "g2 PDF p.419 (printed 5-163)",
+        "g2 PDF p.423 (printed 5-167)",
+        "g2 PDF p.427 (printed 5-171)",
+        "g2 PDF p.431 (printed 5-175)",
+        "g2+ PDF p.30 (printed 30 of 46)",
+        "g2+ PDF p.34 (printed 34 of 46)",
+        "g2+ PDF p.38 (printed 38 of 46)",
+        "g2+ PDF p.42 (printed 42 of 46)",
+        "g1 PDF p.51 (printed 2-5)",
+        "g2 PDF p.32 (printed 2-6)"
       ]
     },
     {
@@ -6707,6 +6918,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.67,
+        "available": null
+      },
       "checks": [
         {
           "type": "ordering",
@@ -6915,6 +7130,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.67,
+        "available": "lda"
+      },
       "checks": [
         {
           "type": "grid",
@@ -7114,6 +7333,10 @@
         "temperature": "below",
         "altitude": "below",
         "weight": "below"
+      },
+      "margin": {
+        "factor": 1.92,
+        "available": null
       },
       "checks": [
         {
@@ -7323,6 +7546,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.92,
+        "available": "lda"
+      },
       "checks": [
         {
           "type": "grid",
@@ -7522,6 +7749,10 @@
         "temperature": "below",
         "altitude": "below",
         "weight": "below"
+      },
+      "margin": {
+        "factor": 1.67,
+        "available": null
       },
       "checks": [
         {
@@ -7731,6 +7962,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.67,
+        "available": "lda"
+      },
       "checks": [
         {
           "type": "grid",
@@ -7930,6 +8165,10 @@
         "temperature": "below",
         "altitude": "below",
         "weight": "below"
+      },
+      "margin": {
+        "factor": 1.92,
+        "available": null
       },
       "checks": [
         {
@@ -8139,6 +8378,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.92,
+        "available": "lda"
+      },
       "checks": [
         {
           "type": "grid",
@@ -8339,6 +8582,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.67,
+        "available": null
+      },
       "checks": [
         {
           "type": "ordering",
@@ -8433,6 +8680,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.67,
+        "available": "lda"
+      },
       "checks": [
         {
           "type": "grid",
@@ -8518,6 +8769,10 @@
         "temperature": "below",
         "altitude": "below",
         "weight": "below"
+      },
+      "margin": {
+        "factor": 1.92,
+        "available": null
       },
       "checks": [
         {
@@ -8612,6 +8867,10 @@
         "temperature": "below",
         "altitude": "below",
         "weight": "below"
+      },
+      "margin": {
+        "factor": 1.92,
+        "available": "lda"
       },
       "checks": [
         {
@@ -10654,7 +10913,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "g1/climb profile/speed.csv": {
       "identity": "climb-profile-speed",
@@ -12510,7 +12770,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "g1/descent/time.csv": {
       "identity": "descent/descent-time",
@@ -12553,7 +12814,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         }
       ],
       "checks": [
@@ -12642,7 +12904,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         }
       ],
       "checks": [
@@ -12731,7 +12994,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         }
       ],
       "checks": [
@@ -12777,7 +13041,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "g1/descent/speed.csv": {
       "identity": "descent/speed-descent",
@@ -12884,12 +13149,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -12950,17 +13217,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -13001,7 +13271,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "g1/descent/glide ratio.csv": {
       "identity": "descent/glide-ratio",
@@ -13031,17 +13302,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -13060,7 +13334,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "g1/descent/emergency descent speed.csv": {
       "identity": "descent/speed-emergency-descent",
@@ -16826,6 +17101,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.67,
+        "available": null
+      },
       "checks": [
         {
           "type": "ordering",
@@ -17034,6 +17313,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.67,
+        "available": "lda"
+      },
       "checks": [
         {
           "type": "grid",
@@ -17233,6 +17516,10 @@
         "temperature": "below",
         "altitude": "below",
         "weight": "below"
+      },
+      "margin": {
+        "factor": 1.92,
+        "available": null
       },
       "checks": [
         {
@@ -17442,6 +17729,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.92,
+        "available": "lda"
+      },
       "checks": [
         {
           "type": "grid",
@@ -17641,6 +17932,10 @@
         "temperature": "below",
         "altitude": "below",
         "weight": "below"
+      },
+      "margin": {
+        "factor": 1.67,
+        "available": null
       },
       "checks": [
         {
@@ -17850,6 +18145,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.67,
+        "available": "lda"
+      },
       "checks": [
         {
           "type": "grid",
@@ -18049,6 +18348,10 @@
         "temperature": "below",
         "altitude": "below",
         "weight": "below"
+      },
+      "margin": {
+        "factor": 1.92,
+        "available": null
       },
       "checks": [
         {
@@ -18258,6 +18561,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.92,
+        "available": "lda"
+      },
       "checks": [
         {
           "type": "grid",
@@ -18458,6 +18765,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.67,
+        "available": null
+      },
       "checks": [
         {
           "type": "ordering",
@@ -18552,6 +18863,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.67,
+        "available": "lda"
+      },
       "checks": [
         {
           "type": "grid",
@@ -18637,6 +18952,10 @@
         "temperature": "below",
         "altitude": "below",
         "weight": "below"
+      },
+      "margin": {
+        "factor": 1.92,
+        "available": null
       },
       "checks": [
         {
@@ -18731,6 +19050,10 @@
         "temperature": "below",
         "altitude": "below",
         "weight": "below"
+      },
+      "margin": {
+        "factor": 1.92,
+        "available": "lda"
       },
       "checks": [
         {
@@ -20765,7 +21088,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "g2/climb profile/speed.csv": {
       "identity": "climb-profile-speed",
@@ -22984,7 +23308,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "g2/descent/time.csv": {
       "identity": "descent/descent-time",
@@ -23027,7 +23352,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         }
       ],
       "checks": [
@@ -23119,7 +23445,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         }
       ],
       "checks": [
@@ -23211,7 +23538,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         }
       ],
       "checks": [
@@ -23260,7 +23588,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "g2/descent/speed.csv": {
       "identity": "descent/speed-descent",
@@ -23367,12 +23696,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -23435,17 +23766,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -23486,7 +23820,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "g2/descent/glide ratio.csv": {
       "identity": "descent/glide-ratio",
@@ -23516,17 +23851,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -23545,7 +23883,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "g2/descent/emergency descent speed.csv": {
       "identity": "descent/speed-emergency-descent",
@@ -26292,6 +26631,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.67,
+        "available": null
+      },
       "checks": [
         {
           "type": "ordering",
@@ -26500,6 +26843,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.67,
+        "available": "lda"
+      },
       "checks": [
         {
           "type": "grid",
@@ -26699,6 +27046,10 @@
         "temperature": "below",
         "altitude": "below",
         "weight": "below"
+      },
+      "margin": {
+        "factor": 1.92,
+        "available": null
       },
       "checks": [
         {
@@ -26908,6 +27259,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.92,
+        "available": "lda"
+      },
       "checks": [
         {
           "type": "grid",
@@ -27107,6 +27462,10 @@
         "temperature": "below",
         "altitude": "below",
         "weight": "below"
+      },
+      "margin": {
+        "factor": 1.67,
+        "available": null
       },
       "checks": [
         {
@@ -27316,6 +27675,10 @@
         "altitude": "below",
         "weight": "below"
       },
+      "margin": {
+        "factor": 1.67,
+        "available": "lda"
+      },
       "checks": [
         {
           "type": "grid",
@@ -27515,6 +27878,10 @@
         "temperature": "below",
         "altitude": "below",
         "weight": "below"
+      },
+      "margin": {
+        "factor": 1.92,
+        "available": null
       },
       "checks": [
         {
@@ -27723,6 +28090,10 @@
         "temperature": "below",
         "altitude": "below",
         "weight": "below"
+      },
+      "margin": {
+        "factor": 1.92,
+        "available": "lda"
       },
       "checks": [
         {
@@ -28656,6 +29027,63 @@
       "label": "Downhill slope \u22121% to \u22125% per 1%"
     },
     {
+      "name": "takeoff-distance-uphill",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "fraction",
+      "value": "takeoff-run-uphill-factor",
+      "driver": {
+        "variable": "slope",
+        "per": 1,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": {
+        "table": "paved-takeoff-ground-run",
+        "after_stage": null,
+        "pinned": {
+          "headwind": 0,
+          "tailwind": 0,
+          "slope": 0
+        }
+      },
+      "stage": 1,
+      "when": {},
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.312 (printed 5-20)",
+        "g1 PDF p.314 (printed 5-22)",
+        "g1 PDF p.316 (printed 5-24)",
+        "g2 PDF p.277 (printed 5-21)",
+        "g2 PDF p.279 (printed 5-23)",
+        "g2 PDF p.281 (printed 5-25)",
+        "g2+ PDF p.4 (printed 4 of 46)",
+        "g2+ PDF p.6 (printed 6 of 46)",
+        "g2+ PDF p.8 (printed 8 of 46)"
+      ],
+      "documents": [],
+      "label": "Uphill slope +12% to +15% of paved takeoff ground run per 1%"
+    },
+    {
       "name": "takeoff-distance-unpaved",
       "target": "takeoff/distance-over-obstacle",
       "operation": "fraction",
@@ -28989,6 +29417,70 @@
       ],
       "documents": [],
       "label": "Downhill slope +6% to +7% per 1%"
+    },
+    {
+      "name": "landing-distance-downhill",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": "landing-run-downhill-factor",
+      "driver": {
+        "variable": "slope",
+        "per": -1,
+        "pivot": 0,
+        "side": "below",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": {
+        "table": "paved-landing-ground-run",
+        "after_stage": null,
+        "pinned": {
+          "headwind": 0,
+          "tailwind": 0,
+          "slope": 0
+        }
+      },
+      "stage": 1,
+      "when": {},
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.423 (printed 5-131)",
+        "g1 PDF p.425 (printed 5-133)",
+        "g1 PDF p.427 (printed 5-135)",
+        "g1 PDF p.430 (printed 5-138)",
+        "g1 PDF p.432 (printed 5-140)",
+        "g1 PDF p.434 (printed 5-142)",
+        "g2 PDF p.398 (printed 5-142)",
+        "g2 PDF p.400 (printed 5-144)",
+        "g2 PDF p.402 (printed 5-146)",
+        "g2 PDF p.405 (printed 5-149)",
+        "g2 PDF p.407 (printed 5-151)",
+        "g2 PDF p.409 (printed 5-153)",
+        "g2+ PDF p.22 (printed 22 of 46)",
+        "g2+ PDF p.24 (printed 24 of 46)",
+        "g2+ PDF p.26 (printed 26 of 46)",
+        "g2+ PDF p.28 (printed 28 of 46)"
+      ],
+      "documents": [],
+      "label": "Downhill slope +6% to +7% of paved landing ground run per 1%"
     },
     {
       "name": "landing-distance-unpaved",
@@ -29577,6 +30069,86 @@
       ],
       "documents": [],
       "label": "Downhill slope +6% to +7% per 1%"
+    },
+    {
+      "name": "landing-field-length-downhill",
+      "target": "landing/field-length",
+      "operation": "fraction",
+      "value": "landing-run-downhill-factor",
+      "driver": {
+        "variable": "slope",
+        "per": -1,
+        "pivot": 0,
+        "side": "below",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": {
+        "table": "paved-factored-landing-ground-run",
+        "after_stage": null,
+        "pinned": {
+          "headwind": 0,
+          "tailwind": 0,
+          "slope": 0
+        }
+      },
+      "stage": 1,
+      "when": {},
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.436 (printed 5-144)",
+        "g1 PDF p.438 (printed 5-146)",
+        "g1 PDF p.440 (printed 5-148)",
+        "g1 PDF p.442 (printed 5-150)",
+        "g1 PDF p.444 (printed 5-152)",
+        "g1 PDF p.446 (printed 5-154)",
+        "g1 PDF p.448 (printed 5-156)",
+        "g1 PDF p.450 (printed 5-158)",
+        "g1 PDF p.452 (printed 5-160)",
+        "g1 PDF p.454 (printed 5-162)",
+        "g1 PDF p.456 (printed 5-164)",
+        "g1 PDF p.458 (printed 5-166)",
+        "g2 PDF p.411 (printed 5-155)",
+        "g2 PDF p.413 (printed 5-157)",
+        "g2 PDF p.415 (printed 5-159)",
+        "g2 PDF p.417 (printed 5-161)",
+        "g2 PDF p.419 (printed 5-163)",
+        "g2 PDF p.421 (printed 5-165)",
+        "g2 PDF p.423 (printed 5-167)",
+        "g2 PDF p.425 (printed 5-169)",
+        "g2 PDF p.427 (printed 5-171)",
+        "g2 PDF p.429 (printed 5-173)",
+        "g2 PDF p.431 (printed 5-175)",
+        "g2 PDF p.433 (printed 5-177)",
+        "g2+ PDF p.30 (printed 30 of 46)",
+        "g2+ PDF p.32 (printed 32 of 46)",
+        "g2+ PDF p.34 (printed 34 of 46)",
+        "g2+ PDF p.36 (printed 36 of 46)",
+        "g2+ PDF p.38 (printed 38 of 46)",
+        "g2+ PDF p.40 (printed 40 of 46)",
+        "g2+ PDF p.42 (printed 42 of 46)",
+        "g2+ PDF p.44 (printed 44 of 46)"
+      ],
+      "documents": [],
+      "label": "Downhill slope +6% to +7% of paved factored landing ground run per 1%"
     },
     {
       "name": "landing-field-length-unpaved",
@@ -30508,6 +31080,112 @@
   ],
   "combinations": [
     {
+      "name": "paved-takeoff-ground-run",
+      "produces": "paved-takeoff-ground-run",
+      "of": [
+        "takeoff/ground-roll"
+      ],
+      "rule": "sum",
+      "coefficient": 1.0,
+      "status": "approved",
+      "sources": [
+        "g1 PDF p.312 (printed 5-20)",
+        "g1 PDF p.314 (printed 5-22)",
+        "g1 PDF p.316 (printed 5-24)",
+        "g2 PDF p.277 (printed 5-21)",
+        "g2 PDF p.279 (printed 5-23)",
+        "g2 PDF p.281 (printed 5-25)",
+        "g2+ PDF p.4 (printed 4 of 46)",
+        "g2+ PDF p.6 (printed 6 of 46)",
+        "g2+ PDF p.8 (printed 8 of 46)"
+      ],
+      "label": "Takeoff ground roll at runway surface paved",
+      "under": {
+        "runway-surface": "paved"
+      }
+    },
+    {
+      "name": "paved-landing-ground-run",
+      "produces": "paved-landing-ground-run",
+      "of": [
+        "landing/ground-roll"
+      ],
+      "rule": "sum",
+      "coefficient": 1.0,
+      "status": "approved",
+      "sources": [
+        "g1 PDF p.423 (printed 5-131)",
+        "g1 PDF p.425 (printed 5-133)",
+        "g1 PDF p.427 (printed 5-135)",
+        "g1 PDF p.430 (printed 5-138)",
+        "g1 PDF p.432 (printed 5-140)",
+        "g1 PDF p.434 (printed 5-142)",
+        "g2 PDF p.398 (printed 5-142)",
+        "g2 PDF p.400 (printed 5-144)",
+        "g2 PDF p.402 (printed 5-146)",
+        "g2 PDF p.405 (printed 5-149)",
+        "g2 PDF p.407 (printed 5-151)",
+        "g2 PDF p.409 (printed 5-153)",
+        "g2+ PDF p.22 (printed 22 of 46)",
+        "g2+ PDF p.24 (printed 24 of 46)",
+        "g2+ PDF p.26 (printed 26 of 46)",
+        "g2+ PDF p.28 (printed 28 of 46)"
+      ],
+      "label": "Landing ground roll at runway surface paved, runway contamination dry",
+      "under": {
+        "runway-surface": "paved",
+        "runway-contamination": "dry"
+      }
+    },
+    {
+      "name": "paved-factored-landing-ground-run",
+      "produces": "paved-factored-landing-ground-run",
+      "of": [
+        "landing/factored-ground-roll"
+      ],
+      "rule": "sum",
+      "coefficient": 1.0,
+      "status": "approved",
+      "sources": [
+        "g1 PDF p.436 (printed 5-144)",
+        "g1 PDF p.438 (printed 5-146)",
+        "g1 PDF p.440 (printed 5-148)",
+        "g1 PDF p.442 (printed 5-150)",
+        "g1 PDF p.444 (printed 5-152)",
+        "g1 PDF p.446 (printed 5-154)",
+        "g1 PDF p.448 (printed 5-156)",
+        "g1 PDF p.450 (printed 5-158)",
+        "g1 PDF p.452 (printed 5-160)",
+        "g1 PDF p.454 (printed 5-162)",
+        "g1 PDF p.456 (printed 5-164)",
+        "g1 PDF p.458 (printed 5-166)",
+        "g2 PDF p.411 (printed 5-155)",
+        "g2 PDF p.413 (printed 5-157)",
+        "g2 PDF p.415 (printed 5-159)",
+        "g2 PDF p.417 (printed 5-161)",
+        "g2 PDF p.419 (printed 5-163)",
+        "g2 PDF p.421 (printed 5-165)",
+        "g2 PDF p.423 (printed 5-167)",
+        "g2 PDF p.425 (printed 5-169)",
+        "g2 PDF p.427 (printed 5-171)",
+        "g2 PDF p.429 (printed 5-173)",
+        "g2 PDF p.431 (printed 5-175)",
+        "g2 PDF p.433 (printed 5-177)",
+        "g2+ PDF p.30 (printed 30 of 46)",
+        "g2+ PDF p.32 (printed 32 of 46)",
+        "g2+ PDF p.34 (printed 34 of 46)",
+        "g2+ PDF p.36 (printed 36 of 46)",
+        "g2+ PDF p.38 (printed 38 of 46)",
+        "g2+ PDF p.40 (printed 40 of 46)",
+        "g2+ PDF p.42 (printed 42 of 46)",
+        "g2+ PDF p.44 (printed 44 of 46)"
+      ],
+      "label": "Landing factored ground roll at runway surface paved",
+      "under": {
+        "runway-surface": "paved"
+      }
+    },
+    {
       "name": "flaps-up-landing-distance",
       "produces": "landing/distance-over-obstacle",
       "of": [
@@ -30753,11 +31431,57 @@
       ],
       "conservative": null
     },
+    "landing/factored-ground-roll": {
+      "role": "produced",
+      "units": [
+        "ft"
+      ],
+      "conservative": null,
+      "margin": {
+        "factor": null,
+        "available": null
+      }
+    },
+    "landing/field-length": {
+      "role": "produced",
+      "units": [
+        "ft"
+      ],
+      "conservative": null,
+      "margin": {
+        "factor": null,
+        "available": "lda"
+      }
+    },
+    "landing/runway-condition-landing-distance": {
+      "role": "produced",
+      "units": [],
+      "conservative": null,
+      "margin": {
+        "factor": null,
+        "available": "lda"
+      }
+    },
     "n1": {
       "role": "input",
       "units": [
         "percent"
       ],
+      "conservative": null
+    },
+    "paved-factored-landing-ground-run": {
+      "role": "produced",
+      "units": [],
+      "conservative": null
+    },
+    "paved-landing-ground-run": {
+      "role": "produced",
+      "units": [],
+      "conservative": null
+    },
+    "paved-takeoff-ground-run": {
+      "role": "produced",
+      "units": [],
       "conservative": null
     },
     "ramp-weight": {

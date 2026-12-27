@@ -220,7 +220,8 @@
         44,
         45,
         46,
-        47
+        47,
+        48
       ],
       "limits": [
         0,
@@ -271,7 +272,8 @@
       "sources": [
         "edition-0 PDF p.1, cover"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "edition and revision",
@@ -298,7 +300,8 @@
         "edition-0 PDF p.139 (printed 3.5.5)",
         "edition-0 PDF p.140 (printed 3.5.6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "approval",
@@ -320,7 +323,8 @@
         "edition-0 PDF p.148 (printed 3.7.4)",
         "edition-0 PDF p.43 (printed 2.1.1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "effectivity",
@@ -333,7 +337,8 @@
         "edition-0 PDF p.587 (printed 7.7.2)",
         "edition-0 PDF p.57 (printed 2.6.3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplements",
@@ -355,14 +360,16 @@
         "edition-0 PDF p.837 (printed 9.71.4)",
         "edition-0 PDF p.846 (printed 9.71.13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "standard atmosphere",
       "sources": [
         "edition-0 PDF p.39 (printed 1.6.1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "takeoff weights and envelope",
@@ -372,7 +379,11 @@
         "edition-0 PDF p.405 (printed 5.9.4), Figure 5.9.3",
         "edition-0 PDF p.23 (printed 1.3.3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "speed at 50 ft",
@@ -381,7 +392,11 @@
         "edition-0 PDF p.404 (printed 5.9.3), Figure 5.9.2",
         "edition-0 PDF p.405 (printed 5.9.4), Figure 5.9.3"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff attitude",
@@ -395,7 +410,11 @@
         "edition-0 PDF p.324 (printed 4.4.51)",
         "edition-0 PDF p.340 (printed 4.4.67)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flaps up takeoff",
@@ -404,7 +423,11 @@
         "edition-0 PDF p.353 (printed 4.5.8)",
         "edition-0 PDF p.354 (printed 4.5.9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "runways without a printed correction",
@@ -416,7 +439,12 @@
         "edition-0 PDF p.402 (printed 5.9.1)",
         "edition-0 PDF p.442 (printed 5.14.1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "rotation speed",
@@ -430,7 +458,11 @@
         "edition-0 PDF p.318 (printed 4.4.45)",
         "edition-0 PDF p.339 (printed 4.4.66)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff conditions and corrections",
@@ -440,14 +472,22 @@
         "edition-0 PDF p.404 (printed 5.9.3), Figure 5.9.2",
         "edition-0 PDF p.405 (printed 5.9.4), Figure 5.9.3"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "runway slope",
       "sources": [
         "edition-0 PDF p.402 (printed 5.9.1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff with high OAT",
@@ -456,7 +496,11 @@
         "edition-0 PDF p.262 (printed 4.3.9)",
         "edition-0 PDF p.319 (printed 4.4.46)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "autothrottle",
@@ -465,14 +509,25 @@
         "edition-0 PDF p.263 (printed 4.3.10)",
         "edition-0 PDF p.264 (printed 4.3.11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "touch and go",
       "sources": [
         "edition-0 PDF p.340 (printed 4.4.67)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
@@ -481,7 +536,12 @@
         "edition-0 PDF p.388 (printed 5.7.1)",
         "edition-0 PDF p.27 (printed 1.4.3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "limits",
@@ -492,7 +552,12 @@
         "edition-0 PDF p.71 (printed 2.6.17)",
         "edition-0 PDF p.65 (printed 2.6.11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "landing weights and envelope",
@@ -502,7 +567,11 @@
         "edition-0 PDF p.445 (printed 5.14.4), Figure 5.14.3",
         "edition-0 PDF p.53 (printed 2.5.1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distances at 6250 and 5071 lbs",
@@ -510,7 +579,11 @@
         "edition-0 PDF p.444 (printed 5.14.3), Figure 5.14.2",
         "edition-0 PDF p.445 (printed 5.14.4), Figure 5.14.3"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speeds",
@@ -522,7 +595,29 @@
         "edition-0 PDF p.334 (printed 4.4.61)",
         "edition-0 PDF p.368 (printed 4.5.23)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
+    },
+    {
+      "subject": "an engaged autopilot raises the approach speed",
+      "sources": [
+        "edition-0 PDF p.334 (printed 4.4.61)",
+        "edition-0 PDF p.444 (printed 5.14.3), Figure 5.14.2",
+        "edition-0 PDF p.445 (printed 5.14.4), Figure 5.14.3"
+      ],
+      "conditions": {
+        "airframe-ice": "none",
+        "abnormal-landing": "none",
+        "procedure-approach": "none"
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/speed-approach"
+      ],
+      "unapplied": true
     },
     {
       "subject": "landing conditions and corrections",
@@ -532,7 +627,11 @@
         "edition-0 PDF p.444 (printed 5.14.3), Figure 5.14.2",
         "edition-0 PDF p.445 (printed 5.14.4), Figure 5.14.3"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "reverse thrust",
@@ -543,7 +642,11 @@
         "edition-0 PDF p.445 (printed 5.14.4), Figure 5.14.3",
         "edition-0 PDF p.335 (printed 4.4.62)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing with ice",
@@ -555,7 +658,12 @@
         "edition-0 PDF p.444 (printed 5.14.3), Figure 5.14.2",
         "edition-0 PDF p.445 (printed 5.14.4), Figure 5.14.3"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 3 icing speeds",
@@ -565,7 +673,13 @@
         "edition-0 PDF p.144 (printed 3.6.4)",
         "edition-0 PDF p.348 (printed 4.5.3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "landing with flaps malfunction",
@@ -577,7 +691,11 @@
         "edition-0 PDF p.444 (printed 5.14.3), Figure 5.14.2",
         "edition-0 PDF p.445 (printed 5.14.4), Figure 5.14.3"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "strong headwind or crosswind",
@@ -588,7 +706,11 @@
         "edition-0 PDF p.444 (printed 5.14.3), Figure 5.14.2",
         "edition-0 PDF p.445 (printed 5.14.4), Figure 5.14.3"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 3 landing speeds",
@@ -604,7 +726,11 @@
         "edition-0 PDF p.159 (printed 3.7.15)",
         "edition-0 PDF p.201 (printed 3.11.5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "climb approval",
@@ -617,7 +743,12 @@
         "edition-0 PDF p.349 (printed 4.5.4)",
         "edition-0 PDF p.151 (printed 3.7.7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "rate of climb",
@@ -628,7 +759,11 @@
         "edition-0 PDF p.404 (printed 5.9.3), Figure 5.9.2",
         "edition-0 PDF p.405 (printed 5.9.4), Figure 5.9.3"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "rate of climb bleed",
@@ -636,7 +771,11 @@
         "edition-0 PDF p.406 (printed 5.10.1), Figure 5.10.1",
         "edition-0 PDF p.407 (printed 5.10.2), Figure 5.10.2"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -646,7 +785,11 @@
         "edition-0 PDF p.406 (printed 5.10.1), Figure 5.10.1",
         "edition-0 PDF p.407 (printed 5.10.2), Figure 5.10.2"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "best rate and best angle of climb speeds",
@@ -657,7 +800,11 @@
         "edition-0 PDF p.406 (printed 5.10.1), Figure 5.10.1",
         "edition-0 PDF p.407 (printed 5.10.2), Figure 5.10.2"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb with ice",
@@ -669,7 +816,12 @@
         "edition-0 PDF p.414 (printed 5.10.9), Figure 5.10.9",
         "edition-0 PDF p.415 (printed 5.10.10), Figure 5.10.10"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "climb after an emergency gear extension",
@@ -686,7 +838,11 @@
         "edition-0 PDF p.444 (printed 5.14.3), Figure 5.14.2",
         "edition-0 PDF p.445 (printed 5.14.4), Figure 5.14.3"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "takeoff climb",
@@ -702,7 +858,12 @@
         "edition-0 PDF p.53 (printed 2.5.1)",
         "edition-0 PDF p.65 (printed 2.6.11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "climb after go-around",
@@ -716,7 +877,11 @@
         "edition-0 PDF p.444 (printed 5.14.3), Figure 5.14.2",
         "edition-0 PDF p.445 (printed 5.14.4), Figure 5.14.3"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "go-around procedure",
@@ -726,7 +891,11 @@
         "edition-0 PDF p.338 (printed 4.4.65)",
         "edition-0 PDF p.414 (printed 5.10.9), Figure 5.10.9"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -739,7 +908,11 @@
         "edition-0 PDF p.413 (printed 5.10.8), Figure 5.10.8",
         "edition-0 PDF p.71 (printed 2.6.17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb with ice or after an emergency gear extension",
@@ -754,7 +927,11 @@
         "edition-0 PDF p.151 (printed 3.7.7)",
         "edition-0 PDF p.152 (printed 3.7.8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb with BLEED HI",
@@ -766,7 +943,11 @@
         "edition-0 PDF p.412 (printed 5.10.7), Figure 5.10.7",
         "edition-0 PDF p.413 (printed 5.10.8), Figure 5.10.8"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "power settings",
@@ -782,7 +963,12 @@
         "edition-0 PDF p.400 (printed 5.8.11)",
         "edition-0 PDF p.329 (printed 4.4.56)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -811,7 +997,11 @@
         "edition-0 PDF p.416 (printed 5.11.1)",
         "edition-0 PDF p.424 (printed 5.11.9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "long range autothrottle",
@@ -823,14 +1013,22 @@
         "edition-0 PDF p.436 (printed 5.11.21)",
         "edition-0 PDF p.437 (printed 5.11.22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "descent",
       "sources": [
         "edition-0 PDF p.438 (printed 5.12.1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency descents",
@@ -840,7 +1038,11 @@
         "edition-0 PDF p.144 (printed 3.6.4)",
         "edition-0 PDF p.252 (printed 4.2.1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "holding",
@@ -848,7 +1050,11 @@
         "edition-0 PDF p.440 (printed 5.13.1)",
         "edition-0 PDF p.348 (printed 4.5.3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     }
   ],
   "limits": [
@@ -1220,6 +1426,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1231,6 +1439,7 @@
   "refusals": [
     {
       "kind": "unextracted",
+      "cause": "ambiguous",
       "conditions": {
         "runway-surface": "wet"
       },
@@ -1249,6 +1458,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "ambiguous",
       "conditions": {
         "runway-surface": "slippery"
       },
@@ -1267,6 +1477,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "ambiguous",
       "conditions": {
         "runway-surface": "melting-or-not-tamped-snow"
       },
@@ -1281,6 +1492,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "silent",
       "conditions": {
         "runway-surface": "melting-or-not-tamped-snow"
       },
@@ -1299,6 +1511,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "ambiguous",
       "conditions": {
         "runway-surface": "water"
       },
@@ -1314,6 +1527,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "ambiguous",
       "conditions": {
         "runway-surface": "water"
       },
@@ -1329,6 +1543,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "ambiguous",
       "conditions": {
         "runway-surface": "compact-snow"
       },
@@ -1345,6 +1560,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "ambiguous",
       "conditions": {
         "runway-surface": "compact-snow"
       },
@@ -1361,6 +1577,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "ambiguous",
       "conditions": {
         "runway-surface": "icy"
       },
@@ -1377,6 +1594,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "ambiguous",
       "conditions": {
         "runway-surface": "icy"
       },
@@ -1393,6 +1611,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "silent",
       "conditions": {
         "runway-surface": "wet-grass"
       },
@@ -1408,6 +1627,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "silent",
       "conditions": {
         "runway-surface": "wet-grass"
       },
@@ -1780,7 +2000,8 @@
         "wet-grass": {
           "label": "wet grass runway",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": true
         }
       }
     },
@@ -6664,7 +6885,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "edition-0/climb/distance to climb at 124 KIAS below 5794 lb.csv": {
       "identity": "climb/climb-distance",
@@ -6808,7 +7030,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "edition-0/climb/time to climb at 170 KIAS.csv": {
       "identity": "climb/climb-time",
@@ -7816,7 +8039,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "edition-0/climb/distance to climb at 170 KIAS below 5794 lb.csv": {
       "identity": "climb/climb-distance",
@@ -7960,7 +8184,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "edition-0/climb/torque at 124 KIAS.csv": {
       "identity": "climb/torque",
@@ -10154,7 +10379,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -10164,12 +10390,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -10257,7 +10485,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -10267,12 +10496,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -10360,7 +10591,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -10370,12 +10602,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -10463,7 +10697,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -10473,12 +10708,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -10526,7 +10763,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "edition-0/cruise/holding fuel.csv": {
       "identity": "cruise/holding-fuel",
@@ -10579,12 +10817,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -10677,12 +10917,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -10757,12 +10999,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -10829,12 +11073,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -10905,12 +11151,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -10938,7 +11186,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "edition-0/descent/max rate distance.csv": {
       "identity": "descent/descent-distance",
@@ -10973,7 +11222,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "airspeed",
@@ -10983,12 +11233,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -11016,7 +11268,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "edition-0/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -11050,12 +11303,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -11123,12 +11378,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -11186,12 +11443,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -11459,7 +11718,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],

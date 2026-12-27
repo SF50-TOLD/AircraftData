@@ -354,7 +354,8 @@
         27,
         28,
         29,
-        30
+        30,
+        31
       ],
       "limits": [
         0,
@@ -566,7 +567,8 @@
         29,
         30,
         31,
-        32
+        32,
+        33
       ],
       "limits": [
         0,
@@ -746,7 +748,6 @@
         "seneca-iii-takeoff-flaps-25/weight.csv": "seneca-iii"
       },
       "notes": [
-        33,
         34,
         35,
         36,
@@ -770,7 +771,10 @@
         54,
         55,
         56,
-        57
+        57,
+        58,
+        59,
+        60
       ],
       "limits": [
         7,
@@ -814,6 +818,7 @@
         52,
         53,
         54,
+        55,
         19,
         20,
         21,
@@ -964,7 +969,6 @@
         "seneca-iii-takeoff-flaps-25/weight.csv": "seneca-iii"
       },
       "notes": [
-        33,
         34,
         35,
         36,
@@ -979,17 +983,20 @@
         45,
         46,
         47,
-        58,
         48,
         49,
         50,
+        61,
         51,
         52,
         53,
         54,
         55,
         56,
-        57
+        57,
+        58,
+        59,
+        60
       ],
       "limits": [
         7,
@@ -1033,6 +1040,7 @@
         52,
         53,
         54,
+        55,
         19,
         20,
         21,
@@ -1164,9 +1172,6 @@
         "touchdown-speed/standard.csv": "seneca-ii"
       },
       "notes": [
-        59,
-        60,
-        61,
         62,
         63,
         64,
@@ -1194,7 +1199,10 @@
         86,
         87,
         88,
-        89
+        89,
+        90,
+        91,
+        92
       ],
       "limits": [
         16,
@@ -1209,7 +1217,6 @@
       ],
       "refusals": [
         25,
-        55,
         56,
         57,
         58,
@@ -1228,6 +1235,7 @@
         71,
         72,
         73,
+        74,
         19,
         20,
         21,
@@ -1272,7 +1280,12 @@
       "sources": [
         "seneca-v PDF p.155 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "extrapolation",
@@ -1290,7 +1303,12 @@
         "seneca-v PDF p.188 (printed 5-34), Figure 5-45",
         "seneca-v PDF p.189 (printed 5-35), Figure 5-47"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "accelerate and stop distance chart conditions",
@@ -1302,7 +1320,11 @@
         "seneca-v PDF p.55 (printed 3-3), Engine Failure During Takeoff checklists (3.9c and 3.9d)",
         "seneca-v PDF p.56 (printed 3-4), Engine Failure During Takeoff checklists (3.9c and 3.9d)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flight planning example",
@@ -1315,7 +1337,12 @@
         "seneca-v PDF p.178 (printed 5-24), Figure 5-25",
         "seneca-v PDF p.188 (printed 5-34), Figure 5-45"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "normal procedure takeoff chart conditions",
@@ -1323,7 +1350,11 @@
         "seneca-v PDF p.172 (printed 5-18), Figure 5-15",
         "seneca-v PDF p.118 (printed 4-16), Normal (0\u00b0 Flap) Performance Takeoff (4.23a)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "maximum effort takeoff chart conditions",
@@ -1331,7 +1362,11 @@
         "seneca-v PDF p.174 (printed 5-20), Figure 5-17",
         "seneca-v PDF p.119 (printed 4-17), Short Field Performance Takeoff (4.23b)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "short field performance takeoff",
@@ -1340,7 +1375,11 @@
         "seneca-v PDF p.119 (printed 4-17), Short Field Performance Takeoff (4.23b)",
         "seneca-v PDF p.174 (printed 5-20), Figure 5-17"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "normal procedure landing chart conditions",
@@ -1350,7 +1389,11 @@
         "seneca-v PDF p.143 (printed 4-47), 4.31 Approach and Landing (Continued)",
         "seneca-v PDF p.144 (printed 4-48), 4.31a Normal Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "short field landing chart conditions",
@@ -1360,7 +1403,11 @@
         "seneca-v PDF p.121 (printed 4-19), Normal Landing (4.31a) and Short Field Performance Landing (4.31b) checklists",
         "seneca-v PDF p.144 (printed 4-48), 4.31b Short Field Performance Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "climb chart conditions",
@@ -1374,7 +1421,11 @@
         "seneca-v PDF p.144 (printed 4-48), 4.33 Go-Around",
         "seneca-v PDF p.42 (printed 2-8), 2.25 Operating Altitude Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing climb speed",
@@ -1383,7 +1434,11 @@
         "seneca-v PDF p.144 (printed 4-48), 4.33 Go-Around",
         "seneca-v PDF p.121 (printed 4-19), Go-Around Checklist (4.33)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb chart conditions",
@@ -1392,7 +1447,11 @@
         "seneca-v PDF p.119 (printed 4-17), Climb Checklist (4.25)",
         "seneca-v PDF p.158 (printed 5-4), 5.5(b) Takeoff and Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise climb chart conditions",
@@ -1401,7 +1460,11 @@
         "seneca-v PDF p.119 (printed 4-17), Climb Checklist (4.25)",
         "seneca-v PDF p.138 (printed 4-42), 4.25b Cruise Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -1422,7 +1485,8 @@
         "seneca-v PDF p.102 (printed 4-2), 4.3 Airspeeds for Safe Operations",
         "seneca-v PDF p.121 (printed 4-19), Normal Landing (4.31a) and Short Field Performance Landing (4.31b) checklists"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplements",
@@ -1430,7 +1494,8 @@
         "seneca-v PDF p.317 (printed 9-11), Supplement 2 Section 5 Performance",
         "ice-protection PDF p.328 (printed 9-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "air conditioner",
@@ -1439,7 +1504,13 @@
         "seneca-v PDF p.317 (printed 9-11), Supplement 2 Section 5 Performance",
         "seneca-v PDF p.176 (printed 5-22), Figure 5-21"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "propellers",
@@ -1448,7 +1519,8 @@
         "seneca-v PDF p.26 (printed 1-4), 1.5 Propeller",
         "seneca-v PDF p.181 (printed 5-27), Figure 5-31"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "weights",
@@ -1456,7 +1528,12 @@
         "seneca-v PDF p.40 (printed 2-6), 2.11 Weight Limits",
         "seneca-v PDF p.44 (printed 2-10), 2.31 Placards"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "airspeed limitations",
@@ -1467,7 +1544,8 @@
         "seneca-v PDF p.44 (printed 2-10), 2.31 Placards",
         "seneca-v PDF p.144 (printed 4-48), 4.31a Normal Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "serial effectivity",
@@ -1475,7 +1553,8 @@
         "seneca-v PDF p.1 (printed title page)",
         "seneca-v PDF p.3 (printed iii), Applicability"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise power settings",
@@ -1483,7 +1562,11 @@
         "seneca-v PDF p.180 (printed 5-26), Figure 5-29",
         "seneca-v PDF p.161 (printed 5-7), 5.5(e) Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise speed",
@@ -1491,7 +1574,11 @@
         "seneca-v PDF p.181 (printed 5-27), Figure 5-31",
         "seneca-v PDF p.161 (printed 5-7), 5.5(e) Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1502,7 +1589,11 @@
         "seneca-v PDF p.181 (printed 5-27), Figure 5-31",
         "seneca-v PDF p.317 (printed 9-11), Supplement 2 Section 5 Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "equipment and cruise",
@@ -1513,7 +1604,11 @@
         "ice-protection PDF p.320 (printed 9-14)",
         "ice-protection PDF p.328 (printed 9-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise with the landing gear down",
@@ -1524,7 +1619,11 @@
         "seneca-v PDF p.185 (printed 5-31), Figure 5-39",
         "seneca-v PDF p.186 (printed 5-32), Figure 5-41"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise with the T.I.T. indicator failed",
@@ -1532,7 +1631,11 @@
         "seneca-v PDF p.66 (printed 3-14), 3.5e Turbine Inlet Temperature (TIT) Indicator Failure checklist",
         "seneca-v PDF p.87 (printed 3-31b), 3.15 Turbine Inlet Temperature (TIT) Indicator Failure"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to descend",
@@ -1542,7 +1645,11 @@
         "seneca-v PDF p.141 (printed 4-45), 4.29 Descent",
         "seneca-v PDF p.141 (printed 4-45), 4.27 Cruise (continued)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency descent",
@@ -1552,7 +1659,11 @@
         "seneca-v PDF p.312 (printed 9-6), Supplement 1",
         "seneca-v PDF p.36 (printed 2-2), 2.3 Airspeed Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "single engine climb chart conditions",
@@ -1562,7 +1673,23 @@
         "seneca-v PDF p.54 (printed 3-2), 3.3 Airspeeds for Safe Operations",
         "seneca-v PDF p.315 (printed 9-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
+    },
+    {
+      "subject": "wings held level instead of banked into the live engine reduces the single engine climb",
+      "sources": [
+        "seneca-v PDF p.177 (printed 5-23), Figure 5-23"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "single-engine-climb-rate"
+      ],
+      "unapplied": true
     },
     {
       "subject": "single engine configuration penalties",
@@ -1570,7 +1697,11 @@
         "seneca-v PDF p.82 (printed 3-28), 3.9i Summary of Factors Affecting Single Engine Operations",
         "seneca-v PDF p.177 (printed 5-23), Figure 5-23"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one engine inoperative procedure speeds",
@@ -1585,7 +1716,11 @@
         "seneca-v PDF p.81 (printed 3-27), 3.9g One Engine Inoperative Landing and 3.9h One Engine Inoperative Go-Around",
         "seneca-v PDF p.60 (printed 3-8), One Engine Inoperative Go-Around checklist"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "ice protection system performance",
@@ -1595,14 +1730,20 @@
         "ice-protection PDF p.322 (printed 9-16)",
         "seneca-v PDF p.163 (printed 5-9), List of Figures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "ice protection system limitations",
       "sources": [
         "ice-protection PDF p.320 (printed 9-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "conditions not on the charts",
@@ -1610,7 +1751,26 @@
         "seneca-iii PDF p.131 (printed 5-1), 5.3 Introduction - Performance and Flight Planning",
         "seneca-iii PDF p.117 (printed 4-27), 4.33 Takeoff"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
+    },
+    {
+      "subject": "uphill runway gradient lengthens the takeoff distances",
+      "sources": [
+        "seneca-iii PDF p.117 (printed 4-27), 4.33 Takeoff"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "takeoff/accelerate-stop-distance"
+      ],
+      "unapplied": true
     },
     {
       "subject": "takeoff power",
@@ -1620,7 +1780,25 @@
         "seneca-iii PDF p.45 (printed 2-3), 2.7 Power Plant Limitations",
         "seneca-iii PDF p.47 (printed 2-5), 2.9 Power Plant Instrument Markings"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
+    },
+    {
+      "subject": "rolling takeoff lengthens the takeoff distance",
+      "sources": [
+        "seneca-iii PDF p.117 (printed 4-27), 4.33 Takeoff"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "takeoff/accelerate-stop-distance"
+      ],
+      "unapplied": true
     },
     {
       "subject": "normal landing procedure",
@@ -1629,7 +1807,11 @@
         "seneca-iii PDF p.123 (printed 4-33), 4.41 Approach and Landing (continued)",
         "seneca-iii PDF p.90 (printed 4-2), 4.3 Airspeeds for Safe Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "accelerate and stop distance chart conditions",
@@ -1640,7 +1822,11 @@
         "seneca-iii PDF p.63 (printed 3-3), Engine Failure During Takeoff (Below 85 KIAS) and (85 KIAS or above)",
         "seneca-iii PDF p.64 (printed 3-4), Engine Failure During Takeoff (Below 85 KIAS) and (85 KIAS or above)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flight planning example",
@@ -1653,14 +1839,24 @@
         "seneca-iii PDF p.179 (printed 5-49), Figure 5-75",
         "seneca-iii PDF p.160 (printed 5-30), Figure 5-39"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weights",
       "sources": [
         "seneca-iii PDF p.48 (printed 2-6), 2.11 Weight Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "airspeed limitations",
@@ -1670,14 +1866,21 @@
         "seneca-iii PDF p.122 (printed 4-32), 4.41 Approach and Landing",
         "seneca-iii PDF p.124 (printed 4-34), 4.41 Approach and Landing (continued)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "air conditioner",
       "sources": [
         "seneca-iii PDF p.53 (printed 2-11), Placards, takeoff and landing check list"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "serial effectivity",
@@ -1688,7 +1891,8 @@
         "seneca-iii PDF p.278 (printed 7-12), 7.13 Flight Control System",
         "seneca-iii PDF p.279 (printed 7-12a), 7.13 Flight Control System"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "figures",
@@ -1696,7 +1900,8 @@
         "seneca-iii PDF p.139 (printed 5-9), 5.7 Performance Graphs, List of Figures",
         "seneca-iii PDF p.140 (printed 5-10), 5.7 Performance Graphs, List of Figures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "lighter weights",
@@ -1723,7 +1928,8 @@
         "seneca-iii PDF p.180 (printed 5-50), Figure 5-77",
         "seneca-iii PDF p.90 (printed 4-2), 4.3 Airspeeds for Safe Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "climb speeds",
@@ -1735,7 +1941,11 @@
         "seneca-iii PDF p.160 (printed 5-30), Figure 5-39",
         "seneca-iii PDF p.161 (printed 5-31), Figure 5-41"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "takeoff and landing speeds",
@@ -1750,7 +1960,12 @@
         "seneca-iii PDF p.64 (printed 3-4), One Engine Inoperative Landing checklist",
         "seneca-iii PDF p.76 (printed 3-16), One Engine Inoperative Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioning supplement",
@@ -1760,7 +1975,11 @@
         "seneca-iii PDF p.356 (printed 9-16, 4 of 6), Supplement No. 3, Section 5 - Performance",
         "seneca-iii PDF p.357 (printed 9-17, 5 of 6), Supplement No. 3, Section 5 (continued)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "supplements",
@@ -1796,7 +2015,8 @@
         "seneca-iii PDF p.563, Merlyn Products, Inc. Model 20-1 Black Magic Upper Deck Pressure Control FAA approved airplane flight manual supplement, page 2, Section 2 - Limitations",
         "seneca-iii PDF p.582, Garmin 400W Series GPS-WAAS navigation system airplane flight manual supplement, page 16 of 16, Section 5"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "one engine inoperative climb penalties",
@@ -1808,7 +2028,11 @@
         "seneca-iii PDF p.158 (printed 5-28), Figure 5-35",
         "seneca-iii PDF p.159 (printed 5-29), Figure 5-37"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise power settings",
@@ -1822,7 +2046,11 @@
         "seneca-iii PDF p.138 (printed 5-8), 5.5(g) Total Fuel Required",
         "seneca-iii PDF p.175 (printed 5-45), Figure 5-67"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise speed",
@@ -1832,7 +2060,11 @@
         "seneca-iii PDF p.169 (printed 5-39), Figure 5-57",
         "seneca-iii PDF p.137 (printed 5-7), 5.5(e) Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1844,7 +2076,11 @@
         "seneca-iii PDF p.175 (printed 5-45), Figure 5-67",
         "seneca-iii PDF p.119 (printed 4-29), 4.37 Cruising"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise leaning",
@@ -1853,7 +2089,11 @@
         "seneca-iii PDF p.171 (printed 5-41), Figure 5-59",
         "seneca-iii PDF p.174 (printed 5-44), Figure 5-65"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "equipment and cruise",
@@ -1867,7 +2107,11 @@
         "seneca-iii-ice-protection PDF p.392 (printed 9-46)",
         "seneca-iii-ice-protection PDF p.400 (printed 9-54)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise with the landing gear down",
@@ -1883,7 +2127,11 @@
         "seneca-iii PDF p.175 (printed 5-45), Figure 5-67",
         "seneca-iii PDF p.176 (printed 5-46), Figure 5-69"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "aft doors removed",
@@ -1899,7 +2147,12 @@
         "seneca-iii PDF p.70 (printed 3-10), Emergency Descent checklist",
         "seneca-iii PDF p.84 (printed 3-24), 3.29 Emergency Descent"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to descend",
@@ -1908,7 +2161,11 @@
         "seneca-iii PDF p.136 (printed 5-6), 5.5(d) Descent",
         "seneca-iii PDF p.121 (printed 4-31), 4.37 Cruising (continued)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency descent",
@@ -1917,7 +2174,11 @@
         "seneca-iii PDF p.84 (printed 3-24), 3.29 Emergency Descent",
         "seneca-iii PDF p.346 (printed 9-6), Supplement No. 1, Emergency Descent"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "ice protection supplement",
@@ -1925,7 +2186,11 @@
         "seneca-iii-ice-protection PDF p.391 (printed 9-45, 1 of 10)",
         "seneca-iii-ice-protection PDF p.400 (printed 9-54, 10 of 10), Section 5 - Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "document",
@@ -1940,7 +2205,8 @@
         "seneca-ii PDF p.35 (printed 2-9)",
         "seneca-ii PDF p.127 to p.129, German and Polish weight and balance records"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "gross weight version",
@@ -1948,7 +2214,8 @@
         "seneca-ii PDF p.3 (printed iii)",
         "seneca-ii PDF p.1 (printed title page)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "lighter weights",
@@ -1969,7 +2236,8 @@
         "seneca-ii PDF p.119 (printed 5-33), Figure 5-49",
         "seneca-ii PDF p.55 (printed 4-1), 4.3 Airspeeds for Safe Operation"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "accelerate and stop distance chart conditions",
@@ -1978,7 +2246,11 @@
         "seneca-ii PDF p.99 (printed 5-13), Figure 5-9",
         "seneca-ii PDF p.39 (printed 3-3), 3.3 Engine Failure During Takeoff"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff ground roll chart conditions",
@@ -1990,7 +2262,11 @@
         "seneca-ii PDF p.61 (printed 4-7), Short Field Takeoff (25\u00b0 Flaps)",
         "seneca-ii PDF p.71 (printed 4-17), 4.27 Takeoff (continued)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "short field effort takeoff below VMC",
@@ -2000,7 +2276,11 @@
         "seneca-ii PDF p.23 (printed 2-1), 2.3 Airspeed Limitations",
         "seneca-ii PDF p.24 (printed 2-2), 2.3 Airspeed Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff distance chart conditions",
@@ -2011,7 +2291,11 @@
         "seneca-ii PDF p.61 (printed 4-7), Short Field Takeoff (25\u00b0 Flaps)",
         "seneca-ii PDF p.71 (printed 4-17), 4.27 Takeoff (continued)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flight planning example",
@@ -2021,7 +2305,12 @@
         "seneca-ii PDF p.98 (printed 5-12), Figure 5-7",
         "seneca-ii PDF p.114 (printed 5-28), Figure 5-39"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "brakes",
@@ -2036,14 +2325,19 @@
         "seneca-ii PDF p.118 (printed 5-32), Figure 5-47",
         "seneca-ii PDF p.119 (printed 5-33), Figure 5-49"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "propellers",
       "sources": [
         "seneca-ii PDF p.87 (printed 5-1), 5.1 General and 5.3 Introduction to Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "conditions not on the charts",
@@ -2051,7 +2345,12 @@
         "seneca-ii PDF p.87 (printed 5-1), 5.1 General and 5.3 Introduction to Performance and Flight Planning",
         "seneca-ii PDF p.70 (printed 4-16), 4.27 Takeoff"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weights",
@@ -2061,7 +2360,12 @@
         "seneca-ii PDF p.114 (printed 5-28), Figure 5-39",
         "seneca-ii PDF p.115 (printed 5-29), Figure 5-41"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "airspeeds",
@@ -2072,7 +2376,8 @@
         "seneca-ii PDF p.74 (printed 4-20), 4.35 Approach and Landing",
         "seneca-ii PDF p.75 (printed 4-21), 4.35 Approach and Landing (continued)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "climb performance chart conditions",
@@ -2086,7 +2391,11 @@
         "seneca-ii PDF p.61 (printed 4-7), Takeoff Climb checklist",
         "seneca-ii PDF p.71 (printed 4-17), 4.29 Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb chart conditions",
@@ -2098,7 +2407,11 @@
         "seneca-ii PDF p.278 (printed 9-20), Supplement 5 Air Conditioning Installation",
         "seneca-ii PDF p.84 (printed 4-25), 4.49 Flight with Rear Cabin and Cargo Doors Removed"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing distance chart conditions",
@@ -2111,7 +2424,11 @@
         "seneca-ii PDF p.277 (printed 9-19), Supplement 5 Air Conditioning Installation",
         "seneca-ii PDF p.278 (printed 9-20), Supplement 5 Air Conditioning Installation"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing ground roll chart conditions",
@@ -2125,7 +2442,11 @@
         "seneca-ii PDF p.277 (printed 9-19), Supplement 5 Air Conditioning Installation",
         "seneca-ii PDF p.278 (printed 9-20), Supplement 5 Air Conditioning Installation"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "heavy duty landing distance chart conditions",
@@ -2138,7 +2459,11 @@
         "seneca-ii PDF p.277 (printed 9-19), Supplement 5 Air Conditioning Installation",
         "seneca-ii PDF p.278 (printed 9-20), Supplement 5 Air Conditioning Installation"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speeds",
@@ -2152,7 +2477,11 @@
         "seneca-ii PDF p.74 (printed 4-20), 4.35 Approach and Landing",
         "seneca-ii PDF p.75 (printed 4-21), 4.35 Approach and Landing (continued)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -2162,7 +2491,13 @@
         "seneca-ii PDF p.277 (printed 9-19), Supplement 5 Air Conditioning Installation",
         "seneca-ii PDF p.278 (printed 9-20), Supplement 5 Air Conditioning Installation"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "ice protection",
@@ -2171,7 +2506,8 @@
         "seneca-ii PDF p.83 (printed 4-24), 4.47 Flight into Known Icing Conditions (continued)",
         "seneca-ii PDF p.93 (printed 5-7), 5.7 Performance Graphs, List of Figures (issued June 30, 1980)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "rear cabin and cargo doors removed",
@@ -2193,7 +2529,12 @@
         "seneca-ii PDF p.116 (printed 5-30), Figure 5-43",
         "seneca-ii PDF p.117 (printed 5-31), Figure 5-45"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "supplements",
@@ -2216,7 +2557,8 @@
         "seneca-ii PDF p.277 (printed 9-19), Supplement 5 Air Conditioning Installation",
         "seneca-ii PDF p.278 (printed 9-20), Supplement 5 Air Conditioning Installation"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise power settings",
@@ -2228,7 +2570,11 @@
         "seneca-ii PDF p.109 (printed 5-23), Figure 5-29",
         "seneca-ii PDF p.111 (printed 5-25), Figure 5-33"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise speed",
@@ -2239,7 +2585,11 @@
         "seneca-ii PDF p.106 (printed 5-20), Figure 5-23",
         "seneca-ii PDF p.107 (printed 5-21), Figure 5-25"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range",
@@ -2249,7 +2599,11 @@
         "seneca-ii PDF p.109 (printed 5-23), Figure 5-29",
         "seneca-ii PDF p.111 (printed 5-25), Figure 5-33"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "equipment and cruise",
@@ -2262,7 +2616,11 @@
         "seneca-ii PDF p.111 (printed 5-25), Figure 5-33",
         "seneca-ii PDF p.83 (printed 4-24), 4.47 Flight into Known Icing Conditions (continued)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise with the landing gear down",
@@ -2275,7 +2633,11 @@
         "seneca-ii PDF p.111 (printed 5-25), Figure 5-33",
         "seneca-ii PDF p.113 (printed 5-27), Figure 5-37"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to descend",
@@ -2284,7 +2646,11 @@
         "seneca-ii PDF p.91 (printed 5-5), 5.5(d) Descent",
         "seneca-ii PDF p.73 (printed 4-19), 4.33 Descent"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency descent",
@@ -2292,7 +2658,11 @@
         "seneca-ii PDF p.43 (printed 3-7), Emergency Descent checklist",
         "seneca-ii PDF p.53 (printed 3-17), 3.35 Emergency Descent"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "single engine landing",
@@ -2300,7 +2670,11 @@
         "seneca-ii PDF p.40 (printed 3-4), Single Engine Landing checklist",
         "seneca-ii PDF p.47 (printed 3-11), Single Engine Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     }
   ],
   "limits": [
@@ -2410,6 +2784,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2579,6 +2955,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2775,6 +3153,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2920,6 +3300,7 @@
   "refusals": [
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-surface": "grass"
       },
@@ -2935,6 +3316,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "wet"
       },
@@ -2953,6 +3335,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "water"
       },
@@ -2971,6 +3354,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "slush"
       },
@@ -2989,6 +3373,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "loose-snow"
       },
@@ -3007,6 +3392,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "compact-snow"
       },
@@ -3025,6 +3411,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "wet-grass"
       },
@@ -3866,10 +4253,22 @@
       },
       "identities": [
         "takeoff/*",
+        "landing/*"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "seneca-iii PDF p.125 (printed 4-35), 4.53 Flight with Rear Cabin and Cargo Doors Removed"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "rear-doors": "removed"
+      },
+      "identities": [
         "climb/climb-time",
         "climb/climb-fuel",
-        "climb/climb-distance",
-        "landing/*"
+        "climb/climb-distance"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -5180,7 +5579,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     }
@@ -10420,7 +10820,8 @@
         ],
         "tolerance": 2.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "seneca-v/cruise-climb-profile/altitude.csv": {
       "identity": "cruise-climb-profile-altitude",
@@ -10805,7 +11206,8 @@
         ],
         "tolerance": 5.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "seneca-v/abort-speed/flaps-0.csv": {
       "identity": "takeoff/speed-engine-failure",
@@ -11835,7 +12237,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         }
       ],
       "checks": [],
@@ -11884,7 +12287,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         }
       ],
       "checks": [],
@@ -12076,7 +12480,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         }
       ],
       "checks": [
@@ -12285,7 +12690,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         }
       ],
       "checks": [],
@@ -12425,7 +12831,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         }
       ],
       "checks": [],
@@ -12477,22 +12884,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         }
       ],
       "checks": [],
@@ -12547,22 +12958,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         }
       ],
       "checks": [
@@ -12635,22 +13050,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         }
       ],
       "checks": [],
@@ -12705,22 +13124,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         }
       ],
       "checks": [],
@@ -12776,22 +13199,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -12821,7 +13248,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "long-range-cruise"
         }
       ],
       "checks": [],
@@ -12838,7 +13266,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "seneca-v/cruise/normal/45 min reserve range.csv": {
       "identity": "cruise/range",
@@ -12877,22 +13306,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -12922,7 +13355,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "long-range-cruise"
         }
       ],
       "checks": [
@@ -12958,7 +13392,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "seneca-v/cruise/economy/45 min reserve range.csv": {
       "identity": "cruise/range",
@@ -12997,22 +13432,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -13042,7 +13481,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "long-range-cruise"
         }
       ],
       "checks": [],
@@ -13059,7 +13499,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "seneca-v/cruise/long range/45 min reserve range.csv": {
       "identity": "cruise/range",
@@ -13098,22 +13539,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -13143,7 +13588,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "long-range-cruise"
         }
       ],
       "checks": [],
@@ -13160,7 +13606,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "seneca-v/cruise/high speed/no reserve range.csv": {
       "identity": "cruise/range",
@@ -13199,22 +13646,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -13251,7 +13702,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "seneca-v/cruise/normal/no reserve range.csv": {
       "identity": "cruise/range",
@@ -13290,22 +13742,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -13361,7 +13817,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "seneca-v/cruise/economy/no reserve range.csv": {
       "identity": "cruise/range",
@@ -13400,22 +13857,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -13452,7 +13913,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "seneca-v/cruise/long range/no reserve range.csv": {
       "identity": "cruise/range",
@@ -13491,22 +13953,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -13543,7 +14009,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "seneca-v/cruise/high speed/45 min reserve endurance.csv": {
       "identity": "cruise/endurance",
@@ -13583,22 +14050,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -13623,7 +14094,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "long-range-cruise"
         }
       ],
       "checks": [],
@@ -13677,22 +14149,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -13717,7 +14193,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "long-range-cruise"
         }
       ],
       "checks": [
@@ -13790,22 +14267,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -13830,7 +14311,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "long-range-cruise"
         }
       ],
       "checks": [],
@@ -13884,22 +14366,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -13924,7 +14410,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "long-range-cruise"
         }
       ],
       "checks": [],
@@ -13978,22 +14465,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -14062,22 +14553,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -14165,22 +14660,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -14249,22 +14748,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "usable-fuel",
@@ -14380,12 +14883,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -14492,12 +14997,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -14605,12 +15112,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -14679,7 +15188,8 @@
         ],
         "tolerance": 5.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "seneca-v/descent/airspeed.csv": {
       "identity": "descent/speed-descent",
@@ -14710,12 +15220,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -14755,17 +15267,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         }
       ],
       "checks": [
@@ -18227,7 +18742,8 @@
         ],
         "tolerance": 5.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "seneca-iii/seneca-iii-cruise-climb-profile/altitude.csv": {
       "identity": "seneca-iii-cruise-climb-profile-altitude",
@@ -18612,7 +19128,8 @@
         ],
         "tolerance": 2.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "seneca-iii/abort-speed/flaps-0.csv": {
       "identity": "takeoff/speed-engine-failure",
@@ -19517,7 +20034,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -20494,7 +21012,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -21683,7 +22202,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -21845,7 +22365,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [],
@@ -22033,22 +22554,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -22126,22 +22651,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         }
       ],
       "checks": [
@@ -22219,17 +22748,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "mixture",
@@ -22314,17 +22846,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -22403,7 +22938,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "seneca-iii/cruise/as set/no reserve range 93 gallons.csv": {
       "identity": "cruise/range",
@@ -22447,17 +22983,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -22526,7 +23065,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "seneca-iii/cruise/economy/45 min reserve range 123 gallons.csv": {
       "identity": "cruise/range",
@@ -22566,17 +23106,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -22648,7 +23191,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "seneca-iii/cruise/recommended/45 min reserve range 123 gallons.csv": {
       "identity": "cruise/range",
@@ -22688,17 +23232,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -22750,7 +23297,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "seneca-iii/cruise/maximum/45 min reserve range 123 gallons.csv": {
       "identity": "cruise/range",
@@ -22790,17 +23338,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -22852,7 +23403,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "seneca-iii/cruise/economy/no reserve range 123 gallons.csv": {
       "identity": "cruise/range",
@@ -22892,17 +23444,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -22964,7 +23519,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "seneca-iii/cruise/recommended/no reserve range 123 gallons.csv": {
       "identity": "cruise/range",
@@ -23004,17 +23560,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -23056,7 +23615,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "seneca-iii/cruise/maximum/no reserve range 123 gallons.csv": {
       "identity": "cruise/range",
@@ -23096,17 +23656,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -23148,7 +23711,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "seneca-iii/cruise/as set/45 min reserve endurance 93 gallons.csv": {
       "identity": "cruise/endurance",
@@ -23193,17 +23757,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -23321,17 +23888,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -23435,17 +24005,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -23550,17 +24123,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -23645,17 +24221,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -23743,17 +24322,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -23849,17 +24431,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -23934,17 +24519,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "usable-fuel",
@@ -24068,12 +24656,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -24180,12 +24770,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -24292,12 +24884,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -24366,7 +24960,8 @@
         ],
         "tolerance": 5.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "seneca-iii/descent/airspeed.csv": {
       "identity": "descent/speed-descent",
@@ -24397,12 +24992,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -24442,17 +25039,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         }
       ],
       "checks": [
@@ -28358,7 +28958,8 @@
         ],
         "tolerance": 2.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "seneca-ii/abort-speed/flaps-0.csv": {
       "identity": "takeoff/speed-engine-failure",
@@ -28843,7 +29444,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [
@@ -30482,17 +31084,20 @@
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -30581,22 +31186,26 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "climb",
@@ -30667,7 +31276,8 @@
       "conservative": {
         "isa-deviation": -1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "seneca-ii/cruise/as set/no reserve range 93 gallons by temperature.csv": {
       "identity": "cruise/range",
@@ -30720,22 +31330,26 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "climb",
@@ -30796,7 +31410,8 @@
       "conservative": {
         "isa-deviation": null,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "seneca-ii/cruise/as set/45 min reserve range 123 gallons by temperature.csv": {
       "identity": "cruise/range",
@@ -30849,22 +31464,26 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "climb",
@@ -30935,7 +31554,8 @@
       "conservative": {
         "isa-deviation": null,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "seneca-ii/cruise/as set/no reserve range 123 gallons by temperature.csv": {
       "identity": "cruise/range",
@@ -30988,22 +31608,26 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "climb",
@@ -31064,7 +31688,8 @@
       "conservative": {
         "isa-deviation": -1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "seneca-ii/seneca-ii-descent-profile/altitude.csv": {
       "identity": "seneca-ii-descent-profile-altitude",
@@ -31151,12 +31776,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -31263,12 +31890,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -31375,12 +32004,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -31449,7 +32080,8 @@
         ],
         "tolerance": 2.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "seneca-ii/descent/airspeed.csv": {
       "identity": "descent/speed-descent",
@@ -31480,12 +32112,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -31525,17 +32159,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         }
       ],
       "checks": [
@@ -31979,7 +32616,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -31989,7 +32632,8 @@
       "documents": [
         "seneca-v"
       ],
-      "label": "Above ISA \u22121 ktas per 5.556\u00b0C"
+      "label": "Above ISA \u22121 ktas per 5.556\u00b0C",
+      "conservative": 1
     },
     {
       "name": "seneca-v-true-airspeed-three-blade",
@@ -32108,7 +32752,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -32118,7 +32768,8 @@
       "documents": [
         "seneca-v"
       ],
-      "label": "Above ISA \u22121 NM per 1\u00b0C"
+      "label": "Above ISA \u22121 NM per 1\u00b0C",
+      "conservative": 1
     },
     {
       "name": "seneca-v-range-air-conditioner",
@@ -33787,7 +34438,8 @@
       "documents": [
         "seneca-iii"
       ],
-      "label": "ISA deviation below \u221215\u00b0C \u22120.3 inHg per 5\u00b0C"
+      "label": "ISA deviation below \u221215\u00b0C \u22120.3 inHg per 5\u00b0C",
+      "conservative": null
     },
     {
       "name": "seneca-iii-true-airspeed-three-blade",
@@ -34199,7 +34851,22 @@
       "when": {
         "fuel-tanks": "93-gallons"
       },
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -34209,7 +34876,8 @@
       "documents": [
         "seneca-iii"
       ],
-      "label": "ISA deviation +1 NM per 1\u00b0C"
+      "label": "ISA deviation +1 NM per 1\u00b0C",
+      "conservative": -1
     },
     {
       "name": "seneca-iii-range-temperature-123-gallons",
@@ -34238,7 +34906,22 @@
       "when": {
         "fuel-tanks": "123-gallons"
       },
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -34249,7 +34932,8 @@
       "documents": [
         "seneca-iii"
       ],
-      "label": "ISA deviation +0.6 NM per 1\u00b0C"
+      "label": "ISA deviation +0.6 NM per 1\u00b0C",
+      "conservative": -1
     },
     {
       "name": "seneca-iii-true-airspeed-air-conditioner",
@@ -38684,7 +39368,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -38695,7 +39394,8 @@
       "documents": [
         "seneca-ii"
       ],
-      "label": "ISA deviation +1% per 6\u00b0C"
+      "label": "ISA deviation +1% per 6\u00b0C",
+      "conservative": null
     },
     {
       "name": "seneca-ii-true-airspeed-air-conditioner",

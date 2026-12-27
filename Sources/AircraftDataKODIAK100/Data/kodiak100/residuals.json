@@ -461,6 +461,14 @@
       ]
     }
   },
+  "poh/climb/time fuel distance/start taxi takeoff fuel": {
+    "overall_rmse": 0.0,
+    "overall_max_error": 0.0,
+    "max_underprediction": 0.0,
+    "max_overprediction": 0.0,
+    "domain": {},
+    "bins": {}
+  },
   "poh/takeoff climb/speed": {
     "overall_rmse": 0.0,
     "overall_max_error": 0.0,

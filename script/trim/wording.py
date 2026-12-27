@@ -149,6 +149,23 @@ SUBJECT_COPY = re.compile(
 )
 """Subjects about handwriting, stray pages or the scan of one copy, not about anything the manual prints."""
 
+REVIEWED_STATEMENTS = frozenset(
+    {
+        "6.00 x 6 wheels add to the time, fuel and distance to climb",
+        "air conditioner adds to the time, fuel and distance to climb",
+        "bleed air, pitot, stall or cabin heat takes torque from the takeoff",
+        "de-icing or air conditioning provisions aren't in the cruise speeds",
+        "icing conditions call for a climb speed of at least 105 KIAS",
+        "minimum speed in icing conditions is faster than some long range cruise speeds",
+        "range and endurance between printed conditions are to be read conservatively",
+        "removed wheel fairings add to the time, fuel and distance to climb",
+        "takeoff and acceleration add 45 seconds to the time to climb",
+        "turbulent air calls for a higher approach speed",
+        "wake turbulence or wind shear calls for a faster approach",
+    }
+)
+"""Subjects that read as sentences and say in Data-Extraction's words, not the manual's, what a figure leaves out."""
+
 
 class UnclearError(ValueError):
     """Text that no cut makes into a name."""
@@ -288,6 +305,8 @@ def checked(text: str, longest: int) -> str:
 
 def subject(text: str) -> str | None:
     """What a note is about, or None when that is the making of the package or one copy, not the manual."""
+    if text in REVIEWED_STATEMENTS:
+        return text
     topic = applied(text, SUBJECT_CUTS)
     if SUBJECT_MAKING.search(topic) or SUBJECT_COPY.search(topic):
         return None

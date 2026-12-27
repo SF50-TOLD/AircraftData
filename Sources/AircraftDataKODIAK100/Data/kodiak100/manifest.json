@@ -137,6 +137,7 @@
         "climb/time fuel distance/fuel.csv": "poh",
         "climb/time fuel distance/rate.csv": "poh",
         "climb/time fuel distance/speed.csv": "poh",
+        "climb/time fuel distance/start taxi takeoff fuel.csv": "poh",
         "climb/time fuel distance/time.csv": "poh",
         "cruise/fuel flow.csv": "poh",
         "cruise/maximum cruise/endurance.csv": "poh",
@@ -226,7 +227,8 @@
         20,
         21,
         22,
-        23
+        23,
+        24
       ],
       "limits": [
         0,
@@ -296,7 +298,8 @@
         "poh PDF p.175 (printed 5-25)",
         "poh PDF p.176 (printed 5-26)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "approval of Section 5",
@@ -310,7 +313,8 @@
         "poh PDF p.199 (printed 5-49)",
         "poh PDF p.201 (printed 5-51)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff runway",
@@ -319,7 +323,11 @@
         "poh PDF p.153 (printed 5-5)",
         "poh PDF p.203 (printed 5-53)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff corrections",
@@ -329,7 +337,11 @@
         "poh PDF p.179 (printed 5-29)",
         "poh PDF p.153 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff example",
@@ -337,7 +349,11 @@
         "poh PDF p.177 (printed 5-27)",
         "poh PDF p.153 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "inertial separator and takeoff power",
@@ -362,7 +378,29 @@
         "poh PDF p.176 (printed 5-26)",
         "poh PDF p.153 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
+    },
+    {
+      "subject": "bleed air, pitot, stall or cabin heat takes torque from the takeoff",
+      "sources": [
+        "poh PDF p.164 (printed 5-16)",
+        "poh PDF p.177 (printed 5-27)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "takeoff/climb-rate",
+        "takeoff/climb-gradient",
+        "go-around/climb-rate",
+        "go-around/climb-gradient"
+      ],
+      "unapplied": true
     },
     {
       "subject": "reading the tables",
@@ -372,7 +410,12 @@
         "poh PDF p.151 (printed 5-3)",
         "poh PDF p.177 (printed 5-27)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "maximum weights",
@@ -395,7 +438,12 @@
         "poh PDF p.200 (printed 5-50)",
         "poh PDF p.202 (printed 5-52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "climb tables",
@@ -406,7 +454,11 @@
         "poh PDF p.199 (printed 5-49)",
         "poh PDF p.201 (printed 5-51)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -423,7 +475,8 @@
         "poh PDF p.202 (printed 5-52)",
         "poh PDF p.204 (printed 5-54)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "standard temperature",
@@ -433,7 +486,8 @@
         "poh PDF p.48 (printed 2-20)",
         "poh PDF p.152 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -443,7 +497,11 @@
         "poh PDF p.154 (printed 5-6)",
         "poh PDF p.155 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Figure 5-21's rate of climb and climb speed",
@@ -452,7 +510,11 @@
         "poh PDF p.182 (printed 5-32)",
         "poh PDF p.180 (printed 5-30)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -462,7 +524,11 @@
         "poh PDF p.156 (printed 5-8)",
         "poh PDF p.146 (printed 4-32)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing technique and speeds",
@@ -472,7 +538,11 @@
         "poh PDF p.115 (printed 4-3)",
         "poh PDF p.128 (printed 4-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -491,7 +561,13 @@
         "poh PDF p.169 (printed 5-19)",
         "poh PDF p.38 (printed 2-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -502,7 +578,11 @@
         "poh PDF p.128 (printed 4-16)",
         "poh PDF p.164 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "flaps",
@@ -513,7 +593,12 @@
         "poh PDF p.203 (printed 5-53)",
         "poh PDF p.115 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
@@ -521,7 +606,12 @@
         "poh PDF p.162 (printed 5-14)",
         "poh PDF p.116 (printed 4-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "temperature limits",
@@ -545,7 +635,8 @@
         "poh PDF p.202 (printed 5-52)",
         "poh PDF p.204 (printed 5-54)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "maximum engine torque for climb and cruise",
@@ -555,7 +646,12 @@
         "poh PDF p.167 (printed 5-18A)",
         "poh PDF p.168 (printed 5-18B)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise performance sheets",
@@ -573,7 +669,11 @@
         "poh PDF p.194 (printed 5-44)",
         "poh PDF p.195 (printed 5-45)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -582,7 +682,11 @@
         "poh PDF p.197 (printed 5-47)",
         "poh PDF p.151 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "descent, glide and emergency descent",
@@ -592,7 +696,11 @@
         "poh PDF p.71 (printed 3-5)",
         "poh PDF p.78 (printed 3-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     }
   ],
   "limits": [
@@ -2006,7 +2114,8 @@
         "dry-grass": {
           "label": "Dry Grass",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         }
       }
     },
@@ -2281,7 +2390,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "dry-grass"
-          }
+          },
+          "wet": true
         }
       }
     }
@@ -2917,6 +3027,39 @@
         "printed_pages": [
           "5-19",
           "5-21"
+        ],
+        "tolerance": null,
+        "flags": []
+      }
+    },
+    "poh/climb/time fuel distance/start taxi takeoff fuel.csv": {
+      "identity": "climb/start-taxi-takeoff-fuel",
+      "phase": "climb",
+      "quantity": "start-taxi-takeoff-fuel",
+      "unit": "lb",
+      "inputs": [],
+      "figure": "Figure 5-21 - Time, Fuel, and Distance to Climb, note",
+      "conditions": {},
+      "where": [],
+      "produces": null,
+      "obstacle": null,
+      "datum": null,
+      "status": "approved",
+      "fit": {
+        "type": "lookup",
+        "tolerance": 0.0
+      },
+      "equation": null,
+      "extracted": true,
+      "hold": {},
+      "checks": [],
+      "provenance": {
+        "figure": "Figure 5-21 - Time, Fuel, and Distance to Climb, note",
+        "pdf_pages": [
+          183
+        ],
+        "printed_pages": [
+          "5-33"
         ],
         "tolerance": null,
         "flags": []
@@ -3644,7 +3787,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "poh/climb/time fuel distance/rate.csv": {
       "identity": "climb-profile-rate",
@@ -5599,8 +5743,8 @@
       "assumptions": [
         {
           "name": "propeller",
-          "value": null,
-          "unit": null
+          "value": 2200,
+          "unit": "rpm"
         },
         {
           "name": "airspeed",
@@ -5782,8 +5926,8 @@
       "assumptions": [
         {
           "name": "propeller",
-          "value": null,
-          "unit": null
+          "value": 2200,
+          "unit": "rpm"
         },
         {
           "name": "airspeed",
@@ -5997,8 +6141,8 @@
       "assumptions": [
         {
           "name": "propeller",
-          "value": null,
-          "unit": null
+          "value": 2200,
+          "unit": "rpm"
         }
       ],
       "checks": [
@@ -7428,7 +7572,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -7453,7 +7598,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-range"
         },
         {
           "name": "descent",
@@ -7462,8 +7608,8 @@
         },
         {
           "name": "power",
-          "value": null,
-          "unit": null
+          "value": 2000,
+          "unit": "rpm"
         },
         {
           "name": "wind",
@@ -7524,7 +7670,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "poh/cruise/maximum cruise/endurance.csv": {
       "identity": "cruise/endurance",
@@ -7562,7 +7709,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -7587,7 +7735,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-range"
         },
         {
           "name": "descent",
@@ -7596,8 +7745,8 @@
         },
         {
           "name": "power",
-          "value": null,
-          "unit": null
+          "value": 2000,
+          "unit": "rpm"
         }
       ],
       "checks": [
@@ -7691,7 +7840,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -7716,7 +7866,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-range"
         },
         {
           "name": "descent",
@@ -7725,8 +7876,8 @@
         },
         {
           "name": "power",
-          "value": null,
-          "unit": null
+          "value": 2000,
+          "unit": "rpm"
         },
         {
           "name": "wind",
@@ -7771,7 +7922,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "poh/cruise/maximum cruise/profile true airspeed.csv": {
       "identity": "cruise-profile-true-airspeed",
@@ -7809,7 +7961,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -7834,7 +7987,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-range"
         },
         {
           "name": "descent",
@@ -7843,8 +7997,8 @@
         },
         {
           "name": "power",
-          "value": null,
-          "unit": null
+          "value": 2000,
+          "unit": "rpm"
         }
       ],
       "checks": [
@@ -7938,7 +8092,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -7963,7 +8118,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-range"
         },
         {
           "name": "descent",
@@ -7972,8 +8128,8 @@
         },
         {
           "name": "power",
-          "value": null,
-          "unit": null
+          "value": 2000,
+          "unit": "rpm"
         }
       ],
       "checks": [
@@ -8067,7 +8223,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -8092,7 +8249,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-range"
         },
         {
           "name": "descent",
@@ -8101,8 +8259,8 @@
         },
         {
           "name": "power",
-          "value": null,
-          "unit": null
+          "value": 2000,
+          "unit": "rpm"
         },
         {
           "name": "wind",
@@ -8147,7 +8305,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "poh/cruise/maximum range/endurance.csv": {
       "identity": "cruise/endurance",
@@ -8185,7 +8344,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -8210,7 +8370,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-range"
         },
         {
           "name": "descent",
@@ -8219,8 +8380,8 @@
         },
         {
           "name": "power",
-          "value": null,
-          "unit": null
+          "value": 2000,
+          "unit": "rpm"
         }
       ],
       "checks": [
@@ -8298,7 +8459,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -8323,7 +8485,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-range"
         },
         {
           "name": "descent",
@@ -8332,8 +8495,8 @@
         },
         {
           "name": "power",
-          "value": null,
-          "unit": null
+          "value": 2000,
+          "unit": "rpm"
         },
         {
           "name": "wind",
@@ -8378,7 +8541,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "poh/cruise/maximum range/profile true airspeed.csv": {
       "identity": "cruise-profile-true-airspeed",
@@ -8416,7 +8580,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -8441,7 +8606,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-range"
         },
         {
           "name": "descent",
@@ -8450,8 +8616,8 @@
         },
         {
           "name": "power",
-          "value": null,
-          "unit": null
+          "value": 2000,
+          "unit": "rpm"
         }
       ],
       "checks": [
@@ -8529,7 +8695,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -8554,7 +8721,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-range"
         },
         {
           "name": "descent",
@@ -8563,8 +8731,8 @@
         },
         {
           "name": "power",
-          "value": null,
-          "unit": null
+          "value": 2000,
+          "unit": "rpm"
         }
       ],
       "checks": [
@@ -8640,7 +8808,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -8659,8 +8828,8 @@
         },
         {
           "name": "propeller",
-          "value": null,
-          "unit": null
+          "value": 2200,
+          "unit": "rpm"
         }
       ],
       "checks": [
@@ -8749,7 +8918,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -8768,8 +8938,8 @@
         },
         {
           "name": "propeller",
-          "value": null,
-          "unit": null
+          "value": 2200,
+          "unit": "rpm"
         }
       ],
       "checks": [
@@ -8859,7 +9029,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -8878,8 +9049,8 @@
         },
         {
           "name": "propeller",
-          "value": null,
-          "unit": null
+          "value": 2200,
+          "unit": "rpm"
         },
         {
           "name": "wind",
@@ -8940,7 +9111,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "poh/descent/glide distance.csv": {
       "identity": "descent/glide-distance",
@@ -8971,12 +9143,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "feathered"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -9014,7 +9188,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "poh/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",

@@ -245,7 +245,8 @@
         40,
         41,
         42,
-        43
+        43,
+        44
       ],
       "limits": [
         0,
@@ -371,7 +372,6 @@
         "warrior-iii-takeoff-ground-roll-flaps-25/weight.csv": "warrior-iii"
       },
       "notes": [
-        44,
         45,
         46,
         47,
@@ -402,7 +402,8 @@
         72,
         73,
         74,
-        75
+        75,
+        76
       ],
       "limits": [
         14,
@@ -523,7 +524,6 @@
         "takeoff-speeds-flaps-25/obstacle.csv": "cadet"
       },
       "notes": [
-        76,
         77,
         78,
         79,
@@ -552,7 +552,8 @@
         102,
         103,
         104,
-        105
+        105,
+        106
       ],
       "limits": [
         23,
@@ -611,7 +612,8 @@
         "warrior-ii PDF p.8 (printed iv), Pilot's Operating Handbook Log of Revisions",
         "warrior-ii PDF p.3"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "title page and approval",
@@ -623,14 +625,20 @@
         "warrior-ii PDF p.221 (printed 9-1), 9.1 General",
         "warrior-ii PDF p.7 (printed iii), Applicability"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "conditions not on the charts",
       "sources": [
         "warrior-ii PDF p.81 (printed 5-1), 5.1 General and 5.3 Introduction to Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "extrapolation",
@@ -639,7 +647,12 @@
         "warrior-ii PDF p.93 (printed 5-13), Figure 5-5",
         "warrior-ii PDF p.94 (printed 5-14), Figure 5-6"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "extrapolation, flaps 25\u00b0",
@@ -648,7 +661,11 @@
         "warrior-ii PDF p.95 (printed 5-15), Figure 5-7",
         "warrior-ii PDF p.96 (printed 5-16), Figure 5-8"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions",
@@ -662,7 +679,11 @@
       ],
       "conditions": {
         "takeoff-technique": "short-field-no-obstacle"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions, flaps 25\u00b0",
@@ -676,7 +697,11 @@
       ],
       "conditions": {
         "takeoff-technique": "short-field-obstacle-clearance"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff chart scales",
@@ -684,7 +709,11 @@
         "warrior-ii PDF p.93 (printed 5-13), Figure 5-5",
         "warrior-ii PDF p.94 (printed 5-14), Figure 5-6"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff chart scales, flaps 25\u00b0",
@@ -692,7 +721,11 @@
         "warrior-ii PDF p.95 (printed 5-15), Figure 5-7",
         "warrior-ii PDF p.96 (printed 5-16), Figure 5-8"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -705,7 +738,11 @@
       ],
       "conditions": {
         "takeoff-technique": "short-field-no-obstacle"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds, flaps 25\u00b0",
@@ -718,7 +755,11 @@
       ],
       "conditions": {
         "takeoff-technique": "short-field-obstacle-clearance"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff techniques",
@@ -732,7 +773,11 @@
         "warrior-ii PDF p.95 (printed 5-15), Figure 5-7",
         "warrior-ii PDF p.96 (printed 5-16), Figure 5-8"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing flaps",
@@ -743,7 +788,11 @@
         "warrior-ii PDF p.77 (printed 4-15), 4.29 Approach and Landing",
         "warrior-ii PDF p.112 (printed 5-32), Figure 5-29"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing chart conditions",
@@ -755,7 +804,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing chart limits",
@@ -765,7 +818,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speed",
@@ -778,7 +835,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -792,7 +853,13 @@
         "warrior-ii PDF p.232 (printed 9-12), Supplement 4 Section 5 Performance",
         "warrior-ii PDF p.233 (printed 9-13), Supplement 4 Section 5 Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "maximum weights",
@@ -803,7 +870,12 @@
         "warrior-ii PDF p.89 (printed 5-9), 5.7 Performance Graphs, List of Figures",
         "warrior-ii PDF p.112 (printed 5-32), Figure 5-29"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weights below the charts",
@@ -819,7 +891,12 @@
         "warrior-ii PDF p.95 (printed 5-15), Figure 5-7",
         "warrior-ii PDF p.96 (printed 5-16), Figure 5-8"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "flight planning example",
@@ -829,7 +906,12 @@
         "warrior-ii PDF p.94 (printed 5-14), Figure 5-6",
         "warrior-ii PDF p.112 (printed 5-32), Figure 5-29"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff chart examples",
@@ -837,7 +919,11 @@
         "warrior-ii PDF p.93 (printed 5-13), Figure 5-5",
         "warrior-ii PDF p.94 (printed 5-14), Figure 5-6"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff chart examples, flaps 25\u00b0",
@@ -845,7 +931,11 @@
         "warrior-ii PDF p.95 (printed 5-15), Figure 5-7",
         "warrior-ii PDF p.96 (printed 5-16), Figure 5-8"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "climb chart conditions",
@@ -856,7 +946,11 @@
         "warrior-ii PDF p.232 (printed 9-12), Supplement 4 Section 5 Performance",
         "warrior-ii PDF p.233 (printed 9-13), Supplement 4 Section 5 Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb chart limits",
@@ -864,7 +958,11 @@
         "warrior-ii PDF p.99 (printed 5-19), Figure 5-11",
         "warrior-ii PDF p.81 (printed 5-1), 5.1 General and 5.3 Introduction to Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -875,7 +973,11 @@
         "warrior-ii PDF p.67 (printed 4-5), Climb checklist",
         "warrior-ii PDF p.75 (printed 4-13), 4.25 Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to climb conditions",
@@ -886,7 +988,27 @@
         "warrior-ii PDF p.99 (printed 5-19), Figure 5-11",
         "warrior-ii PDF p.75 (printed 4-13), 4.25 Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
+    },
+    {
+      "subject": "removed wheel fairings add to the time, fuel and distance to climb",
+      "sources": [
+        "warrior-ii PDF p.99 (printed 5-19), Figure 5-11"
+      ],
+      "conditions": {
+        "wheel-pants": "removed"
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/climb-time",
+        "climb/climb-fuel",
+        "climb/climb-distance"
+      ],
+      "unapplied": true
     },
     {
       "subject": "fuel, time and distance to climb limits",
@@ -894,7 +1016,11 @@
         "warrior-ii PDF p.100 (printed 5-20), Figure 5-13",
         "warrior-ii PDF p.81 (printed 5-1), 5.1 General and 5.3 Introduction to Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to climb example",
@@ -903,7 +1029,11 @@
         "warrior-ii PDF p.83 (printed 5-3), 5.5 Flight Planning Example",
         "warrior-ii PDF p.84 (printed 5-4), 5.5 Flight Planning Example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "wheel fairings",
@@ -913,7 +1043,11 @@
         "warrior-ii PDF p.98 (printed 5-18), Figure 5-10",
         "warrior-ii PDF p.149 (printed 6-33), Landing Gear and Brakes (Optional Equipment), items 63 to 73"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -925,7 +1059,13 @@
         "warrior-ii PDF p.112 (printed 5-32), Figure 5-29",
         "warrior-ii PDF p.37 (printed 2-1), 2.3 Airspeed Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 procedure speeds",
@@ -940,7 +1080,13 @@
         "warrior-ii PDF p.96 (printed 5-16), Figure 5-8",
         "warrior-ii PDF p.243 (printed 10-1), 10.3 Safety Tips"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 page revisions",
@@ -955,7 +1101,8 @@
         "warrior-ii PDF p.76 (printed 4-14), 4.29 Approach and Landing",
         "warrior-ii PDF p.77 (printed 4-15), 4.29 Approach and Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "serial numbers of the cruise charts",
@@ -971,7 +1118,11 @@
         "warrior-ii PDF p.106 (printed 5-26), Figure 5-20",
         "warrior-ii PDF p.108 (printed 5-28), Figure 5-22"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "engine speed for a power",
@@ -980,7 +1131,11 @@
         "warrior-ii PDF p.98 (printed 5-18), Figure 5-10",
         "warrior-ii PDF p.85 (printed 5-5), 5.5(d) Descent and 5.5(e) Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "true airspeed",
@@ -990,7 +1145,11 @@
         "warrior-ii PDF p.102 (printed 5-22), Figure 5-16",
         "warrior-ii PDF p.104 (printed 5-24), Figure 5-18"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "flight planning example's cruise",
@@ -1000,7 +1159,11 @@
         "warrior-ii PDF p.104 (printed 5-24), Figure 5-18",
         "warrior-ii PDF p.97 (printed 5-17), Figure 5-9"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise fuel flow",
@@ -1011,7 +1174,11 @@
         "warrior-ii PDF p.102 (printed 5-22), Figure 5-16",
         "warrior-ii PDF p.104 (printed 5-24), Figure 5-18"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "engine power",
@@ -1026,7 +1193,11 @@
         "warrior-ii PDF p.108 (printed 5-28), Figure 5-22",
         "warrior-ii PDF p.109 (printed 5-29), Figure 5-23"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "leaning in cruise",
@@ -1037,7 +1208,11 @@
         "warrior-ii PDF p.102 (printed 5-22), Figure 5-16",
         "warrior-ii PDF p.104 (printed 5-24), Figure 5-18"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range",
@@ -1048,21 +1223,33 @@
         "warrior-ii PDF p.108 (printed 5-28), Figure 5-22",
         "warrior-ii PDF p.81 (printed 5-1), 5.3 Introduction to Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "endurance",
       "sources": [
         "warrior-ii PDF p.109 (printed 5-29), Figure 5-23"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "air conditioner and cruise",
       "sources": [
         "warrior-ii PDF p.232 (printed 9-12), Supplement 4 Section 5 Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to descend",
@@ -1072,7 +1259,11 @@
         "warrior-ii PDF p.67 (printed 4-5), Cruising and Descent checklists",
         "warrior-ii PDF p.85 (printed 5-5), 5.5(d) Descent and 5.5(e) Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide",
@@ -1081,7 +1272,11 @@
         "warrior-ii PDF p.56 (printed 3-8), 3.11 Engine Power Loss In Flight and 3.13 Power Off Landing",
         "warrior-ii PDF p.51 (printed 3-3), Power Off Landing checklist"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "source and serial effectivity",
@@ -1097,7 +1292,8 @@
         "warrior-iii PDF p.15 (printed iii), Applicability",
         "warrior-iii PDF p.363 to p.366, Avionik Straubing Operating Manual, ASR2006-059-00 Rev. A"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "supplements",
@@ -1124,14 +1320,20 @@
         "warrior-iii PDF p.256 (printed 9-56), Supplement 8",
         "warrior-iii PDF p.257 (printed 9-61), Supplement 10"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "conditions not on the charts",
       "sources": [
         "warrior-iii PDF p.89 (printed 5-1), 5.1 General and 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "extrapolation",
@@ -1142,7 +1344,12 @@
         "warrior-iii PDF p.104 (printed 5-16), Figure 5-11",
         "warrior-iii PDF p.105 (printed 5-17), Figure 5-13"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "maximum weights",
@@ -1156,7 +1363,12 @@
         "warrior-iii PDF p.118 (printed 5-28), Figure 5-35",
         "warrior-iii PDF p.119 (printed 5-29), Figure 5-37"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weights below the charts",
@@ -1172,7 +1384,12 @@
         "warrior-iii PDF p.118 (printed 5-28), Figure 5-35",
         "warrior-iii PDF p.119 (printed 5-29), Figure 5-37"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "demonstrated crosswind",
@@ -1180,7 +1397,12 @@
         "warrior-iii PDF p.39 (printed 2-9), 2.25 Placards",
         "warrior-iii PDF p.62 (printed 4-2), 4.3 Airspeeds for Safe Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard atmosphere",
@@ -1194,7 +1416,8 @@
         "warrior-iii PDF p.119 (printed 5-29), Figure 5-37",
         "warrior-iii PDF p.107 (printed 5-19), Figure 5-17"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "takeoff techniques",
@@ -1208,7 +1431,11 @@
         "warrior-iii PDF p.104 (printed 5-16), Figure 5-11",
         "warrior-iii PDF p.105 (printed 5-17), Figure 5-13"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions, flaps 0\u00b0",
@@ -1220,7 +1447,11 @@
       ],
       "conditions": {
         "takeoff-technique": "flaps-0-performance"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds, flaps 0\u00b0",
@@ -1233,7 +1464,11 @@
       ],
       "conditions": {
         "takeoff-technique": "flaps-0-performance"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions, flaps 25\u00b0",
@@ -1245,7 +1480,11 @@
       ],
       "conditions": {
         "takeoff-technique": "flaps-25-performance"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds, flaps 25\u00b0",
@@ -1258,7 +1497,11 @@
       ],
       "conditions": {
         "takeoff-technique": "flaps-25-performance"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing chart conditions",
@@ -1270,7 +1513,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing chart limits",
@@ -1281,7 +1528,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speeds",
@@ -1294,7 +1545,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "flight planning example",
@@ -1306,7 +1561,12 @@
         "warrior-iii PDF p.93 (printed 5-5), 5.5(c) Climb",
         "warrior-iii PDF p.108 (printed 5-20), Figure 5-19"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to climb conditions",
@@ -1315,7 +1575,11 @@
         "warrior-iii PDF p.93 (printed 5-5), 5.5(c) Climb",
         "warrior-iii PDF p.81 (printed 4-21), 4.25 Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to climb limits",
@@ -1323,7 +1587,11 @@
         "warrior-iii PDF p.108 (printed 5-20), Figure 5-19",
         "warrior-iii PDF p.90 (printed 5-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to climb example",
@@ -1332,7 +1600,11 @@
         "warrior-iii PDF p.93 (printed 5-5), 5.5(c) Climb",
         "warrior-iii PDF p.91 (printed 5-3), 5.5(a) Aircraft Loading"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -1349,7 +1621,12 @@
         "warrior-iii PDF p.118 (printed 5-28), Figure 5-35",
         "warrior-iii PDF p.119 (printed 5-29), Figure 5-37"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -1366,7 +1643,13 @@
         "warrior-iii PDF p.315, Supplement 13, Section 3 Emergency Procedures",
         "warrior-iii PDF p.317, Supplement 13, Section 3 Emergency Procedures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "wheel fairings",
@@ -1374,7 +1657,11 @@
         "warrior-iii PDF p.3 (printed title page)",
         "warrior-iii PDF p.107 (printed 5-19), Figure 5-17"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "climb table conditions",
@@ -1382,7 +1669,11 @@
         "warrior-iii PDF p.107 (printed 5-19), Figure 5-17",
         "warrior-iii PDF p.81 (printed 4-21), 4.25 Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -1391,7 +1682,11 @@
         "warrior-iii PDF p.108 (printed 5-20), Figure 5-19",
         "warrior-iii PDF p.81 (printed 4-21), 4.25 Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -1401,7 +1696,13 @@
         "warrior-iii PDF p.81 (printed 4-21), 4.25 Climb",
         "warrior-iii PDF p.107 (printed 5-19), Figure 5-17"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 procedure speeds",
@@ -1417,7 +1718,13 @@
         "warrior-iii PDF p.59, Sections 3 and 4 Tables of Contents",
         "warrior-iii PDF p.60, Sections 3 and 4 Tables of Contents"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "constant power cruise",
@@ -1430,7 +1737,11 @@
         "warrior-iii PDF p.81 (printed 4-21), 4.27 Cruise",
         "warrior-iii PDF p.82 (printed 4-22), 4.27 Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1438,7 +1749,11 @@
         "warrior-iii PDF p.114 (printed 5-24), Figure 5-25",
         "warrior-iii PDF p.115 (printed 5-25), Figure 5-29"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "descent",
@@ -1447,7 +1762,11 @@
         "warrior-iii PDF p.93 (printed 5-5), 5.5(d) Descent",
         "warrior-iii PDF p.94 (printed 5-6), 5.5(d) Descent"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "cruise planning example",
@@ -1456,7 +1775,11 @@
         "warrior-iii PDF p.95 (printed 5-7), 5.5(e) Cruise",
         "warrior-iii PDF p.113 (printed 5-23), Figure 5-23b"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
@@ -1465,7 +1788,11 @@
         "warrior-iii PDF p.44 (printed 3-2), 3.2 Airspeeds for Safe Operation",
         "warrior-iii PDF p.53 (printed 3-11), 3.13 Power Off Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "source and effectivity",
@@ -1479,7 +1806,8 @@
         "cadet PDF p.6 (printed iv), Revisions",
         "cadet PDF p.190 (printed 8-18), 8.29 Cold Weather Operation"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "supplements",
@@ -1489,14 +1817,20 @@
         "[PA-28-161 Cadet POH (Rev 7, 2005)] PDF p.209 (printed 9-33), Supplements 1 and 4, Section 5 - Performance",
         "[PA-28-161 Cadet Information Manual (Rev 6, 1990)] PDF p.202 to p.205 (printed 9-7 to 9-10), Supplement 2 Air Conditioning Installation"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "conditions not on the charts",
       "sources": [
         "cadet PDF p.91 (printed 5-1), 5.1 General and 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "maximum weights",
@@ -1508,7 +1842,12 @@
         "cadet PDF p.108 (printed 5-16), Figure 5-11",
         "cadet PDF p.109 (printed 5-17), Figure 5-13"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weights below the charts",
@@ -1522,7 +1861,12 @@
         "cadet PDF p.108 (printed 5-16), Figure 5-11",
         "cadet PDF p.109 (printed 5-17), Figure 5-13"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard atmosphere",
@@ -1533,7 +1877,8 @@
         "cadet PDF p.108 (printed 5-16), Figure 5-11",
         "cadet PDF p.109 (printed 5-17), Figure 5-13"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "extrapolation",
@@ -1544,7 +1889,12 @@
         "cadet PDF p.108 (printed 5-16), Figure 5-11",
         "cadet PDF p.109 (printed 5-17), Figure 5-13"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff techniques",
@@ -1556,7 +1906,11 @@
         "cadet PDF p.108 (printed 5-16), Figure 5-11",
         "cadet PDF p.109 (printed 5-17), Figure 5-13"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions, flaps 0\u00b0",
@@ -1569,7 +1923,11 @@
       ],
       "conditions": {
         "takeoff-technique": "flaps-0-performance"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff chart examples, flaps 0\u00b0",
@@ -1581,7 +1939,11 @@
       ],
       "conditions": {
         "takeoff-technique": "flaps-0-performance"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds, flaps 0\u00b0",
@@ -1591,7 +1953,11 @@
       ],
       "conditions": {
         "takeoff-technique": "flaps-0-performance"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions, flaps 25\u00b0",
@@ -1603,7 +1969,11 @@
       ],
       "conditions": {
         "takeoff-technique": "flaps-25-performance"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff chart examples, flaps 25\u00b0",
@@ -1614,7 +1984,11 @@
       ],
       "conditions": {
         "takeoff-technique": "flaps-25-performance"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds, flaps 25\u00b0",
@@ -1626,7 +2000,11 @@
       ],
       "conditions": {
         "takeoff-technique": "flaps-25-performance"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -1641,7 +2019,12 @@
         "cadet PDF p.109 (printed 5-17), Figure 5-13",
         "cadet PDF p.120 (printed 5-28), Figure 5-35"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -1651,7 +2034,13 @@
         "cadet PDF p.72 (printed 4-13), 4.5n Approach and Landing Checklist",
         "[PA-28-161 Cadet Information Manual (Rev 6, 1990)] PDF p.202 to p.205 (printed 9-7 to 9-10), Supplement 2 Air Conditioning Installation"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "flight planning example",
@@ -1661,7 +2050,12 @@
         "cadet PDF p.107 (printed 5-15), Figure 5-9",
         "cadet PDF p.120 (printed 5-28), Figure 5-35"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "climb chart",
@@ -1669,7 +2063,11 @@
         "cadet PDF p.111 (printed 5-19), Figure 5-17",
         "[PA-28-161 Cadet Information Manual (Rev 6, 1990)] PDF p.114 (printed 5-19), Figure 5-17"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to climb",
@@ -1678,7 +2076,11 @@
         "cadet PDF p.95 (printed 5-5), 5.5(c) Climb",
         "cadet PDF p.94 (printed 5-4), 5.5(b) Takeoff and Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -1688,7 +2090,11 @@
         "cadet PDF p.61 (printed 4-2), 4.3 Airspeeds for Safe Operations",
         "cadet PDF p.70 (printed 4-11), 4.5j Climb Checklist"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing chart",
@@ -1697,7 +2103,11 @@
         "cadet PDF p.72 (printed 4-13), 4.5n Approach and Landing Checklist",
         "[PA-28-161 Cadet Information Manual (Rev 6, 1990)] PDF p.123 (printed 5-28), Figure 5-35"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing chart limits",
@@ -1705,7 +2115,11 @@
         "cadet PDF p.92 (printed 5-2)",
         "cadet PDF p.120 (printed 5-28), Figure 5-35"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speed",
@@ -1715,7 +2129,11 @@
         "cadet PDF p.72 (printed 4-13), 4.5n Approach and Landing Checklist",
         "cadet PDF p.85 (printed 4-26), 4.33 Approach and Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -1727,7 +2145,13 @@
         "[PA-28-161 Cadet POH (Rev 7, 2005)] PDF p.73 (printed 4-11)",
         "[PA-28-161 Cadet POH (Rev 7, 2005)] PDF p.86 (printed 4-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 procedure speeds",
@@ -1748,7 +2172,13 @@
         "[PA-28-161 Cadet POH (Rev 7, 2005)] PDF p.86 (printed 4-24)",
         "[PA-28-161 Cadet POH (Rev 7, 2005)] PDF p.215 (printed 10-1), 10.3 Operating Tips"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1757,7 +2187,11 @@
         "cadet PDF p.116 (printed 5-24), Figure 5-27",
         "cadet PDF p.117 (printed 5-25), Figure 5-29"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "engine power",
@@ -1768,7 +2202,11 @@
         "cadet PDF p.116 (printed 5-24), Figure 5-27",
         "cadet PDF p.117 (printed 5-25), Figure 5-29"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "engine speed and true airspeed",
@@ -1778,7 +2216,11 @@
         "cadet PDF p.114 (printed 5-22), Figure 5-23",
         "cadet PDF p.97 (printed 5-7), 5.5(e) Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "descent",
@@ -1786,14 +2228,22 @@
         "cadet PDF p.118 (printed 5-26), Figure 5-31",
         "cadet PDF p.95 (printed 5-5), 5.5(d) Descent"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide",
       "sources": [
         "cadet PDF p.119 (printed 5-27), Figure 5-33"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     }
   ],
   "limits": [
@@ -1857,6 +2307,8 @@
         "warrior-ii PDF p.63 (printed 4-1), 4.3 Airspeeds for Safe Operations"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1873,6 +2325,8 @@
         "warrior-ii PDF p.44 (printed 2-8), Placards"
       ],
       "conditions": {},
+      "category": "demonstrated",
+      "quantity": "crosswind",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2309,6 +2763,8 @@
         "warrior-iii PDF p.62 (printed 4-2), 4.3 Airspeeds for Safe Operations"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2548,6 +3004,8 @@
         "cadet PDF p.61 (printed 4-2), 4.3 Airspeeds for Safe Operations"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2564,6 +3022,8 @@
         "cadet PDF p.34 (printed 2-9), 2.23 Placards"
       ],
       "conditions": {},
+      "category": "demonstrated",
+      "quantity": "crosswind",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2838,7 +3298,10 @@
         "climb/climb-distance",
         "climb/speed-climb",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed",
+        "initial-approach-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -2859,7 +3322,10 @@
         "climb/climb-distance",
         "climb/speed-climb",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed",
+        "initial-approach-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -3525,10 +3991,7 @@
       },
       "identities": [
         "takeoff/*",
-        "climb/*",
         "landing/*",
-        "best-angle-climb-speed",
-        "normal-climb-speed",
         "initial-approach-speed"
       ],
       "reason": "This package gives no figure for this selection.",
@@ -4019,7 +4482,10 @@
         "climb/climb-distance",
         "climb/speed-climb",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed",
+        "initial-approach-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -4039,7 +4505,10 @@
         "climb/climb-distance",
         "climb/speed-climb",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed",
+        "initial-approach-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -4997,7 +5466,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     },
@@ -10511,7 +10981,8 @@
         ],
         "tolerance": 1.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "warrior-ii/landing-ground-roll/altitude.csv": {
       "identity": "landing-ground-roll-altitude",
@@ -13371,12 +13842,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         },
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [
@@ -14281,12 +14754,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         },
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [
@@ -20709,7 +21184,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "warrior-ii/cruise/early serials/best power/no reserve range.csv": {
       "identity": "cruise/range",
@@ -20804,7 +21280,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "warrior-ii/cruise/late serials/best power/45 min reserve range.csv": {
       "identity": "cruise/range",
@@ -20909,7 +21386,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "warrior-ii/cruise/late serials/best power/no reserve range.csv": {
       "identity": "cruise/range",
@@ -21004,7 +21482,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "warrior-ii/cruise/early serials/best economy/45 min reserve range.csv": {
       "identity": "cruise/range",
@@ -21109,7 +21588,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "warrior-ii/cruise/early serials/best economy/no reserve range.csv": {
       "identity": "cruise/range",
@@ -21204,7 +21684,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "warrior-ii/cruise/late serials/best economy/45 min reserve range.csv": {
       "identity": "cruise/range",
@@ -21309,7 +21790,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "warrior-ii/cruise/late serials/best economy/no reserve range.csv": {
       "identity": "cruise/range",
@@ -21404,7 +21886,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "warrior-ii/cruise/45 min reserve endurance.csv": {
       "identity": "cruise/endurance",
@@ -23926,7 +24409,8 @@
         ],
         "tolerance": 1.25,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "warrior-ii/descent/glide distance.csv": {
       "identity": "descent/glide-distance",
@@ -23962,12 +24446,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -24054,7 +24540,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "warrior-ii/cruise/best power/fuel flow.csv": {
       "identity": "cruise/fuel-flow",
@@ -24308,12 +24795,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -32410,7 +32899,8 @@
         ],
         "tolerance": 5.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "warrior-iii/warrior-iii-landing-distance/altitude.csv": {
       "identity": "warrior-iii-landing-distance-altitude",
@@ -33654,7 +34144,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "warrior-iii/cruise/45 min reserve/best power/range.csv": {
       "identity": "cruise/range",
@@ -33756,7 +34247,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "warrior-iii/cruise/no reserve/best economy/range.csv": {
       "identity": "cruise/range",
@@ -33828,7 +34320,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "warrior-iii/cruise/no reserve/best power/range.csv": {
       "identity": "cruise/range",
@@ -33920,7 +34413,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "warrior-iii/cruise/45 min reserve/best economy/endurance.csv": {
       "identity": "cruise/endurance",
@@ -34302,12 +34796,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -34382,7 +34878,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "warrior-iii/cruise/engine rpm.csv": {
       "identity": "cruise/engine-rpm",
@@ -35838,7 +36335,8 @@
       "conservative": {
         "altitude": null,
         "isa-deviation": null
-      }
+      },
+      "still_air": true
     },
     "warrior-iii/descent/airspeed.csv": {
       "identity": "descent/speed-descent",
@@ -35961,12 +36459,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -50411,7 +50911,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "cadet/cadet-landing-ground-roll/altitude.csv": {
       "identity": "cadet-landing-ground-roll-altitude",
@@ -52474,7 +52975,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         }
       ],
       "checks": [
@@ -57903,7 +58405,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "cadet/cruise/best power/no reserve range.csv": {
       "identity": "cruise/range",
@@ -57996,7 +58499,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "cadet/cruise/best economy/45 min reserve range.csv": {
       "identity": "cruise/range",
@@ -58099,7 +58603,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "cadet/cruise/best economy/no reserve range.csv": {
       "identity": "cruise/range",
@@ -58192,7 +58697,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "cadet/cruise/best economy/45 min reserve endurance.csv": {
       "identity": "cruise/endurance",
@@ -58710,7 +59216,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "cadet/descent/glide distance to sea level.csv": {
       "identity": "descent/glide-distance",
@@ -58746,12 +59253,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -58820,7 +59329,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "cadet/cruise/best power/fuel flow.csv": {
       "identity": "cruise/fuel-flow",
@@ -59051,12 +59561,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -59156,7 +59668,8 @@
       "documents": [
         "warrior-ii"
       ],
-      "label": "ISA deviation +0.6 NM per 1\u00b0C"
+      "label": "ISA deviation +0.6 NM per 1\u00b0C",
+      "conservative": -1
     },
     {
       "name": "warrior-ii-range-best-power-colder",
@@ -59204,7 +59717,8 @@
       "documents": [
         "warrior-ii"
       ],
-      "label": "ISA deviation +1 NM per 1\u00b0C"
+      "label": "ISA deviation +1 NM per 1\u00b0C",
+      "conservative": -1
     },
     {
       "name": "warrior-ii-range-best-economy-warmer",
@@ -59252,7 +59766,8 @@
       "documents": [
         "warrior-ii"
       ],
-      "label": "ISA deviation +0.7 NM per 1\u00b0C"
+      "label": "ISA deviation +0.7 NM per 1\u00b0C",
+      "conservative": -1
     },
     {
       "name": "warrior-ii-range-best-economy-colder",
@@ -59300,7 +59815,8 @@
       "documents": [
         "warrior-ii"
       ],
-      "label": "ISA deviation +1.1 NM per 1\u00b0C"
+      "label": "ISA deviation +1.1 NM per 1\u00b0C",
+      "conservative": -1
     },
     {
       "name": "warrior-ii-true-airspeed-wheel-fairings-early-serials",
@@ -59581,7 +60097,8 @@
       "documents": [
         "cadet"
       ],
-      "label": "ISA deviation +0.6 NM per 1\u00b0C"
+      "label": "ISA deviation +0.6 NM per 1\u00b0C",
+      "conservative": -1
     },
     {
       "name": "cadet-range-best-power-colder",
@@ -59626,7 +60143,8 @@
       "documents": [
         "cadet"
       ],
-      "label": "ISA deviation +1 NM per 1\u00b0C"
+      "label": "ISA deviation +1 NM per 1\u00b0C",
+      "conservative": -1
     },
     {
       "name": "cadet-range-best-economy-warmer",
@@ -59671,7 +60189,8 @@
       "documents": [
         "cadet"
       ],
-      "label": "ISA deviation +0.7 NM per 1\u00b0C"
+      "label": "ISA deviation +0.7 NM per 1\u00b0C",
+      "conservative": -1
     },
     {
       "name": "cadet-range-best-economy-colder",
@@ -59716,7 +60235,8 @@
       "documents": [
         "cadet"
       ],
-      "label": "ISA deviation +1.1 NM per 1\u00b0C"
+      "label": "ISA deviation +1.1 NM per 1\u00b0C",
+      "conservative": -1
     },
     {
       "name": "cadet-true-airspeed-air-conditioner",

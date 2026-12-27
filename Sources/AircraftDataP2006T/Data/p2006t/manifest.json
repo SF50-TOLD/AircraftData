@@ -1,6 +1,7 @@
 {
   "format": 3,
   "features": [
+    "gradient-unit",
     "undirected-inputs"
   ],
   "generator": "afm-extraction 3.0.0",
@@ -1315,7 +1316,8 @@
         8,
         9,
         10,
-        11
+        11,
+        12
       ]
     }
   },
@@ -1329,7 +1331,8 @@
         "afm PDF p.7 (printed 0-7)",
         "afm PDF p.153 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "engines and propellers",
@@ -1339,7 +1342,8 @@
         "afm PDF p.39 (printed 2-9)",
         "afm PDF p.40 (printed 2-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance data",
@@ -1355,7 +1359,8 @@
         "afm PDF p.160 (printed 5-14)",
         "afm PDF p.161 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff distance",
@@ -1366,7 +1371,11 @@
         "afm PDF p.155 (printed 5-9)",
         "afm PDF p.175 (printed 6-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff distance at 3000 ft",
@@ -1375,7 +1384,11 @@
         "afm PDF p.154 (printed 5-8)",
         "afm PDF p.155 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing distance",
@@ -1385,7 +1398,11 @@
         "afm PDF p.166 (printed 5-20)",
         "afm PDF p.167 (printed 5-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance at 3000 ft",
@@ -1394,7 +1411,11 @@
         "afm PDF p.166 (printed 5-20)",
         "afm PDF p.167 (printed 5-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speed",
@@ -1405,7 +1426,11 @@
         "afm PDF p.166 (printed 5-20)",
         "afm PDF p.167 (printed 5-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -1414,7 +1439,11 @@
         "afm PDF p.166 (printed 5-20)",
         "afm PDF p.167 (printed 5-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance without flaps",
@@ -1423,7 +1452,11 @@
         "afm PDF p.84 (printed 3-22)",
         "afm PDF p.24 (printed 1-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "units",
@@ -1432,7 +1465,8 @@
         "afm PDF p.154 (printed 5-8)",
         "afm PDF p.155 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "takeoff corrections",
@@ -1441,14 +1475,22 @@
         "afm PDF p.154 (printed 5-8)",
         "afm PDF p.155 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff distance without flaps",
       "sources": [
         "afm PDF p.84 (printed 3-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "rotation speed",
@@ -1459,7 +1501,11 @@
         "afm PDF p.154 (printed 5-8)",
         "afm PDF p.155 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -1473,7 +1519,13 @@
         "afm PDF p.166 (printed 5-20)",
         "afm PDF p.167 (printed 5-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "rates of climb",
@@ -1482,7 +1534,11 @@
         "afm PDF p.158 (printed 5-12)",
         "afm PDF p.41 (printed 2-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "flaps for the best rate of climb",
@@ -1492,7 +1548,12 @@
         "afm PDF p.156 (printed 5-10)",
         "afm PDF p.158 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "best rate of climb speed",
@@ -1501,7 +1562,11 @@
         "afm PDF p.108 (printed 3-46)",
         "afm PDF p.158 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "rates of climb at Vx",
@@ -1509,7 +1574,11 @@
         "afm PDF p.157 (printed 5-11)",
         "afm PDF p.159 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "take-off rate of climb at Vx by weight",
@@ -1519,7 +1588,11 @@
         "afm PDF p.157 (printed 5-11)",
         "afm PDF p.159 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "best angle of climb speed",
@@ -1527,7 +1600,11 @@
         "afm PDF p.121 (printed 4-5)",
         "afm PDF p.159 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "best angle of climb speed with the flaps",
@@ -1537,7 +1614,13 @@
         "afm PDF p.157 (printed 5-11)",
         "afm PDF p.159 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "one-engine rates of climb",
@@ -1547,7 +1630,11 @@
         "afm PDF p.160 (printed 5-14)",
         "afm PDF p.161 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one-engine characteristic airspeeds and minimum control speed",
@@ -1555,7 +1642,11 @@
         "afm PDF p.35 (printed 2-5)",
         "afm PDF p.86 (printed 3-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing climb gradient",
@@ -1564,14 +1655,23 @@
         "afm PDF p.139 (printed 4-23)",
         "afm PDF p.45 (printed 2-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "crosswind",
       "sources": [
         "afm PDF p.152 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "limits",
@@ -1579,7 +1679,12 @@
         "afm PDF p.45 (printed 2-15)",
         "afm PDF p.41 (printed 2-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "supplements",
@@ -1598,7 +1703,8 @@
         "[Tecnam P2006T AFM] PDF p.289 (printed S3-29)",
         "[Tecnam P2006T AFM] PDF p.295 (printed S3-35)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise performance",
@@ -1610,7 +1716,11 @@
         "afm PDF p.41 (printed 2-11)",
         "afm PDF p.138 (printed 4-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "best glide speed",
@@ -1618,7 +1728,11 @@
         "afm PDF p.108 (printed 3-46)",
         "afm PDF p.158 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency descent",
@@ -1626,7 +1740,11 @@
         "afm PDF p.80 (printed 3-18)",
         "afm PDF p.35 (printed 2-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     }
   ],
   "limits": [
@@ -1760,6 +1878,8 @@
         "afm PDF p.86 (printed 3-24)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2064,6 +2184,26 @@
         "afm PDF p.166 (printed 5-20)",
         "afm PDF p.167 (printed 5-21)"
       ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {},
+      "identities": [
+        "landing/distance-over-obstacle"
+      ],
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<",
+          "value": 0
+        }
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "afm PDF p.165 (printed 5-19)",
+        "afm PDF p.166 (printed 5-20)",
+        "afm PDF p.167 (printed 5-21)"
+      ]
     }
   ],
   "precedence": [],
@@ -2166,7 +2306,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     }
@@ -4949,7 +5090,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "weight",
@@ -5562,22 +5703,26 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "feathered"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -5642,17 +5787,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -5695,7 +5843,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5732,7 +5886,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5769,7 +5929,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5806,7 +5972,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5842,33 +6014,6 @@
       "label": "Runway surface paved \u22126%"
     },
     {
-      "name": "takeoff-distance-paved",
-      "target": "takeoff/distance-over-obstacle",
-      "operation": "fraction",
-      "value": -0.06,
-      "driver": null,
-      "basis": {
-        "table": "takeoff/ground-roll",
-        "after_stage": null,
-        "pinned": {}
-      },
-      "stage": 1,
-      "when": {
-        "runway-surface": "paved"
-      },
-      "where": [],
-      "produces": null,
-      "reference": "reference",
-      "status": "estimated",
-      "sources": [
-        "afm PDF p.153 (printed 5-7)",
-        "afm PDF p.154 (printed 5-8)",
-        "afm PDF p.155 (printed 5-9)"
-      ],
-      "documents": [],
-      "label": "Runway surface paved \u22126% of takeoff ground roll"
-    },
-    {
       "name": "takeoff-ground-roll-slope",
       "target": "takeoff/ground-roll",
       "operation": "fraction",
@@ -5893,7 +6038,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "slope",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "slope",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5934,7 +6094,22 @@
       },
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "slope",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "slope",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "estimated",
@@ -5971,7 +6146,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -6008,7 +6189,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -6045,7 +6232,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -6082,7 +6275,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -6118,33 +6317,6 @@
       "label": "Runway surface paved \u22122%"
     },
     {
-      "name": "landing-distance-paved",
-      "target": "landing/distance-over-obstacle",
-      "operation": "fraction",
-      "value": -0.02,
-      "driver": null,
-      "basis": {
-        "table": "landing/ground-roll",
-        "after_stage": null,
-        "pinned": {}
-      },
-      "stage": 1,
-      "when": {
-        "runway-surface": "paved"
-      },
-      "where": [],
-      "produces": null,
-      "reference": "reference",
-      "status": "estimated",
-      "sources": [
-        "afm PDF p.165 (printed 5-19)",
-        "afm PDF p.166 (printed 5-20)",
-        "afm PDF p.167 (printed 5-21)"
-      ],
-      "documents": [],
-      "label": "Runway surface paved \u22122% of landing ground roll"
-    },
-    {
       "name": "landing-ground-roll-slope",
       "target": "landing/ground-roll",
       "operation": "fraction",
@@ -6169,7 +6341,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "slope",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "slope",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -6180,47 +6367,6 @@
       ],
       "documents": [],
       "label": "Slope \u22122.5% per 1%"
-    },
-    {
-      "name": "landing-distance-slope",
-      "target": "landing/distance-over-obstacle",
-      "operation": "fraction",
-      "value": -0.025,
-      "driver": {
-        "variable": "slope",
-        "per": 1,
-        "pivot": 0,
-        "side": "both",
-        "clamp": [
-          null,
-          null
-        ],
-        "rounding": "continuous",
-        "limits": [
-          0,
-          null
-        ],
-        "unit": null,
-        "round_share": null
-      },
-      "basis": {
-        "table": "landing/ground-roll",
-        "after_stage": null,
-        "pinned": {}
-      },
-      "stage": 1,
-      "when": {},
-      "where": [],
-      "produces": null,
-      "reference": "reference",
-      "status": "estimated",
-      "sources": [
-        "afm PDF p.165 (printed 5-19)",
-        "afm PDF p.166 (printed 5-20)",
-        "afm PDF p.167 (printed 5-21)"
-      ],
-      "documents": [],
-      "label": "Slope \u22122.5% of landing ground roll per 1%"
     },
     {
       "name": "afm-takeoff-ground-roll-held-below-930-kg",

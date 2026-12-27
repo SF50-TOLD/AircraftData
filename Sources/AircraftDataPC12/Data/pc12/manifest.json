@@ -2046,7 +2046,8 @@
         "pim PDF p.2 (printed warning page), WARNING",
         "pim PDF p.3 (printed title page)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "distribution",
@@ -2073,7 +2074,8 @@
         "pim PDF p.517 (printed 5-3-73), Figure 5-3-54",
         "pim PDF p.519 (printed 5-3-75), Figure 5-3-56"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "revision",
@@ -2132,7 +2134,8 @@
         "pim PDF p.529 (printed 5-3-85), BALKED RATE OF CLIMB, Table 10",
         "pim PDF p.530 (printed 5-3-86), Table 11"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "serial effectivity",
@@ -2143,7 +2146,8 @@
         "pim PDF p.341 (printed 5-2-i), SECTION 5-2 TABLE OF CONTENTS",
         "pim PDF p.441 (printed 5-3-i), SECTION 5-3 TABLE OF CONTENTS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "propeller",
@@ -2154,7 +2158,8 @@
         "pim PDF p.103 (printed 2-9), PROPELLER \u2013 AIRCRAFT WITH 4-BLADED PROPELLER",
         "pim PDF p.104 (printed 2-10), PROPELLER \u2013 AIRCRAFT WITH 5-BLADED PROPELLER"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "runway surface",
@@ -2181,7 +2186,12 @@
         "pim PDF p.417 (printed 5-2-73), Figure 5-2-54",
         "pim PDF p.419 (printed 5-2-75), Figure 5-2-56"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "altitude range",
@@ -2193,7 +2203,12 @@
         "pim PDF p.465 (printed 5-3-21), Figure 5-3-21",
         "pim PDF p.511 (printed 5-3-67), Figure 5-3-48"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "outside air temperature",
@@ -2208,14 +2223,20 @@
         "pim PDF p.456 (printed 5-3-12), Figure 5-3-12",
         "pim PDF p.458 (printed 5-3-14), Figure 5-3-14"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "weights",
       "sources": [
         "pim PDF p.107 (printed 2-13), WEIGHT LIMITS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "reverse power limits",
@@ -2223,7 +2244,11 @@
         "pim PDF p.100 (printed 2-6), Power Plant Operating Limits, MAX REVERSE",
         "pim PDF p.105 (printed 2-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "flight in icing conditions",
@@ -2256,7 +2281,13 @@
         "pim PDF p.517 (printed 5-3-73), Figure 5-3-54",
         "pim PDF p.519 (printed 5-3-75), Figure 5-3-56"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "icing corrections to the takeoff distances",
@@ -2268,7 +2299,11 @@
       "conditions": {
         "propeller": "five-blade",
         "icing": "boots-operational"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "icing takeoff speeds",
@@ -2280,7 +2315,11 @@
       "conditions": {
         "propeller": "five-blade",
         "icing": "boots-operational"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "stick pusher ICE mode and de-icing fluids",
@@ -2293,7 +2332,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "icing takeoff example",
@@ -2305,7 +2348,11 @@
       "conditions": {
         "propeller": "five-blade",
         "icing": "boots-operational"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "icing correction to the accelerate-stop distance",
@@ -2318,7 +2365,11 @@
       "conditions": {
         "propeller": "five-blade",
         "icing": "boots-operational"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "icing climb speeds",
@@ -2328,7 +2379,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "icing corrections to the maximum rate of climb",
@@ -2342,7 +2397,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "icing climb example",
@@ -2355,7 +2414,11 @@
       "conditions": {
         "propeller": "five-blade",
         "icing": "boots-operational"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "icing corrections to the landing distances",
@@ -2370,7 +2433,11 @@
       "conditions": {
         "propeller": "five-blade",
         "icing": "boots-operational"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "icing corrections to the landing distances with failed boots",
@@ -2384,7 +2451,11 @@
       "conditions": {
         "propeller": "five-blade",
         "icing": "boots-inoperative"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "icing approach speed",
@@ -2397,7 +2468,11 @@
       "conditions": {
         "propeller": "five-blade",
         "icing": "boots-operational"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "icing corrections to the landing distances with reverse thrust",
@@ -2413,7 +2488,11 @@
       "conditions": {
         "propeller": "five-blade",
         "reverse-thrust": "full"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "icing corrections to the balked landing climb",
@@ -2424,14 +2503,22 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
       "sources": [
         "pim PDF p.301 (printed 4-17), 4.8.1 BEFORE DEPARTURE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -2468,14 +2555,25 @@
         "pim PDF p.236 (printed 3-82), 3.18.9 PUSHER ICE MODE FAILURE IN ICING CONDITIONS",
         "pim PDF p.248 (printed 3-94), Airspeed malfunction"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "demonstrated crosswind",
       "sources": [
         "pim PDF p.287 (printed 4-3), Maximum Demonstrated Crosswind for Takeoff and Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "4-bladed propeller takeoff total distance charts",
@@ -2487,7 +2585,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "4-bladed propeller takeoff total distance examples",
@@ -2499,7 +2601,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "4-bladed propeller takeoff speeds",
@@ -2512,7 +2618,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "4-bladed propeller ground roll and accelerate-stop charts",
@@ -2524,7 +2634,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "4-bladed propeller ground roll and accelerate-stop examples",
@@ -2540,7 +2654,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "4-bladed propeller ground roll and accelerate-stop speed tables",
@@ -2556,7 +2674,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "4-bladed propeller rate of climb charts",
@@ -2569,7 +2691,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "4-bladed propeller rate of climb examples",
@@ -2585,7 +2711,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "4-bladed propeller climb airspeeds",
@@ -2603,7 +2733,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "4-bladed propeller cruise climb charts",
@@ -2616,7 +2750,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "4-bladed propeller cruise climb airspeed table",
@@ -2628,7 +2766,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "4-bladed propeller cruise climb flight planning",
@@ -2642,7 +2784,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "4-bladed propeller cruise climb examples",
@@ -2658,7 +2804,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "4-bladed propeller landing charts",
@@ -2672,7 +2822,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "4-bladed propeller landing examples",
@@ -2688,7 +2842,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "4-bladed propeller approach speed",
@@ -2701,7 +2859,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "4-bladed propeller icing corrections to the takeoff distances",
@@ -2714,7 +2876,11 @@
       "conditions": {
         "propeller": "four-blade",
         "icing": "boots-operational"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "4-bladed propeller icing takeoff speeds",
@@ -2727,7 +2893,11 @@
       "conditions": {
         "propeller": "four-blade",
         "icing": "boots-operational"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "4-bladed propeller icing takeoff example",
@@ -2739,7 +2909,11 @@
       "conditions": {
         "propeller": "four-blade",
         "icing": "boots-operational"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "4-bladed propeller icing correction to the accelerate-stop distance",
@@ -2752,7 +2926,11 @@
       "conditions": {
         "propeller": "four-blade",
         "icing": "boots-operational"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "4-bladed propeller icing climb speeds",
@@ -2762,7 +2940,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "4-bladed propeller icing corrections to the maximum rate of climb",
@@ -2773,7 +2955,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "4-bladed propeller icing climb example",
@@ -2785,7 +2971,11 @@
       "conditions": {
         "propeller": "four-blade",
         "icing": "boots-operational"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "4-bladed propeller icing corrections to the balked landing climb",
@@ -2796,7 +2986,12 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "4-bladed propeller icing corrections to the landing distances",
@@ -2817,7 +3012,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "4-bladed propeller icing approach speed",
@@ -2828,7 +3027,11 @@
       ],
       "conditions": {
         "propeller": "four-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "5-bladed propeller takeoff total distance charts",
@@ -2839,7 +3042,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "5-bladed propeller takeoff total distance examples",
@@ -2851,7 +3058,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "5-bladed propeller ground roll and accelerate-stop charts",
@@ -2863,7 +3074,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "5-bladed propeller ground roll and accelerate-stop examples",
@@ -2881,7 +3096,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "5-bladed propeller ground roll and accelerate-stop speed tables",
@@ -2899,7 +3118,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "5-bladed propeller takeoff speeds",
@@ -2912,7 +3135,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "5-bladed propeller rate of climb charts",
@@ -2925,7 +3152,12 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "5-bladed propeller rate of climb examples",
@@ -2941,7 +3173,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "5-bladed propeller climb airspeeds",
@@ -2954,7 +3190,12 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "5-bladed propeller cruise climb charts",
@@ -2967,7 +3208,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "5-bladed propeller cruise climb airspeed table",
@@ -2979,7 +3224,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "5-bladed propeller cruise climb flight planning",
@@ -2993,7 +3242,12 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "5-bladed propeller cruise climb examples",
@@ -3009,7 +3263,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "5-bladed propeller landing charts",
@@ -3023,7 +3281,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "5-bladed propeller landing examples",
@@ -3039,7 +3301,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "5-bladed propeller approach speed",
@@ -3051,7 +3317,11 @@
       ],
       "conditions": {
         "propeller": "five-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing flap factors",
@@ -3060,7 +3330,11 @@
         "pim PDF p.431 (printed 5-2-87), LANDING PERFORMANCE, Table 12",
         "pim PDF p.531 (printed 5-3-87), LANDING PERFORMANCE, Table 12"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing techniques",
@@ -3074,7 +3348,11 @@
         "pim PDF p.417 (printed 5-2-73), Figure 5-2-54",
         "pim PDF p.419 (printed 5-2-75), Figure 5-2-56"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 3 abnormal landings",
@@ -3085,7 +3363,11 @@
         "pim PDF p.187 (printed 3-33), 3.9.8 LANDING WITHOUT FLAPS",
         "pim PDF p.158 (printed 3-4), 3.2 AIRSPEEDS FOR EMERGENCY OPERATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 10 gust and turbulence speeds",
@@ -3093,7 +3375,13 @@
         "pim PDF p.1343 (printed 10-1), GENERAL and CROSSWIND OPERATION, Takeoff",
         "pim PDF p.1344 (printed 10-2), CROSSWIND OPERATION, Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "engine torque",
@@ -3107,7 +3395,13 @@
         "pim PDF p.422 (printed 5-2-78), ENGINE TORQUE",
         "pim PDF p.522 (printed 5-3-78), ENGINE TORQUE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "cruise tables",
@@ -3119,7 +3413,11 @@
         "pim PDF p.383 (printed 5-2-39), Figure 5-2-33, sheet 1 of 4",
         "pim PDF p.483 (printed 5-3-39), Figure 5-3-33, sheet 1 of 4"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "specific air range charts",
@@ -3127,7 +3425,11 @@
         "pim PDF p.387 (printed 5-2-43), Figure 5-2-34, sheet 1 of 3",
         "pim PDF p.487 (printed 5-3-43), Figure 5-3-34, sheet 1 of 3"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "holding",
@@ -3141,7 +3443,11 @@
         "pim PDF p.318 (printed 4-34)",
         "pim PDF p.545 (printed 5-4-3), DESCENT and CRUISE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "descent",
@@ -3156,7 +3462,11 @@
         "pim PDF p.180 (printed 3-26), 3.8.3 MAXIMUM RATE DESCENT",
         "pim PDF p.98 (printed 2-4), AIRSPEED INDICATION MARKINGS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide",
@@ -3170,7 +3480,11 @@
         "pim PDF p.179 (printed 3-25), 3.8.2 MAXIMUM RANGE DESCENT - AFTER ENGINE FAIL",
         "pim PDF p.183 (printed 3-29)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "inertial separator and icing in climb, cruise and descent",
@@ -3186,7 +3500,12 @@
         "pim PDF p.422 (printed 5-2-78), ENGINE TORQUE",
         "pim PDF p.522 (printed 5-3-78), ENGINE TORQUE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -3202,7 +3521,8 @@
         "pim PDF p.533 (printed 5-3-89), Table 14 - Icing Corrections to Landing Ground Roll \u2013 Flaps 15\u00b0 - No Reverse Thrust",
         "pim PDF p.538 (printed 5-3-94), Table 19 - Icing Corrections to Landing Total Distance \u2013 Flaps 0\u00b0 - With Reverse Thrust"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "steep approach landings",
@@ -3211,7 +3531,11 @@
         "pim PDF p.1147 (printed 9-8-9), SECTION 2 - LIMITATIONS, STEEP APPROACH",
         "pim PDF p.1148 (printed 9-8-10), SECTION 4 - NORMAL PROCEDURES and SECTION 5 - PERFORMANCE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Supplement 1 (IAC AR) document",
@@ -3220,14 +3544,19 @@
         "iac-ar PDF p.1035 (printed 9-1-9)",
         "iac-ar PDF p.1027 (printed 9-1-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "Supplement 1 (IAC AR) landing distance factors",
       "sources": [
         "iac-ar PDF p.1037 (printed 9-1-11), SECTION 5 - PERFORMANCE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Supplement 1 (IAC AR) operating limitations",
@@ -3235,14 +3564,23 @@
         "iac-ar PDF p.1036 (printed 9-1-10), OTHER LIMITATIONS",
         "iac-ar PDF p.1036 (printed 9-1-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Supplement 1 (IAC AR) procedures",
       "sources": [
         "iac-ar PDF p.1037 (printed 9-1-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "Supplement 16 (FATA) document",
@@ -3251,14 +3589,19 @@
         "fata PDF p.1311 (printed 9-16-9)",
         "fata PDF p.1305 (printed 9-16-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "Supplement 16 (FATA) landing distance factors",
       "sources": [
         "fata PDF p.1316 (printed 9-16-14), SECTION 5 - PERFORMANCE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Supplement 16 (FATA) operating limitations",
@@ -3266,14 +3609,23 @@
         "fata PDF p.1315 (printed 9-16-13), OTHER LIMITATIONS",
         "fata PDF p.1314 (printed 9-16-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Supplement 16 (FATA) procedures",
       "sources": [
         "fata PDF p.1316 (printed 9-16-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "Supplements 1 and 16 together",
@@ -3281,7 +3633,8 @@
         "iac-ar PDF p.1037 (printed 9-1-11), SECTION 5 - PERFORMANCE",
         "fata PDF p.1316 (printed 9-16-14), SECTION 5 - PERFORMANCE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     }
   ],
   "limits": [
@@ -8505,7 +8858,8 @@
         ],
         "tolerance": 1.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "pim/four-blade-landing-distance/altitude.csv": {
       "identity": "four-blade-landing-distance-altitude",
@@ -13369,7 +13723,8 @@
         ],
         "tolerance": 1.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "pim/five-blade-balked-landing-climb-rate/altitude.csv": {
       "identity": "five-blade-balked-landing-climb-rate-altitude",
@@ -28976,17 +29331,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "airspeed",
@@ -29082,17 +29440,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "descent-rate",
@@ -29272,17 +29633,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "descent-rate",
@@ -29423,17 +29787,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "descent-rate",
@@ -29447,8 +29814,8 @@
         },
         {
           "name": "wind",
-          "value": null,
-          "unit": null
+          "value": 0,
+          "unit": "kt"
         }
       ],
       "checks": [
@@ -29542,7 +29909,8 @@
       "conservative": {
         "temperature": null,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "pim/four-blade-glide-time/altitude.csv": {
       "identity": "four-blade-glide-time-altitude",
@@ -29623,22 +29991,26 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "feathered"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -29708,22 +30080,26 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "feathered"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -29759,7 +30135,8 @@
       "conservative": {
         "temperature": null,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "pim/five-blade-holding/altitude.csv": {
       "identity": "cruise/holding-fuel",
@@ -29813,17 +30190,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "airspeed",
@@ -29919,17 +30299,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "descent-rate",
@@ -30051,17 +30434,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "descent-rate",
@@ -30144,17 +30530,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "descent-rate",
@@ -30168,8 +30557,8 @@
         },
         {
           "name": "wind",
-          "value": null,
-          "unit": null
+          "value": 0,
+          "unit": "kt"
         }
       ],
       "checks": [
@@ -30205,7 +30594,8 @@
       "conservative": {
         "temperature": null,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "pim/five-blade-glide-time/altitude.csv": {
       "identity": "five-blade-glide-time-altitude",
@@ -30286,22 +30676,26 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "feathered"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -30371,22 +30765,26 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "feathered"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -30421,7 +30819,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "pim/cruise/four-blade/as-set/true airspeed.csv": {
       "identity": "cruise/true-airspeed",
@@ -30467,12 +30866,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -30866,12 +31267,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -31219,7 +31622,8 @@
       "conservative": {
         "altitude": -1,
         "isa-deviation": null
-      }
+      },
+      "still_air": true
     },
     "pim/cruise/five-blade/as-set/true airspeed.csv": {
       "identity": "cruise/true-airspeed",
@@ -31265,12 +31669,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -31664,12 +32070,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -32016,7 +32424,8 @@
       "conservative": {
         "altitude": -1,
         "isa-deviation": null
-      }
+      },
+      "still_air": true
     },
     "pim/four-blade-icing-holding/boots-operational.csv": {
       "identity": "four-blade-icing-holding-boots-operational-correction",
@@ -32277,22 +32686,26 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "feathered"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -32612,22 +33025,26 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "feathered"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -32669,12 +33086,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -32727,7 +33146,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -32780,7 +33200,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -32820,17 +33241,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "descent-rate",
@@ -32875,17 +33299,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "descent-rate",
@@ -32930,17 +33357,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         },
         {
           "name": "airspeed",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-operating"
         }
       ],
       "checks": [],
@@ -32980,17 +33410,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         },
         {
           "name": "airspeed",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-operating"
         }
       ],
       "checks": [],

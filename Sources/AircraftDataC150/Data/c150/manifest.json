@@ -131,7 +131,8 @@
         31,
         32,
         33,
-        34
+        34,
+        35
       ],
       "limits": [
         0,
@@ -165,7 +166,8 @@
         23,
         24,
         25,
-        26
+        26,
+        27
       ]
     }
   },
@@ -180,7 +182,8 @@
         "poh1977 PDF p.71 (printed 5-11)",
         "poh1977 PDF p.79 (printed 5-19/(5-20 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplements",
@@ -197,7 +200,30 @@
         "poh1977 PDF p.192 (printed 4)",
         "poh1977 PDF p.195 (printed 3/(4 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
+    },
+    {
+      "subject": "external antennas reduce cruise performance",
+      "sources": [
+        "poh1977 PDF p.152 (printed 4)",
+        "poh1977 PDF p.157 (printed 5/(6 blank))",
+        "poh1977 PDF p.163 (printed 5/(6 blank))",
+        "poh1977 PDF p.170 (printed 6)",
+        "poh1977 PDF p.176 (printed 6)",
+        "poh1977 PDF p.182 (printed 6)",
+        "poh1977 PDF p.188 (printed 6)",
+        "poh1977 PDF p.192 (printed 4)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/true-airspeed",
+        "cruise/true-airspeed-at-power",
+        "cruise/range",
+        "cruise/specific-range"
+      ],
+      "unapplied": true
     },
     {
       "subject": "approval of Section 5",
@@ -207,7 +233,8 @@
         "poh1977 PDF p.71 (printed 5-11)",
         "poh1977 PDF p.41 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "effectivity",
@@ -218,7 +245,8 @@
         "poh1977 PDF p.2, Performance - Specifications",
         "poh1977 PDF p.10 (printed 1-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "reading the takeoff table",
@@ -227,14 +255,22 @@
         "poh1977 PDF p.64 (printed 5-4)",
         "poh1977 PDF p.71 (printed 5-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "deleted takeoff distances",
       "sources": [
         "poh1977 PDF p.71 (printed 5-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -245,14 +281,22 @@
         "poh1977 PDF p.52 (printed 4-14)",
         "poh1977 PDF p.53 (printed 4-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff technique",
       "sources": [
         "poh1977 PDF p.71 (printed 5-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff wind and dry grass corrections",
@@ -260,7 +304,12 @@
         "poh1977 PDF p.71 (printed 5-11)",
         "poh1977 PDF p.64 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
@@ -269,7 +318,11 @@
         "poh1977 PDF p.52 (printed 4-14)",
         "poh1977 PDF p.71 (printed 5-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "maximum rate of climb",
@@ -279,7 +332,11 @@
         "poh1977 PDF p.11 (printed 1-6)",
         "poh1977 PDF p.2, Performance - Specifications"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -291,7 +348,11 @@
         "poh1977 PDF p.67 (printed 5-7)",
         "poh1977 PDF p.11 (printed 1-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -302,7 +363,11 @@
         "poh1977 PDF p.53 (printed 4-15)",
         "poh1977 PDF p.46 (printed 4-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "reading the landing table",
@@ -311,7 +376,11 @@
         "poh1977 PDF p.67 (printed 5-7)",
         "poh1977 PDF p.79 (printed 5-19/(5-20 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing technique",
@@ -319,7 +388,11 @@
         "poh1977 PDF p.79 (printed 5-19/(5-20 blank))",
         "poh1977 PDF p.47 (printed 4-9/(4-10 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speed",
@@ -330,7 +403,11 @@
         "poh1977 PDF p.57 (printed 4-19)",
         "poh1977 PDF p.58 (printed 4-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing wind and dry grass corrections",
@@ -339,7 +416,11 @@
         "poh1977 PDF p.67 (printed 5-7)",
         "poh1977 PDF p.64 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "weight limits",
@@ -349,7 +430,12 @@
         "poh1977 PDF p.21 (printed 2-8)",
         "poh1977 PDF p.19 (printed 2-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "performance specifications",
@@ -358,14 +444,20 @@
         "poh1977 PDF p.71 (printed 5-11)",
         "poh1977 PDF p.79 (printed 5-19/(5-20 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard temperature",
       "sources": [
         "poh1977 PDF p.11 (printed 1-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "crosswind",
@@ -373,14 +465,25 @@
         "poh1977 PDF p.41 (printed 4-3)",
         "poh1977 PDF p.12 (printed 1-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 speed list",
       "sources": [
         "poh1977 PDF p.41 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "best angle of climb speed",
@@ -389,7 +492,11 @@
         "poh1977 PDF p.53 (printed 4-15)",
         "poh1977 PDF p.61 (printed 5-1/(5-2 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -400,7 +507,11 @@
         "poh1977 PDF p.18 (printed 2-5)",
         "poh1977 PDF p.61 (printed 5-1/(5-2 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "speed ranges and procedure speeds",
@@ -414,7 +525,13 @@
         "poh1977 PDF p.52 (printed 4-14)",
         "poh1977 PDF p.71 (printed 5-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "turbulent air penetration speeds",
@@ -422,7 +539,11 @@
         "poh1977 PDF p.41 (printed 4-3)",
         "poh1977 PDF p.26 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "emergency airspeeds",
@@ -430,7 +551,8 @@
         "poh1977 PDF p.26 (printed 3-3)",
         "poh1977 PDF p.35 (printed 3-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise performance",
@@ -448,7 +570,11 @@
         "poh1977 PDF p.192 (printed 4)",
         "poh1977 PDF p.195 (printed 3/(4 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise performance table",
@@ -458,7 +584,11 @@
         "poh1977 PDF p.75 (printed 5-15)",
         "poh1977 PDF p.76 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "true airspeed at power",
@@ -467,14 +597,22 @@
         "poh1977 PDF p.76 (printed 5-16)",
         "poh1977 PDF p.54 (printed 4-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum speed",
       "sources": [
         "poh1977 PDF p.2, Performance - Specifications"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -486,28 +624,44 @@
         "poh1977 PDF p.2, Performance - Specifications",
         "poh1977 PDF p.65 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "best economy",
       "sources": [
         "poh1977 PDF p.55 (printed 4-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
       "sources": [
         "poh1977 PDF p.32 (printed 3-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "service ceiling",
       "sources": [
         "poh1977 PDF p.2, Performance - Specifications"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     }
   ],
   "limits": [
@@ -1025,24 +1179,38 @@
       ],
       "where": [
         {
-          "any_of": [
-            {
-              "variable": "headwind",
-              "operator": ">",
-              "value": 0
-            },
-            {
-              "variable": "tailwind",
-              "operator": ">",
-              "value": 0
-            }
-          ]
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
         }
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
         "poh1977 PDF p.75 (printed 5-15)",
-        "poh1977 PDF p.76 (printed 5-16)"
+        "poh1977 PDF p.76 (printed 5-16)",
+        "poh1977 PDF p.65 (printed 5-5)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "mixture": "best-economy"
+      },
+      "identities": [
+        "cruise/range"
+      ],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "poh1977 PDF p.75 (printed 5-15)",
+        "poh1977 PDF p.76 (printed 5-16)",
+        "poh1977 PDF p.65 (printed 5-5)"
       ]
     },
     {
@@ -1166,7 +1334,8 @@
         "dry-grass": {
           "label": "dry, grass runway",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         }
       }
     },
@@ -1272,7 +1441,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "dry-grass"
-          }
+          },
+          "wet": true
         }
       }
     },
@@ -2556,7 +2726,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "poh1977/climb/best angle of climb speed.csv": {
       "identity": "best-angle-climb-speed",
@@ -3559,7 +3730,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -3669,7 +3841,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -3778,7 +3951,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -3878,7 +4052,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -3907,7 +4082,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "poh1977/cruise/true airspeed at power.csv": {
       "identity": "cruise/true-airspeed-at-power",
@@ -3949,12 +4125,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -4193,7 +4371,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -4203,7 +4382,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4280,7 +4460,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -4290,7 +4471,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4370,12 +4552,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4451,12 +4635,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4536,7 +4722,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -4546,7 +4733,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4623,7 +4811,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -4633,7 +4822,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4713,12 +4903,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4794,12 +4986,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4852,12 +5046,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -4879,7 +5075,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "poh1977/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -4905,12 +5102,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -4957,7 +5156,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -5043,7 +5243,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5082,7 +5288,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5121,7 +5333,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5160,7 +5378,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5247,7 +5471,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5287,7 +5517,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5327,7 +5563,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5367,7 +5609,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5454,7 +5702,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5491,7 +5745,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5528,7 +5788,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5562,6 +5828,56 @@
         "poh1977"
       ],
       "label": "Mixture best economy +5%"
+    },
+    {
+      "name": "cruise-range-headwind-poh1977",
+      "target": "cruise/range",
+      "operation": "fraction",
+      "value": 1,
+      "driver": {
+        "variable": "headwind",
+        "per": -1,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": {
+        "table": "cruise/endurance",
+        "after_stage": null,
+        "pinned": {}
+      },
+      "stage": 1,
+      "when": {},
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "advisory",
+      "sources": [
+        "poh1977 PDF p.75 (printed 5-15)",
+        "poh1977 PDF p.76 (printed 5-16)",
+        "poh1977 PDF p.65 (printed 5-5)"
+      ],
+      "documents": [
+        "poh1977"
+      ],
+      "label": "Headwind \u2212100% of cruise endurance per kt",
+      "conservative": 1
     },
     {
       "name": "poh1977-takeoff-ground-roll-held-below-1600-lb-takeoff-ground-roll",

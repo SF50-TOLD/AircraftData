@@ -370,7 +370,8 @@
         30,
         31,
         32,
-        33
+        33,
+        34
       ]
     },
     "pa-28r-201+uk-supplement": {
@@ -544,13 +545,14 @@
         26,
         27,
         28,
-        34,
-        35,
         29,
+        35,
+        36,
         30,
         31,
         32,
-        33
+        33,
+        34
       ]
     },
     "pa-28r-201+mt-propeller": {
@@ -725,14 +727,15 @@
         26,
         27,
         28,
-        36,
+        29,
         37,
         38,
         39,
-        30,
+        40,
         31,
         32,
-        33
+        33,
+        34
       ]
     },
     "pa-28r-201+mt-propeller+uk-supplement": {
@@ -914,16 +917,17 @@
         26,
         27,
         28,
-        34,
+        29,
         35,
         36,
         37,
         38,
         39,
-        30,
+        40,
         31,
         32,
-        33
+        33,
+        34
       ]
     },
     "pa-28rt-201": {
@@ -1049,7 +1053,6 @@
         0,
         1,
         2,
-        40,
         41,
         42,
         43,
@@ -1073,10 +1076,11 @@
         61,
         62,
         63,
-        30,
+        64,
         31,
         32,
-        33
+        33,
+        34
       ]
     },
     "arrow-iii": {
@@ -1196,7 +1200,6 @@
         0,
         1,
         2,
-        64,
         65,
         66,
         67,
@@ -1216,10 +1219,11 @@
         81,
         82,
         83,
-        30,
+        84,
         31,
         32,
-        33
+        33,
+        34
       ]
     }
   },
@@ -1229,14 +1233,24 @@
       "sources": [
         "pa-28r-201 PDF p.100 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "conditions not on the charts",
       "sources": [
         "pa-28r-201 PDF p.100 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "full power",
@@ -1247,7 +1261,11 @@
         "pa-28r-201 PDF p.118 (printed 5-17), Figure 5-13",
         "pa-28r-201 PDF p.119 (printed 5-18), Figure 5-15"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -1263,7 +1281,12 @@
         "pa-28r-201 PDF p.145 (printed 5-32), Figure 5-39",
         "pa-28r-201 PDF p.146 (printed 5-33), Figure 5-41"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -1279,7 +1302,13 @@
         "pa-28r-201 PDF p.118 (printed 5-17), Figure 5-13",
         "pa-28r-201 PDF p.119 (printed 5-18), Figure 5-15"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "propellers",
@@ -1294,7 +1323,8 @@
         "pa-28r-201 PDF p.145 (printed 5-32), Figure 5-39",
         "pa-28r-201 PDF p.146 (printed 5-33), Figure 5-41"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "maximum weight",
@@ -1308,7 +1338,8 @@
         "pa-28r-201 PDF p.145 (printed 5-32), Figure 5-39",
         "pa-28r-201 PDF p.146 (printed 5-33), Figure 5-41"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "lighter weights",
@@ -1327,7 +1358,8 @@
         "pa-28r-201 PDF p.92 (printed 4-23), 4.25 Climb",
         "pa-28r-201 PDF p.102 (printed 5-3), 5.5(a) Aircraft Loading"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "crosswind",
@@ -1335,14 +1367,20 @@
         "pa-28r-201 PDF p.69 (printed 4-2), 4.3 Airspeeds for Safe Operations",
         "pa-28r-201 PDF p.38 (printed 2-8), 2.23 Placards"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "flap and gear speeds",
       "sources": [
         "pa-28r-201 PDF p.32 (printed 2-2), 2.3 Airspeed Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "serial effectivity",
@@ -1352,7 +1390,8 @@
         "pa-28r-201 PDF p.3 (printed iii)",
         "pa-28r-201 PDF p.5 (printed v to vi-f) to p.12, Log of Revisions"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "flight planning example",
@@ -1362,7 +1401,12 @@
         "pa-28r-201 PDF p.104 (printed 5-5), 5.5(c) Climb",
         "pa-28r-201 PDF p.118 (printed 5-17), Figure 5-13"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "0\u00b0 flap takeoff charts",
@@ -1372,7 +1416,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "25\u00b0 flap takeoff charts",
@@ -1382,7 +1430,11 @@
       ],
       "conditions": {
         "flaps": "25"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing charts",
@@ -1393,7 +1445,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speed",
@@ -1405,7 +1461,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "climb charts",
@@ -1416,7 +1476,11 @@
         "pa-28r-201 PDF p.79 (printed 4-12), 4.5i Climb Checklist",
         "pa-28r-201 PDF p.92 (printed 4-23), 4.25 Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to climb",
@@ -1428,7 +1492,11 @@
       ],
       "conditions": {
         "landing-gear": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "weight guides",
@@ -1439,7 +1507,12 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weight guides",
@@ -1450,7 +1523,12 @@
       ],
       "conditions": {
         "flaps": "25"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weight guides",
@@ -1461,7 +1539,12 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "low end of the climb curves",
@@ -1470,7 +1553,11 @@
       ],
       "conditions": {
         "landing-gear": "up"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "takeoff speed ranges",
@@ -1478,7 +1565,11 @@
         "pa-28r-201 PDF p.78 (printed 4-11), 4.5h Takeoff Checklist",
         "pa-28r-201 PDF p.91 (printed 4-22), 4.23 Takeoff"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "Section 4 speeds",
@@ -1491,7 +1582,13 @@
         "pa-28r-201 PDF p.79 (printed 4-12), 4.5k Approach and Landing Checklist",
         "pa-28r-201 PDF p.94 (printed 4-25), 4.29 Approach and Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "power settings",
@@ -1501,7 +1598,12 @@
         "pa-28r-201 PDF p.92 (printed 4-23), 4.27 Cruising",
         "pa-28r-201 PDF p.106 (printed 5-7), 5.5(e) Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "true airspeed charts",
@@ -1514,7 +1616,11 @@
         "pa-28r-201 PDF p.131 (printed 5-26b), Figure 5-27b",
         "pa-28r-201 PDF p.132 (printed 5-26c), Figure 5-27c"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise fuel flow",
@@ -1535,7 +1641,11 @@
         "pa-28r-201 PDF p.140 (printed 5-29b), Figure 5-33b",
         "pa-28r-201 PDF p.141 (printed 5-29c), Figure 5-33c"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "engine power",
@@ -1550,7 +1660,11 @@
         "pa-28r-201 PDF p.131 (printed 5-26b), Figure 5-27b",
         "pa-28r-201 PDF p.132 (printed 5-26c), Figure 5-27c"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1565,14 +1679,22 @@
         "pa-28r-201 PDF p.141 (printed 5-29c), Figure 5-33c",
         "pa-28r-201 PDF p.100 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise with the gear down",
       "sources": [
         "pa-28r-201 PDF p.93 (printed 4-24), 4.27 Cruising"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "descent",
@@ -1581,7 +1703,11 @@
         "pa-28r-201 PDF p.104 (printed 5-5), 5.5(d) Descent",
         "pa-28r-201 PDF p.105 (printed 5-6), 5.5(d) Descent"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide",
@@ -1590,7 +1716,11 @@
         "pa-28r-201 PDF p.45 (printed 3-2)",
         "pa-28r-201 PDF p.56 (printed 3-13), 3.13 Engine Power Loss in Flight and 3.15 Power Off Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "Gomolzig muffler appendix",
@@ -1598,7 +1728,8 @@
         "pa-28r-201 PDF p.448, Gomolzig appendix, Blatt 6 von 7",
         "mt-propeller PDF p.443 (printed cover)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "supplements without performance data",
@@ -1625,7 +1756,8 @@
         "pa-28r-201 PDF p.449, FLARM AFMS, title page",
         "pa-28r-201 PDF p.456, FLARM AFMS, Page 8 of 9"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "UK special supplement",
@@ -1639,35 +1771,47 @@
         "uk-supplement PDF p.247 (printed 5 of 6)",
         "uk-supplement PDF p.248 (printed 6 of 6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "wind correction grids",
       "sources": [
         "uk-supplement PDF p.244 (printed 2 of 6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "public transport",
       "sources": [
         "uk-supplement PDF p.243 (printed 1 of 6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "climatic conditions",
       "sources": [
         "uk-supplement PDF p.245 (printed 3 of 6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "grass field factors",
       "sources": [
         "uk-supplement PDF p.244 (printed 2 of 6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "MT-Propeller supplement",
@@ -1678,7 +1822,8 @@
         "mt-propeller PDF p.446 (printed 3 of 4)",
         "mt-propeller PDF p.447 (printed 4 of 4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "climb with the MT-Propeller",
@@ -1690,7 +1835,11 @@
         "pa-28r-201 PDF p.121 (printed 5-20), Figure 5-19",
         "pa-28r-201 PDF p.122 (printed 5-21), Figure 5-21"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise with the MT-Propeller",
@@ -1698,7 +1847,11 @@
         "mt-propeller PDF p.446 (printed 3 of 4)",
         "mt-propeller PDF p.447 (printed 4 of 4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "serial effectivity",
@@ -1709,14 +1862,20 @@
         "pa-28rt-201 PDF p.6 (printed vi-b), Log of Revisions, Rev. 5 - 761 690 (PR960906)",
         "pa-28rt-201 PDF p.39 (printed 2-3), 2.7 Power Plant Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "conditions not on the charts",
       "sources": [
         "pa-28rt-201 PDF p.99 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "full power",
@@ -1725,7 +1884,11 @@
         "pa-28rt-201 PDF p.113 (printed 5-15), Figure 5-9",
         "pa-28rt-201 PDF p.114 (printed 5-16), Figure 5-11"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -1738,7 +1901,12 @@
         "pa-28rt-201 PDF p.90 (printed 4-20), 4.23 Takeoff",
         "pa-28rt-201 PDF p.93 (printed 4-23), 4.29 Approach and Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -1750,7 +1918,13 @@
         "pa-28rt-201 PDF p.238 (printed 9-4), Supplement 1 Section 5 Performance",
         "pa-28rt-201 PDF p.239 (printed 9-5), Supplement 1 Section 5 Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "propellers",
@@ -1761,7 +1935,8 @@
         "pa-28rt-201 PDF p.128 (printed 5-30), Figure 5-35",
         "pa-28rt-201 PDF p.129 (printed 5-31), Figure 5-37"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "maximum weight",
@@ -1773,7 +1948,8 @@
         "pa-28rt-201 PDF p.128 (printed 5-30), Figure 5-35",
         "pa-28rt-201 PDF p.129 (printed 5-31), Figure 5-37"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "lighter weights",
@@ -1792,14 +1968,19 @@
         "pa-28rt-201 PDF p.90 (printed 4-20), 4.25 Climb",
         "pa-28rt-201 PDF p.101 (printed 5-3), 5.5(a) Aircraft Loading"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise range",
       "sources": [
         "pa-28rt-201 PDF p.118 (printed 5-21) to p.127 (printed 5-29), Figures 5-19 to 5-33"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise speed, endurance and power",
@@ -1810,7 +1991,11 @@
         "pa-28rt-201 PDF p.238 (printed 9-4), Supplement 1 Section 5 Performance",
         "pa-28rt-201 PDF p.239 (printed 9-5), Supplement 1 Section 5 Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "descent and glide",
@@ -1819,21 +2004,31 @@
         "pa-28rt-201 PDF p.60 (printed 3-10)",
         "pa-28rt-201 PDF p.61 (printed 3-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "crosswind",
       "sources": [
         "pa-28rt-201 PDF p.72 (printed 4-2), 4.3 Airspeeds for Safe Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "flap and gear speeds",
       "sources": [
         "pa-28rt-201 PDF p.38 (printed 2-2), 2.3 Airspeed Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "flight planning example",
@@ -1843,7 +2038,12 @@
         "pa-28rt-201 PDF p.113 (printed 5-15), Figure 5-9",
         "pa-28rt-201 PDF p.128 (printed 5-30), Figure 5-35"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "0\u00b0 flap takeoff charts",
@@ -1853,7 +2053,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "weight guides",
@@ -1863,7 +2067,12 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weight guides",
@@ -1873,7 +2082,12 @@
       ],
       "conditions": {
         "flaps": "25"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "25\u00b0 flap takeoff charts",
@@ -1883,7 +2097,11 @@
       ],
       "conditions": {
         "flaps": "25"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing charts",
@@ -1894,7 +2112,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "weight guides",
@@ -1904,7 +2126,12 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "climb charts",
@@ -1916,7 +2143,11 @@
         "pa-28rt-201 PDF p.79 (printed 4-9), Climb checklist",
         "pa-28rt-201 PDF p.90 (printed 4-20), 4.25 Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to climb",
@@ -1929,7 +2160,11 @@
       ],
       "conditions": {
         "landing-gear": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "approach speed",
@@ -1941,7 +2176,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 speeds",
@@ -1955,7 +2194,13 @@
         "pa-28rt-201 PDF p.90 (printed 4-20), 4.23 Takeoff",
         "pa-28rt-201 PDF p.90 (printed 4-20), 4.25 Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff speed ranges",
@@ -1965,7 +2210,11 @@
         "pa-28rt-201 PDF p.89 (printed 4-19), 4.23 Takeoff",
         "pa-28rt-201 PDF p.90 (printed 4-20), 4.23 Takeoff"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "serial effectivity",
@@ -1975,7 +2224,8 @@
         "arrow-iii PDF p.3 (printed iii)",
         "arrow-iii PDF p.4 to p.7 (printed iv to iv-c), Log of Revisions"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "full power",
@@ -1986,7 +2236,11 @@
         "arrow-iii PDF p.74 (printed 5-15), Figure 5-9",
         "arrow-iii PDF p.75 (printed 5-16), Figure 5-11"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -2000,7 +2254,12 @@
         "arrow-iii PDF p.74 (printed 5-15), Figure 5-9",
         "arrow-iii PDF p.75 (printed 5-16), Figure 5-11"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -2012,7 +2271,13 @@
         "arrow-iii PDF p.148 (printed 9-4), Supplement 1 Section 5 Performance",
         "arrow-iii PDF p.149 (printed 9-5), Supplement 1 Section 5 Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "propellers",
@@ -2025,7 +2290,8 @@
         "arrow-iii PDF p.76 (printed 5-17), Figure 5-13",
         "arrow-iii PDF p.77 (printed 5-18), Figure 5-15"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "maximum weight",
@@ -2037,7 +2303,8 @@
         "arrow-iii PDF p.74 (printed 5-15), Figure 5-9",
         "arrow-iii PDF p.75 (printed 5-16), Figure 5-11"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "lighter weights",
@@ -2052,7 +2319,8 @@
         "arrow-iii PDF p.48 (printed 4-1), 4.3 Airspeeds for Safe Operations",
         "arrow-iii PDF p.59 (printed 4-13), 4.25 Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "weight guides",
@@ -2062,7 +2330,12 @@
       ],
       "conditions": {
         "flaps": "25"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weight guides",
@@ -2072,7 +2345,12 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff charts",
@@ -2082,7 +2360,11 @@
         "arrow-iii PDF p.74 (printed 5-15), Figure 5-9",
         "arrow-iii PDF p.75 (printed 5-16), Figure 5-11"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "climb charts",
@@ -2092,7 +2374,11 @@
         "arrow-iii PDF p.78 (printed 5-19), Figure 5-17",
         "arrow-iii PDF p.66 (printed 5-4), 5.5(b) Takeoff and Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise",
@@ -2102,7 +2388,11 @@
         "arrow-iii PDF p.79 (printed 5-21), Figure 5-19",
         "arrow-iii PDF p.60 (printed 4-14), 4.27 Cruising"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "descent and glide",
@@ -2112,14 +2402,23 @@
         "arrow-iii PDF p.41 (printed 3-9), 3.13 Power Off Landing",
         "arrow-iii PDF p.39 (printed 3-7), 3.9 Engine Power Loss During Takeoff"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "crosswind",
       "sources": [
         "arrow-iii PDF p.48 (printed 4-1), 4.3 Airspeeds for Safe Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 speeds",
@@ -2131,7 +2430,13 @@
         "arrow-iii PDF p.59 (printed 4-13), 4.25 Climb",
         "arrow-iii PDF p.61 (printed 4-15), 4.29 Approach and Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff speed ranges",
@@ -2139,7 +2444,11 @@
         "arrow-iii PDF p.51 (printed 4-5), Takeoff checklist",
         "arrow-iii PDF p.59 (printed 4-13), 4.23 Takeoff"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     }
   ],
   "limits": [
@@ -2561,6 +2870,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "time",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2577,6 +2888,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "propeller-rpm",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2593,6 +2906,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "propeller-rpm",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3061,6 +3376,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "unread",
       "conditions": {},
       "identities": [
         "landing/distance-over-obstacle",
@@ -3552,6 +3868,23 @@
         "air-conditioner": "on"
       },
       "identities": [
+        "climb/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "pa-28r-201 PDF p.91 (printed 4-22), 4.21 Before Takeoff",
+        "pa-28r-201 PDF p.207 (printed 7-27), 7.35 Air Conditioning",
+        "pa-28r-201 PDF p.208 (printed 7-28), 7.35 Air Conditioning"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "air-conditioner": "on"
+      },
+      "identities": [
         "cruise/*"
       ],
       "reason": "This package gives no figure for this selection.",
@@ -3675,10 +4008,7 @@
       "identities": [
         "takeoff/*",
         "landing/*",
-        "climb/*",
         "descent/*",
-        "best-angle-climb-speed",
-        "normal-climb-speed",
         "final-approach-speed"
       ],
       "reason": "This package gives no figure for this selection.",
@@ -4321,6 +4651,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {},
       "identities": [
         "landing/ground-roll",
@@ -5086,12 +5417,14 @@
         "dry-grass": {
           "label": "short dry grass fields with firm subsoil",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         },
         "wet-grass": {
           "label": "short wet grass fields with firm subsoil",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": true
         },
         "soft-or-grass": {
           "label": "Soft or grass runway surface",
@@ -6810,7 +7143,8 @@
         ],
         "tolerance": 1.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "pa-28r-201/landing-distance/altitude.csv": {
       "identity": "landing-distance-altitude",
@@ -9053,12 +9387,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -9192,12 +9528,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -9658,7 +9996,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9750,7 +10089,8 @@
         "percent-power": 1,
         "engine-rpm": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "pa-28r-201/cruise/45 min reserve/best economy/range.csv": {
       "identity": "cruise/range",
@@ -9802,7 +10142,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9894,7 +10235,8 @@
         "percent-power": 1,
         "engine-rpm": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "pa-28r-201/cruise/no reserve/best power/range.csv": {
       "identity": "cruise/range",
@@ -9946,7 +10288,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -10028,7 +10371,8 @@
         "percent-power": 1,
         "engine-rpm": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "pa-28r-201/cruise/no reserve/best economy/range.csv": {
       "identity": "cruise/range",
@@ -10080,7 +10424,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -10162,7 +10507,8 @@
         "percent-power": 1,
         "engine-rpm": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "pa-28r-201/cruise/45 min reserve/best power/endurance.csv": {
       "identity": "cruise/endurance",
@@ -10214,7 +10560,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "climb",
@@ -10348,7 +10695,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "climb",
@@ -10482,7 +10830,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "climb",
@@ -10606,7 +10955,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "climb",
@@ -11034,7 +11384,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "pa-28r-201/glide-time/altitude.csv": {
       "identity": "glide-time-altitude",
@@ -11112,17 +11463,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -11132,7 +11486,8 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "low-rpm"
         }
       ],
       "checks": [
@@ -11244,17 +11599,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -11264,7 +11622,8 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "low-rpm"
         },
         {
           "name": "wind",
@@ -11303,7 +11662,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "pa-28r-201/descent/airspeed.csv": {
       "identity": "descent/speed-descent",
@@ -11419,12 +11779,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -11434,7 +11796,8 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "low-rpm"
         }
       ],
       "checks": [
@@ -13439,7 +13802,8 @@
         "printed_pages": [],
         "tolerance": 1.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "pa-28rt-201/takeoff-speeds-flaps-up/liftoff.csv": {
       "identity": "takeoff/speed-liftoff",
@@ -14591,12 +14955,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -14718,12 +15084,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -14824,12 +15192,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -14950,12 +15320,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -15011,12 +15383,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "usable-fuel",
@@ -15115,12 +15489,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "usable-fuel",
@@ -15509,7 +15885,8 @@
         "printed_pages": [],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "pa-28rt-201/arrow-iv-glide-time/altitude.csv": {
       "identity": "arrow-iv-glide-time-altitude",
@@ -15585,17 +15962,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -15605,7 +15985,8 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "low-rpm"
         }
       ],
       "checks": [
@@ -15713,17 +16094,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -15733,7 +16117,8 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "low-rpm"
         },
         {
           "name": "wind",
@@ -15785,7 +16170,8 @@
         "printed_pages": [],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "pa-28rt-201/cruise/manifold pressure.csv": {
       "identity": "cruise/manifold-pressure",
@@ -16149,12 +16535,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -16590,7 +16978,8 @@
         "percent-power": 1,
         "altitude": -1,
         "isa-deviation": -1
-      }
+      },
+      "still_air": true
     },
     "pa-28rt-201/cruise/no reserve/best power/range for temperature.csv": {
       "identity": "cruise/range",
@@ -16633,12 +17022,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -17064,7 +17455,8 @@
         "percent-power": 1,
         "altitude": -1,
         "isa-deviation": -1
-      }
+      },
+      "still_air": true
     },
     "pa-28rt-201/cruise/45 min reserve/best economy/range for temperature.csv": {
       "identity": "cruise/range",
@@ -17107,12 +17499,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -17548,7 +17942,8 @@
         "percent-power": 1,
         "altitude": -1,
         "isa-deviation": -1
-      }
+      },
+      "still_air": true
     },
     "pa-28rt-201/cruise/no reserve/best economy/range for temperature.csv": {
       "identity": "cruise/range",
@@ -17591,12 +17986,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -18022,7 +18419,8 @@
         "percent-power": 1,
         "altitude": -1,
         "isa-deviation": -1
-      }
+      },
+      "still_air": true
     },
     "pa-28rt-201/cruise/best power/fuel flow.csv": {
       "identity": "cruise/fuel-flow",
@@ -18250,12 +18648,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -19764,7 +20164,8 @@
         ],
         "tolerance": 1.25,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "arrow-iii/takeoff-speeds-flaps-up/liftoff.csv": {
       "identity": "takeoff/speed-liftoff",
@@ -20861,12 +21262,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -20991,12 +21394,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -21101,12 +21506,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -21231,12 +21638,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -21340,12 +21749,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -21418,7 +21829,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "arrow-iii/arrow-iii-range-best-power-none/altitude.csv": {
       "identity": "arrow-iii-range-best-power-none-altitude",
@@ -21503,12 +21915,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -21571,7 +21985,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "arrow-iii/arrow-iii-range-best-economy-45-min/altitude.csv": {
       "identity": "arrow-iii-range-best-economy-45-min-altitude",
@@ -21656,12 +22071,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -21734,7 +22151,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "arrow-iii/arrow-iii-range-best-economy-none/altitude.csv": {
       "identity": "arrow-iii-range-best-economy-none-altitude",
@@ -21819,12 +22237,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -21887,7 +22307,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "arrow-iii/arrow-iii-endurance-best-economy-45-min/altitude.csv": {
       "identity": "arrow-iii-endurance-best-economy-45-min-altitude",
@@ -21972,12 +22393,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "usable-fuel",
@@ -22125,12 +22548,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "usable-fuel",
@@ -22539,7 +22964,8 @@
         ],
         "tolerance": 1.25,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "arrow-iii/arrow-iii-glide-time/altitude.csv": {
       "identity": "arrow-iii-glide-time-altitude",
@@ -22617,17 +23043,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -22637,7 +23066,8 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "low-rpm"
         }
       ],
       "checks": [
@@ -22749,17 +23179,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -22769,7 +23202,8 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "low-rpm"
         },
         {
           "name": "wind",
@@ -22808,7 +23242,8 @@
         ],
         "tolerance": 0.625,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "arrow-iii/cruise/manifold pressure.csv": {
       "identity": "cruise/manifold-pressure",
@@ -23376,12 +23811,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -23465,7 +23902,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -24266,7 +24704,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -25068,7 +25507,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -26118,7 +26558,8 @@
       "documents": [
         "pa-28r-201"
       ],
-      "label": "ISA deviation +0.16 inHg per 5.5\u00b0C"
+      "label": "ISA deviation +0.16 inHg per 5.5\u00b0C",
+      "conservative": null
     },
     {
       "name": "pa-28r-201-range-best-power-2500-rpm-warmer",
@@ -26181,7 +26622,8 @@
       "documents": [
         "pa-28r-201"
       ],
-      "label": "ISA deviation +1.5 NM per 10\u00b0C"
+      "label": "ISA deviation +1.5 NM per 10\u00b0C",
+      "conservative": -1
     },
     {
       "name": "pa-28r-201-range-best-power-2500-rpm-colder",
@@ -26239,7 +26681,8 @@
       "documents": [
         "pa-28r-201"
       ],
-      "label": "ISA deviation +1.5 NM per 10\u00b0C"
+      "label": "ISA deviation +1.5 NM per 10\u00b0C",
+      "conservative": -1
     },
     {
       "name": "pa-28r-201-range-best-power-2200-rpm-warmer",
@@ -26302,7 +26745,8 @@
       "documents": [
         "pa-28r-201"
       ],
-      "label": "ISA deviation +2 NM per 10\u00b0C"
+      "label": "ISA deviation +2 NM per 10\u00b0C",
+      "conservative": -1
     },
     {
       "name": "pa-28r-201-range-best-power-2200-rpm-colder",
@@ -26360,7 +26804,8 @@
       "documents": [
         "pa-28r-201"
       ],
-      "label": "ISA deviation +2 NM per 10\u00b0C"
+      "label": "ISA deviation +2 NM per 10\u00b0C",
+      "conservative": -1
     },
     {
       "name": "pa-28r-201-range-best-economy-warmer",
@@ -26408,7 +26853,8 @@
       "documents": [
         "pa-28r-201"
       ],
-      "label": "ISA deviation +6 NM per 10\u00b0C"
+      "label": "ISA deviation +6 NM per 10\u00b0C",
+      "conservative": -1
     },
     {
       "name": "pa-28r-201-range-best-economy-colder",
@@ -26456,7 +26902,8 @@
       "documents": [
         "pa-28r-201"
       ],
-      "label": "ISA deviation +8 NM per 10\u00b0C"
+      "label": "ISA deviation +8 NM per 10\u00b0C",
+      "conservative": -1
     },
     {
       "name": "pa-28r-201-true-airspeed-gear-down",
@@ -26528,7 +26975,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -26538,7 +27000,8 @@
       "documents": [
         "pa-28rt-201"
       ],
-      "label": "ISA deviation +0.16 inHg per 5.556\u00b0C"
+      "label": "ISA deviation +0.16 inHg per 5.556\u00b0C",
+      "conservative": null
     },
     {
       "name": "pa-28rt-201-true-airspeed-gear-down",
@@ -26659,7 +27122,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -26669,7 +27147,8 @@
       "documents": [
         "arrow-iii"
       ],
-      "label": "ISA deviation +0.16 inHg per 5.556\u00b0C"
+      "label": "ISA deviation +0.16 inHg per 5.556\u00b0C",
+      "conservative": null
     },
     {
       "name": "arrow-iii-doubtful-glide-distance",

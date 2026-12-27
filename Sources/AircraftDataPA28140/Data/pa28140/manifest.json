@@ -185,7 +185,8 @@
         "cherokee-cruiser PDF p.41 (printed 3-i)",
         "cherokee-cruiser PDF p.53 (printed 3-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "general specifications",
@@ -197,7 +198,12 @@
         "cherokee-cruiser PDF p.115 (printed 9-3)",
         "cherokee-cruiser PDF p.123 (printed 9-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff",
@@ -205,7 +211,11 @@
         "cherokee-cruiser PDF p.114 (printed 9-2)",
         "cherokee-cruiser PDF p.13 (printed 1-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -214,7 +224,11 @@
         "cherokee-cruiser PDF p.100 (printed 7-4)",
         "cherokee-cruiser PDF p.109 (printed 8-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "climb",
@@ -226,7 +240,11 @@
         "cherokee-cruiser PDF p.106 (printed 7-10)",
         "cherokee-cruiser PDF p.53 (printed 3-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -237,7 +255,11 @@
         "cherokee-cruiser PDF p.13 (printed 1-1)",
         "cherokee-cruiser PDF p.103 (printed 7-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "ceilings",
@@ -245,7 +267,12 @@
         "cherokee-cruiser PDF p.13 (printed 1-1)",
         "cherokee-cruiser PDF p.115 (printed 9-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "density altitude",
@@ -253,7 +280,8 @@
         "cherokee-cruiser PDF p.113 (printed 9-1)",
         "cherokee-cruiser PDF p.13 (printed 1-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "extrapolation",
@@ -261,7 +289,12 @@
         "cherokee-cruiser PDF p.111 (printed 9-i)",
         "cherokee-cruiser PDF p.114 (printed 9-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weight",
@@ -273,7 +306,8 @@
         "cherokee-cruiser PDF p.115 (printed 9-3)",
         "cherokee-cruiser PDF p.123 (printed 9-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "lighter weights",
@@ -284,7 +318,8 @@
         "cherokee-cruiser PDF p.123 (printed 9-11)",
         "cherokee-cruiser PDF p.85"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "Flite Liner",
@@ -293,7 +328,8 @@
         "cherokee-cruiser PDF p.2 (printed ii)",
         "cherokee-cruiser PDF p.4 to p.7, Pilot's Operating Manual Log of Revisions"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "engine and propeller",
@@ -301,7 +337,8 @@
         "cherokee-cruiser PDF p.45 (printed 3-1)",
         "cherokee-cruiser PDF p.14 (printed 1-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "AutoFlite and AutoControl",
@@ -310,7 +347,12 @@
         "cherokee-cruiser PDF p.61 (printed 3-19)",
         "cherokee-cruiser PDF p.64 (printed 3-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "mixture",
@@ -318,7 +360,11 @@
         "cherokee-cruiser PDF p.100 (printed 7-4)",
         "cherokee-cruiser PDF p.114 (printed 9-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "airspeeds",
@@ -330,7 +376,8 @@
         "cherokee-cruiser PDF p.114 (printed 9-2)",
         "cherokee-cruiser PDF p.123 (printed 9-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "landing chart",
@@ -343,7 +390,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speed",
@@ -355,7 +406,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "go-around",
@@ -365,7 +420,11 @@
         "cherokee-cruiser PDF p.102 (printed 7-6)",
         "cherokee-cruiser PDF p.115 (printed 9-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "wind",
@@ -373,7 +432,12 @@
         "cherokee-cruiser PDF p.114 (printed 9-2)",
         "cherokee-cruiser PDF p.123 (printed 9-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -385,7 +449,12 @@
         "cherokee-cruiser PDF p.123 (printed 9-11)",
         "cherokee-cruiser PDF p.102 (printed 7-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -400,7 +469,13 @@
         "cherokee-cruiser PDF p.105 (printed 7-9)",
         "cherokee-cruiser PDF p.106 (printed 7-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise speeds",
@@ -409,7 +484,11 @@
         "cherokee-cruiser PDF p.13 (printed 1-1)",
         "cherokee-cruiser PDF p.101 (printed 7-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise power",
@@ -418,7 +497,11 @@
         "cherokee-cruiser PDF p.116 (printed 9-4)",
         "cherokee-cruiser PDF p.13 (printed 1-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise fuel flow",
@@ -428,7 +511,11 @@
         "cherokee-cruiser PDF p.14 (printed 1-2)",
         "cherokee-cruiser PDF p.13 (printed 1-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range",
@@ -437,7 +524,11 @@
         "cherokee-cruiser PDF p.119 (printed 9-7)",
         "cherokee-cruiser PDF p.13 (printed 1-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
@@ -446,7 +537,11 @@
         "cherokee-cruiser PDF p.68 (printed 4-2)",
         "cherokee-cruiser PDF p.103 (printed 7-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "air conditioner in cruise",
@@ -456,7 +551,11 @@
       ],
       "conditions": {
         "air-conditioner": "on"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     }
   ],
   "limits": [
@@ -609,6 +708,8 @@
         "cherokee-cruiser PDF p.109 (printed 8-1)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1291,7 +1392,10 @@
         "climb/service-ceiling",
         "climb/absolute-ceiling",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-rate-climb-speed",
+        "best-angle-climb-speed",
+        "normal-climb-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -1311,7 +1415,10 @@
         "climb/service-ceiling",
         "climb/absolute-ceiling",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-rate-climb-speed",
+        "best-angle-climb-speed",
+        "normal-climb-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -1361,11 +1468,7 @@
       },
       "identities": [
         "takeoff/*",
-        "landing/*",
-        "climb/*",
-        "best-rate-climb-speed",
-        "best-angle-climb-speed",
-        "normal-climb-speed"
+        "landing/*"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -1554,7 +1657,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     },
@@ -2599,9 +2703,7 @@
         }
       ],
       "figure": "Climb Performance",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [
         {
           "variable": "weight",
@@ -3244,7 +3346,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "cherokee-cruiser/cruise/36 gallons/45 min reserve/range.csv": {
       "identity": "cruise/range",
@@ -3321,7 +3424,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "cherokee-cruiser/cruise/50 gallons/no reserve/range.csv": {
       "identity": "cruise/range",
@@ -3505,7 +3609,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "cherokee-cruiser/cruise/50 gallons/45 min reserve/range.csv": {
       "identity": "cruise/range",
@@ -3582,7 +3687,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "cherokee-cruiser/descent/glide distance.csv": {
       "identity": "descent/glide-distance",
@@ -3618,7 +3724,8 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
@@ -3633,7 +3740,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "airspeed",
@@ -3678,7 +3786,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "cherokee-cruiser/cruise/best power/altitude capability.csv": {
       "identity": "cruise/altitude-capability",
@@ -3828,7 +3937,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "cherokee-cruiser/cruise/best economy/true airspeed.csv": {
       "identity": "cruise/true-airspeed",
@@ -3953,9 +4063,7 @@
       "unit": "ft",
       "inputs": [],
       "figure": "Section 1, Performance",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [],
       "produces": "climb/service-ceiling",
       "obstacle": null,
@@ -3995,9 +4103,7 @@
       "unit": "ft",
       "inputs": [],
       "figure": "Section 1, Performance",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [],
       "produces": "climb/absolute-ceiling",
       "obstacle": null,
@@ -4398,7 +4504,22 @@
         "air-conditioner": "on",
         "cruise-power": "as-set"
       },
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "percent-power",
+              "operator": "<",
+              "value": -50
+            },
+            {
+              "variable": "percent-power",
+              "operator": ">",
+              "value": -50
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -4409,7 +4530,8 @@
       "documents": [
         "cherokee-cruiser"
       ],
-      "label": "Percent power from \u221250% \u22121 mph-tas per 25%"
+      "label": "Percent power from \u221250% \u22121 mph-tas per 25%",
+      "conservative": 1
     },
     {
       "name": "cherokee-cruiser-engine-rpm-air-conditioner",

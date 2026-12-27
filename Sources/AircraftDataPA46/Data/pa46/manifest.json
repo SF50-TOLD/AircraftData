@@ -163,7 +163,8 @@
         33,
         34,
         35,
-        36
+        36,
+        37
       ],
       "limits": [
         0,
@@ -215,7 +216,8 @@
         "malibu PDF p.5 (printed iii)",
         "malibu PDF p.16 (printed vi-h), Log of Revisions, Rev. 14 (PR021014)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "serial effectivity",
@@ -226,7 +228,8 @@
         "malibu PDF p.7 (printed v), Log of Revisions",
         "malibu PDF p.12 (printed vi-d), Log of Revisions, Rev. 8 (PR900427)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "maximum weight as limited by performance",
@@ -234,7 +237,12 @@
         "malibu PDF p.38 (printed 2-4), 2.13 Weight Limits",
         "malibu PDF p.127 (printed 5-9), 5.7 Performance Graphs, List of Figures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -253,14 +261,20 @@
         "malibu PDF p.148 (printed 5-30), Figure 5-35",
         "malibu PDF p.161 (printed 6-11), Figure 6-9 Sample Loading Problem (Normal Category)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "conditions not on the charts",
       "sources": [
         "malibu PDF p.119 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "extrapolation",
@@ -271,14 +285,20 @@
         "malibu PDF p.147 (printed 5-29), Figure 5-33",
         "malibu PDF p.148 (printed 5-30), Figure 5-35"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard atmosphere",
       "sources": [
         "malibu PDF p.29 (printed 1-9), 1.21 Meteorological Terminology"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "wind",
@@ -290,7 +310,12 @@
         "malibu PDF p.147 (printed 5-29), Figure 5-33",
         "malibu PDF p.148 (printed 5-30), Figure 5-35"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -300,7 +325,13 @@
         "malibu PDF p.292 (printed 9-76), Supplement No. 6 Section 2 - Limitations",
         "malibu PDF p.293 (printed 9-77), Supplement No. 6 Section 5 - Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -315,7 +346,12 @@
         "malibu PDF p.93 (printed 4-14a), landing checklist, Short Field Technique",
         "malibu PDF p.110 (printed 4-30), 4.31 Approach and Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff ground roll charts",
@@ -327,7 +363,11 @@
         "malibu PDF p.104 (printed 4-24), 4.23 Takeoff, Normal Technique",
         "malibu PDF p.105 (printed 4-25), 4.23 Takeoff, Short Field Technique"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff distance charts",
@@ -337,7 +377,11 @@
         "malibu PDF p.122 (printed 5-4), 5.5(b) Takeoff and Landing",
         "malibu PDF p.121 (printed 5-3), 5.5(a)(5) Takeoff weight"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "obstacle clearance speed",
@@ -350,7 +394,11 @@
         "malibu PDF p.105 (printed 4-25), 4.23 Takeoff, Short Field Technique",
         "malibu PDF p.106 (printed 4-26), 4.25 Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing charts",
@@ -362,7 +410,11 @@
         "malibu PDF p.292 (printed 9-76), Supplement No. 6 Section 2 - Limitations",
         "malibu PDF p.110 (printed 4-30), 4.31 Approach and Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speed",
@@ -372,7 +424,11 @@
         "malibu PDF p.93 (printed 4-14a), landing checklist, Short Field Technique",
         "malibu PDF p.110 (printed 4-30), 4.31 Approach and Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "pressurized landing",
@@ -380,7 +436,11 @@
         "malibu PDF p.42 (printed 2-8), 2.25 Operating Altitude Limitations and 2.27 Cabin Pressurization Limits",
         "malibu PDF p.46 (printed 2-12), 2.33 Placards"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "radar pod",
@@ -389,7 +449,12 @@
         "malibu PDF p.359 (printed 9-143), Supplement No. 16 Section 5 - Performance and Section 7 - Description and Operation",
         "malibu PDF p.283 (printed 9-67), Supplement No. 4 Minneapolis Honeywell (Sperry) WeatherScout Weather Radar System, Section 5 - Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "rate of climb chart",
@@ -399,7 +464,11 @@
         "malibu PDF p.138 (printed 5-20), Figure 5-19",
         "malibu PDF p.139 (printed 5-21), Figure 5-20"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -411,7 +480,11 @@
         "malibu PDF p.105 (printed 4-25), 4.23 Takeoff, Short Field Technique",
         "malibu PDF p.106 (printed 4-26), 4.25 Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "maximum continuous power time, distance and fuel to climb chart",
@@ -423,7 +496,11 @@
         "malibu PDF p.119 (printed 5-1), 5.3 Introduction - Performance and Flight Planning",
         "malibu PDF p.42 (printed 2-8), 2.25 Operating Altitude Limitations and 2.27 Cabin Pressurization Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise climb time, distance and fuel to climb chart",
@@ -433,7 +510,11 @@
         "malibu PDF p.123 (printed 5-5), 5.5(c) Climb",
         "malibu PDF p.42 (printed 2-8), 2.25 Operating Altitude Limitations and 2.27 Cabin Pressurization Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise climb speed",
@@ -442,7 +523,11 @@
         "malibu PDF p.91 (printed 4-13), Cruise Climb checklist",
         "malibu PDF p.106 (printed 4-26), 4.25 Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "best angle of climb speed",
@@ -454,7 +539,11 @@
         "malibu PDF p.106 (printed 4-26), 4.25 Climb",
         "malibu PDF p.24 (printed 1-4), 1.11 Maximum Weights"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb in icing conditions",
@@ -464,7 +553,11 @@
         "malibu PDF p.147 (printed 5-29), Figure 5-33",
         "malibu PDF p.148 (printed 5-30), Figure 5-35"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal landing technique approach speed",
@@ -475,7 +568,11 @@
         "malibu PDF p.93 (printed 4-14a), landing checklist, Short Field Technique",
         "malibu PDF p.147 (printed 5-29), Figure 5-33"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "balked landing climb chart",
@@ -485,7 +582,11 @@
         "malibu PDF p.24 (printed 1-4), 1.11 Maximum Weights",
         "malibu PDF p.38 (printed 2-4), 2.13 Weight Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing climb speed",
@@ -494,7 +595,11 @@
         "malibu PDF p.111 (printed 4-31), 4.33 Go-Around",
         "malibu PDF p.93 (printed 4-14a), GO-AROUND checklist"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "power setting table",
@@ -505,7 +610,11 @@
         "malibu PDF p.108 (printed 4-28), 4.27 Cruising",
         "malibu PDF p.91 (printed 4-13), Cruising checklist"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise with the T.I.T. indicator failed",
@@ -514,7 +623,11 @@
         "malibu PDF p.69 (printed 3-21), 3.26 Turbine Inlet Temperature (TIT) Indicator Failure",
         "malibu PDF p.108 (printed 4-28), 4.27 Cruising"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise speed",
@@ -525,7 +638,11 @@
         "malibu PDF p.125 (printed 5-7), 5.5(e) Cruise",
         "malibu PDF p.35 (printed 2-1), 2.3 Airspeed Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -536,7 +653,26 @@
         "malibu PDF p.140 (printed 5-22), Power Setting Table",
         "malibu PDF p.123 (printed 5-5), 5.5(b) NOTE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
+    },
+    {
+      "subject": "air colder than standard shortens the range and endurance",
+      "sources": [
+        "malibu PDF p.142 (printed 5-24), Figure 5-23",
+        "malibu PDF p.143 (printed 5-25), Figure 5-25",
+        "malibu PDF p.140 (printed 5-22), Power Setting Table"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/range",
+        "cruise/endurance"
+      ],
+      "unapplied": true
     },
     {
       "subject": "equipment and cruise",
@@ -545,7 +681,11 @@
         "malibu PDF p.320 (printed 9-104), Supplement No. 10 Section 5 - Performance",
         "malibu PDF p.359 (printed 9-143), Supplement No. 16 Section 5 - Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "landing gear down",
@@ -553,7 +693,11 @@
         "malibu PDF p.108 (printed 4-28), 4.27 Cruising",
         "malibu PDF p.109 (printed 4-29), 4.29 Descent"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "time, distance and fuel to descend",
@@ -562,7 +706,11 @@
         "malibu PDF p.124 (printed 5-6), 5.5(d) Descent",
         "malibu PDF p.109 (printed 4-29), 4.29 Descent"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide",
@@ -571,7 +719,11 @@
         "malibu PDF p.51 (printed 3-3), Power Off Landing checklist",
         "malibu PDF p.65 (printed 3-17), 3.13 Power Off Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency descent",
@@ -581,14 +733,22 @@
         "malibu PDF p.58 (printed 3-10), Emergency Descent checklist",
         "malibu PDF p.35 (printed 2-1), 2.3 Airspeed Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "fuel for start, taxi and takeoff",
       "sources": [
         "malibu PDF p.126 (printed 5-8), 5.5(g) Total Fuel Required"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     }
   ],
   "limits": [
@@ -665,6 +825,8 @@
       "conditions": {
         "landing-flaps": "10"
       },
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -683,6 +845,8 @@
       "conditions": {
         "flaps": "20"
       },
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -701,6 +865,8 @@
       "conditions": {
         "landing-flaps": "20"
       },
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -719,6 +885,8 @@
       "conditions": {
         "landing-flaps": "36"
       },
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1578,7 +1746,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     },
@@ -3549,7 +3718,8 @@
         ],
         "tolerance": 1.25,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "malibu/climb-profile-cruise-climb/altitude.csv": {
       "identity": "climb-profile-cruise-climb-altitude",
@@ -4020,7 +4190,8 @@
         ],
         "tolerance": 2.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "malibu/balked-landing-climb/altitude.csv": {
       "identity": "balked-landing-climb-altitude",
@@ -5296,7 +5467,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "lean-of-peak"
         }
       ],
       "checks": [
@@ -5386,7 +5558,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "lean-of-peak"
         }
       ],
       "checks": [
@@ -5461,7 +5634,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "lean-of-peak"
         }
       ],
       "checks": [],
@@ -5538,7 +5712,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "lean-of-peak"
         }
       ],
       "checks": [],
@@ -5589,7 +5764,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "lean-of-peak"
         }
       ],
       "checks": [
@@ -5724,17 +5900,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "lean-of-peak"
         },
         {
           "name": "reserve",
@@ -5744,7 +5923,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "holding"
         },
         {
           "name": "wind",
@@ -5785,7 +5965,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "malibu/cruise/endurance.csv": {
       "identity": "cruise/endurance",
@@ -5822,17 +6003,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "lean-of-peak"
         },
         {
           "name": "reserve",
@@ -5842,7 +6026,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "holding"
         }
       ],
       "checks": [
@@ -5973,12 +6158,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
@@ -6083,12 +6270,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
@@ -6193,12 +6382,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
@@ -6279,7 +6470,8 @@
         ],
         "tolerance": 1.25,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "malibu/glide/altitude.csv": {
       "identity": "glide-altitude",
@@ -6375,22 +6567,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "low-rpm"
         },
         {
           "name": "airspeed",
@@ -6456,22 +6652,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "low-rpm"
         },
         {
           "name": "airspeed",
@@ -6511,7 +6711,8 @@
         ],
         "tolerance": 1.25,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "malibu/descent/descent speed.csv": {
       "identity": "descent/speed-descent",
@@ -6537,12 +6738,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
@@ -6585,17 +6788,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "low-rpm"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -6648,22 +6854,26 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -6705,22 +6915,26 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -6767,22 +6981,26 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -6918,7 +7136,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -6926,7 +7159,8 @@
         "malibu PDF p.140 (printed 5-22), Power Setting Table"
       ],
       "documents": [],
-      "label": "ISA deviation \u22121 gal/h per 20\u00b0C"
+      "label": "ISA deviation \u22121 gal/h per 20\u00b0C",
+      "conservative": -1
     },
     {
       "name": "cruise-fuel-flow-indicator-failed",
@@ -6982,7 +7216,8 @@
         "malibu PDF p.140 (printed 5-22), Power Setting Table"
       ],
       "documents": [],
-      "label": "Weight from 3740 lb \u22120.8 ktas per 100 lb"
+      "label": "Weight from 3740 lb \u22120.8 ktas per 100 lb",
+      "conservative": 1
     },
     {
       "name": "cruise-true-airspeed-air-conditioner",

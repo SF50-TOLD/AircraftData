@@ -47,6 +47,9 @@ public import Foundation
 #if C350
   private import AircraftDataC350
 #endif
+#if C400
+  private import AircraftDataC400
+#endif
 #if C402
   private import AircraftDataC402
 #endif
@@ -149,6 +152,9 @@ public import Foundation
 #if SR22T
   private import AircraftDataSR22T
 #endif
+#if T240
+  private import AircraftDataT240
+#endif
 #if TBM700
   private import AircraftDataTBM700
 #endif
@@ -186,7 +192,7 @@ public enum AircraftData {
   /// `AircraftCatalog(bundles:)`.
   public static var bundles: [Bundle] {
     var bundles: [Bundle] = []
-    bundles.reserveCapacity(58)
+    bundles.reserveCapacity(60)
     #if AA1
       bundles.append(AA1Data.bundle)
     #endif
@@ -231,6 +237,9 @@ public enum AircraftData {
     #endif
     #if C350
       bundles.append(C350Data.bundle)
+    #endif
+    #if C400
+      bundles.append(C400Data.bundle)
     #endif
     #if C402
       bundles.append(C402Data.bundle)
@@ -333,6 +342,9 @@ public enum AircraftData {
     #endif
     #if SR22T
       bundles.append(SR22TData.bundle)
+    #endif
+    #if T240
+      bundles.append(T240Data.bundle)
     #endif
     #if TBM700
       bundles.append(TBM700Data.bundle)

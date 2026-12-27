@@ -132,7 +132,8 @@
         32,
         33,
         34,
-        35
+        35,
+        36
       ],
       "limits": [
         0,
@@ -183,7 +184,8 @@
         "im1980 PDF p.61 (printed 5-1/(5-2 blank))",
         "im1980 PDF p.66 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplements",
@@ -191,7 +193,8 @@
         "im1980 PDF p.135 (printed 7-37/(7-38 blank))",
         "im1980 PDF p.15 (printed 2-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "approval of Section 5",
@@ -204,7 +207,8 @@
         "im1980 PDF p.79 (printed 5-19(5-20 BLANK))",
         "im1980 PDF p.40 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "effectivity",
@@ -214,7 +218,8 @@
         "im1980 PDF p.15 (printed 2-3)",
         "im1980 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "reading the takeoff table",
@@ -223,7 +228,11 @@
         "im1980 PDF p.63 (printed 5-4)",
         "im1980 PDF p.71 (printed 5-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -233,14 +242,22 @@
         "im1980 PDF p.45 (printed 4-8)",
         "im1980 PDF p.51 (printed 4-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff technique",
       "sources": [
         "im1980 PDF p.71 (printed 5-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff wind and dry grass corrections",
@@ -248,7 +265,12 @@
         "im1980 PDF p.71 (printed 5-11)",
         "im1980 PDF p.63 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
@@ -257,7 +279,11 @@
         "im1980 PDF p.51 (printed 4-14)",
         "im1980 PDF p.71 (printed 5-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "maximum rate of climb",
@@ -267,7 +293,11 @@
         "im1980 PDF p.11 (printed 1-6)",
         "im1980 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -278,7 +308,11 @@
         "im1980 PDF p.65 (printed 5-6)",
         "im1980 PDF p.11 (printed 1-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -289,7 +323,11 @@
         "im1980 PDF p.52 (printed 4-15)",
         "im1980 PDF p.45 (printed 4-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "reading the landing table",
@@ -298,7 +336,11 @@
         "im1980 PDF p.66 (printed 5-7)",
         "im1980 PDF p.79 (printed 5-19(5-20 BLANK))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speed",
@@ -308,14 +350,22 @@
         "im1980 PDF p.46 (printed 4-9)",
         "im1980 PDF p.57 (printed 4-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing technique",
       "sources": [
         "im1980 PDF p.79 (printed 5-19(5-20 BLANK))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing wind, dry grass and flaps up corrections",
@@ -324,7 +374,11 @@
         "im1980 PDF p.66 (printed 5-7)",
         "im1980 PDF p.63 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing flaps",
@@ -332,7 +386,11 @@
         "im1980 PDF p.19 (printed 2-7)",
         "im1980 PDF p.79 (printed 5-19(5-20 BLANK))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "weight limits",
@@ -340,21 +398,36 @@
         "im1980 PDF p.17 (printed 2-5)",
         "im1980 PDF p.18 (printed 2-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff fuel",
       "sources": [
         "im1980 PDF p.19 (printed 2-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "speed fairings",
       "sources": [
         "im1980 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "cruise/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "performance specifications",
@@ -363,7 +436,12 @@
         "im1980 PDF p.71 (printed 5-11)",
         "im1980 PDF p.79 (printed 5-19(5-20 BLANK))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard temperature",
@@ -371,14 +449,16 @@
         "im1980 PDF p.11 (printed 1-6)",
         "im1980 PDF p.62 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "demonstrated operating temperature",
       "sources": [
         "im1980 PDF p.66 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "Section 4 speeds",
@@ -386,7 +466,13 @@
         "im1980 PDF p.40 (printed 4-3)",
         "im1980 PDF p.52 (printed 4-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "normal takeoff and climb speeds",
@@ -396,7 +482,12 @@
         "im1980 PDF p.52 (printed 4-15)",
         "im1980 PDF p.40 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "landing approach speeds",
@@ -405,7 +496,25 @@
         "im1980 PDF p.57 (printed 4-20)",
         "im1980 PDF p.40 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
+    },
+    {
+      "subject": "turbulent air calls for a higher approach speed",
+      "sources": [
+        "im1980 PDF p.57 (printed 4-20)"
+      ],
+      "conditions": {
+        "landing-flaps": "full"
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/speed-vref"
+      ],
+      "unapplied": true
     },
     {
       "subject": "balked landing",
@@ -416,7 +525,11 @@
         "im1980 PDF p.61 (printed 5-1/(5-2 blank))",
         "im1980 PDF p.17 (printed 2-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "crosswind",
@@ -424,7 +537,12 @@
         "im1980 PDF p.12 (printed 1-7)",
         "im1980 PDF p.40 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -432,7 +550,11 @@
         "im1980 PDF p.74 (printed 5-14)",
         "im1980 PDF p.64 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise performance table",
@@ -442,7 +564,11 @@
         "im1980 PDF p.75 (printed 5-15)",
         "im1980 PDF p.76 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "true airspeed at power",
@@ -451,14 +577,22 @@
         "im1980 PDF p.76 (printed 5-16)",
         "im1980 PDF p.53 (printed 4-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum speed",
       "sources": [
         "im1980 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -470,28 +604,44 @@
         "im1980 PDF p.78 (printed 5-18)",
         "im1980 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "best economy",
       "sources": [
         "im1980 PDF p.54 (printed 4-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
       "sources": [
         "im1980 PDF p.31 (printed 3-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "service ceiling",
       "sources": [
         "im1980 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     }
   ],
   "limits": [
@@ -1136,7 +1286,8 @@
         "dry-grass": {
           "label": "dry, grass runway",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         }
       }
     },
@@ -1240,7 +1391,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "dry-grass"
-          }
+          },
+          "wet": true
         }
       }
     },
@@ -2486,7 +2638,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "im1980/climb/best angle of climb speed.csv": {
       "identity": "best-angle-climb-speed",
@@ -3449,7 +3602,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -3559,7 +3713,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -3668,7 +3823,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -3768,7 +3924,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -3797,7 +3954,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "im1980/cruise/true airspeed at power.csv": {
       "identity": "cruise/true-airspeed-at-power",
@@ -3839,12 +3997,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -4083,7 +4243,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -4093,7 +4254,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4111,7 +4273,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "im1980/cruise/full throttle/range.csv": {
       "identity": "cruise/range",
@@ -4170,7 +4333,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -4180,7 +4344,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4197,7 +4362,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "im1980/cruise/endurance.csv": {
       "identity": "cruise/endurance",
@@ -4260,12 +4426,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4341,12 +4509,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4426,7 +4596,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -4436,7 +4607,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4454,7 +4626,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "im1980/cruise/long range tanks/full throttle/range.csv": {
       "identity": "cruise/range",
@@ -4513,7 +4686,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -4523,7 +4697,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4540,7 +4715,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "im1980/cruise/long range tanks/endurance.csv": {
       "identity": "cruise/endurance",
@@ -4603,12 +4779,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4684,12 +4862,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -4742,12 +4922,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -4769,7 +4951,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "im1980/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -4795,12 +4978,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -4847,7 +5032,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -4933,7 +5119,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -4972,7 +5164,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5011,7 +5209,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5050,7 +5254,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5137,7 +5347,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5177,7 +5393,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5217,7 +5439,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5257,7 +5485,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5413,7 +5647,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5450,7 +5690,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -5487,7 +5733,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",

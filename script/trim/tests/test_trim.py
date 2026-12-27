@@ -484,6 +484,7 @@ class WordingTests(unittest.TestCase):
             "reading accuracy": None,
             "supplements bound into this copy": None,
             "handwritten rows": None,
+            "turbulent air calls for a higher approach speed": "turbulent air calls for a higher approach speed",
         },
     }
 

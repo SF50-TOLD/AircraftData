@@ -153,8 +153,9 @@ extension ReportFigure {
 }
 
 /// Whether a computed number is the one worked out by hand.
-func isSame(_ value: Double?, _ expected: Double) -> Bool {
-  value?.isApproximatelyEqual(to: expected, relativeTolerance: 1e-6) ?? false
+func isSame(_ value: Double?, _ expected: Double?) -> Bool {
+  guard let value, let expected else { return value == expected }
+  return value.isApproximatelyEqual(to: expected, relativeTolerance: 1e-6)
 }
 
 /// The codes of the notes that warn.

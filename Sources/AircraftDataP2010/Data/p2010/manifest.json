@@ -1,6 +1,7 @@
 {
   "format": 3,
   "features": [
+    "gradient-unit",
     "undirected-inputs"
   ],
   "generator": "afm-extraction 3.0.0",
@@ -316,7 +317,8 @@
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     "afm+d02": {
@@ -404,7 +406,8 @@
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     "afm+d07": {
@@ -494,7 +497,8 @@
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     "afm+d08": {
@@ -583,7 +587,8 @@
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     "afm+d10": {
@@ -668,7 +673,8 @@
         10,
         11,
         12,
-        15
+        13,
+        16
       ],
       "variations": {
         "mixture": {
@@ -692,7 +698,11 @@
         "afm PDF p.46 (printed 3-4)",
         "afm PDF p.95 (printed 4-23)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "document status",
@@ -704,7 +714,8 @@
         "afm PDF p.7 (printed 0-7)",
         "afm PDF p.106 (printed 5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "engine and propeller",
@@ -714,7 +725,8 @@
         "afm PDF p.35 (printed 2-9)",
         "afm PDF p.187 (printed 9-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance data",
@@ -725,7 +737,8 @@
         "afm PDF p.110 (printed 5-12)",
         "afm PDF p.114 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff distance",
@@ -736,7 +749,11 @@
         "afm PDF p.108 (printed 5-10)",
         "afm PDF p.123 (printed 6-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing distance",
@@ -744,7 +761,11 @@
         "afm PDF p.21 (printed 1-11)",
         "afm PDF p.113 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speed",
@@ -752,7 +773,11 @@
         "afm PDF p.113 (printed 5-15)",
         "afm PDF p.79 (printed 4-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "units",
@@ -760,7 +785,8 @@
         "afm PDF p.107 (printed 5-9)",
         "afm PDF p.113 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "takeoff corrections",
@@ -769,14 +795,22 @@
         "afm PDF p.107 (printed 5-9)",
         "afm PDF p.108 (printed 5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing corrections",
       "sources": [
         "afm PDF p.113 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "factored and no-flaps takeoff distances",
@@ -784,7 +818,11 @@
         "afm PDF p.106 (printed 5-8)",
         "afm PDF p.69 (printed 3-27)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "factored and no-flaps landing distances",
@@ -795,7 +833,11 @@
         "afm PDF p.21 (printed 1-11)",
         "afm PDF p.79 (printed 4-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "climb performance",
@@ -805,7 +847,11 @@
         "afm PDF p.79 (printed 4-7)",
         "afm PDF p.92 (printed 4-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -813,7 +859,11 @@
         "afm PDF p.114 (printed 5-16)",
         "afm PDF p.96 (printed 4-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -829,21 +879,37 @@
         "afm PDF p.108 (printed 5-10)",
         "afm PDF p.9 (printed 0-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "runway surface",
       "sources": [
         "afm PDF p.38 (printed 2-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
       "sources": [
         "afm PDF p.105 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "mixture",
@@ -852,7 +918,11 @@
         "afm PDF p.92 (printed 4-20)",
         "afm PDF p.106 (printed 5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "limits",
@@ -862,7 +932,12 @@
         "afm PDF p.109 (printed 5-11)",
         "afm PDF p.110 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -874,7 +949,11 @@
         "d02 PDF p.67 (printed V2-7)",
         "d02 PDF p.85 (printed V4-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "D02 document",
@@ -884,7 +963,8 @@
         "d02 PDF p.68 (printed V2-9)",
         "d02 PDF p.99 (printed V5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "D02 pages",
@@ -897,7 +977,8 @@
         "d02 PDF p.90 (printed D02-14)",
         "d02 PDF p.112 (printed D02-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "engine and propeller",
@@ -906,7 +987,8 @@
         "d02 PDF p.63 (printed V1-6)",
         "d02 PDF p.68 (printed V2-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance data",
@@ -920,7 +1002,8 @@
         "d02 PDF p.103 (printed V5-12)",
         "d02 PDF p.109 (printed V5-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff distance",
@@ -929,7 +1012,11 @@
         "d02 PDF p.100 (printed V5-9)",
         "d02 PDF p.101 (printed V5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "units",
@@ -939,7 +1026,8 @@
         "d02 PDF p.101 (printed V5-10)",
         "d02 PDF p.108 (printed V5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "takeoff corrections",
@@ -948,7 +1036,11 @@
         "d02 PDF p.100 (printed V5-9)",
         "d02 PDF p.101 (printed V5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "factored and no-flaps takeoff distances",
@@ -956,14 +1048,22 @@
         "d02 PDF p.99 (printed V5-8)",
         "d02 PDF p.71 (printed D02-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing distance",
       "sources": [
         "d02 PDF p.108 (printed V5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speed",
@@ -971,14 +1071,22 @@
         "d02 PDF p.108 (printed V5-17)",
         "d02 PDF p.80 (printed V4-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
       "sources": [
         "d02 PDF p.108 (printed V5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "factored and no-flaps landing distances",
@@ -986,7 +1094,11 @@
         "d02 PDF p.108 (printed V5-17)",
         "d02 PDF p.71 (printed D02-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "climb performance",
@@ -995,7 +1107,11 @@
         "d02 PDF p.103 (printed V5-12)",
         "d02 PDF p.80 (printed V4-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -1003,7 +1119,11 @@
         "d02 PDF p.109 (printed V5-18)",
         "d02 PDF p.87 (printed V4-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -1019,14 +1139,25 @@
         "d02 PDF p.71 (printed D02-9)",
         "d02 PDF p.78 (printed D02-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
       "sources": [
         "d02 PDF p.98 (printed V5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "mixture",
@@ -1035,7 +1166,11 @@
         "d02 PDF p.83 (printed V4-20)",
         "d02 PDF p.99 (printed V5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "limits",
@@ -1043,7 +1178,12 @@
         "d02 PDF p.65 (printed D02-6)",
         "d02 PDF p.68 (printed V2-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -1055,7 +1195,11 @@
         "d07 PDF p.24 (printed APV2-7)",
         "d07 PDF p.50 (printed APV4-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "D07 document",
@@ -1065,7 +1209,8 @@
         "d07 PDF p.25 (printed APV2-9)",
         "d07 PDF p.76 (printed APV5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "D07 record of revisions",
@@ -1073,14 +1218,16 @@
         "[Tecnam P2010 AFM Supplements D01-D5 (part 2)] PDF p.199 (printed D07-1)",
         "[Tecnam P2010 AFM Supplements D01-D5 (part 2)] PDF p.200 (printed D07-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "D07 supplements list",
       "sources": [
         "afm PDF p.187 (printed 9-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "D07 pages",
@@ -1094,7 +1241,8 @@
         "d07 PDF p.91 (printed D7-17)",
         "d07 PDF p.103 (printed D07-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "D07 and D02",
@@ -1109,7 +1257,8 @@
         "d07 PDF p.85 (printed APV5-17)",
         "d07 PDF p.86 (printed APV5-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "engine and propeller",
@@ -1119,7 +1268,8 @@
         "d07 PDF p.25 (printed APV2-9)",
         "d07 PDF p.28 (printed APV2-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance data",
@@ -1129,7 +1279,8 @@
         "d07 PDF p.77 (printed APV5-9)",
         "d07 PDF p.78 (printed APV5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff distance",
@@ -1138,7 +1289,11 @@
         "d07 PDF p.77 (printed APV5-9)",
         "d07 PDF p.78 (printed APV5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "units",
@@ -1148,7 +1303,8 @@
         "d07 PDF p.78 (printed APV5-10)",
         "d07 PDF p.85 (printed APV5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "takeoff corrections",
@@ -1157,7 +1313,11 @@
         "d07 PDF p.77 (printed APV5-9)",
         "d07 PDF p.78 (printed APV5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "factored and no-flaps takeoff distances",
@@ -1165,14 +1325,22 @@
         "d07 PDF p.76 (printed APV5-8)",
         "d07 PDF p.32 (printed D7-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing distance",
       "sources": [
         "d07 PDF p.85 (printed APV5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speed",
@@ -1180,14 +1348,22 @@
         "d07 PDF p.85 (printed APV5-17)",
         "d07 PDF p.45 (printed APV4-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
       "sources": [
         "d07 PDF p.85 (printed APV5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "factored and no-flaps landing distances",
@@ -1195,7 +1371,11 @@
         "d07 PDF p.85 (printed APV5-17)",
         "d07 PDF p.32 (printed D7-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "climb performance",
@@ -1204,7 +1384,11 @@
         "d07 PDF p.80 (printed APV5-12)",
         "d07 PDF p.45 (printed APV4-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -1212,7 +1396,11 @@
         "d07 PDF p.86 (printed APV5-18)",
         "d07 PDF p.52 (printed APV4-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -1229,14 +1417,25 @@
         "d07 PDF p.32 (printed D7-9)",
         "d07 PDF p.43 (printed D7-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
       "sources": [
         "d07 PDF p.75 (printed APV5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "mixture",
@@ -1244,7 +1443,11 @@
         "d07 PDF p.49 (printed APV4-21)",
         "d07 PDF p.76 (printed APV5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "limits",
@@ -1253,7 +1456,12 @@
         "d07 PDF p.25 (printed APV2-9)",
         "d07 PDF p.28 (printed APV2-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -1265,7 +1473,11 @@
         "d08 PDF p.115 (printed GV 2-7)",
         "d08 PDF p.145 (printed GV 4-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "D08 document",
@@ -1275,7 +1487,8 @@
         "d08 PDF p.116 (printed GV 2-9)",
         "d08 PDF p.159 (printed GV 5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "D08 pages",
@@ -1291,7 +1504,8 @@
         "d08 PDF p.174 (printed D08-19)",
         "d08 PDF p.188 (printed D08-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "D08, D02 and D07",
@@ -1308,7 +1522,8 @@
         "d08 PDF p.134 (printed GV 4-4)",
         "d08 PDF p.183 (printed GV 7-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "engine and propeller",
@@ -1319,7 +1534,8 @@
         "d08 PDF p.177 (printed GV 7-9)",
         "d08 PDF p.183 (printed GV 7-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance data",
@@ -1330,7 +1546,8 @@
         "d08 PDF p.161 (printed GV 5-10)",
         "d08 PDF p.168 (printed GV 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff distance",
@@ -1339,7 +1556,11 @@
         "d08 PDF p.160 (printed GV 5-9)",
         "d08 PDF p.161 (printed GV 5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "units",
@@ -1349,7 +1570,8 @@
         "d08 PDF p.161 (printed GV 5-10)",
         "d08 PDF p.168 (printed GV 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "takeoff corrections",
@@ -1358,7 +1580,11 @@
         "d08 PDF p.160 (printed GV 5-9)",
         "d08 PDF p.161 (printed GV 5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "factored and no-flaps takeoff distances",
@@ -1367,14 +1593,22 @@
         "d08 PDF p.119 (printed D08-10)",
         "d08 PDF p.131 (printed GV 3-25)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing distance",
       "sources": [
         "d08 PDF p.168 (printed GV 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speed",
@@ -1382,14 +1616,22 @@
         "d08 PDF p.168 (printed GV 5-17)",
         "d08 PDF p.136 (printed GV 4-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
       "sources": [
         "d08 PDF p.168 (printed GV 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "factored and no-flaps landing distances",
@@ -1397,7 +1639,11 @@
         "d08 PDF p.168 (printed GV 5-17)",
         "d08 PDF p.119 (printed D08-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "climb performance",
@@ -1406,7 +1652,11 @@
         "d08 PDF p.163 (printed GV 5-12)",
         "d08 PDF p.136 (printed GV 4-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -1414,7 +1664,11 @@
         "d08 PDF p.169 (printed GV 5-18)",
         "d08 PDF p.147 (printed GV 4-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -1431,14 +1685,25 @@
         "d08 PDF p.119 (printed D08-10)",
         "d08 PDF p.132 (printed D08-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
       "sources": [
         "d08 PDF p.158 (printed GV 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "mixture",
@@ -1447,7 +1712,11 @@
         "d08 PDF p.143 (printed GV 4-20)",
         "d08 PDF p.144 (printed GV 4-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "limits",
@@ -1456,7 +1725,12 @@
         "d08 PDF p.116 (printed GV 2-9)",
         "d08 PDF p.118 (printed GV 2-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -1467,7 +1741,11 @@
         "d10 PDF p.245 (printed E5-16)",
         "d10 PDF p.218 (printed E4-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "D10 document",
@@ -1477,7 +1755,8 @@
         "d10 PDF p.200 (printed E2-9)",
         "d10 PDF p.237 (printed E5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "D10 pages",
@@ -1494,7 +1773,8 @@
         "d10 PDF p.251 (printed D10-9)",
         "d10 PDF p.262 (printed D10-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "D10, D02, D07 and D08",
@@ -1506,7 +1786,8 @@
         "d10 PDF p.238 (printed E5-9)",
         "d10 PDF p.239 (printed E5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "engine and propeller",
@@ -1517,7 +1798,8 @@
         "d10 PDF p.200 (printed E2-9)",
         "d10 PDF p.253 (printed E7-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance data",
@@ -1531,7 +1813,8 @@
         "d10 PDF p.241 (printed E5-12)",
         "d10 PDF p.247 (printed E5-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff distance",
@@ -1540,7 +1823,11 @@
         "d10 PDF p.238 (printed E5-9)",
         "d10 PDF p.239 (printed E5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "units",
@@ -1550,7 +1837,8 @@
         "d10 PDF p.239 (printed E5-10)",
         "d10 PDF p.246 (printed E5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "takeoff corrections",
@@ -1559,7 +1847,11 @@
         "d10 PDF p.238 (printed E5-9)",
         "d10 PDF p.239 (printed E5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "factored and no-flaps takeoff distances",
@@ -1567,14 +1859,22 @@
         "d10 PDF p.237 (printed E5-8)",
         "d10 PDF p.206 (printed D10-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing distance",
       "sources": [
         "d10 PDF p.246 (printed E5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speed",
@@ -1582,14 +1882,22 @@
         "d10 PDF p.246 (printed E5-17)",
         "d10 PDF p.213 (printed E4-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
       "sources": [
         "d10 PDF p.246 (printed E5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "factored and no-flaps landing distances",
@@ -1597,7 +1905,11 @@
         "d10 PDF p.246 (printed E5-17)",
         "d10 PDF p.206 (printed D10-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "climb performance",
@@ -1607,7 +1919,11 @@
         "d10 PDF p.200 (printed E2-9)",
         "d10 PDF p.213 (printed E4-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -1618,7 +1934,11 @@
         "d10 PDF p.190 (printed D10-1)",
         "d10 PDF p.216 (printed E4-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -1635,14 +1955,25 @@
         "d10 PDF p.206 (printed D10-5)",
         "d10 PDF p.211 (printed D10-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
       "sources": [
         "d10 PDF p.236 (printed E5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "mixture",
@@ -1650,7 +1981,11 @@
         "d10 PDF p.237 (printed E5-8)",
         "d10 PDF p.217 (printed E4-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "limits",
@@ -1661,7 +1996,12 @@
         "d10 PDF p.197 (printed E2-6)",
         "d10 PDF p.198 (printed E2-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     }
   ],
   "limits": [
@@ -2354,6 +2694,28 @@
     },
     {
       "kind": "unsupported",
+      "conditions": {},
+      "identities": [
+        "landing/distance-over-obstacle"
+      ],
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<",
+          "value": 0
+        }
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "afm PDF p.113 (printed 5-15)",
+        "d02 PDF p.108 (printed V5-17)",
+        "d07 PDF p.85 (printed APV5-17)",
+        "d08 PDF p.168 (printed GV 5-17)",
+        "d10 PDF p.246 (printed E5-17)"
+      ]
+    },
+    {
+      "kind": "unsupported",
       "conditions": {
         "approach-technique": "strong-wind"
       },
@@ -2667,7 +3029,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     },
@@ -4003,7 +4366,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "weight",
@@ -4722,7 +5085,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -4809,7 +5173,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [
@@ -4891,7 +5256,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [
@@ -4974,7 +5340,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [
@@ -5062,7 +5429,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [
@@ -5104,7 +5472,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "afm/cruise/specific range.csv": {
       "identity": "cruise/specific-range",
@@ -5144,7 +5513,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [
@@ -5186,7 +5556,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "d02/takeoff/ground roll.csv": {
       "identity": "takeoff/ground-roll",
@@ -6490,7 +6861,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "weight",
@@ -7192,7 +7563,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -7287,7 +7659,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -7359,7 +7732,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -7432,7 +7806,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -8761,7 +9136,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "weight",
@@ -9398,7 +9773,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -9493,7 +9869,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -9565,7 +9942,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -9638,7 +10016,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -10967,7 +11346,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "weight",
@@ -11669,7 +12048,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -11764,7 +12144,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -11836,7 +12217,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -11909,7 +12291,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -13204,7 +13587,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "weight",
@@ -13923,7 +14306,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -13985,7 +14369,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-economy"
         }
       ],
       "checks": [],
@@ -14057,7 +14442,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-economy"
         }
       ],
       "checks": [],
@@ -14130,7 +14516,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-economy"
         }
       ],
       "checks": [],
@@ -14184,7 +14571,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -14233,7 +14626,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -14282,7 +14681,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -14331,7 +14736,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -14454,7 +14865,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "slope",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "slope",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -14507,7 +14933,22 @@
       },
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "slope",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "slope",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "estimated",
@@ -14556,7 +14997,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -14595,7 +15042,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -14634,7 +15087,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -14673,7 +15132,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -14766,7 +15231,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "slope",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "slope",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -14779,49 +15259,6 @@
       ],
       "documents": [],
       "label": "Slope \u22123% per 1%"
-    },
-    {
-      "name": "landing-distance-slope",
-      "target": "landing/distance-over-obstacle",
-      "operation": "fraction",
-      "value": -0.03,
-      "driver": {
-        "variable": "slope",
-        "per": 1,
-        "pivot": 0,
-        "side": "both",
-        "clamp": [
-          null,
-          null
-        ],
-        "rounding": "continuous",
-        "limits": [
-          0,
-          null
-        ],
-        "unit": null,
-        "round_share": null
-      },
-      "basis": {
-        "table": "landing/ground-roll",
-        "after_stage": null,
-        "pinned": {}
-      },
-      "stage": 1,
-      "when": {},
-      "where": [],
-      "produces": null,
-      "reference": "reference",
-      "status": "estimated",
-      "sources": [
-        "afm PDF p.113 (printed 5-15)",
-        "d02 PDF p.108 (printed V5-17)",
-        "d07 PDF p.85 (printed APV5-17)",
-        "d08 PDF p.168 (printed GV 5-17)",
-        "d10 PDF p.246 (printed E5-17)"
-      ],
-      "documents": [],
-      "label": "Slope \u22123% of landing ground roll per 1%"
     },
     {
       "name": "afm-takeoff-ground-roll-held-below-960-kg",
@@ -15787,7 +16224,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -15798,7 +16241,8 @@
       "documents": [
         "afm"
       ],
-      "label": "Above ISA \u22122% per 15\u00b0C"
+      "label": "Above ISA \u22122% per 15\u00b0C",
+      "conservative": 1
     },
     {
       "name": "cruise-true-airspeed-cold",
@@ -15825,7 +16269,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": "<",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -15836,7 +16286,8 @@
       "documents": [
         "afm"
       ],
-      "label": "Below ISA +1% per 15\u00b0C"
+      "label": "Below ISA +1% per 15\u00b0C",
+      "conservative": 1
     },
     {
       "name": "cruise-fuel-flow-hot",
@@ -15863,7 +16314,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -15874,7 +16331,8 @@
       "documents": [
         "afm"
       ],
-      "label": "Above ISA \u22122.5% per 15\u00b0C"
+      "label": "Above ISA \u22122.5% per 15\u00b0C",
+      "conservative": -1
     },
     {
       "name": "cruise-fuel-flow-cold",
@@ -15901,7 +16359,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": "<",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -15912,7 +16376,8 @@
       "documents": [
         "afm"
       ],
-      "label": "Below ISA +3% per 15\u00b0C"
+      "label": "Below ISA +3% per 15\u00b0C",
+      "conservative": -1
     },
     {
       "name": "cruise-endurance-hot",
@@ -15939,7 +16404,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -15950,7 +16421,8 @@
       "documents": [
         "afm"
       ],
-      "label": "Above ISA +2% per 15\u00b0C"
+      "label": "Above ISA +2% per 15\u00b0C",
+      "conservative": -1
     },
     {
       "name": "cruise-endurance-cold",
@@ -15977,7 +16449,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": "<",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -15988,7 +16466,8 @@
       "documents": [
         "afm"
       ],
-      "label": "Below ISA \u22124% per 15\u00b0C"
+      "label": "Below ISA \u22124% per 15\u00b0C",
+      "conservative": -1
     },
     {
       "name": "cruise-range-hot",
@@ -16015,7 +16494,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -16026,7 +16511,8 @@
       "documents": [
         "afm"
       ],
-      "label": "Above ISA +1% per 15\u00b0C"
+      "label": "Above ISA +1% per 15\u00b0C",
+      "conservative": -1
     },
     {
       "name": "cruise-range-cold",
@@ -16053,7 +16539,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": "<",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -16064,7 +16556,8 @@
       "documents": [
         "afm"
       ],
-      "label": "Below ISA \u22122% per 15\u00b0C"
+      "label": "Below ISA \u22122% per 15\u00b0C",
+      "conservative": -1
     },
     {
       "name": "cruise-specific-range-hot",
@@ -16091,7 +16584,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -16102,7 +16601,8 @@
       "documents": [
         "afm"
       ],
-      "label": "Above ISA +1% per 15\u00b0C"
+      "label": "Above ISA +1% per 15\u00b0C",
+      "conservative": -1
     },
     {
       "name": "cruise-specific-range-cold",
@@ -16129,7 +16629,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": "<",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -16140,7 +16646,8 @@
       "documents": [
         "afm"
       ],
-      "label": "Below ISA \u22121% per 15\u00b0C"
+      "label": "Below ISA \u22121% per 15\u00b0C",
+      "conservative": -1
     },
     {
       "name": "cruise-true-airspeed-weight",
@@ -16167,7 +16674,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 1160
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -16178,7 +16691,8 @@
       "documents": [
         "afm"
       ],
-      "label": "Weight below 1160 kg +3.3% per 100 kg"
+      "label": "Weight below 1160 kg +3.3% per 100 kg",
+      "conservative": 1
     },
     {
       "name": "cruise-range-weight",
@@ -16205,7 +16719,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 1160
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -16216,7 +16736,8 @@
       "documents": [
         "afm"
       ],
-      "label": "Weight below 1160 kg +3% per 100 kg"
+      "label": "Weight below 1160 kg +3% per 100 kg",
+      "conservative": 1
     },
     {
       "name": "cruise-specific-range-weight",
@@ -16243,7 +16764,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 1160
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -16254,7 +16781,8 @@
       "documents": [
         "afm"
       ],
-      "label": "Weight below 1160 kg +4% per 100 kg"
+      "label": "Weight below 1160 kg +4% per 100 kg",
+      "conservative": 1
     },
     {
       "name": "cruise-fuel-flow-best-power",
@@ -18029,12 +18557,20 @@
     "factored-landing-distance": {
       "role": "produced",
       "units": [],
-      "conservative": null
+      "conservative": null,
+      "margin": {
+        "factor": 1.67,
+        "available": "lda"
+      }
     },
     "factored-landing-ground-roll": {
       "role": "produced",
       "units": [],
-      "conservative": null
+      "conservative": null,
+      "margin": {
+        "factor": 1.67,
+        "available": null
+      }
     },
     "factored-takeoff-climb-rate": {
       "role": "produced",
@@ -18044,12 +18580,20 @@
     "factored-takeoff-distance": {
       "role": "produced",
       "units": [],
-      "conservative": null
+      "conservative": null,
+      "margin": {
+        "factor": 1.1,
+        "available": "toda"
+      }
     },
     "factored-takeoff-ground-roll": {
       "role": "produced",
       "units": [],
-      "conservative": null
+      "conservative": null,
+      "margin": {
+        "factor": 1.1,
+        "available": "tora"
+      }
     },
     "go-around-speed": {
       "role": "produced",
@@ -18061,7 +18605,7 @@
     "go-around/climb-gradient": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },

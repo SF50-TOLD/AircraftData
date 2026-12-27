@@ -419,7 +419,9 @@
         33,
         34,
         35,
-        36
+        36,
+        37,
+        38
       ],
       "limits": [
         0,
@@ -524,8 +526,6 @@
         "takeoff/total distance.csv": "aa-5b-tiger"
       },
       "notes": [
-        37,
-        38,
         39,
         40,
         41,
@@ -560,7 +560,11 @@
         70,
         71,
         72,
-        73
+        73,
+        74,
+        75,
+        76,
+        77
       ],
       "limits": [
         8,
@@ -641,10 +645,6 @@
         "takeoff/total distance.csv": "ag-5b-tiger"
       },
       "notes": [
-        74,
-        75,
-        76,
-        77,
         78,
         79,
         80,
@@ -665,7 +665,11 @@
         95,
         96,
         97,
-        98
+        98,
+        99,
+        100,
+        101,
+        102
       ],
       "limits": [
         16,
@@ -755,10 +759,6 @@
         "takeoff/total to clear 50 ft.csv": "aa-5-traveler-1975"
       },
       "notes": [
-        99,
-        100,
-        101,
-        102,
         103,
         104,
         105,
@@ -776,7 +776,12 @@
         117,
         118,
         119,
-        120
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
       ],
       "limits": [
         23,
@@ -830,7 +835,8 @@
         "aa-5a-cheetah PDF p.29 (printed 2-9)",
         "aa-5a-cheetah PDF p.90 (printed 5-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "effectivity",
@@ -839,7 +845,8 @@
         "aa-5a-cheetah PDF p.118 (printed 6-16)",
         "aa-5a-cheetah PDF p.23 (printed 2-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance data",
@@ -848,7 +855,8 @@
         "aa-5a-cheetah PDF p.79 (printed 5-3)",
         "aa-5a-cheetah PDF p.18 (printed 1-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "icing",
@@ -856,7 +864,8 @@
         "aa-5a-cheetah PDF p.23 (printed 2-3)",
         "aa-5a-cheetah PDF p.29 (printed 2-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff distance conditions",
@@ -864,7 +873,24 @@
         "aa-5a-cheetah PDF p.90 (printed 5-14)",
         "aa-5a-cheetah PDF p.68 (printed 4-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
+    },
+    {
+      "subject": "rolling takeoff lengthens the takeoff distance",
+      "sources": [
+        "aa-5a-cheetah PDF p.90 (printed 5-14)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "unapplied": true
     },
     {
       "subject": "takeoff flaps",
@@ -873,7 +899,11 @@
         "aa-5a-cheetah PDF p.187 (printed C-5)",
         "aa-5a-cheetah PDF p.90 (printed 5-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff technique",
@@ -884,7 +914,11 @@
         "aa-5a-cheetah PDF p.53 (printed 4-3)",
         "aa-5a-cheetah PDF p.90 (printed 5-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reading the tables",
@@ -895,7 +929,12 @@
         "aa-5a-cheetah PDF p.84 (printed 5-8)",
         "aa-5a-cheetah PDF p.101 (printed 5-25)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "wind corrections",
@@ -903,7 +942,12 @@
         "aa-5a-cheetah PDF p.90 (printed 5-14)",
         "aa-5a-cheetah PDF p.81 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "landing wind corrections",
@@ -912,7 +956,11 @@
         "aa-5a-cheetah PDF p.84 (printed 5-8)",
         "aa-5a-cheetah PDF p.85 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance conditions",
@@ -921,7 +969,11 @@
         "aa-5a-cheetah PDF p.62 (printed 4-12)",
         "aa-5a-cheetah PDF p.53 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speeds",
@@ -930,7 +982,11 @@
         "aa-5a-cheetah PDF p.53 (printed 4-3)",
         "aa-5a-cheetah PDF p.62 (printed 4-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing technique",
@@ -941,21 +997,33 @@
         "aa-5a-cheetah PDF p.62 (printed 4-12)",
         "aa-5a-cheetah PDF p.70 (printed 4-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "shaded distances",
       "sources": [
         "aa-5a-cheetah PDF p.90 (printed 5-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
       "sources": [
         "aa-5a-cheetah PDF p.90 (printed 5-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "performance specifications",
@@ -965,7 +1033,12 @@
         "aa-5a-cheetah PDF p.91 (printed 5-15)",
         "aa-5a-cheetah PDF p.101 (printed 5-25)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "rate of climb conditions",
@@ -974,21 +1047,33 @@
         "aa-5a-cheetah PDF p.3 (printed A)",
         "aa-5a-cheetah PDF p.81 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "rate of climb altitudes",
       "sources": [
         "aa-5a-cheetah PDF p.91 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "rate of climb at 1800 lb",
       "sources": [
         "aa-5a-cheetah PDF p.91 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -999,7 +1084,11 @@
         "aa-5a-cheetah PDF p.68 (printed 4-18)",
         "aa-5a-cheetah PDF p.92 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb weight",
@@ -1009,7 +1098,11 @@
         "aa-5a-cheetah PDF p.92 (printed 5-16)",
         "aa-5a-cheetah PDF p.53 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "weights and category",
@@ -1018,7 +1111,8 @@
         "aa-5a-cheetah PDF p.27 (printed 2-7)",
         "aa-5a-cheetah PDF p.29 (printed 2-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "demonstrated crosswind",
@@ -1028,7 +1122,12 @@
         "aa-5a-cheetah PDF p.89 (printed 5-13)",
         "aa-5a-cheetah PDF p.19 (printed 1-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -1036,7 +1135,11 @@
         "aa-5a-cheetah PDF p.92 (printed 5-16)",
         "aa-5a-cheetah PDF p.82 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Figure 5-7 example",
@@ -1044,7 +1147,11 @@
         "aa-5a-cheetah PDF p.92 (printed 5-16)",
         "aa-5a-cheetah PDF p.82 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "start, taxi and takeoff fuel",
@@ -1052,7 +1159,11 @@
         "aa-5a-cheetah PDF p.92 (printed 5-16)",
         "aa-5a-cheetah PDF p.84 (printed 5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "climb speed schedule",
@@ -1060,7 +1171,11 @@
         "aa-5a-cheetah PDF p.92 (printed 5-16)",
         "aa-5a-cheetah PDF p.91 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -1070,7 +1185,13 @@
         "aa-5a-cheetah PDF p.91 (printed 5-15)",
         "aa-5a-cheetah PDF p.101 (printed 5-25)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 procedure speeds",
@@ -1087,7 +1208,13 @@
         "aa-5a-cheetah PDF p.188 (printed C-6)",
         "aa-5a-cheetah PDF p.189 (printed C-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff rotation",
@@ -1098,7 +1225,11 @@
         "aa-5a-cheetah PDF p.187 (printed C-5)",
         "aa-5a-cheetah PDF p.90 (printed 5-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -1109,7 +1240,11 @@
         "aa-5a-cheetah PDF p.82 (printed 5-6)",
         "aa-5a-cheetah PDF p.83 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise speeds chart",
@@ -1120,7 +1255,11 @@
         "aa-5a-cheetah PDF p.99 (printed 5-23)",
         "aa-5a-cheetah PDF p.100 (printed 5-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance profiles",
@@ -1130,7 +1269,11 @@
         "aa-5a-cheetah PDF p.99 (printed 5-23)",
         "aa-5a-cheetah PDF p.100 (printed 5-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
@@ -1138,7 +1281,11 @@
         "aa-5a-cheetah PDF p.36 (printed 3-4)",
         "aa-5a-cheetah PDF p.42 (printed 3-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency speeds",
@@ -1146,7 +1293,8 @@
         "aa-5a-cheetah PDF p.35 (printed 3-3)",
         "aa-5a-cheetah PDF p.36 (printed 3-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise and descent procedures",
@@ -1155,14 +1303,39 @@
         "aa-5a-cheetah PDF p.69 (printed 4-19)",
         "aa-5a-cheetah PDF p.24 (printed 2-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
+    },
+    {
+      "subject": "cruise above 75% power with the mixture full rich burns more fuel",
+      "sources": [
+        "aa-5a-cheetah PDF p.68 (printed 4-18)",
+        "aa-5a-cheetah PDF p.69 (printed 4-19)"
+      ],
+      "conditions": {
+        "cruise-power": "as-set"
+      },
+      "kind": "manual",
+      "identities": [
+        "cruise/fuel-flow"
+      ],
+      "unapplied": true
     },
     {
       "subject": "maximum speed and service ceiling",
       "sources": [
         "aa-5a-cheetah PDF p.6 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "approval",
@@ -1174,7 +1347,8 @@
         "aa-5b-tiger PDF p.16 (printed 2-9)",
         "aa-5b-tiger PDF p.48 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "effectivity",
@@ -1183,7 +1357,8 @@
         "aa-5b-tiger PDF p.95 (printed C-2, C-3)",
         "aa-5b-tiger PDF p.13 (printed 2-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance data",
@@ -1192,7 +1367,8 @@
         "aa-5b-tiger PDF p.42 (printed 5-3)",
         "aa-5b-tiger PDF p.10 (printed 1-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "icing",
@@ -1200,7 +1376,8 @@
         "aa-5b-tiger PDF p.13 (printed 2-3)",
         "aa-5b-tiger PDF p.16 (printed 2-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff distance conditions",
@@ -1210,7 +1387,24 @@
         "aa-5b-tiger PDF p.35 (printed 4-16)",
         "aa-5b-tiger PDF p.36 (printed 4-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
+    },
+    {
+      "subject": "rolling takeoff lengthens the takeoff distance",
+      "sources": [
+        "aa-5b-tiger PDF p.48 (printed 5-16)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "unapplied": true
     },
     {
       "subject": "takeoff flaps",
@@ -1219,7 +1413,11 @@
         "aa-5b-tiger PDF p.32 (printed 4-10)",
         "aa-5b-tiger PDF p.48 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff technique",
@@ -1230,7 +1428,11 @@
         "aa-5b-tiger PDF p.29 (printed 4-3)",
         "aa-5b-tiger PDF p.48 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reading the tables",
@@ -1242,7 +1444,12 @@
         "aa-5b-tiger PDF p.44 (printed 5-8)",
         "aa-5b-tiger PDF p.54 (printed 5-28)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "wind corrections",
@@ -1251,21 +1458,34 @@
         "aa-5b-tiger PDF p.43 (printed 5-5)",
         "aa-5b-tiger PDF p.48 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "shaded distances",
       "sources": [
         "aa-5b-tiger PDF p.48 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
       "sources": [
         "aa-5b-tiger PDF p.48 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "performance specifications",
@@ -1276,7 +1496,12 @@
         "aa-5b-tiger PDF p.54 (printed 5-28)",
         "aa-5b-tiger PDF p.49 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weights and category",
@@ -1285,7 +1510,8 @@
         "aa-5b-tiger PDF p.15 (printed 2-7)",
         "aa-5b-tiger PDF p.16 (printed 2-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "demonstrated crosswind",
@@ -1295,7 +1521,12 @@
         "aa-5b-tiger PDF p.37 (printed 4-20)",
         "aa-5b-tiger PDF p.48 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff rotation",
@@ -1305,7 +1536,11 @@
         "aa-5b-tiger PDF p.36 (printed 4-17)",
         "aa-5b-tiger PDF p.48 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "rate of climb conditions",
@@ -1314,7 +1549,11 @@
         "aa-5b-tiger PDF p.3 (printed A)",
         "aa-5b-tiger PDF p.43 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -1324,7 +1563,11 @@
         "aa-5b-tiger PDF p.32 (printed 4-10)",
         "aa-5b-tiger PDF p.36 (printed 4-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb weight",
@@ -1334,7 +1577,11 @@
         "aa-5b-tiger PDF p.49 (printed 5-18)",
         "aa-5b-tiger PDF p.29 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -1345,7 +1592,11 @@
         "aa-5b-tiger PDF p.43 (printed 5-5)",
         "aa-5b-tiger PDF p.10 (printed 1-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Figure 5-9 example",
@@ -1354,7 +1605,11 @@
         "aa-5b-tiger PDF p.43 (printed 5-6)",
         "aa-5b-tiger PDF p.44 (printed 5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "start, taxi and takeoff fuel",
@@ -1362,7 +1617,11 @@
         "aa-5b-tiger PDF p.49 (printed 5-18)",
         "aa-5b-tiger PDF p.44 (printed 5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "climb speed schedule",
@@ -1370,7 +1629,11 @@
         "aa-5b-tiger PDF p.49 (printed 5-18)",
         "aa-5b-tiger PDF p.49 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing distance conditions",
@@ -1380,7 +1643,11 @@
         "aa-5b-tiger PDF p.33 (printed 4-12)",
         "aa-5b-tiger PDF p.38 (printed 4-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing technique",
@@ -1395,7 +1662,11 @@
         "aa-5b-tiger PDF p.4 (printed ii)",
         "aa-5b-tiger PDF p.44 (printed 5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing ground rolls",
@@ -1403,7 +1674,11 @@
         "aa-5b-tiger PDF p.54 (printed 5-27)",
         "aa-5b-tiger PDF p.54 (printed 5-28)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing wind corrections",
@@ -1413,7 +1688,11 @@
         "aa-5b-tiger PDF p.44 (printed 5-8)",
         "aa-5b-tiger PDF p.45 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speeds",
@@ -1424,7 +1703,11 @@
         "aa-5b-tiger PDF p.33 (printed 4-12)",
         "aa-5b-tiger PDF p.38 (printed 4-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -1436,7 +1719,13 @@
         "aa-5b-tiger PDF p.54 (printed 5-28)",
         "aa-5b-tiger PDF p.37 (printed 4-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 procedure speeds",
@@ -1452,7 +1741,13 @@
         "aa-5b-tiger PDF p.96 (printed C-5)",
         "aa-5b-tiger PDF p.97 (printed C-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -1463,7 +1758,11 @@
         "aa-5b-tiger PDF p.43 (printed 5-6)",
         "aa-5b-tiger PDF p.44 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise speeds chart",
@@ -1474,7 +1773,11 @@
         "aa-5b-tiger PDF p.53 (printed 5-25)",
         "aa-5b-tiger PDF p.53 (printed 5-26)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance profiles",
@@ -1485,7 +1788,11 @@
         "aa-5b-tiger PDF p.53 (printed 5-26)",
         "aa-5b-tiger PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
@@ -1493,7 +1800,11 @@
         "aa-5b-tiger PDF p.19 (printed 3-4)",
         "aa-5b-tiger PDF p.22 (printed 3-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency speeds",
@@ -1501,7 +1812,8 @@
         "aa-5b-tiger PDF p.19 (printed 3-3)",
         "aa-5b-tiger PDF p.19 (printed 3-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise and descent procedures",
@@ -1510,14 +1822,39 @@
         "aa-5b-tiger PDF p.37 (printed 4-19)",
         "aa-5b-tiger PDF p.13 (printed 2-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
+    },
+    {
+      "subject": "cruise above 75% power with the mixture full rich burns more fuel",
+      "sources": [
+        "aa-5b-tiger PDF p.36 (printed 4-18)",
+        "aa-5b-tiger PDF p.37 (printed 4-19)"
+      ],
+      "conditions": {
+        "cruise-power": "as-set"
+      },
+      "kind": "manual",
+      "identities": [
+        "cruise/fuel-flow"
+      ],
+      "unapplied": true
     },
     {
       "subject": "maximum speed and service ceiling",
       "sources": [
         "aa-5b-tiger PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "engine speed in descents",
@@ -1525,7 +1862,11 @@
         "aa-5b-tiger PDF p.37 (printed 4-19)",
         "aa-5b-tiger PDF p.14 (printed 2-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "approval",
@@ -1535,7 +1876,8 @@
         "ag-5b-tiger PDF p.19 (printed 2-1)",
         "ag-5b-tiger PDF p.72 (printed 5-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "revision",
@@ -1544,7 +1886,8 @@
         "ag-5b-tiger PDF p.2 (printed ii)",
         "ag-5b-tiger PDF p.3 (printed vii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -1555,14 +1898,16 @@
         "ag-5b-tiger PDF p.9 (printed 1-3)",
         "ag-5b-tiger PDF p.21 (printed 2-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance data",
       "sources": [
         "ag-5b-tiger PDF p.59 (printed 5-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "standard temperature",
@@ -1571,7 +1916,8 @@
         "ag-5b-tiger PDF p.67 (printed 5-9)",
         "ag-5b-tiger PDF p.65 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "weights and category",
@@ -1581,7 +1927,8 @@
         "ag-5b-tiger PDF p.23 (printed 2-5)",
         "ag-5b-tiger PDF p.25 (printed 2-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "icing",
@@ -1589,7 +1936,8 @@
         "ag-5b-tiger PDF p.24 (printed 2-6)",
         "ag-5b-tiger PDF p.25 (printed 2-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff distance conditions",
@@ -1598,7 +1946,11 @@
         "ag-5b-tiger PDF p.54 (printed 4-12)",
         "ag-5b-tiger PDF p.53 (printed 4-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff flaps and technique",
@@ -1607,7 +1959,11 @@
         "ag-5b-tiger PDF p.53 (printed 4-11)",
         "ag-5b-tiger PDF p.72 (printed 5-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing distance conditions",
@@ -1616,7 +1972,11 @@
         "ag-5b-tiger PDF p.61 (printed 5-3)",
         "ag-5b-tiger PDF p.62 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "climb performance",
@@ -1626,7 +1986,11 @@
         "ag-5b-tiger PDF p.49 (printed 4-7)",
         "ag-5b-tiger PDF p.54 (printed 4-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing climb",
@@ -1636,7 +2000,11 @@
         "ag-5b-tiger PDF p.50 (printed 4-8)",
         "ag-5b-tiger PDF p.56 (printed 4-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -1648,7 +2016,11 @@
         "ag-5b-tiger PDF p.62 (printed 5-4)",
         "ag-5b-tiger PDF p.73 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb flight planning",
@@ -1657,7 +2029,11 @@
         "ag-5b-tiger PDF p.74 (printed 5-16)",
         "ag-5b-tiger PDF p.65 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing flaps and approach speed",
@@ -1668,7 +2044,11 @@
         "ag-5b-tiger PDF p.56 (printed 4-14)",
         "ag-5b-tiger PDF p.80 (printed 5-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -1682,7 +2062,13 @@
         "ag-5b-tiger PDF p.56 (printed 4-14)",
         "ag-5b-tiger PDF p.31 (printed 3-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "reading the tables",
@@ -1694,7 +2080,12 @@
         "ag-5b-tiger PDF p.79 (printed 5-21)",
         "ag-5b-tiger PDF p.80 (printed 5-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "table weight",
@@ -1708,7 +2099,8 @@
         "ag-5b-tiger PDF p.79 (printed 5-21)",
         "ag-5b-tiger PDF p.80 (printed 5-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "wind corrections",
@@ -1718,7 +2110,12 @@
         "ag-5b-tiger PDF p.62 (printed 5-4)",
         "ag-5b-tiger PDF p.61 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -1729,7 +2126,11 @@
         "ag-5b-tiger PDF p.62 (printed 5-4)",
         "ag-5b-tiger PDF p.63 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1739,7 +2140,11 @@
         "ag-5b-tiger PDF p.9 (printed 1-3)",
         "ag-5b-tiger PDF p.64 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "descent",
@@ -1749,7 +2154,11 @@
         "ag-5b-tiger PDF p.62 (printed 5-4)",
         "ag-5b-tiger PDF p.63 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide",
@@ -1758,14 +2167,19 @@
         "ag-5b-tiger PDF p.39 (printed 3-9)",
         "ag-5b-tiger PDF p.31 (printed 3-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency speeds",
       "sources": [
         "ag-5b-tiger PDF p.31 (printed 3-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "wheel fairings",
@@ -1773,7 +2187,11 @@
         "ag-5b-tiger PDF p.91 to p.93 (printed 6-9 to 6-11)",
         "ag-5b-tiger PDF p.75 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "approval",
@@ -1781,14 +2199,16 @@
         "aa-5-traveler-1975 PDF p.2 (printed 4-1)",
         "aa-5-traveler-1975 PDF p.7 (printed 5-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "part number and revision",
       "sources": [
         "aa-5-traveler-1975 PDF p.25, PERFORMANCE/SPECIFICATIONS, inside front cover"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -1799,7 +2219,8 @@
         "aa-5-traveler-1975 PDF p.2 (printed 4-1)",
         "aa-5-traveler-1975 PDF p.7 (printed 5-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance data",
@@ -1807,7 +2228,8 @@
         "aa-5-traveler-1975 PDF p.7 (printed 5-1)",
         "aa-5-traveler-1975 PDF p.25, PERFORMANCE/SPECIFICATIONS, inside front cover"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff distance conditions",
@@ -1818,14 +2240,22 @@
         "aa-5-traveler-1975 PDF p.6 (printed 3-3)",
         "aa-5-traveler-1975 PDF p.5 (printed 3-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff temperature corrections",
       "sources": [
         "aa-5-traveler-1975 PDF p.8 (printed 5-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "standard temperature",
@@ -1833,14 +2263,19 @@
         "aa-5-traveler-1975 PDF p.8 (printed 5-2)",
         "aa-5-traveler-1975 PDF p.11 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "printed distance",
       "sources": [
         "aa-5-traveler-1975 PDF p.8 (printed 5-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "rotation speed",
@@ -1850,7 +2285,11 @@
         "aa-5-traveler-1975 PDF p.6 (printed 3-3)",
         "aa-5-traveler-1975 PDF p.8 (printed 5-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -1862,7 +2301,8 @@
         "aa-5-traveler-1975 PDF p.11 (printed 5-5)",
         "aa-5-traveler-1975 PDF p.2 (printed 4-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "limits",
@@ -1873,14 +2313,23 @@
         "aa-5-traveler-1975 PDF p.5 (printed 3-4)",
         "aa-5-traveler-1975 PDF p.4 (printed 3-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "climb data",
       "sources": [
         "aa-5-traveler-1975 PDF p.9 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -1890,7 +2339,11 @@
         "aa-5-traveler-1975 PDF p.26, back cover CHECK LIST",
         "aa-5-traveler-1975 PDF p.4 (printed 3-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "best rate of climb speed",
@@ -1899,7 +2352,11 @@
         "aa-5-traveler-1975 PDF p.10 (printed 2-4)",
         "aa-5-traveler-1975 PDF p.9 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing data",
@@ -1909,14 +2366,22 @@
         "aa-5-traveler-1975 PDF p.4 (printed 3-5)",
         "aa-5-traveler-1975 PDF p.25, PERFORMANCE/SPECIFICATIONS, inside front cover"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing headwind correction",
       "sources": [
         "aa-5-traveler-1975 PDF p.11 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speed",
@@ -1926,7 +2391,11 @@
         "aa-5-traveler-1975 PDF p.9 (printed 2-5)",
         "aa-5-traveler-1975 PDF p.3 (printed 3-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -1935,7 +2404,11 @@
         "aa-5-traveler-1975 PDF p.3 (printed 3-6)",
         "aa-5-traveler-1975 PDF p.9 (printed 2-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -1943,14 +2416,39 @@
         "aa-5-traveler-1975 PDF p.10 (printed 5-4)",
         "aa-5-traveler-1975 PDF p.5 (printed 3-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
+    },
+    {
+      "subject": "cruise above 75% power with the mixture full rich burns more fuel",
+      "sources": [
+        "aa-5-traveler-1975 PDF p.10 (printed 5-4)",
+        "aa-5-traveler-1975 PDF p.5 (printed 3-4)"
+      ],
+      "conditions": {
+        "cruise-power": "as-set"
+      },
+      "kind": "manual",
+      "identities": [
+        "cruise/fuel-flow",
+        "cruise/endurance",
+        "cruise/range"
+      ],
+      "unapplied": true
     },
     {
       "subject": "cruise corrections",
       "sources": [
         "aa-5-traveler-1975 PDF p.10 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "specifications cruise figures",
@@ -1959,7 +2457,11 @@
         "aa-5-traveler-1975 PDF p.7 (printed 5-1)",
         "aa-5-traveler-1975 PDF p.10 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
@@ -1968,7 +2470,11 @@
         "aa-5-traveler-1975 PDF p.12 (printed 5-6)",
         "aa-5-traveler-1975 PDF p.7 (printed 5-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     }
   ],
   "limits": [
@@ -2154,6 +2660,8 @@
         "aa-5a-cheetah PDF p.89 (printed 5-13)"
       ],
       "conditions": {},
+      "category": "demonstrated",
+      "quantity": "crosswind",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2169,6 +2677,8 @@
         "aa-5a-cheetah PDF p.24 (printed 2-4)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2356,6 +2866,8 @@
         "aa-5b-tiger PDF p.48 (printed 5-15)"
       ],
       "conditions": {},
+      "category": "demonstrated",
+      "quantity": "crosswind",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2371,6 +2883,8 @@
         "aa-5b-tiger PDF p.13 (printed 2-4)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2548,6 +3062,8 @@
         "ag-5b-tiger PDF p.50 (printed 4-8)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3150,6 +3666,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "wet"
       },
@@ -3167,6 +3684,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "water"
       },
@@ -3184,6 +3702,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "slush"
       },
@@ -3201,6 +3720,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "loose-snow"
       },
@@ -3218,6 +3738,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "compact-snow"
       },
@@ -3235,6 +3756,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "wet"
       },
@@ -3253,6 +3775,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "water"
       },
@@ -3271,6 +3794,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "slush"
       },
@@ -3289,6 +3813,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "loose-snow"
       },
@@ -3307,6 +3832,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "compact-snow"
       },
@@ -5842,7 +6368,8 @@
         ],
         "tolerance": 2.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aa-5a-cheetah/climb/climb speed schedule/S.L. to 2500 ft.csv": {
       "identity": "climb-profile-speed",
@@ -6691,7 +7218,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -6911,7 +7439,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -7011,7 +7540,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -7108,7 +7638,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -7192,7 +7723,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -7269,7 +7801,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -7347,12 +7880,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [
@@ -7445,12 +7980,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [],
@@ -7512,7 +8049,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -7542,7 +8080,8 @@
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [
@@ -7580,7 +8119,8 @@
       "conservative": {
         "altitude": null,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "aa-5a-cheetah/cruise/full throttle/37 gallons/range.csv": {
       "identity": "cruise/range",
@@ -7624,7 +8164,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -7654,7 +8195,8 @@
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [],
@@ -7671,7 +8213,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aa-5a-cheetah/cruise/51 gallons/range.csv": {
       "identity": "cruise/range",
@@ -7719,7 +8262,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -7749,7 +8293,8 @@
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [
@@ -7787,7 +8332,8 @@
       "conservative": {
         "altitude": null,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "aa-5a-cheetah/cruise/full throttle/51 gallons/range.csv": {
       "identity": "cruise/range",
@@ -7831,7 +8377,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -7861,7 +8408,8 @@
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [],
@@ -7878,7 +8426,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aa-5a-cheetah/cruise/37 gallons/endurance.csv": {
       "identity": "cruise/endurance",
@@ -7926,7 +8475,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -8028,7 +8578,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -8113,7 +8664,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -8215,7 +8767,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -8278,12 +8831,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -8506,12 +9061,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -8550,7 +9107,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "aa-5b-tiger/climb/start taxi takeoff fuel.csv": {
       "identity": "climb/start-taxi-takeoff-fuel",
@@ -9513,7 +10071,8 @@
         ],
         "tolerance": 2.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aa-5b-tiger/climb/climb speed schedule/S.L. to 2500 ft.csv": {
       "identity": "climb-profile-speed",
@@ -10798,7 +11357,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -11019,7 +11579,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -11120,7 +11681,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -11218,7 +11780,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -11306,7 +11869,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -11387,7 +11951,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -11469,12 +12034,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [
@@ -11567,12 +12134,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [],
@@ -11634,7 +12203,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -11664,7 +12234,8 @@
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [
@@ -11702,7 +12273,8 @@
       "conservative": {
         "altitude": null,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "aa-5b-tiger/cruise/full throttle/37 gallons/range.csv": {
       "identity": "cruise/range",
@@ -11746,7 +12318,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -11776,7 +12349,8 @@
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [],
@@ -11793,7 +12367,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aa-5b-tiger/cruise/51 gallons/range.csv": {
       "identity": "cruise/range",
@@ -11841,7 +12416,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -11871,7 +12447,8 @@
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [
@@ -11909,7 +12486,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "aa-5b-tiger/cruise/full throttle/51 gallons/range.csv": {
       "identity": "cruise/range",
@@ -11953,7 +12531,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -11983,7 +12562,8 @@
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [],
@@ -12000,7 +12580,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aa-5b-tiger/cruise/37 gallons/endurance.csv": {
       "identity": "cruise/endurance",
@@ -12048,7 +12629,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -12130,7 +12712,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -12215,7 +12798,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -12317,7 +12901,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "start-taxi-takeoff",
@@ -12380,12 +12965,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -12608,12 +13195,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -12651,7 +13240,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "ag-5b-tiger/takeoff/ground roll.csv": {
       "identity": "takeoff/ground-roll",
@@ -14172,7 +14762,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "ag-5b-tiger/normal procedures/best angle of climb speed.csv": {
       "identity": "best-angle-climb-speed",
@@ -14541,7 +15132,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         }
       ],
       "checks": [
@@ -14647,7 +15239,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         }
       ],
       "checks": [
@@ -14773,7 +15366,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         },
         {
           "name": "usable-fuel",
@@ -14803,7 +15397,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         },
         {
           "name": "wind",
@@ -14870,7 +15465,8 @@
         "altitude": null,
         "isa-deviation": null,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "ag-5b-tiger/cruise/endurance.csv": {
       "identity": "cruise/endurance",
@@ -14916,7 +15512,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         },
         {
           "name": "usable-fuel",
@@ -14946,7 +15543,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         }
       ],
       "checks": [
@@ -15037,7 +15635,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "descent-rate",
@@ -15052,7 +15651,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -15153,7 +15753,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "descent-rate",
@@ -15168,7 +15769,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -15269,7 +15871,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "descent-rate",
@@ -15284,7 +15887,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -15362,7 +15966,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "ag-5b-tiger/descent/descent speed.csv": {
       "identity": "descent/speed-descent",
@@ -15388,7 +15993,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         }
       ],
       "checks": [],
@@ -15428,12 +16034,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -15483,12 +16091,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -15526,7 +16136,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "aa-5-traveler-1975/takeoff/ground run.csv": {
       "identity": "takeoff/ground-roll",
@@ -16926,7 +17537,8 @@
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [
@@ -17196,7 +17808,8 @@
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         },
         {
           "name": "wind",
@@ -17240,7 +17853,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "aa-5-traveler-1975/cruise/specifications/top speed.csv": {
       "identity": "cruise/true-airspeed",
@@ -17278,7 +17892,8 @@
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [
@@ -17341,7 +17956,8 @@
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [
@@ -17432,7 +18048,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "aa-5-traveler-1975/cruise/specifications/cruise endurance.csv": {
       "identity": "cruise/endurance-at-power",
@@ -17565,7 +18182,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "aa-5-traveler-1975/cruise/specifications/optimum range endurance.csv": {
       "identity": "cruise/endurance",
@@ -17736,12 +18354,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -17779,7 +18399,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     }
   },
   "modifiers": [
@@ -17811,7 +18432,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -17852,7 +18479,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -17893,7 +18526,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -17934,7 +18573,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -17975,7 +18620,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -18017,7 +18668,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -18059,7 +18716,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -18101,7 +18764,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -18309,7 +18978,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -18350,7 +19025,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -18391,7 +19072,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -18432,7 +19119,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -18473,7 +19166,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -18516,7 +19215,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -18559,7 +19264,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -18602,7 +19313,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -18919,7 +19636,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -18958,7 +19681,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -18997,7 +19726,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -19036,7 +19771,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -19075,7 +19816,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -19113,7 +19860,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -19151,7 +19904,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -19189,7 +19948,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -19643,7 +20408,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -19680,7 +20451,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -19717,7 +20494,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -19732,25 +20515,25 @@
     {
       "name": "aa-5-traveler-1975-climb-climb-rate-high-humidity",
       "target": "climb/climb-rate",
-      "operation": "scale",
-      "value": 1.0,
+      "operation": "add",
+      "value": -100,
       "driver": null,
       "basis": null,
-      "stage": 9,
+      "stage": 1,
       "when": {
         "humidity": "high"
       },
       "where": [],
       "produces": null,
       "reference": "reference",
-      "status": "upper-bound",
+      "status": "lower-bound",
       "sources": [
         "aa-5-traveler-1975 PDF p.9 (printed 5-3)"
       ],
       "documents": [
         "aa-5-traveler-1975"
       ],
-      "label": "Humidity high: upper bound"
+      "label": "Humidity high \u2212100 fpm"
     },
     {
       "name": "aa-5-traveler-1975-takeoff-speed-vr-held-below-2200-lb",
@@ -20063,7 +20846,22 @@
       "when": {
         "cruise-power": "as-set"
       },
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -20073,7 +20871,8 @@
       "documents": [
         "aa-5-traveler-1975"
       ],
-      "label": "ISA deviation \u22121% per 5.556\u00b0C"
+      "label": "ISA deviation \u22121% per 5.556\u00b0C",
+      "conservative": null
     },
     {
       "name": "aa-5-traveler-1975-cruise-true-airspeed-wheel-fairings-removed",

@@ -374,7 +374,9 @@
         50,
         51,
         52,
-        53
+        53,
+        54,
+        55
       ],
       "limits": [
         10,
@@ -532,8 +534,6 @@
         "takeoff-speeds-flaps-up/obstacle.csv": "archer-ii"
       },
       "notes": [
-        54,
-        55,
         56,
         57,
         58,
@@ -567,7 +567,9 @@
         86,
         87,
         88,
-        89
+        89,
+        90,
+        91
       ],
       "limits": [
         20,
@@ -621,7 +623,12 @@
       "sources": [
         "archer-iii PDF p.93 (printed 5-1), 5.3 Introduction to Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "extrapolation",
@@ -634,7 +641,12 @@
         "archer-iii PDF p.124 (printed 5-32)",
         "archer-iii PDF p.125 (printed 5-33)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions",
@@ -647,7 +659,11 @@
       ],
       "conditions": {
         "air-conditioner": "off"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -663,7 +679,12 @@
         "archer-iii PDF p.124 (printed 5-32)",
         "archer-iii PDF p.125 (printed 5-33)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -671,14 +692,24 @@
         "archer-iii PDF p.84 (printed 4-22), 4.21 Before Takeoff",
         "archer-iii PDF p.198 (printed 9-4), Supplement 1 Section 2 Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "climb chart conditions",
       "sources": [
         "archer-iii PDF p.110 (printed 5-18), Figure 5-15"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -689,7 +720,11 @@
         "archer-iii PDF p.110 (printed 5-18), Figure 5-15",
         "archer-iii PDF p.111 (printed 5-19), Figure 5-17"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb chart's mixture line",
@@ -697,7 +732,11 @@
         "archer-iii PDF p.110 (printed 5-18), Figure 5-15",
         "archer-iii PDF p.85 (printed 4-23), 4.27 Cruising"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -705,14 +744,22 @@
         "archer-iii PDF p.111 (printed 5-19), Figure 5-17",
         "archer-iii PDF p.97 (printed 5-5), 5.5(c) Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb chart's edges",
       "sources": [
         "archer-iii PDF p.111 (printed 5-19), Figure 5-17"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing chart conditions",
@@ -726,7 +773,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "flight planning example",
@@ -737,7 +788,12 @@
         "archer-iii PDF p.97 (printed 5-5), 5.5(c) Climb",
         "archer-iii PDF p.111 (printed 5-19), Figure 5-17"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner and climb",
@@ -745,7 +801,11 @@
         "archer-iii PDF p.200 (printed 9-6), Supplement 1 Section 5 Performance",
         "archer-iii PDF p.110 (printed 5-18), Figure 5-15"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -760,7 +820,8 @@
         "archer-iii PDF p.111 (printed 5-19), Figure 5-17",
         "archer-iii PDF p.97 (printed 5-5), 5.5(c) Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "serial effectivity",
@@ -768,7 +829,8 @@
         "archer-iii PDF p.1 (printed title page)",
         "archer-iii PDF p.3 (printed iii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "constant power cruise",
@@ -779,7 +841,11 @@
         "archer-iii PDF p.112 (printed 5-20), Figure 5-19",
         "archer-iii PDF p.85 (printed 4-23), 4.27 Cruising"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise at ISA only",
@@ -790,7 +856,11 @@
         "archer-iii PDF p.114 (printed 5-22), Figure 5-20a",
         "archer-iii PDF p.115 (printed 5-23), Figure 5-20b"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise fuel flow",
@@ -802,7 +872,11 @@
         "archer-iii PDF p.120 (printed 5-28), Figure 5-29",
         "archer-iii PDF p.121 (printed 5-29), Figure 5-29a"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "engine power",
@@ -813,7 +887,11 @@
         "archer-iii PDF p.112 (printed 5-20), Figure 5-19",
         "archer-iii PDF p.117 (printed 5-25), Figure 5-21"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "leaning in cruise",
@@ -821,7 +899,11 @@
         "archer-iii PDF p.85 (printed 4-23), 4.27 Cruising",
         "archer-iii PDF p.117 (printed 5-25), Figure 5-21"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range",
@@ -829,7 +911,11 @@
         "archer-iii PDF p.118 (printed 5-26), Figure 5-27",
         "archer-iii PDF p.119 (printed 5-27), Figure 5-27a"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "endurance",
@@ -837,14 +923,22 @@
         "archer-iii PDF p.120 (printed 5-28), Figure 5-29",
         "archer-iii PDF p.121 (printed 5-29), Figure 5-29a"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "air conditioner and cruise",
       "sources": [
         "archer-iii PDF p.200 (printed 9-6), Supplement 1 Section 5 Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to descend",
@@ -855,7 +949,11 @@
         "archer-iii PDF p.97 (printed 5-5), 5.5(d) Descent",
         "archer-iii PDF p.98 (printed 5-6), 5.5(d) Descent"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide",
@@ -864,7 +962,11 @@
         "archer-iii PDF p.46 (printed 3-2), 3.3 Airspeeds for Safe Operation",
         "archer-iii PDF p.55 (printed 3-11), 3.15 Power Off Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "conditions not on the charts",
@@ -872,7 +974,38 @@
         "archer-iii-g1000 PDF p.107 (printed 5-1), 5.3 Introduction to Performance and Flight Planning",
         "archer-iii-g1000 PDF p.94 (printed 4-16), 4.5h Before Takeoff Checklist"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
+    },
+    {
+      "subject": "uphill runway gradient lengthens the takeoff distances",
+      "sources": [
+        "archer-iii-g1000 PDF p.94 (printed 4-16), 4.5h Before Takeoff Checklist"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "unapplied": true
+    },
+    {
+      "subject": "rolling takeoff lengthens the takeoff distance",
+      "sources": [
+        "archer-iii-g1000 PDF p.94 (printed 4-16), 4.5h Before Takeoff Checklist"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "unapplied": true
     },
     {
       "subject": "extrapolation",
@@ -885,7 +1018,12 @@
         "archer-iii-g1000 PDF p.138 (printed 5-32), Figure 5-35",
         "archer-iii-g1000 PDF p.139 (printed 5-33), Figure 5-37"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions",
@@ -898,7 +1036,11 @@
       ],
       "conditions": {
         "air-conditioner": "off"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -912,7 +1054,12 @@
         "archer-iii-g1000 PDF p.122 (printed 5-16)",
         "archer-iii-g1000 PDF p.123 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -927,7 +1074,13 @@
         "archer-iii-g1000 PDF p.122 (printed 5-16)",
         "archer-iii-g1000 PDF p.123 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "demonstrated crosswind",
@@ -935,7 +1088,12 @@
         "archer-iii-g1000 PDF p.80 (printed 4-2), 4.3 Airspeeds for Safe Operations",
         "archer-iii-g1000 PDF p.39 (printed 2-15), 2.25 Placards"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -951,7 +1109,8 @@
         "archer-iii-g1000 PDF p.111 (printed 5-5), 5.5(c) Climb",
         "archer-iii-g1000 PDF p.80 (printed 4-2), 4.3 Airspeeds for Safe Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "serial effectivity",
@@ -962,7 +1121,8 @@
         "archer-iii-g1000 PDF p.148 to p.150 (printed Section 6)",
         "archer-iii-g1000 PDF p.287 to p.292, Equipment List"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "flight planning example",
@@ -972,7 +1132,12 @@
         "archer-iii-g1000 PDF p.113 (printed 5-7), 5.5(g) Total Fuel Required",
         "archer-iii-g1000 PDF p.139 (printed 5-33), Figure 5-37"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -985,16 +1150,22 @@
       ],
       "conditions": {
         "air-conditioner": "off"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "climb chart conditions",
       "sources": [
         "archer-iii-g1000 PDF p.124 (printed 5-18), Figure 5-15"
       ],
-      "conditions": {
-        "air-conditioner": "off"
-      }
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -1004,7 +1175,11 @@
         "archer-iii-g1000 PDF p.124 (printed 5-18), Figure 5-15",
         "archer-iii-g1000 PDF p.125 (printed 5-19), Figure 5-17"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb chart's mixture line",
@@ -1012,9 +1187,11 @@
         "archer-iii-g1000 PDF p.124 (printed 5-18), Figure 5-15",
         "archer-iii-g1000 PDF p.96 (printed 4-18), 4.5j Climb Checklist"
       ],
-      "conditions": {
-        "air-conditioner": "off"
-      }
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -1022,14 +1199,22 @@
         "archer-iii-g1000 PDF p.125 (printed 5-19), Figure 5-17",
         "archer-iii-g1000 PDF p.111 (printed 5-5), 5.5(c) Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb chart's edges",
       "sources": [
         "archer-iii-g1000 PDF p.125 (printed 5-19), Figure 5-17"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "flight planning climb",
@@ -1038,7 +1223,11 @@
         "archer-iii-g1000 PDF p.109 (printed 5-3), 5.5(a) Aircraft Loading",
         "archer-iii-g1000 PDF p.125 (printed 5-19), Figure 5-17"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing chart conditions",
@@ -1050,7 +1239,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing ground roll weight reference line",
@@ -1059,7 +1252,11 @@
         "archer-iii-g1000 PDF p.138 (printed 5-32), Figure 5-35",
         "archer-iii-g1000 PDF p.28 (printed 2-4), 2.11 Weight Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 speeds",
@@ -1069,7 +1266,13 @@
         "archer-iii-g1000 PDF p.96 (printed 4-18), 4.5j Climb Checklist",
         "archer-iii-g1000 PDF p.99 (printed 4-21), 4.5m Approach and Landing Checklist (Continued)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "constant power cruise",
@@ -1080,7 +1283,11 @@
         "archer-iii-g1000 PDF p.126 (printed 5-20), Figure 5-19",
         "archer-iii-g1000 PDF p.96 (printed 4-18), 4.5k Cruise Checklist"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise at ISA only",
@@ -1091,7 +1298,11 @@
         "archer-iii-g1000 PDF p.128 (printed 5-22), Figure 5-20a",
         "archer-iii-g1000 PDF p.129 (printed 5-23), Figure 5-20b"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise fuel flow",
@@ -1105,7 +1316,11 @@
         "archer-iii-g1000 PDF p.134 (printed 5-28), Figure 5-29",
         "archer-iii-g1000 PDF p.135 (printed 5-29), Figure 5-29a"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "engine power",
@@ -1118,14 +1333,22 @@
         "archer-iii-g1000 PDF p.132 (printed 5-26), Figure 5-27",
         "archer-iii-g1000 PDF p.133 (printed 5-27), Figure 5-27a"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "leaning in cruise",
       "sources": [
         "archer-iii-g1000 PDF p.96 (printed 4-18), 4.5k Cruise Checklist"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range",
@@ -1133,7 +1356,11 @@
         "archer-iii-g1000 PDF p.132 (printed 5-26), Figure 5-27",
         "archer-iii-g1000 PDF p.133 (printed 5-27), Figure 5-27a"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "endurance",
@@ -1141,14 +1368,22 @@
         "archer-iii-g1000 PDF p.134 (printed 5-28), Figure 5-29",
         "archer-iii-g1000 PDF p.135 (printed 5-29), Figure 5-29a"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "air conditioner and cruise",
       "sources": [
         "archer-iii-g1000 PDF p.244 (printed 9-6), Supplement 1 Section 5 Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to descend",
@@ -1158,7 +1393,11 @@
         "archer-iii-g1000 PDF p.111 (printed 5-5), 5.5(d) Descent",
         "archer-iii-g1000 PDF p.112 (printed 5-6), 5.5(d) Descent"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide",
@@ -1167,14 +1406,23 @@
         "archer-iii-g1000 PDF p.52 (printed 3-8), 3.3 Airspeeds for Safe Operation",
         "archer-iii-g1000 PDF p.57 (printed 3-13), 3.5b Engine Power Loss, Power Off Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "conditions not on the charts",
       "sources": [
         "archer-ii PDF p.59 (printed 5-1), 5.3 Introduction to Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "extrapolation",
@@ -1184,7 +1432,12 @@
         "archer-ii PDF p.69 (printed 5-13), Figure 5-5",
         "archer-ii PDF p.71 (printed 5-15), Figure 5-9"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions",
@@ -1195,7 +1448,11 @@
       ],
       "conditions": {
         "air-conditioner": "off"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -1209,7 +1466,12 @@
         "archer-ii PDF p.69 (printed 5-13), Figure 5-5",
         "archer-ii PDF p.71 (printed 5-15), Figure 5-9"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -1224,7 +1486,13 @@
         "archer-ii PDF p.73 (printed 5-17), Figure 5-13",
         "archer-ii PDF p.74 (printed 5-18), Figure 5-15"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner and climb",
@@ -1234,7 +1502,11 @@
         "archer-ii PDF p.73 (printed 5-17), Figure 5-13",
         "archer-ii PDF p.74 (printed 5-18), Figure 5-15"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "demonstrated crosswind",
@@ -1243,7 +1515,12 @@
         "archer-ii PDF p.30 (printed 2-7), 2.23 Placards",
         "archer-ii PDF p.31 (printed 2-8), 2.23 Placards"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -1260,7 +1537,8 @@
         "archer-ii PDF p.42 (printed 4-1), 4.3 Airspeeds for Safe Operations",
         "archer-ii PDF p.54 (printed 4-13), 4.25 Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "utility category",
@@ -1269,7 +1547,8 @@
         "archer-ii PDF p.26 (printed 2-3), 2.11 Weight Limits",
         "archer-ii PDF p.8 (printed iv-c), Log of Revisions, Rev. 8 - 761 624 (PR800523)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "serial effectivity",
@@ -1279,7 +1558,8 @@
         "archer-ii PDF p.25 (printed 2-2), 2.7 Power Plant Limitations",
         "archer-ii PDF p.65 (printed 5-9), 5.7 Performance Graphs, List of Figures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "revision",
@@ -1304,7 +1584,8 @@
         "archer-ii PDF p.70 (printed 5-14), Figure 5-7",
         "archer-ii PDF p.72 (printed 5-16), Figure 5-11"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "propeller",
@@ -1315,7 +1596,8 @@
         "archer-ii PDF p.73 (printed 5-17), Figure 5-13",
         "archer-ii PDF p.74 (printed 5-18), Figure 5-15"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff speeds",
@@ -1327,7 +1609,11 @@
       ],
       "conditions": {
         "air-conditioner": "off"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "25\u00b0 flap takeoff charts",
@@ -1338,7 +1624,11 @@
       ],
       "conditions": {
         "air-conditioner": "off"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "25\u00b0 flap takeoff speeds",
@@ -1350,7 +1640,11 @@
       ],
       "conditions": {
         "air-conditioner": "off"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flight planning example",
@@ -1360,7 +1654,12 @@
         "archer-ii PDF p.62 (printed 5-4), 5.5(b) Takeoff and Landing",
         "archer-ii PDF p.72 (printed 5-16), Figure 5-11"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "climb chart conditions",
@@ -1369,9 +1668,11 @@
         "archer-ii PDF p.54 (printed 4-13), 4.25 Climb",
         "archer-ii PDF p.167 (printed 9-3), Supplement 1 Section 2 Limitations"
       ],
-      "conditions": {
-        "air-conditioner": "off"
-      }
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb charts' mixture line",
@@ -1381,9 +1682,11 @@
         "archer-ii PDF p.46 (printed 4-5), Climb checklist",
         "archer-ii PDF p.54 (printed 4-13), 4.27 Cruising"
       ],
-      "conditions": {
-        "air-conditioner": "off"
-      }
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -1392,9 +1695,11 @@
         "archer-ii PDF p.62 (printed 5-4), 5.5(c) Climb",
         "archer-ii PDF p.167 (printed 9-3), Supplement 1 Section 2 Limitations"
       ],
-      "conditions": {
-        "air-conditioner": "off"
-      }
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -1405,7 +1710,11 @@
         "archer-ii PDF p.73 (printed 5-17), Figure 5-13",
         "archer-ii PDF p.74 (printed 5-18), Figure 5-15"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb revision",
@@ -1416,7 +1725,11 @@
         "archer-ii PDF p.62 (printed 5-4), 5.5(c) Climb",
         "archer-ii PDF p.73 (printed 5-17), Figure 5-13"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "flight planning climb",
@@ -1425,7 +1738,11 @@
         "archer-ii PDF p.61 (printed 5-3), 5.5(a) Aircraft Loading",
         "archer-ii PDF p.74 (printed 5-18), Figure 5-15"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing charts",
@@ -1440,7 +1757,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing chart envelopes",
@@ -1450,7 +1771,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speed",
@@ -1462,7 +1787,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 speeds",
@@ -1475,7 +1804,13 @@
         "archer-ii PDF p.54 (printed 4-13), 4.25 Climb",
         "archer-ii PDF p.55 (printed 4-14), 4.29 Approach and Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise charts by serial number",
@@ -1492,7 +1827,11 @@
         "archer-ii PDF p.84 (printed 5-28), Figure 5-26",
         "archer-ii PDF p.25 (printed 2-2), 2.7 Power Plant Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "engine speed",
@@ -1500,7 +1839,11 @@
         "archer-ii PDF p.75 (printed 5-19), Figure 5-17",
         "archer-ii PDF p.76 (printed 5-20), Figure 5-18"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "true airspeed",
@@ -1510,7 +1853,11 @@
         "archer-ii PDF p.78 (printed 5-22), Figure 5-20",
         "archer-ii PDF p.80 (printed 5-24), Figure 5-22"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise fuel flow",
@@ -1527,7 +1874,11 @@
         "archer-ii PDF p.84 (printed 5-28), Figure 5-26",
         "archer-ii PDF p.85 (printed 5-29), Figure 5-27"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range",
@@ -1538,21 +1889,33 @@
         "archer-ii PDF p.84 (printed 5-28), Figure 5-26",
         "archer-ii PDF p.59 (printed 5-1), 5.3 Introduction to Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "endurance",
       "sources": [
         "archer-ii PDF p.85 (printed 5-29), Figure 5-27"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "air conditioner and cruise",
       "sources": [
         "archer-ii PDF p.168 (printed 9-4), Supplement 1 Section 5 Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to descend",
@@ -1563,7 +1926,11 @@
         "archer-ii PDF p.46 (printed 4-5), Descent checklist",
         "archer-ii PDF p.63 (printed 5-7), 5.5(d) Descent and 5.5(e) Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide",
@@ -1571,7 +1938,11 @@
         "archer-ii PDF p.87 (printed 5-31), Figure 5-31",
         "archer-ii PDF p.36 (printed 3-8), 3.11 Engine Power Loss In Flight and 3.13 Power Off Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "range, endurance, descent and glide revision",
@@ -1585,7 +1956,12 @@
         "archer-ii PDF p.86 (printed 5-30), Figure 5-29",
         "archer-ii PDF p.87 (printed 5-31), Figure 5-31"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     }
   ],
   "limits": [
@@ -2324,6 +2700,8 @@
         "archer-ii PDF p.55 (printed 4-14), 4.29 Approach and Landing"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2580,7 +2958,10 @@
         "climb/service-ceiling",
         "climb/absolute-ceiling",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed",
+        "initial-approach-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -2602,7 +2983,10 @@
         "climb/service-ceiling",
         "climb/absolute-ceiling",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed",
+        "initial-approach-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -3005,10 +3389,7 @@
       },
       "identities": [
         "takeoff/*",
-        "climb/*",
         "landing/*",
-        "best-angle-climb-speed",
-        "normal-climb-speed",
         "initial-approach-speed"
       ],
       "reason": "This package gives no figure for this selection.",
@@ -3282,7 +3663,10 @@
         "climb/service-ceiling",
         "climb/absolute-ceiling",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed",
+        "initial-approach-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -3305,7 +3689,10 @@
         "climb/service-ceiling",
         "climb/absolute-ceiling",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed",
+        "initial-approach-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -3828,7 +4215,10 @@
         "climb/service-ceiling",
         "climb/absolute-ceiling",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed",
+        "initial-approach-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -3851,7 +4241,10 @@
         "climb/service-ceiling",
         "climb/absolute-ceiling",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed",
+        "initial-approach-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -4441,7 +4834,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     },
@@ -5794,9 +6188,7 @@
         }
       ],
       "figure": "Figure 5-15, Climb Performance",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [
         {
           "variable": "weight",
@@ -6164,7 +6556,8 @@
         ],
         "tolerance": 5.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "archer-iii/landing-distance/altitude.csv": {
       "identity": "landing-distance-altitude",
@@ -7404,7 +7797,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "archer-iii/cruise/no reserve/best power/range.csv": {
       "identity": "cruise/range",
@@ -7475,7 +7869,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "archer-iii/cruise/45 min reserve/best economy/range.csv": {
       "identity": "cruise/range",
@@ -7577,7 +7972,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "archer-iii/cruise/45 min reserve/best power/range.csv": {
       "identity": "cruise/range",
@@ -7658,7 +8054,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "archer-iii/cruise/45 min reserve/endurance.csv": {
       "identity": "cruise/endurance",
@@ -7930,7 +8327,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
@@ -8052,7 +8450,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
@@ -8174,7 +8573,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
@@ -8218,7 +8618,8 @@
         ],
         "tolerance": 2.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "archer-iii/descent/glide distance.csv": {
       "identity": "descent/glide-distance",
@@ -8249,7 +8650,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "airspeed",
@@ -8259,7 +8661,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -8337,7 +8740,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "archer-iii/cruise/engine rpm.csv": {
       "identity": "cruise/engine-rpm",
@@ -9532,9 +9936,7 @@
       "unit": "ft",
       "inputs": [],
       "figure": "Figure 5-15, Climb Performance",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [],
       "produces": "climb/service-ceiling",
       "obstacle": null,
@@ -9572,9 +9974,7 @@
       "unit": "ft",
       "inputs": [],
       "figure": "Figure 5-15, Climb Performance",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [],
       "produces": "climb/absolute-ceiling",
       "obstacle": null,
@@ -9634,7 +10034,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -9692,7 +10093,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -9750,7 +10152,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -10741,9 +11144,7 @@
         }
       ],
       "figure": "Figure 5-15, Climb Performance",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [
         {
           "variable": "weight",
@@ -11111,7 +11512,8 @@
         ],
         "tolerance": 5.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "archer-iii-g1000/g1000-landing-distance/altitude.csv": {
       "identity": "g1000-landing-distance-altitude",
@@ -12706,7 +13108,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "archer-iii-g1000/cruise/45 min reserve/best economy/range.csv": {
       "identity": "cruise/range",
@@ -12808,7 +13211,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "archer-iii-g1000/cruise/45 min reserve/endurance.csv": {
       "identity": "cruise/endurance",
@@ -13080,7 +13484,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
@@ -13202,7 +13607,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
@@ -13324,7 +13730,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
@@ -13368,7 +13775,8 @@
         ],
         "tolerance": 2.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "archer-iii-g1000/descent/glide distance.csv": {
       "identity": "descent/glide-distance",
@@ -13399,7 +13807,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "airspeed",
@@ -13409,7 +13818,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -13487,7 +13897,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "archer-iii-g1000/cruise/engine rpm.csv": {
       "identity": "cruise/engine-rpm",
@@ -14682,9 +15093,7 @@
       "unit": "ft",
       "inputs": [],
       "figure": "Figure 5-15, Climb Performance",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [],
       "produces": "climb/service-ceiling",
       "obstacle": null,
@@ -14722,9 +15131,7 @@
       "unit": "ft",
       "inputs": [],
       "figure": "Figure 5-15, Climb Performance",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [],
       "produces": "climb/absolute-ceiling",
       "obstacle": null,
@@ -14784,7 +15191,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -14841,7 +15249,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -14898,7 +15307,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -16788,9 +17198,7 @@
         }
       ],
       "figure": "Figure 5-13, Climb Performance",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [],
       "produces": "archer-ii-climb-rate-altitude",
       "obstacle": null,
@@ -17683,9 +18091,7 @@
         }
       ],
       "figure": "Figure 5-13, Climb Performance",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [
         {
           "variable": "weight",
@@ -17750,9 +18156,7 @@
         }
       ],
       "figure": "Figure 5-15, Time, Distance and Fuel to Climb",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [],
       "produces": "archer-ii-climb-time-altitude",
       "obstacle": null,
@@ -18750,9 +19154,7 @@
         }
       ],
       "figure": "Figure 5-15, Time, Distance and Fuel to Climb",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [
         {
           "variable": "weight",
@@ -18821,9 +19223,7 @@
         }
       ],
       "figure": "Figure 5-15, Time, Distance and Fuel to Climb",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [],
       "produces": "archer-ii-climb-fuel-altitude",
       "obstacle": null,
@@ -19821,9 +20221,7 @@
         }
       ],
       "figure": "Figure 5-15, Time, Distance and Fuel to Climb",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [
         {
           "variable": "weight",
@@ -19892,9 +20290,7 @@
         }
       ],
       "figure": "Figure 5-15, Time, Distance and Fuel to Climb",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [],
       "produces": "archer-ii-climb-distance-altitude",
       "obstacle": null,
@@ -20892,9 +21288,7 @@
         }
       ],
       "figure": "Figure 5-15, Time, Distance and Fuel to Climb",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [
         {
           "variable": "weight",
@@ -20945,7 +21339,8 @@
         ],
         "tolerance": 1.25,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "archer-ii/archer-ii-landing-distance/altitude.csv": {
       "identity": "archer-ii-landing-distance-altitude",
@@ -27971,7 +28366,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "archer-ii/archer-ii-range-no-reserve-best-power-early-serials/altitude.csv": {
       "identity": "archer-ii-range-no-reserve-best-power-early-serials-altitude",
@@ -28117,7 +28513,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "archer-ii/archer-ii-range-45-min-reserve-best-power-late-serials/altitude.csv": {
       "identity": "archer-ii-range-45-min-reserve-best-power-late-serials-altitude",
@@ -29030,7 +29427,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "archer-ii/archer-ii-range-no-reserve-best-power-late-serials/altitude.csv": {
       "identity": "archer-ii-range-no-reserve-best-power-late-serials-altitude",
@@ -29933,7 +30331,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "archer-ii/archer-ii-range-45-min-reserve-best-economy-early-serials/altitude.csv": {
       "identity": "archer-ii-range-45-min-reserve-best-economy-early-serials-altitude",
@@ -30089,7 +30488,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "archer-ii/archer-ii-range-no-reserve-best-economy-early-serials/altitude.csv": {
       "identity": "archer-ii-range-no-reserve-best-economy-early-serials-altitude",
@@ -30235,7 +30635,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "archer-ii/archer-ii-range-45-min-reserve-best-economy-late-serials/altitude.csv": {
       "identity": "archer-ii-range-45-min-reserve-best-economy-late-serials-altitude",
@@ -31155,7 +31556,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "archer-ii/archer-ii-range-no-reserve-best-economy-late-serials/altitude.csv": {
       "identity": "archer-ii-range-no-reserve-best-economy-late-serials-altitude",
@@ -32065,7 +32467,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "archer-ii/archer-ii-endurance-45-min-reserve/altitude.csv": {
       "identity": "archer-ii-endurance-45-min-reserve-altitude",
@@ -36351,7 +36754,8 @@
         ],
         "tolerance": 1.25,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "archer-ii/archer-ii-glide-distance/altitude.csv": {
       "identity": "archer-ii-glide-distance-altitude",
@@ -36424,12 +36828,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -36493,7 +36899,8 @@
         ],
         "tolerance": 1.25,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "archer-ii/cruise/warmest temperature.csv": {
       "identity": "maximum-cruise-power-temperature",
@@ -36840,9 +37247,7 @@
       "unit": "ft",
       "inputs": [],
       "figure": "Figure 5-13, Climb Performance",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [],
       "produces": "climb/service-ceiling",
       "obstacle": null,
@@ -36880,9 +37285,7 @@
       "unit": "ft",
       "inputs": [],
       "figure": "Figure 5-13, Climb Performance",
-      "conditions": {
-        "air-conditioner": "off"
-      },
+      "conditions": {},
       "where": [],
       "produces": "climb/absolute-ceiling",
       "obstacle": null,
@@ -37042,12 +37445,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -38182,7 +38587,8 @@
       "documents": [
         "archer-iii"
       ],
-      "label": "ISA deviation +1.5 NM per 10\u00b0C"
+      "label": "ISA deviation +1.5 NM per 10\u00b0C",
+      "conservative": -1
     },
     {
       "name": "archer-iii-range-best-economy-colder",
@@ -38228,7 +38634,8 @@
       "documents": [
         "archer-iii"
       ],
-      "label": "ISA deviation \u22123 NM per 10\u00b0C"
+      "label": "ISA deviation \u22123 NM per 10\u00b0C",
+      "conservative": 1
     },
     {
       "name": "archer-iii-range-best-economy-warmer",
@@ -38274,7 +38681,8 @@
       "documents": [
         "archer-iii"
       ],
-      "label": "ISA deviation \u22125 NM per 10\u00b0C"
+      "label": "ISA deviation \u22125 NM per 10\u00b0C",
+      "conservative": 1
     },
     {
       "name": "archer-iii-true-airspeed-wheel-pants",

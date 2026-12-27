@@ -145,7 +145,8 @@
         "eaglet PDF p.11 (printed 11)",
         "eaglet PDF p.64 (printed 64)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "revision date",
@@ -153,7 +154,8 @@
         "eaglet PDF p.2 (printed 2)",
         "eaglet PDF p.3 (printed 3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "model and engine",
@@ -164,7 +166,8 @@
         "eaglet PDF p.44 (printed 44)",
         "eaglet PDF p.45 (printed 45)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "propeller",
@@ -172,7 +175,8 @@
         "eaglet PDF p.13 (printed 13)",
         "eaglet PDF p.28 (printed 28)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance data",
@@ -182,7 +186,8 @@
         "eaglet PDF p.9 (printed 9)",
         "eaglet PDF p.45 (printed 45)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "standard temperature",
@@ -191,7 +196,8 @@
         "eaglet PDF p.39 (printed 39)",
         "eaglet PDF p.45 (printed 45)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff chart",
@@ -199,7 +205,11 @@
         "eaglet PDF p.44 (printed 44)",
         "eaglet PDF p.14 (printed 14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff example",
@@ -207,7 +217,11 @@
         "eaglet PDF p.44 (printed 44)",
         "eaglet PDF p.9 (printed 9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff obstacle height",
@@ -215,14 +229,22 @@
         "eaglet PDF p.44 (printed 44)",
         "eaglet PDF p.9 (printed 9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff corrections",
       "sources": [
         "eaglet PDF p.44 (printed 44)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -231,7 +253,11 @@
         "eaglet PDF p.60 (printed 60)",
         "eaglet PDF p.26 (printed 26)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing table",
@@ -239,7 +265,11 @@
         "eaglet PDF p.45 (printed 45)",
         "eaglet PDF p.9 (printed 9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -247,7 +277,11 @@
         "eaglet PDF p.45 (printed 45)",
         "eaglet PDF p.44 (printed 44)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing without flaps",
@@ -255,7 +289,11 @@
         "eaglet PDF p.45 (printed 45)",
         "eaglet PDF p.9 (printed 9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speeds",
@@ -264,7 +302,11 @@
         "eaglet PDF p.60 (printed 60)",
         "eaglet PDF p.52 (printed 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "climb chart",
@@ -272,14 +314,22 @@
         "eaglet PDF p.46 (printed 46)",
         "eaglet PDF p.14 (printed 14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb example",
       "sources": [
         "eaglet PDF p.46 (printed 46)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing chart",
@@ -287,14 +337,22 @@
         "eaglet PDF p.48 (printed 48)",
         "eaglet PDF p.8 (printed 8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing example",
       "sources": [
         "eaglet PDF p.48 (printed 48)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing speeds",
@@ -305,7 +363,11 @@
         "eaglet PDF p.44 (printed 44)",
         "eaglet PDF p.26 (printed 26)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "airspeed limitations",
@@ -315,14 +377,19 @@
         "eaglet PDF p.60 (printed 60)",
         "eaglet PDF p.61 (printed 61)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "climb speeds",
       "sources": [
         "eaglet PDF p.60 (printed 60)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "limits",
@@ -332,7 +399,12 @@
         "eaglet PDF p.27 (printed 27)",
         "eaglet PDF p.31 (printed 31)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
@@ -340,14 +412,20 @@
         "eaglet PDF p.31 (printed 31)",
         "eaglet PDF p.43 (printed 43)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "rain and insects",
       "sources": [
         "eaglet PDF p.48 (printed 48)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise",
@@ -355,14 +433,22 @@
         "eaglet PDF p.47 (printed 47)",
         "eaglet PDF p.28 (printed 28)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
       "sources": [
         "eaglet PDF p.51 (printed 51)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     }
   ],
   "limits": [
@@ -474,6 +560,8 @@
         "eaglet PDF p.31 (printed 31)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "altitude",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -790,7 +878,8 @@
         "grass": {
           "label": "Runway: dry, compact grass",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         },
         "paved": {
           "label": "dry and paved runway",
@@ -862,7 +951,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     }
@@ -2323,8 +2413,8 @@
         },
         {
           "name": "wind",
-          "value": null,
-          "unit": null
+          "value": 0,
+          "unit": "kt"
         }
       ],
       "checks": [
@@ -2364,7 +2454,8 @@
       "conservative": {
         "altitude": null,
         "engine-rpm": 1
-      }
+      },
+      "still_air": true
     },
     "eaglet/climb/service ceiling.csv": {
       "identity": "climb/service-ceiling",
@@ -2433,12 +2524,13 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
-          "value": null,
-          "unit": null
+          "value": 0,
+          "unit": "kt"
         }
       ],
       "checks": [
@@ -2485,7 +2577,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "eaglet/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -2511,7 +2604,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -2554,7 +2648,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -2591,7 +2691,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -2628,7 +2734,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -2665,7 +2777,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -2701,33 +2819,6 @@
       "label": "Runway surface paved \u22126%"
     },
     {
-      "name": "eaglet-takeoff-distance-paved",
-      "target": "takeoff/distance-over-obstacle",
-      "operation": "fraction",
-      "value": -0.06,
-      "driver": null,
-      "basis": {
-        "table": "takeoff/ground-roll",
-        "after_stage": null,
-        "pinned": {}
-      },
-      "stage": 1,
-      "when": {
-        "runway-surface": "paved"
-      },
-      "where": [],
-      "produces": null,
-      "reference": "reference",
-      "status": "estimated",
-      "sources": [
-        "eaglet PDF p.44 (printed 44)"
-      ],
-      "documents": [
-        "eaglet"
-      ],
-      "label": "Runway surface paved \u22126% of takeoff ground roll"
-    },
-    {
       "name": "eaglet-landing-ground-roll-headwind",
       "target": "landing/ground-roll",
       "operation": "fraction",
@@ -2752,7 +2843,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -2789,7 +2886,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -2826,7 +2929,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -2863,7 +2972,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -3562,7 +3677,8 @@
       "units": [
         "m"
       ],
-      "conservative": 1
+      "conservative": 1,
+      "measured_from": "runway-surface"
     },
     "runway-heading": {
       "role": "input",

@@ -321,7 +321,8 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ]
     },
     "tc+tc-s2": {
@@ -412,7 +413,8 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ]
     },
     "912uls": {
@@ -490,7 +492,6 @@
         12
       ],
       "refusals": [
-        15,
         16,
         17,
         18,
@@ -504,7 +505,8 @@
         26,
         27,
         28,
-        29
+        29,
+        30
       ]
     },
     "912uls+912uls-s1": {
@@ -587,7 +589,6 @@
         12
       ],
       "refusals": [
-        15,
         16,
         17,
         18,
@@ -601,7 +602,8 @@
         26,
         27,
         28,
-        29
+        29,
+        30
       ]
     }
   },
@@ -615,7 +617,8 @@
         "tc PDF p.76 (printed 76)",
         "tc PDF p.74 (printed 74)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "model and engine",
@@ -626,7 +629,8 @@
         "tc PDF p.75 (printed 75)",
         "tc PDF p.36 (printed 36)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "propellers",
@@ -640,7 +644,8 @@
         "tc PDF p.49 (printed 49)",
         "tc PDF p.50 (printed 50)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance data",
@@ -655,7 +660,8 @@
         "tc PDF p.49 (printed 49)",
         "tc PDF p.50 (printed 50)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "standard temperature",
@@ -669,7 +675,8 @@
         "tc PDF p.49 (printed 49)",
         "tc PDF p.50 (printed 50)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff corrections",
@@ -678,7 +685,11 @@
         "tc PDF p.46 (printed 46)",
         "tc PDF p.47 (printed 47)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff tables",
@@ -689,7 +700,11 @@
         "tc PDF p.67 (printed 67)",
         "tc PDF p.16 (printed 16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "Section 6 speeds",
@@ -702,7 +717,12 @@
         "tc PDF p.49 (printed 49)",
         "tc PDF p.50 (printed 50)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "airspeed limitations",
@@ -713,7 +733,8 @@
         "tc PDF p.68 (printed 68)",
         "tc PDF p.54 (printed 54)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "climb chart",
@@ -721,7 +742,11 @@
         "tc PDF p.51 (printed 51)",
         "tc PDF p.16 (printed 16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -733,7 +758,11 @@
         "tc PDF p.49 (printed 49)",
         "tc PDF p.50 (printed 50)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -742,7 +771,11 @@
         "tc PDF p.49 (printed 49)",
         "tc PDF p.50 (printed 50)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing tables",
@@ -754,7 +787,11 @@
         "tc PDF p.67 (printed 67)",
         "tc PDF p.68 (printed 68)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "limits",
@@ -765,7 +802,12 @@
         "tc PDF p.34 (printed 34)",
         "tc PDF p.51 (printed 51)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
@@ -773,14 +815,20 @@
         "tc PDF p.34 (printed 34)",
         "tc PDF p.44 (printed 44)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "rain and insects",
       "sources": [
         "tc PDF p.54 (printed 54)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplements",
@@ -791,7 +839,8 @@
         "[Tecnam P2008 TC (914UL) Flight Manual] PDF p.79 (printed 1)",
         "tc-s2 PDF p.99 (printed 1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplement S1",
@@ -806,7 +855,13 @@
         "[Tecnam P2008 TC (914UL) Flight Manual] PDF p.97 (printed A43)",
         "[Tecnam P2008 TC (914UL) Flight Manual] PDF p.98 (printed A44)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "MTV-33-1 propeller",
@@ -814,7 +869,12 @@
         "tc-s2 PDF p.103 (printed 5)",
         "tc-s2 PDF p.112 (printed 11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise",
@@ -824,7 +884,11 @@
         "tc PDF p.30 (printed 30)",
         "tc PDF p.67 (printed 67)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
@@ -833,14 +897,19 @@
         "tc PDF p.58 (printed 58)",
         "tc PDF p.55 (printed 55)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "Supplement S1",
       "sources": [
         "[Tecnam P2008 TC (914UL) Flight Manual] PDF p.89 (printed A29)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplement S2",
@@ -851,7 +920,8 @@
         "tc-s2 PDF p.108 (printed MT22)",
         "tc-s2 PDF p.110 (printed MT31)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "S2 page replacements",
@@ -865,7 +935,8 @@
         "tc-s2 PDF p.121 (printed 14)",
         "tc-s2 PDF p.122 (printed 15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "S2 landing and balked landing",
@@ -879,7 +950,12 @@
         "tc-s2 PDF p.121 (printed 14)",
         "tc-s2 PDF p.122 (printed 15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "S2 takeoff tables",
@@ -888,7 +964,11 @@
         "tc-s2 PDF p.114 (printed A46)",
         "tc-s2 PDF p.115 (printed A47)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "S2 takeoff ISA columns",
@@ -897,7 +977,11 @@
         "tc-s2 PDF p.114 (printed A46)",
         "tc-s2 PDF p.115 (printed A47)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "S2 takeoff corrections",
@@ -906,14 +990,22 @@
         "tc-s2 PDF p.114 (printed A46)",
         "tc-s2 PDF p.115 (printed A47)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "S2 climb chart",
       "sources": [
         "tc-s2 PDF p.116 (printed A51)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise",
@@ -922,7 +1014,11 @@
         "tc-s2 PDF p.118 (printed A53)",
         "tc-s2 PDF p.120 (printed 13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "document status",
@@ -933,7 +1029,8 @@
         "912uls PDF p.11 (printed 11)",
         "912uls PDF p.67 (printed 67)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "model and engine",
@@ -944,7 +1041,8 @@
         "912uls PDF p.66 (printed 66)",
         "912uls PDF p.33 (printed 33)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "identification plates",
@@ -952,7 +1050,8 @@
         "912uls PDF p.66 (printed 66)",
         "tc PDF p.75 (printed 75)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "propellers",
@@ -963,7 +1062,8 @@
         "912uls PDF p.42 (printed 42)",
         "912uls PDF p.43 (printed 43)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance data",
@@ -973,7 +1073,8 @@
         "912uls PDF p.9 (printed 9)",
         "912uls PDF p.43 (printed 43)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "standard temperature",
@@ -982,7 +1083,8 @@
         "912uls PDF p.37 (printed 37)",
         "912uls PDF p.43 (printed 43)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff chart",
@@ -991,7 +1093,11 @@
         "912uls PDF p.9 (printed 9)",
         "912uls PDF p.14 (printed 14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff example",
@@ -999,7 +1105,11 @@
         "912uls PDF p.42 (printed 42)",
         "912uls PDF p.9 (printed 9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff obstacle height",
@@ -1007,14 +1117,22 @@
         "912uls PDF p.42 (printed 42)",
         "912uls PDF p.9 (printed 9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff corrections",
       "sources": [
         "912uls PDF p.42 (printed 42)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -1022,7 +1140,11 @@
         "912uls PDF p.42 (printed 42)",
         "912uls PDF p.58 (printed 58)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing table",
@@ -1030,7 +1152,11 @@
         "912uls PDF p.43 (printed 43)",
         "912uls PDF p.9 (printed 9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -1038,7 +1164,11 @@
         "912uls PDF p.43 (printed 43)",
         "912uls PDF p.42 (printed 42)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing without flaps",
@@ -1046,7 +1176,11 @@
         "912uls PDF p.43 (printed 43)",
         "912uls PDF p.9 (printed 9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speeds",
@@ -1055,7 +1189,11 @@
         "912uls PDF p.58 (printed 58)",
         "912uls PDF p.50 (printed 50)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "climb chart",
@@ -1063,14 +1201,22 @@
         "912uls PDF p.44 (printed 44)",
         "912uls PDF p.14 (printed 14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb example",
       "sources": [
         "912uls PDF p.44 (printed 44)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "airspeed limitations",
@@ -1079,14 +1225,19 @@
         "912uls PDF p.44 (printed 44)",
         "912uls PDF p.58 (printed 58)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "climb speeds",
       "sources": [
         "912uls PDF p.58 (printed 58)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "airspeed increment",
@@ -1095,7 +1246,12 @@
         "912uls-s1 PDF p.75 (printed 5)",
         "912uls-s1 PDF p.79 (printed 9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing chart",
@@ -1104,14 +1260,22 @@
         "912uls PDF p.46 (printed 46)",
         "912uls PDF p.8 (printed 8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing example",
       "sources": [
         "912uls PDF p.46 (printed 46)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing speed",
@@ -1120,7 +1284,11 @@
         "912uls PDF p.58 (printed 58)",
         "912uls PDF p.42 (printed 42)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "limits",
@@ -1130,7 +1298,12 @@
         "912uls PDF p.27 (printed 27)",
         "912uls PDF p.31 (printed 31)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
@@ -1138,14 +1311,20 @@
         "912uls PDF p.31 (printed 31)",
         "912uls PDF p.41 (printed 41)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "rain and insects",
       "sources": [
         "912uls PDF p.46 (printed 46)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplements",
@@ -1153,21 +1332,30 @@
         "912uls PDF p.68 (printed 68)",
         "912uls PDF p.3 (printed 3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise",
       "sources": [
         "912uls PDF p.45 (printed 45)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
       "sources": [
         "912uls PDF p.49 (printed 49)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "supplement S1",
@@ -1176,7 +1364,13 @@
         "912uls-s1 PDF p.72 (printed 2)",
         "912uls-s1 PDF p.75 (printed 5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "S1 page replacements",
@@ -1187,7 +1381,8 @@
         "912uls-s1 PDF p.85 (printed 13)",
         "912uls-s1 PDF p.73 (printed 3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "S1 takeoff, climb and landing",
@@ -1197,14 +1392,21 @@
         "912uls-s1 PDF p.83 (printed 11)",
         "912uls-s1 PDF p.85 (printed 13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "S1 airspeed limitations",
       "sources": [
         "912uls-s1 PDF p.81 (printed A26)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "S1 climb speeds",
@@ -1215,14 +1417,25 @@
         "912uls-s1 PDF p.83 (printed 11)",
         "912uls-s1 PDF p.85 (printed 13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "S1 limits",
       "sources": [
         "912uls-s1 PDF p.82 (printed A27)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*",
+        "go-around/*"
+      ]
     }
   ],
   "limits": [
@@ -1326,6 +1539,8 @@
         "tc PDF p.34 (printed 34)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "altitude",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1488,6 +1703,8 @@
         "912uls PDF p.31 (printed 31)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "altitude",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1724,6 +1941,26 @@
       "identities": [
         "landing/ground-roll",
         "landing/distance-over-obstacle"
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "tc PDF p.48 (printed 48)",
+        "tc PDF p.49 (printed 49)",
+        "tc PDF p.50 (printed 50)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {},
+      "identities": [
+        "landing/distance-over-obstacle"
+      ],
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<",
+          "value": 0
+        }
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -2209,7 +2446,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     }
@@ -4288,7 +4526,8 @@
       "conservative": {
         "altitude": -1,
         "engine-rpm": 1
-      }
+      },
+      "still_air": true
     },
     "tc/climb/service ceiling.csv": {
       "identity": "climb/service-ceiling",
@@ -4357,12 +4596,13 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
-          "value": null,
-          "unit": null
+          "value": 0,
+          "unit": "kt"
         }
       ],
       "checks": [
@@ -4409,7 +4649,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "tc/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -4435,7 +4676,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -5630,7 +5872,8 @@
       "conservative": {
         "altitude": -1,
         "engine-rpm": 1
-      }
+      },
+      "still_air": true
     },
     "tc-s2/cruise/propeller rpm.csv": {
       "identity": "cruise/propeller-rpm",
@@ -7136,7 +7379,8 @@
       "conservative": {
         "altitude": null,
         "engine-rpm": 1
-      }
+      },
+      "still_air": true
     },
     "912uls/climb/service ceiling.csv": {
       "identity": "climb/service-ceiling",
@@ -7205,12 +7449,13 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
-          "value": null,
-          "unit": null
+          "value": 0,
+          "unit": "kt"
         }
       ],
       "checks": [
@@ -7257,7 +7502,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "912uls/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -7283,7 +7529,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -7392,7 +7639,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -7435,7 +7688,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -7478,7 +7737,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -7521,7 +7786,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -7569,39 +7840,6 @@
       "label": "Runway surface paved \u22126%"
     },
     {
-      "name": "takeoff-distance-paved",
-      "target": "takeoff/distance-over-obstacle",
-      "operation": "fraction",
-      "value": -0.06,
-      "driver": null,
-      "basis": {
-        "table": "takeoff/ground-roll",
-        "after_stage": null,
-        "pinned": {}
-      },
-      "stage": 1,
-      "when": {
-        "runway-surface": "paved"
-      },
-      "where": [],
-      "produces": null,
-      "reference": "reference",
-      "status": "estimated",
-      "sources": [
-        "tc PDF p.45 (printed 45)",
-        "tc PDF p.46 (printed 46)",
-        "tc PDF p.47 (printed 47)",
-        "tc-s2 PDF p.113 (printed A45)",
-        "tc-s2 PDF p.114 (printed A46)",
-        "tc-s2 PDF p.115 (printed A47)"
-      ],
-      "documents": [
-        "tc",
-        "tc-s2"
-      ],
-      "label": "Runway surface paved \u22126% of takeoff ground roll"
-    },
-    {
       "name": "takeoff-ground-roll-slope",
       "target": "takeoff/ground-roll",
       "operation": "fraction",
@@ -7626,7 +7864,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "slope",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "slope",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -7673,7 +7926,22 @@
       },
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "slope",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "slope",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "estimated",
@@ -7716,7 +7984,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -7755,7 +8029,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -7794,7 +8074,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -7833,7 +8119,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -7873,35 +8165,6 @@
       "label": "Runway surface paved \u22122%"
     },
     {
-      "name": "landing-distance-paved",
-      "target": "landing/distance-over-obstacle",
-      "operation": "fraction",
-      "value": -0.02,
-      "driver": null,
-      "basis": {
-        "table": "landing/ground-roll",
-        "after_stage": null,
-        "pinned": {}
-      },
-      "stage": 1,
-      "when": {
-        "runway-surface": "paved"
-      },
-      "where": [],
-      "produces": null,
-      "reference": "reference",
-      "status": "estimated",
-      "sources": [
-        "tc PDF p.48 (printed 48)",
-        "tc PDF p.49 (printed 49)",
-        "tc PDF p.50 (printed 50)"
-      ],
-      "documents": [
-        "tc"
-      ],
-      "label": "Runway surface paved \u22122% of landing ground roll"
-    },
-    {
       "name": "landing-ground-roll-slope",
       "target": "landing/ground-roll",
       "operation": "fraction",
@@ -7926,7 +8189,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "slope",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "slope",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -7939,49 +8217,6 @@
         "tc"
       ],
       "label": "Slope \u22122.5% per 1%"
-    },
-    {
-      "name": "landing-distance-slope",
-      "target": "landing/distance-over-obstacle",
-      "operation": "fraction",
-      "value": -0.025,
-      "driver": {
-        "variable": "slope",
-        "per": 1,
-        "pivot": 0,
-        "side": "both",
-        "clamp": [
-          null,
-          null
-        ],
-        "rounding": "continuous",
-        "limits": [
-          0,
-          null
-        ],
-        "unit": null,
-        "round_share": null
-      },
-      "basis": {
-        "table": "landing/ground-roll",
-        "after_stage": null,
-        "pinned": {}
-      },
-      "stage": 1,
-      "when": {},
-      "where": [],
-      "produces": null,
-      "reference": "reference",
-      "status": "estimated",
-      "sources": [
-        "tc PDF p.48 (printed 48)",
-        "tc PDF p.49 (printed 49)",
-        "tc PDF p.50 (printed 50)"
-      ],
-      "documents": [
-        "tc"
-      ],
-      "label": "Slope \u22122.5% of landing ground roll per 1%"
     },
     {
       "name": "tc-go-around-climb-rate-held-below-600-kg",
@@ -8413,7 +8648,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -8450,7 +8691,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -8487,7 +8734,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -8524,7 +8777,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -8560,33 +8819,6 @@
       "label": "Runway surface paved \u22126%"
     },
     {
-      "name": "912uls-takeoff-distance-paved",
-      "target": "takeoff/distance-over-obstacle",
-      "operation": "fraction",
-      "value": -0.06,
-      "driver": null,
-      "basis": {
-        "table": "takeoff/ground-roll",
-        "after_stage": null,
-        "pinned": {}
-      },
-      "stage": 1,
-      "when": {
-        "runway-surface": "paved"
-      },
-      "where": [],
-      "produces": null,
-      "reference": "reference",
-      "status": "estimated",
-      "sources": [
-        "912uls PDF p.42 (printed 42)"
-      ],
-      "documents": [
-        "912uls"
-      ],
-      "label": "Runway surface paved \u22126% of takeoff ground roll"
-    },
-    {
       "name": "912uls-landing-ground-roll-headwind",
       "target": "landing/ground-roll",
       "operation": "fraction",
@@ -8611,7 +8843,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -8648,7 +8886,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -8685,7 +8929,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -8722,7 +8972,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -9436,7 +9692,8 @@
       "units": [
         "m"
       ],
-      "conservative": 1
+      "conservative": 1,
+      "measured_from": "runway-surface"
     },
     "runway-heading": {
       "role": "input",

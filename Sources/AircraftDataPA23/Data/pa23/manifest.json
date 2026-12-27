@@ -963,7 +963,8 @@
         54,
         55,
         56,
-        57
+        57,
+        58
       ],
       "limits": [
         25,
@@ -1178,7 +1179,8 @@
         55,
         56,
         57,
-        58
+        58,
+        59
       ],
       "limits": [
         25,
@@ -1274,7 +1276,8 @@
         "aztec-f PDF p.3 (printed iii)",
         "aztec-f PDF p.16, Log of Revisions"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "model",
@@ -1285,7 +1288,8 @@
         "aztec-f PDF p.47 (printed 2-9), 2.29 Placards",
         "aztec-f PDF p.291 (printed 9-i), Section 9 table of contents"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "climb speeds",
@@ -1295,7 +1299,11 @@
         "aztec-f PDF p.72 (printed 4-2), 4.3 Airspeeds for Safe Operations",
         "aztec-f PDF p.77 (printed 4-7), Takeoff and Climb checklists"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "single engine climb speeds",
@@ -1304,7 +1312,11 @@
         "aztec-f PDF p.120 (printed 5-26), Figure 5-31",
         "aztec-f PDF p.72 (printed 4-2), 4.3 Airspeeds for Safe Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "single engine climb chart conditions",
@@ -1312,7 +1324,11 @@
         "aztec-f PDF p.119 (printed 5-25), Figure 5-29",
         "aztec-f PDF p.120 (printed 5-26), Figure 5-31"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "single engine service ceiling chart conditions",
@@ -1320,7 +1336,11 @@
         "aztec-f PDF p.121 (printed 5-27), Figure 5-33",
         "aztec-f PDF p.122 (printed 5-28), Figure 5-35"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb chart conditions",
@@ -1328,7 +1348,11 @@
         "aztec-f PDF p.115 (printed 5-21), Figure 5-21",
         "aztec-f PDF p.116 (printed 5-22), Figure 5-23"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb chart conditions",
@@ -1336,7 +1360,11 @@
         "aztec-f PDF p.117 (printed 5-23), Figure 5-25",
         "aztec-f PDF p.118 (printed 5-24), Figure 5-27"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "flight planning climb",
@@ -1345,7 +1373,11 @@
         "aztec-f PDF p.96 (printed 5-4), 5.5(d) Climb",
         "aztec-f PDF p.98 (printed 5-6), 5.5(g) Total Flight Time and 5.5(h) Total Fuel Required"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing distance chart conditions",
@@ -1356,7 +1388,11 @@
         "aztec-f PDF p.83 (printed 4-15), 4.33 After Landing",
         "aztec-f PDF p.46 (printed 2-8), 2.25"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff distance chart conditions",
@@ -1367,7 +1403,11 @@
         "aztec-f PDF p.112 (printed 5-18), Figure 5-15",
         "aztec-f PDF p.46 (printed 2-8), 2.25"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "ground run",
@@ -1382,7 +1422,11 @@
         "aztec-f PDF p.156 (printed 5-60), Figure 5-95",
         "aztec-f PDF p.98 (printed 5-6), 5.5(i) Landing Distance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "engines",
@@ -1412,14 +1456,20 @@
         "aztec-f PDF p.315 (printed 9-5), Supplement 2, Section 1 - General and Section 2 - Limitations",
         "aztec-f PDF p.319 (printed 9-9), Supplement 2, Section 5 - Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "conditions not on the charts",
       "sources": [
         "aztec-f PDF p.93 (printed 5-1), 5.1 General and 5.3 Introduction to Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weights",
@@ -1427,7 +1477,12 @@
         "aztec-f PDF p.41 (printed 2-3), 2.11 Weight Limits",
         "aztec-f PDF p.317 (printed 9-7), Supplement 2, Section 2 - Limitations (f) and (h)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -1451,7 +1506,8 @@
         "aztec-f PDF p.155 (printed 5-59), Figure 5-93",
         "aztec-f PDF p.156 (printed 5-60), Figure 5-95"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "airspeeds",
@@ -1469,7 +1525,8 @@
         "aztec-f PDF p.156 (printed 5-60), Figure 5-95",
         "aztec-f PDF p.317 (printed 9-7), Supplement 2, Section 2 - Limitations (f) and (h)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "altitude",
@@ -1479,7 +1536,15 @@
         "aztec-f PDF p.46 (printed 2-8), 2.23",
         "aztec-f PDF p.316 (printed 9-6), Supplement 2, Section 2 - Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "cruise/*",
+        "descent/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "supplements",
@@ -1490,7 +1555,8 @@
         "aztec-f PDF p.484, Garmin GTN and GTX AFMSs' Section 5. PERFORMANCE",
         "aztec-f PDF p.515, Garmin GTN and GTX AFMSs' Section 5. PERFORMANCE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "balked landing climb",
@@ -1499,7 +1565,11 @@
         "aztec-f PDF p.154 (printed 5-58), Figure 5-91",
         "aztec-f PDF p.46 (printed 2-8), 2.25"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "cruise power settings",
@@ -1510,7 +1580,11 @@
         "aztec-f PDF p.315 (printed 9-5), Supplement 2, Section 2 - Limitations",
         "aztec-f PDF p.136 (printed 5-42), Figure 5-61"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "full throttle manifold pressure",
@@ -1523,7 +1597,11 @@
         "aztec-f PDF p.127 (printed 5-33), Figure 5-45",
         "aztec-f PDF p.148 (printed 5-52), Figure 5-79"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise performance tables",
@@ -1541,7 +1619,11 @@
         "aztec-f PDF p.124 (printed 5-30), Figure 5-39",
         "aztec-f PDF p.97 (printed 5-5), 5.5(f) Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "true airspeed charts",
@@ -1557,7 +1639,11 @@
         "aztec-f PDF p.138 (printed 5-44), Figure 5-65",
         "aztec-f PDF p.139 (printed 5-45), Figure 5-67"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance charts",
@@ -1571,7 +1657,11 @@
         "aztec-f PDF p.145 (printed 5-49), Figure 5-73",
         "aztec-f PDF p.146 (printed 5-50), Figure 5-75"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "manifold pressure limits chart",
@@ -1581,7 +1671,12 @@
         "aztec-f PDF p.43 (printed 2-5), 2.19",
         "aztec-f PDF p.315 (printed 9-5), Supplement 2, Section 2 - Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel consumption charts",
@@ -1598,7 +1693,11 @@
         "aztec-f PDF p.139 (printed 5-45), Figure 5-67",
         "aztec-f PDF p.135 (printed 5-41), Figure 5-59"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "holding time charts",
@@ -1615,7 +1714,11 @@
         "aztec-f PDF p.139 (printed 5-45), Figure 5-67",
         "aztec-f PDF p.149 (printed 5-53), Figure 5-81"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "descent",
@@ -1626,7 +1729,11 @@
         "aztec-f PDF p.56 (printed 3-6), Emergency Descent checklist",
         "aztec-f PDF p.317 (printed 9-7), Supplement 2, Section 2 - Limitations (f)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "climb and single engine speeds",
@@ -1638,7 +1745,11 @@
         "aztec-f PDF p.61 (printed 3-11), Single Engine Landing",
         "aztec-f PDF p.62 (printed 3-12), Single Engine Go-Around"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -1653,7 +1764,8 @@
         "aztec-e PDF p.155 (printed Performance Charts PAGE 8), Single Engine Rate of Climb and Airspeed vs Density Altitude",
         "aztec-e PDF p.156 (printed Performance Charts PAGE 9), Single Engine Rate of Climb and Airspeed vs Density Altitude, Turbo Aztec E"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "document status",
@@ -1669,7 +1781,8 @@
         "aztec-e PDF p.115, Weight and Balance Report 1630 Part II",
         "aztec-e PDF p.116, Weight and Balance Report 1630 Part II"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -1678,7 +1791,8 @@
         "aztec-e PDF p.41 (printed Report 1630 Part I page 3), page footer",
         "aztec-e PDF p.10 (printed General Specifications PAGE 2), Weights and Power Plant"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "accelerate-stop distance chart conditions",
@@ -1688,7 +1802,11 @@
         "aztec-e PDF p.9 (printed General Specifications PAGE 1), Performance",
         "aztec-e PDF p.136 (printed Operating Instructions PAGE 5), Take-off and Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "climb performance",
@@ -1699,7 +1817,11 @@
         "aztec-e PDF p.148 (printed Performance Charts PAGE 1), Altitude Conversion Chart",
         "aztec-e PDF p.136 (printed Operating Instructions PAGE 5), Take-off and Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "single engine climb performance",
@@ -1709,7 +1831,11 @@
         "aztec-e PDF p.156 (printed Performance Charts PAGE 9), Single Engine Rate of Climb and Airspeed vs Density Altitude, Turbo Aztec E",
         "aztec-e PDF p.49 (printed Report 1630 Part I page 11), Section III Emergency Procedures, B.1 Feathering Procedure"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing distance chart conditions",
@@ -1720,7 +1846,11 @@
         "aztec-e PDF p.141 (printed Operating Instructions PAGE 10)",
         "aztec-e PDF p.142 (printed Operating Instructions PAGE 11), landing check list"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing technique",
@@ -1729,7 +1859,11 @@
         "aztec-e PDF p.140 (printed Operating Instructions PAGE 9), Approach and Landing",
         "aztec-e PDF p.141 (printed Operating Instructions PAGE 10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff distance chart conditions",
@@ -1742,7 +1876,11 @@
         "aztec-e PDF p.42 (printed Report 1630 Part I page 4), G. Airspeed Limitations and Indicator Markings",
         "aztec-e PDF p.41 (printed Report 1630 Part I page 3), Section II Limitations, E. Wing Flaps"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff technique",
@@ -1751,7 +1889,11 @@
         "aztec-e PDF p.149 (printed Performance Charts PAGE 2), Take-off Distance Over 50 Ft. Obstacle",
         "aztec-e PDF p.150 (printed Performance Charts PAGE 3), Take-off Distance Over 50 Ft. Obstacle, Turbo Aztec E"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "runway",
@@ -1760,7 +1902,12 @@
         "aztec-e PDF p.150 (printed Performance Charts PAGE 3), Take-off Distance Over 50 Ft. Obstacle, Turbo Aztec E",
         "aztec-e PDF p.163 (printed Performance Charts PAGE 16), Landing Distance Over 50 Feet"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "performance summary",
@@ -1772,7 +1919,8 @@
         "aztec-e PDF p.152 (printed Performance Charts PAGE 5), Accelerate - Stop Distance, Turbo Aztec E",
         "aztec-e PDF p.163 (printed Performance Charts PAGE 16), Landing Distance Over 50 Feet"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "airspeeds",
@@ -1782,7 +1930,8 @@
         "aztec-e PDF p.142 (printed Operating Instructions PAGE 11), landing check list",
         "aztec-e PDF p.149 (printed Performance Charts PAGE 2), Take-off Distance Over 50 Ft. Obstacle"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "weights",
@@ -1791,7 +1940,12 @@
         "aztec-e PDF p.64 (printed Report 1630 Part I page 24), Supplement 4",
         "aztec-e PDF p.10 (printed General Specifications PAGE 2), Weights and Power Plant"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "flaps and cowl flaps",
@@ -1800,7 +1954,13 @@
         "aztec-e PDF p.41 (printed Report 1630 Part I page 3), Section II Limitations, D. Cowl Flaps",
         "aztec-e PDF p.136 (printed Operating Instructions PAGE 5), Take-off and Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "landing flaps",
@@ -1808,7 +1968,11 @@
         "aztec-e PDF p.140 (printed Operating Instructions PAGE 9), Approach and Landing",
         "aztec-e PDF p.141 (printed Operating Instructions PAGE 10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "stall altitude loss",
@@ -1816,7 +1980,8 @@
         "aztec-e PDF p.51 (printed Report 1630 Part I page 13), Section IV Performance",
         "aztec-e PDF p.64 (printed Report 1630 Part I page 24), Supplement 4, 3. Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "range charts",
@@ -1829,7 +1994,11 @@
         "aztec-e PDF p.168 (printed Performance Charts PAGE 21), Power Setting Tables (Cruise)",
         "aztec-e PDF p.148 (printed Performance Charts PAGE 1), Altitude Conversion Chart"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "true airspeed charts",
@@ -1839,7 +2008,11 @@
         "aztec-e PDF p.9 (printed General Specifications PAGE 1), Altitude Cruising Speeds",
         "aztec-e PDF p.10 (printed General Specifications PAGE 2), Altitude Cruising Speeds (cont)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise power settings",
@@ -1851,7 +2024,11 @@
         "aztec-e PDF p.159 (printed Performance Charts PAGE 12), True Airspeed vs Density Altitude, Aztec E",
         "aztec-e PDF p.160 (printed Performance Charts PAGE 13), True Airspeed vs Density Altitude, Turbo Aztec E"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "full throttle manifold pressure",
@@ -1861,7 +2038,11 @@
         "aztec-e PDF p.168 (printed Performance Charts PAGE 21), Power Setting Tables (Cruise)",
         "aztec-e PDF p.165 (printed Performance Charts PAGE 18), Part Throttle Fuel Consumption, Aztec E"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise fuel flow",
@@ -1874,7 +2055,11 @@
         "aztec-e PDF p.10 (printed General Specifications PAGE 2), Altitude Cruising Speeds (cont)",
         "aztec-e PDF p.160 (printed Performance Charts PAGE 13), True Airspeed vs Density Altitude, Turbo Aztec E"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "mixtures",
@@ -1886,7 +2071,11 @@
         "aztec-e PDF p.165 (printed Performance Charts PAGE 18), Part Throttle Fuel Consumption, Aztec E",
         "aztec-e PDF p.166 (printed Performance Charts PAGE 19), Part Throttle Fuel Consumption, Turbo Aztec E"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "manifold pressure limits chart",
@@ -1895,7 +2084,12 @@
         "aztec-e PDF p.168 (printed Performance Charts PAGE 21), Power Setting Tables (Cruise)",
         "aztec-e PDF p.63 (printed Report 1630 Part I page 23), Supplement 4, 1. Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "ceilings",
@@ -1904,7 +2098,26 @@
         "aztec-e PDF p.111 (printed Emergency Procedures PAGE 2)",
         "aztec-e PDF p.110 (printed Emergency Procedures PAGE 1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
+    },
+    {
+      "subject": "an unfeathered propeller on the dead engine lowers single engine performance",
+      "sources": [
+        "aztec-e PDF p.110 (printed Emergency Procedures PAGE 1)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/single-engine-service-ceiling",
+        "single-engine-absolute-ceiling",
+        "single-engine-climb-rate"
+      ],
+      "unapplied": true
     },
     {
       "subject": "climb and descent speeds",
@@ -1915,7 +2128,12 @@
         "aztec-e PDF p.42 (printed Report 1630 Part I page 4), G. Airspeed Limitations and Indicator Markings",
         "aztec-e PDF p.110 (printed Emergency Procedures PAGE 1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "standard temperature",
@@ -1923,7 +2141,8 @@
         "aztec-e PDF p.149 (printed Performance Charts PAGE 2), Take-off Distance Over 50 Ft. Obstacle",
         "aztec-e PDF p.150 (printed Performance Charts PAGE 3), Take-off Distance Over 50 Ft. Obstacle, Turbo Aztec E"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "supplements",
@@ -1935,7 +2154,8 @@
         "aztec-e PDF p.63 (printed Report 1630 Part I page 23), Supplement 4, 1. Limitations",
         "aztec-e PDF p.64 (printed Report 1630 Part I page 24), Supplement 4, 3. Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "turbocharged engines",
@@ -1944,7 +2164,8 @@
         "aztec-e PDF p.64 (printed Report 1630 Part I page 24), Supplement 4",
         "aztec-e PDF p.64 (printed Report 1630 Part I page 24), Supplement 4, 3. Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     }
   ],
   "limits": [
@@ -2026,6 +2247,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2628,6 +2851,8 @@
         "aztec-e PDF p.42 (printed Report 1630 Part I page 4), G. Airspeed Limitations and Indicator Markings"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2643,6 +2868,8 @@
         "aztec-e PDF p.42 (printed Report 1630 Part I page 4), G. Airspeed Limitations and Indicator Markings"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2658,6 +2885,8 @@
         "aztec-e PDF p.42 (printed Report 1630 Part I page 4), G. Airspeed Limitations and Indicator Markings"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -5521,7 +5750,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     }
@@ -7831,7 +8061,8 @@
         ],
         "tolerance": 5.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-f/aztec-f-turbo-climb-time/altitude.csv": {
       "identity": "aztec-f-turbo-climb-time-altitude",
@@ -8491,7 +8722,8 @@
         ],
         "tolerance": 2.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-f/aztec-f-single-engine-climb/altitude.csv": {
       "identity": "aztec-f-single-engine-climb-altitude",
@@ -13587,22 +13819,26 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -13656,22 +13892,26 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -13725,22 +13965,26 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -13794,22 +14038,26 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -13864,7 +14112,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -13911,7 +14160,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/normally aspirated/intermediate/best power/range, standard tanks.csv": {
       "identity": "cruise/range",
@@ -13952,7 +14202,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -13999,7 +14250,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/normally aspirated/intermediate/best economy/range, standard tanks.csv": {
       "identity": "cruise/range",
@@ -14040,7 +14292,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -14087,7 +14340,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/normally aspirated/economy/best power/range, standard tanks.csv": {
       "identity": "cruise/range",
@@ -14128,7 +14382,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -14175,7 +14430,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/normally aspirated/economy/best economy/range, standard tanks.csv": {
       "identity": "cruise/range",
@@ -14216,7 +14472,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -14263,7 +14520,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/normally aspirated/long range/best power/range, standard tanks.csv": {
       "identity": "cruise/range",
@@ -14304,7 +14562,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -14351,7 +14610,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/normally aspirated/long range/best economy/range, standard tanks.csv": {
       "identity": "cruise/range",
@@ -14392,7 +14652,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -14439,7 +14700,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/normally aspirated/normal/best power/range, tip tanks.csv": {
       "identity": "cruise/range",
@@ -14480,7 +14742,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -14527,7 +14790,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/normally aspirated/intermediate/best power/range, tip tanks.csv": {
       "identity": "cruise/range",
@@ -14568,7 +14832,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -14615,7 +14880,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/normally aspirated/intermediate/best economy/range, tip tanks.csv": {
       "identity": "cruise/range",
@@ -14656,7 +14922,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -14703,7 +14970,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/normally aspirated/economy/best power/range, tip tanks.csv": {
       "identity": "cruise/range",
@@ -14744,7 +15012,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -14791,7 +15060,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/normally aspirated/economy/best economy/range, tip tanks.csv": {
       "identity": "cruise/range",
@@ -14832,7 +15102,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -14879,7 +15150,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/normally aspirated/long range/best power/range, tip tanks.csv": {
       "identity": "cruise/range",
@@ -14920,7 +15192,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -14967,7 +15240,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/normally aspirated/long range/best economy/range, tip tanks.csv": {
       "identity": "cruise/range",
@@ -15008,7 +15282,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -15055,7 +15330,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/turbo/best power/range, standard tanks.csv": {
       "identity": "cruise/range",
@@ -15096,7 +15372,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -15143,7 +15420,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/turbo/best economy/range, standard tanks.csv": {
       "identity": "cruise/range",
@@ -15184,7 +15462,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -15231,7 +15510,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/intermediate/best power/range, standard tanks.csv": {
       "identity": "cruise/range",
@@ -15272,7 +15552,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -15319,7 +15600,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/intermediate/best economy/range, standard tanks.csv": {
       "identity": "cruise/range",
@@ -15360,7 +15642,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -15407,7 +15690,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/economy/best power/range, standard tanks.csv": {
       "identity": "cruise/range",
@@ -15448,7 +15732,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -15495,7 +15780,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/economy/best economy/range, standard tanks.csv": {
       "identity": "cruise/range",
@@ -15536,7 +15822,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -15583,7 +15870,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/long range/best power/range, standard tanks.csv": {
       "identity": "cruise/range",
@@ -15624,7 +15912,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -15671,7 +15960,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/long range/best economy/range, standard tanks.csv": {
       "identity": "cruise/range",
@@ -15712,7 +16002,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -15759,7 +16050,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/turbo/best power/range, tip tanks.csv": {
       "identity": "cruise/range",
@@ -15800,7 +16092,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -15847,7 +16140,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/turbo/best economy/range, tip tanks.csv": {
       "identity": "cruise/range",
@@ -15888,7 +16182,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -15935,7 +16230,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/intermediate/best power/range, tip tanks.csv": {
       "identity": "cruise/range",
@@ -15976,7 +16272,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -16023,7 +16320,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/intermediate/best economy/range, tip tanks.csv": {
       "identity": "cruise/range",
@@ -16064,7 +16362,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -16111,7 +16410,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/economy/best power/range, tip tanks.csv": {
       "identity": "cruise/range",
@@ -16152,7 +16452,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -16199,7 +16500,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/economy/best economy/range, tip tanks.csv": {
       "identity": "cruise/range",
@@ -16240,7 +16542,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -16287,7 +16590,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/long range/best power/range, tip tanks.csv": {
       "identity": "cruise/range",
@@ -16328,7 +16632,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -16375,7 +16680,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/turbocharged/long range/best economy/range, tip tanks.csv": {
       "identity": "cruise/range",
@@ -16416,7 +16722,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -16463,7 +16770,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "aztec-f/cruise/normally aspirated/normal/best power/endurance, standard tanks.csv": {
       "identity": "cruise/endurance",
@@ -16504,7 +16812,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -16584,7 +16893,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -16664,7 +16974,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -16744,7 +17055,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -16824,7 +17136,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -16904,7 +17217,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -16984,7 +17298,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -17064,7 +17379,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -17144,7 +17460,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -17224,7 +17541,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -17304,7 +17622,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -17384,7 +17703,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -17464,7 +17784,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -17544,7 +17865,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -17624,7 +17946,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -17707,7 +18030,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -17790,7 +18114,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -17873,7 +18198,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -17956,7 +18282,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -18036,7 +18363,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -18116,7 +18444,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -18196,7 +18525,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -18276,7 +18606,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -18359,7 +18690,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -18442,7 +18774,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -18525,7 +18858,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -18608,7 +18942,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -18688,7 +19023,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -18768,7 +19104,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -18848,7 +19185,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "usable-fuel",
@@ -19055,7 +19393,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         }
       ],
       "checks": [],
@@ -19112,7 +19451,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-economy"
         }
       ],
       "checks": [],
@@ -19219,7 +19559,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         }
       ],
       "checks": [],
@@ -19276,7 +19617,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-economy"
         }
       ],
       "checks": [],
@@ -19518,8 +19860,8 @@
       "assumptions": [
         {
           "name": "power",
-          "value": null,
-          "unit": null
+          "value": 2200,
+          "unit": "rpm"
         },
         {
           "name": "descent-rate",
@@ -19619,8 +19961,8 @@
       "assumptions": [
         {
           "name": "power",
-          "value": null,
-          "unit": null
+          "value": 2200,
+          "unit": "rpm"
         },
         {
           "name": "descent-rate",
@@ -19720,8 +20062,8 @@
       "assumptions": [
         {
           "name": "power",
-          "value": null,
-          "unit": null
+          "value": 2200,
+          "unit": "rpm"
         },
         {
           "name": "descent-rate",
@@ -19799,7 +20141,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "aztec-f/climb-speed/best-angle.csv": {
       "identity": "best-angle-climb-speed",
@@ -19830,7 +20173,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -19971,12 +20315,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -20051,17 +20397,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -20103,17 +20452,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -22205,7 +22557,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/normally aspirated/intermediate/no reserve/range.csv": {
       "identity": "cruise/range",
@@ -22301,7 +22654,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/normally aspirated/economy/no reserve/range.csv": {
       "identity": "cruise/range",
@@ -22397,7 +22751,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/normally aspirated/long range/no reserve/range.csv": {
       "identity": "cruise/range",
@@ -22493,7 +22848,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/normally aspirated/normal/45 min reserve/range.csv": {
       "identity": "cruise/range",
@@ -22568,7 +22924,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/normally aspirated/intermediate/45 min reserve/range.csv": {
       "identity": "cruise/range",
@@ -22643,7 +23000,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/normally aspirated/economy/45 min reserve/range.csv": {
       "identity": "cruise/range",
@@ -22718,7 +23076,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/normally aspirated/long range/45 min reserve/range.csv": {
       "identity": "cruise/range",
@@ -22793,7 +23152,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/turbocharged/turbo/no reserve/range.csv": {
       "identity": "cruise/range",
@@ -22889,7 +23249,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/turbocharged/intermediate/no reserve/range.csv": {
       "identity": "cruise/range",
@@ -22985,7 +23346,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/turbocharged/economy/no reserve/range.csv": {
       "identity": "cruise/range",
@@ -23081,7 +23443,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/turbocharged/long range/no reserve/range.csv": {
       "identity": "cruise/range",
@@ -23177,7 +23540,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/turbocharged/turbo/45 min reserve/range.csv": {
       "identity": "cruise/range",
@@ -23252,7 +23616,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/turbocharged/intermediate/45 min reserve/range.csv": {
       "identity": "cruise/range",
@@ -23327,7 +23692,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/turbocharged/economy/45 min reserve/range.csv": {
       "identity": "cruise/range",
@@ -23402,7 +23768,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/turbocharged/long range/45 min reserve/range.csv": {
       "identity": "cruise/range",
@@ -23477,7 +23844,8 @@
         ],
         "tolerance": 10.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "aztec-e/cruise/normally aspirated/normal/true airspeed.csv": {
       "identity": "cruise/true-airspeed",
@@ -23516,12 +23884,14 @@
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "power",
@@ -23601,12 +23971,14 @@
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "power",
@@ -23686,12 +24058,14 @@
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "power",
@@ -23771,12 +24145,14 @@
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "power",
@@ -23856,12 +24232,14 @@
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "power",
@@ -23919,12 +24297,14 @@
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "power",
@@ -23982,12 +24362,14 @@
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "power",
@@ -24046,12 +24428,14 @@
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "power",
@@ -24133,12 +24517,14 @@
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "power",
@@ -24220,12 +24606,14 @@
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "power",
@@ -24307,12 +24695,14 @@
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "power",
@@ -24522,12 +24912,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -24584,12 +24976,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-economy"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -24646,12 +25040,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -24708,12 +25104,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-economy"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -25847,7 +26245,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -25894,7 +26293,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -25941,7 +26341,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -25988,7 +26389,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -26035,7 +26437,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -26082,7 +26485,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -26129,7 +26533,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -26176,7 +26581,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -26223,7 +26629,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -26270,7 +26677,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -26343,27 +26751,32 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -27400,7 +27813,22 @@
       "when": {
         "engine": "io-540-c4b5"
       },
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -27410,7 +27838,8 @@
       "documents": [
         "aztec-f"
       ],
-      "label": "ISA deviation +0.03 inHg per 1\u00b0C"
+      "label": "ISA deviation +0.03 inHg per 1\u00b0C",
+      "conservative": null
     },
     {
       "name": "cruise-manifold-pressure-temperature-turbocharged-intermediate",
@@ -27440,7 +27869,22 @@
         "engine": "tio-540-c1a",
         "cruise-power": "intermediate"
       },
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -27450,7 +27894,8 @@
       "documents": [
         "aztec-f"
       ],
-      "label": "ISA deviation +0.03 inHg per 1\u00b0C"
+      "label": "ISA deviation +0.03 inHg per 1\u00b0C",
+      "conservative": null
     },
     {
       "name": "cruise-manifold-pressure-temperature-turbocharged-economy",
@@ -27480,7 +27925,22 @@
         "engine": "tio-540-c1a",
         "cruise-power": "economy"
       },
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -27490,7 +27950,8 @@
       "documents": [
         "aztec-f"
       ],
-      "label": "ISA deviation +0.03 inHg per 1\u00b0C"
+      "label": "ISA deviation +0.03 inHg per 1\u00b0C",
+      "conservative": null
     },
     {
       "name": "cruise-manifold-pressure-temperature-turbocharged-long-range",
@@ -27520,7 +27981,22 @@
         "engine": "tio-540-c1a",
         "cruise-power": "long-range"
       },
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -27530,7 +28006,8 @@
       "documents": [
         "aztec-f"
       ],
-      "label": "ISA deviation +0.03 inHg per 1\u00b0C"
+      "label": "ISA deviation +0.03 inHg per 1\u00b0C",
+      "conservative": null
     },
     {
       "name": "cruise-manifold-pressure-temperature-turbocharged-turbo",
@@ -27560,7 +28037,13 @@
         "engine": "tio-540-c1a",
         "cruise-power": "turbo"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": "<",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -27570,7 +28053,8 @@
       "documents": [
         "aztec-f"
       ],
-      "label": "Below ISA \u22120.03 inHg per 1\u00b0C"
+      "label": "Below ISA \u22120.03 inHg per 1\u00b0C",
+      "conservative": null
     },
     {
       "name": "full-throttle-manifold-pressure-temperature",
@@ -27597,7 +28081,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -27756,7 +28246,8 @@
       "documents": [
         "aztec-f"
       ],
-      "label": "ISA deviation \u22120.018 gal/h per 1\u00b0C"
+      "label": "ISA deviation \u22120.018 gal/h per 1\u00b0C",
+      "conservative": -1
     },
     {
       "name": "climb-engine-fuel-flow-temperature",
@@ -27832,7 +28323,8 @@
       "documents": [
         "aztec-f"
       ],
-      "label": "Altitude +0.1 gal/h per 1000 ft"
+      "label": "Altitude +0.1 gal/h per 1000 ft",
+      "conservative": 1
     },
     {
       "name": "aztec-e-takeoff-weight-weight-held-at-3600-lb-aztec-e",
@@ -28415,7 +28907,8 @@
       "documents": [
         "aztec-e"
       ],
-      "label": "ISA deviation +0.17 inHg per 5.556\u00b0C"
+      "label": "ISA deviation +0.17 inHg per 5.556\u00b0C",
+      "conservative": null
     },
     {
       "name": "aztec-e-cruise-manifold-pressure-turbocharged-intermediate-temperature",
@@ -28470,7 +28963,8 @@
       "documents": [
         "aztec-e"
       ],
-      "label": "ISA deviation +0.17 inHg per 5.556\u00b0C"
+      "label": "ISA deviation +0.17 inHg per 5.556\u00b0C",
+      "conservative": null
     },
     {
       "name": "aztec-e-cruise-manifold-pressure-turbocharged-economy-temperature",
@@ -28525,7 +29019,8 @@
       "documents": [
         "aztec-e"
       ],
-      "label": "ISA deviation +0.17 inHg per 5.556\u00b0C"
+      "label": "ISA deviation +0.17 inHg per 5.556\u00b0C",
+      "conservative": null
     },
     {
       "name": "aztec-e-cruise-manifold-pressure-turbocharged-long-range-temperature",
@@ -28580,7 +29075,8 @@
       "documents": [
         "aztec-e"
       ],
-      "label": "ISA deviation +0.17 inHg per 5.556\u00b0C"
+      "label": "ISA deviation +0.17 inHg per 5.556\u00b0C",
+      "conservative": null
     },
     {
       "name": "aztec-e-cruise-manifold-pressure-turbocharged-turbo-temperature",
@@ -28635,7 +29131,8 @@
       "documents": [
         "aztec-e"
       ],
-      "label": "Below ISA \u22120.17 inHg per 5.556\u00b0C"
+      "label": "Below ISA \u22120.17 inHg per 5.556\u00b0C",
+      "conservative": null
     },
     {
       "name": "aztec-e-cruise-engine-fuel-flow-normally-aspirated-temperature",
@@ -28674,7 +29171,8 @@
       "documents": [
         "aztec-e"
       ],
-      "label": "ISA deviation \u22120.1 gal/h per 5.556\u00b0C"
+      "label": "ISA deviation \u22120.1 gal/h per 5.556\u00b0C",
+      "conservative": -1
     },
     {
       "name": "aztec-e-cruise-engine-fuel-flow-turbocharged-temperature",
@@ -28713,7 +29211,8 @@
       "documents": [
         "aztec-e"
       ],
-      "label": "ISA deviation \u22120.05 gal/h per 5.556\u00b0C"
+      "label": "ISA deviation \u22120.05 gal/h per 5.556\u00b0C",
+      "conservative": -1
     },
     {
       "name": "aztec-e-cruise-engine-fuel-flow-altitude",
@@ -28752,7 +29251,8 @@
       "documents": [
         "aztec-e"
       ],
-      "label": "Altitude +0.1 gal/h per 1000 ft"
+      "label": "Altitude +0.1 gal/h per 1000 ft",
+      "conservative": 1
     }
   ],
   "combinations": [

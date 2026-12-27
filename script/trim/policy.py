@@ -169,7 +169,7 @@ UNIT = one_of(
     *("ft", "m", "NM", "mi", "in", "mm", "pt", "lb", "kg", "gal", "ft-lb", "min", "deg", "degC", "degF", "inHg"),
     *("rpm", "kg/cm2", "kt", "kias", "kcas", "ktas", "mph", "mph-cas", "mph-unstated", "mach", "ft/min", "ft/NM"),
     *("mph-tas", "h", "gal/h", "lb/h", "kg/h", "l/h", "NM/gal", "NM/lb", "mi/gal", "psi"),
-    *("percent", "percent-mac", "1", "index", "boolean"),
+    *("percent", "percent-gradient", "percent-mac", "1", "index", "boolean"),
 )
 OPERATOR = one_of("<", "<=", ">", ">=")
 SIDE = one_of("above", "below", "both")
@@ -179,6 +179,11 @@ ROUNDING = one_of("continuous", "nearest", "nearest-away", "floor", "ceil")
 EQUATION_TYPE = one_of("constant", "linear", "logistic", "piecewise", "polynomial")
 
 SOURCES = {"sources": REFERENCES}
+
+MARGIN = {
+    **scalars("margin.factor", of=NUMBER),
+    **scalars("margin.available", of=one_of("tora", "toda", "asda", "lda")),
+}
 
 WHERE = {
     **scalars("where[].variable", "where[].any_of[].axis", "where[].any_of[].variable", "where[].any_of[].value"),
@@ -232,7 +237,15 @@ CONFIGURATIONS = {
     **lists("variations.*.absent"),  # format 3
 }
 
-NOTES = {"subject": SUBJECT, "text": DROP, **SOURCES, **selections("conditions")}
+NOTES = {
+    "subject": SUBJECT,
+    "text": DROP,
+    **SOURCES,
+    **selections("conditions"),
+    **scalars("kind", of=one_of("manual", "package")),
+    **lists("identities"),
+    **scalars("unapplied", of=NUMBER),
+}
 
 LIMITS = {
     **scalars("name", "value", "bounds"),
@@ -246,6 +259,8 @@ LIMITS = {
     **scalars("strict", of=NUMBER),  # format 3
     **lists("value"),  # format 3
     "unenforced": UNENFORCED,  # format 3
+    **scalars("category", of=one_of("limit", "demonstrated", "recommended")),
+    **scalars("quantity"),
     **under("effectivity[]", EFFECTIVITY),  # format 3
 }
 
@@ -255,6 +270,7 @@ VARIATIONS = {
     "description": NAME,
     **SOURCES,
     "values.*.label": LABEL,
+    **scalars("values.*.wet", of=NUMBER),
     **selections("values.*.implies"),
     "values.*.unsupported": Neutral(UNSUPPORTED),
     "values.*.unextracted": Neutral(UNEXTRACTED),
@@ -314,7 +330,10 @@ TABLES = {
     **scalars("assumptions[].name"),
     **scalars("assumptions[].value", of=NUMBER),
     **scalars("assumptions[].unit", of=UNIT),
+    **scalars("assumptions[].setting"),
     "assumptions[].text": DROP,
+    **scalars("still_air", of=NUMBER),
+    **MARGIN,
 }
 
 MODIFIERS = {
@@ -335,6 +354,7 @@ MODIFIERS = {
     **WHERE,
     **SOURCES,
     **scalars("each_end", of=NUMBER),  # format 3
+    **scalars("conservative", of=NUMBER),
 }
 
 COMBINATIONS = {
@@ -382,6 +402,7 @@ REFUSALS = {  # format 3
     **lists("identities", "except", "several"),
     **WHERE,
     "reason": REFUSED,
+    **scalars("cause", of=one_of("silent", "ambiguous", "missing-pages", "elsewhere", "unread", "unreliable")),
     **SOURCES,
 }
 
@@ -399,6 +420,10 @@ VARIABLES = {  # format 3
     **scalars("derivation.rule"),
     **lists("units", of=UNIT),
     **lists("derivation.of"),
+    **MARGIN,
+    **scalars("measured_from", of=one_of("brake-release", "reference-zero", "runway-end", "runway-surface")),
+    **scalars("stands_for[].identity", "means"),
+    **selections("stands_for[].conditions"),
 }
 
 MANIFEST = {

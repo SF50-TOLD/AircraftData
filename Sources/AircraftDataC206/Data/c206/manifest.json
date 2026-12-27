@@ -365,7 +365,8 @@
         37,
         38,
         39,
-        40
+        40,
+        41
       ],
       "limits": [
         0,
@@ -525,7 +526,8 @@
         38,
         39,
         40,
-        41
+        41,
+        42
       ],
       "limits": [
         0,
@@ -635,7 +637,6 @@
         "takeoff/total distance.csv": "u206g-1981"
       },
       "notes": [
-        42,
         43,
         44,
         45,
@@ -678,7 +679,10 @@
         82,
         83,
         84,
-        85
+        85,
+        86,
+        87,
+        88
       ],
       "limits": [
         4,
@@ -790,15 +794,14 @@
         "takeoff/total distance.csv": "u206g-1981-floatplane"
       },
       "notes": [
-        42,
         43,
         44,
-        46,
-        69,
+        45,
+        47,
         70,
-        81,
-        82,
-        83,
+        71,
+        72,
+        73,
         84,
         85,
         86,
@@ -828,7 +831,10 @@
         110,
         111,
         112,
-        113
+        113,
+        114,
+        115,
+        116
       ],
       "limits": [
         9,
@@ -885,7 +891,8 @@
         "t206h-nav-iii PDF p.1 (printed i)",
         "t206h-nav-iii PDF p.5 (printed v/vi)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "approval of Sections 4 and 5",
@@ -897,7 +904,8 @@
         "t206h-nav-iii PDF p.178 (printed 5-22)",
         "t206h-nav-iii PDF p.180 (printed 5-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "avionics",
@@ -905,14 +913,16 @@
         "t206h-nav-iii PDF p.5 (printed v/vi)",
         "t206h-nav-iii PDF p.223 (printed 6-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplements log",
       "sources": [
         "t206h-nav-iii PDF p.359 (printed Log 1/Log 2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "SB09-34-11",
@@ -926,7 +936,11 @@
         "t206h-nav-iii PDF p.109 (printed 4-3)",
         "t206h-nav-iii PDF p.161 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reading the tables",
@@ -935,7 +949,12 @@
         "t206h-nav-iii PDF p.161 (printed 5-5)",
         "t206h-nav-iii PDF p.165 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -951,7 +970,11 @@
         "t206h-nav-iii PDF p.125 (printed 4-19)",
         "t206h-nav-iii PDF p.141 (printed 4-35)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "Performance - Specifications takeoff",
@@ -962,7 +985,11 @@
         "t206h-nav-iii PDF p.178 (printed 5-22)",
         "t206h-nav-iii PDF p.180 (printed 5-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "wind corrections",
@@ -972,7 +999,12 @@
         "t206h-nav-iii PDF p.180 (printed 5-24)",
         "t206h-nav-iii PDF p.161 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "dry grass",
@@ -981,7 +1013,12 @@
         "t206h-nav-iii PDF p.178 (printed 5-22)",
         "t206h-nav-iii PDF p.180 (printed 5-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "combining corrections",
@@ -991,7 +1028,12 @@
         "t206h-nav-iii PDF p.180 (printed 5-24)",
         "t206h-nav-iii PDF p.203 (printed 5-47/5-48)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff technique and flaps",
@@ -1003,14 +1045,23 @@
         "t206h-nav-iii PDF p.141 (printed 4-35)",
         "t206h-nav-iii PDF p.203 (printed 5-47/5-48)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "weight limits",
       "sources": [
         "t206h-nav-iii PDF p.46 (printed 2-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
@@ -1018,21 +1069,31 @@
         "t206h-nav-iii PDF p.175 (printed 5-19)",
         "t206h-nav-iii PDF p.110 (printed 4-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "demonstrated operating temperature",
       "sources": [
         "t206h-nav-iii PDF p.165 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "wheel fairings",
       "sources": [
         "t206h-nav-iii PDF p.3 (printed iii/iv)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "supplements",
@@ -1051,7 +1112,23 @@
         "t206h-nav-iii PDF p.469 (printed S13-11/S13-12)",
         "t206h-nav-iii PDF p.359 (printed Log 1/Log 2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
+    },
+    {
+      "subject": "external antennas reduce cruise performance",
+      "sources": [
+        "t206h-nav-iii PDF p.394 (printed S4-12)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/true-airspeed",
+        "cruise/true-airspeed-at-power",
+        "cruise/range",
+        "cruise/specific-range"
+      ],
+      "unapplied": true
     },
     {
       "subject": "maximum rate of climb",
@@ -1063,7 +1140,11 @@
         "t206h-nav-iii PDF p.186 (printed 5-30)",
         "t206h-nav-iii PDF p.18 (printed 1-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -1078,7 +1159,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "rate of climb at standard temperature",
@@ -1092,7 +1177,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Figure 5-8 Sheet 2",
@@ -1102,7 +1191,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb corrections",
@@ -1115,7 +1208,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb",
@@ -1127,7 +1224,11 @@
       ],
       "conditions": {
         "climb-schedule": "normal"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb corrections",
@@ -1138,7 +1239,11 @@
       ],
       "conditions": {
         "climb-schedule": "normal"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "sample problem climb",
@@ -1149,7 +1254,11 @@
       ],
       "conditions": {
         "climb-schedule": "normal"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "short field landing",
@@ -1161,7 +1270,11 @@
         "t206h-nav-iii PDF p.3 (printed iii/iv)",
         "t206h-nav-iii PDF p.46 (printed 2-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -1169,7 +1282,11 @@
         "t206h-nav-iii PDF p.203 (printed 5-47/5-48)",
         "t206h-nav-iii PDF p.165 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speeds",
@@ -1179,7 +1296,11 @@
         "t206h-nav-iii PDF p.151 (printed 4-45)",
         "t206h-nav-iii PDF p.203 (printed 5-47/5-48)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff procedure speeds",
@@ -1188,7 +1309,11 @@
         "t206h-nav-iii PDF p.109 (printed 4-3)",
         "t206h-nav-iii PDF p.141 (printed 4-35)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "best angle of climb",
@@ -1196,7 +1321,11 @@
         "t206h-nav-iii PDF p.109 (printed 4-3)",
         "t206h-nav-iii PDF p.143 (printed 4-37)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "best rate of climb",
@@ -1208,7 +1337,11 @@
         "t206h-nav-iii PDF p.184 (printed 5-28)",
         "t206h-nav-iii PDF p.185 (printed 5-29)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -1218,7 +1351,11 @@
         "t206h-nav-iii PDF p.130 (printed 4-24)",
         "t206h-nav-iii PDF p.152 (printed 4-46)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "flaps UP approaches in IMC",
@@ -1226,7 +1363,11 @@
         "t206h-nav-iii PDF p.54 (printed 2-16)",
         "t206h-nav-iii PDF p.203 (printed 5-47/5-48)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -1245,7 +1386,11 @@
         "t206h-nav-iii PDF p.198 (printed 5-42)",
         "t206h-nav-iii PDF p.162 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise performance table",
@@ -1264,7 +1409,11 @@
         "t206h-nav-iii PDF p.197 (printed 5-41)",
         "t206h-nav-iii PDF p.198 (printed 5-42)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1274,7 +1423,11 @@
         "t206h-nav-iii PDF p.201 (printed 5-45)",
         "t206h-nav-iii PDF p.202 (printed 5-46)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "weight and fairings in cruise",
@@ -1282,7 +1435,11 @@
         "t206h-nav-iii PDF p.145 (printed 4-39)",
         "t206h-nav-iii PDF p.3 (printed iii/iv)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "airspeed at a percent power and maximum speed",
@@ -1292,7 +1449,11 @@
         "t206h-nav-iii PDF p.145 (printed 4-39)",
         "t206h-nav-iii PDF p.2 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "best economy",
@@ -1312,7 +1473,11 @@
         "t206h-nav-iii PDF p.197 (printed 5-41)",
         "t206h-nav-iii PDF p.198 (printed 5-42)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide and emergency descent",
@@ -1323,7 +1488,11 @@
         "t206h-nav-iii PDF p.95 (printed 3-31)",
         "t206h-nav-iii PDF p.73 (printed 3-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "service ceiling",
@@ -1331,7 +1500,11 @@
         "t206h-nav-iii PDF p.2 (printed ii)",
         "t206h-nav-iii PDF p.3 (printed iii/iv)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "hot weather takeoff and landing distances",
@@ -1341,7 +1514,12 @@
         "t206h-supplement-22-hot-weather PDF p.6 (printed S22-6)",
         "t206h-supplement-22-hot-weather PDF p.12 (printed S22-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "handbook",
@@ -1350,7 +1528,8 @@
         "u206g-1981 PDF p.2 (printed iii)",
         "u206g-1981 PDF p.1 (printed iv)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "approval of Sections 4 and 5",
@@ -1361,7 +1540,8 @@
         "u206g-1981 PDF p.78 (printed 5-12)",
         "u206g-1981 PDF p.79 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -1370,7 +1550,8 @@
         "u206g-1981 PDF p.6, title page",
         "u206g-1981 PDF p.5, Assignment Record"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "weight limits",
@@ -1378,14 +1559,20 @@
         "u206g-1981 PDF p.21 (printed 2-7)",
         "u206g-1981 PDF p.3 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard temperature",
       "sources": [
         "u206g-1981 PDF p.12 (printed 1-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "takeoff conditions",
@@ -1393,14 +1580,22 @@
         "u206g-1981 PDF p.78 (printed 5-12)",
         "u206g-1981 PDF p.79 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "deleted distances",
       "sources": [
         "u206g-1981 PDF p.78 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reading the tables",
@@ -1410,7 +1605,12 @@
         "u206g-1981 PDF p.78 (printed 5-12)",
         "u206g-1981 PDF p.79 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "sample problem takeoff",
@@ -1418,7 +1618,11 @@
         "u206g-1981 PDF p.69 (printed 5-3)",
         "u206g-1981 PDF p.70 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "wind corrections",
@@ -1426,21 +1630,36 @@
         "u206g-1981 PDF p.78 (printed 5-12)",
         "u206g-1981 PDF p.70 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "dry grass",
       "sources": [
         "u206g-1981 PDF p.78 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "combining corrections",
       "sources": [
         "u206g-1981 PDF p.78 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
@@ -1451,7 +1670,11 @@
         "u206g-1981 PDF p.78 (printed 5-12)",
         "u206g-1981 PDF p.79 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -1462,7 +1685,11 @@
         "u206g-1981 PDF p.78 (printed 5-12)",
         "u206g-1981 PDF p.79 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "Performance - Specifications takeoff",
@@ -1471,7 +1698,11 @@
         "u206g-1981 PDF p.78 (printed 5-12)",
         "u206g-1981 PDF p.79 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing conditions",
@@ -1479,7 +1710,11 @@
         "u206g-1981 PDF p.94 (printed 5-28)",
         "u206g-1981 PDF p.73 (printed 5-7/(5-8 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing flaps",
@@ -1489,7 +1724,11 @@
         "u206g-1981 PDF p.64 (printed 4-20)",
         "u206g-1981 PDF p.94 (printed 5-28)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -1497,7 +1736,11 @@
         "u206g-1981 PDF p.94 (printed 5-28)",
         "u206g-1981 PDF p.73 (printed 5-7/(5-8 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "sample problem landing",
@@ -1506,7 +1749,11 @@
         "u206g-1981 PDF p.70 (printed 5-4)",
         "u206g-1981 PDF p.73 (printed 5-7/(5-8 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Performance - Specifications landing",
@@ -1514,7 +1761,11 @@
         "u206g-1981 PDF p.3 (printed ii)",
         "u206g-1981 PDF p.94 (printed 5-28)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speeds",
@@ -1524,7 +1775,11 @@
         "u206g-1981 PDF p.64 (printed 4-20)",
         "u206g-1981 PDF p.94 (printed 5-28)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -1532,7 +1787,13 @@
         "u206g-1981 PDF p.47 (printed 4-3)",
         "u206g-1981 PDF p.61 (printed 4-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "best rate of climb speed",
@@ -1544,7 +1805,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -1555,7 +1820,11 @@
         "u206g-1981 PDF p.65 (printed 4-21)",
         "u206g-1981 PDF p.21 (printed 2-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "Section 4 procedure speeds",
@@ -1566,21 +1835,33 @@
         "u206g-1981 PDF p.61 (printed 4-17)",
         "u206g-1981 PDF p.82 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
       "sources": [
         "u206g-1981 PDF p.47 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "demonstrated operating temperature",
       "sources": [
         "u206g-1981 PDF p.73 (printed 5-7/(5-8 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cargo doors removed",
@@ -1589,7 +1870,8 @@
         "u206g-1981 PDF p.66 (printed 4-22)",
         "u206g-1981 PDF p.274 (printed Supplement 12, 2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplements",
@@ -1636,7 +1918,54 @@
         "u206g-1981 PDF p.248 (printed 2)",
         "u206g-1981 PDF p.340 (printed 6 blank)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
+    },
+    {
+      "subject": "strobe lights reduce cruise performance",
+      "sources": [
+        "u206g-1981 PDF p.276 (printed 2)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/true-airspeed",
+        "cruise/true-airspeed-at-power",
+        "cruise/range",
+        "cruise/specific-range"
+      ],
+      "unapplied": true
+    },
+    {
+      "subject": "external antennas reduce cruise performance",
+      "sources": [
+        "u206g-1981 PDF p.296 (printed 8)",
+        "u206g-1981 PDF p.300 (printed 4)",
+        "u206g-1981 PDF p.304 (printed 4)",
+        "u206g-1981 PDF p.330 (printed 14)",
+        "u206g-1981 PDF p.334 (printed 4)",
+        "u206g-1981 PDF p.345 (printed 5/(6 blank))",
+        "u206g-1981 PDF p.354 (printed 8)",
+        "u206g-1981 PDF p.361 (printed 7/(8 blank))",
+        "u206g-1981 PDF p.368 (printed 6)",
+        "u206g-1981 PDF p.374 (printed 6)",
+        "u206g-1981 PDF p.388 (printed 6)",
+        "u206g-1981 PDF p.394 (printed 6)",
+        "u206g-1981 PDF p.398 (printed 4)",
+        "u206g-1981 PDF p.408 (printed 6)",
+        "u206g-1981 PDF p.426 (printed 10)",
+        "u206g-1981 PDF p.436 (printed 10)",
+        "u206g-1981 PDF p.442 (printed 6)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/true-airspeed",
+        "cruise/true-airspeed-at-power",
+        "cruise/range",
+        "cruise/specific-range"
+      ],
+      "unapplied": true
     },
     {
       "subject": "maximum rate of climb",
@@ -1647,7 +1976,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -1658,7 +1991,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "rate of climb at standard temperature",
@@ -1670,7 +2007,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb",
@@ -1680,7 +2021,11 @@
       ],
       "conditions": {
         "climb-schedule": "normal"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb corrections",
@@ -1690,7 +2035,11 @@
         "u206g-1981 PDF p.71 (printed 5-5)",
         "u206g-1981 PDF p.72 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "sample problem climb",
@@ -1701,7 +2050,11 @@
       ],
       "conditions": {
         "climb-schedule": "normal"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cargo pack",
@@ -1710,7 +2063,12 @@
         "u206g-1981 PDF p.248 (printed 2)",
         "u206g-1981 PDF p.249 (printed 3/(4 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "cargo pack takeoff",
@@ -1721,7 +2079,11 @@
       ],
       "conditions": {
         "cargo-pack": "installed"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "cargo pack climb",
@@ -1734,7 +2096,11 @@
       ],
       "conditions": {
         "cargo-pack": "installed"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cargo pack landing and cruise",
@@ -1744,7 +2110,13 @@
       ],
       "conditions": {
         "cargo-pack": "installed"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "landing/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -1758,7 +2130,11 @@
         "u206g-1981 PDF p.88 (printed 5-22)",
         "u206g-1981 PDF p.89 (printed 5-23)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1768,7 +2144,11 @@
         "u206g-1981 PDF p.92 (printed 5-26)",
         "u206g-1981 PDF p.93 (printed 5-27)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "airspeed at a percent power and maximum speed",
@@ -1778,7 +2158,11 @@
         "u206g-1981 PDF p.90 (printed 5-24)",
         "u206g-1981 PDF p.91 (printed 5-25)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "best economy and cargo pack in cruise",
@@ -1787,7 +2171,11 @@
         "u206g-1981 PDF p.63 (printed 4-19)",
         "u206g-1981 PDF p.249 (printed Supplement 4, 3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide, emergency speeds and service ceiling",
@@ -1799,7 +2187,12 @@
         "u206g-1981 PDF p.40 (printed 3-14)",
         "u206g-1981 PDF p.31 (printed 3-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "supplement",
@@ -1808,7 +2201,8 @@
         "u206g-1981 PDF p.189 (printed 9-1)",
         "u206g-1981 PDF p.191 (printed 9-3/(9-4 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -1817,7 +2211,8 @@
         "u206g-1981 PDF p.191 (printed 9-3/(9-4 blank))",
         "u206g-1981 PDF p.129 (printed 6-35)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplement tables",
@@ -1828,7 +2223,8 @@
         "u206g-1981-floatplane PDF p.218 (printed 26)",
         "u206g-1981-floatplane PDF p.219 (printed 27)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "approval",
@@ -1838,7 +2234,8 @@
         "u206g-1981-floatplane PDF p.216 (printed 24)",
         "u206g-1981-floatplane PDF p.230 (printed 38)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "weight limits",
@@ -1847,7 +2244,12 @@
         "u206g-1981-floatplane PDF p.195 (printed 3)",
         "u206g-1981-floatplane PDF p.194 (printed 2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "flaps",
@@ -1860,7 +2262,12 @@
         "u206g-1981-floatplane PDF p.216 (printed 24)",
         "u206g-1981-floatplane PDF p.230 (printed 38)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "water run",
@@ -1868,7 +2275,12 @@
         "u206g-1981-floatplane PDF p.216 (printed 24)",
         "u206g-1981-floatplane PDF p.230 (printed 38)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "water surface",
@@ -1877,7 +2289,11 @@
         "u206g-1981-floatplane PDF p.209 (printed 17)",
         "u206g-1981-floatplane PDF p.210 (printed 18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reading the tables",
@@ -1885,14 +2301,23 @@
         "u206g-1981-floatplane PDF p.213 (printed 21)",
         "u206g-1981 PDF p.70 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff",
       "sources": [
         "u206g-1981-floatplane PDF p.216 (printed 24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff wind",
@@ -1901,14 +2326,22 @@
         "u206g-1981-floatplane PDF p.213 (printed 21)",
         "u206g-1981 PDF p.70 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing",
       "sources": [
         "u206g-1981-floatplane PDF p.230 (printed 38)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -1916,7 +2349,11 @@
         "u206g-1981-floatplane PDF p.230 (printed 38)",
         "u206g-1981-floatplane PDF p.210 (printed 18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "maximum rate of climb",
@@ -1927,7 +2364,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -1941,7 +2382,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "rate of climb at standard temperature",
@@ -1953,7 +2398,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb",
@@ -1963,7 +2412,11 @@
       ],
       "conditions": {
         "climb-schedule": "normal"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb corrections",
@@ -1973,7 +2426,11 @@
         "u206g-1981-floatplane PDF p.213 (printed 21)",
         "u206g-1981 PDF p.72 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Performance - Specifications",
@@ -1982,7 +2439,11 @@
         "u206g-1981-floatplane PDF p.216 (printed 24)",
         "u206g-1981-floatplane PDF p.230 (printed 38)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "Section 4 speeds",
@@ -1993,7 +2454,13 @@
         "u206g-1981-floatplane PDF p.210 (printed 18)",
         "u206g-1981-floatplane PDF p.208 (printed 16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -2002,7 +2469,11 @@
         "u206g-1981-floatplane PDF p.207 (printed 15)",
         "u206g-1981 PDF p.55 (printed 4-11/(4-12 blank))"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "Section 4 procedure speeds",
@@ -2013,7 +2484,13 @@
         "u206g-1981-floatplane PDF p.210 (printed 18)",
         "u206g-1981-floatplane PDF p.208 (printed 16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff technique",
@@ -2021,14 +2498,19 @@
         "u206g-1981-floatplane PDF p.208 (printed 16)",
         "u206g-1981-floatplane PDF p.209 (printed 17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "demonstrated operating temperature",
       "sources": [
         "u206g-1981-floatplane PDF p.213 (printed 21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cargo pack",
@@ -2040,11 +2522,17 @@
       ],
       "conditions": {
         "cargo-pack": "installed"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "floatplane cruise performance",
       "sources": [
+        "u206g-1981-floatplane PDF p.213 (printed 21)",
         "u206g-1981-floatplane PDF p.220 (printed 28)",
         "u206g-1981-floatplane PDF p.221 (printed 29)",
         "u206g-1981-floatplane PDF p.222 (printed 30)",
@@ -2052,7 +2540,11 @@
         "u206g-1981-floatplane PDF p.224 (printed 32)",
         "u206g-1981-floatplane PDF p.225 (printed 33)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "floatplane airspeed at a percent power and maximum speed",
@@ -2061,7 +2553,11 @@
         "u206g-1981-floatplane PDF p.226 (printed 34)",
         "u206g-1981-floatplane PDF p.227 (printed 35)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "floatplane range, endurance, glide and ceiling",
@@ -2074,7 +2570,13 @@
         "u206g-1981-floatplane PDF p.228 (printed 36)",
         "u206g-1981-floatplane PDF p.229 (printed 37)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*",
+        "descent/*"
+      ]
     }
   ],
   "limits": [
@@ -4102,7 +4604,8 @@
         "dry-grass": {
           "label": "dry, grass runway",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         },
         "smooth-water": {
           "label": "Smooth, non-glassy water",
@@ -4459,7 +4962,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "dry-grass"
-          }
+          },
+          "wet": true
         }
       }
     }
@@ -6701,7 +7205,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "t206h-nav-iii/climb/normal/climb speed.csv": {
       "identity": "climb/speed-climb",
@@ -7105,7 +7610,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "t206h-nav-iii/climb/start taxi takeoff fuel.csv": {
       "identity": "climb/start-taxi-takeoff-fuel",
@@ -8762,7 +9268,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -8911,7 +9418,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -9061,7 +9569,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -9199,7 +9708,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9233,7 +9743,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "t206h-nav-iii/cruise/64 gallons/range.csv": {
       "identity": "cruise/range",
@@ -9296,7 +9807,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9306,7 +9818,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -9324,7 +9837,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "t206h-nav-iii/cruise/64 gallons/endurance.csv": {
       "identity": "cruise/endurance",
@@ -9387,12 +9901,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -9472,7 +9988,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9482,7 +9999,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -9573,7 +10091,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "t206h-nav-iii/cruise/87 gallons/endurance.csv": {
       "identity": "cruise/endurance",
@@ -9636,12 +10155,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -9773,12 +10294,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -10047,7 +10570,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -10095,12 +10619,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -10122,7 +10648,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "t206h-nav-iii/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -10153,12 +10680,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -10212,17 +10741,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         }
       ],
       "checks": [],
@@ -10271,17 +10803,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         }
       ],
       "checks": [],
@@ -10328,7 +10863,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -12741,7 +13277,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "u206g-1981/climb/normal/climb speed.csv": {
       "identity": "climb/speed-climb",
@@ -13114,7 +13651,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "u206g-1981/climb/start taxi takeoff fuel.csv": {
       "identity": "climb/start-taxi-takeoff-fuel",
@@ -14535,7 +15073,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -14656,7 +15195,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -14779,7 +15319,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -14888,7 +15429,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -14911,7 +15453,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "u206g-1981/cruise/65 gallons/range.csv": {
       "identity": "cruise/range",
@@ -14975,7 +15518,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -14985,7 +15529,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -15003,7 +15548,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "u206g-1981/cruise/65 gallons/endurance.csv": {
       "identity": "cruise/endurance",
@@ -15067,12 +15613,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -15153,7 +15701,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -15163,7 +15712,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -15218,7 +15768,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "u206g-1981/cruise/88 gallons/endurance.csv": {
       "identity": "cruise/endurance",
@@ -15282,12 +15833,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -15401,7 +15954,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -15411,7 +15965,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -15428,7 +15983,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "u206g-1981/cruise/65 gallons/full throttle/endurance.csv": {
       "identity": "cruise/endurance",
@@ -15488,12 +16044,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -15570,7 +16128,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -15580,7 +16139,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -15597,7 +16157,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "u206g-1981/cruise/88 gallons/full throttle/endurance.csv": {
       "identity": "cruise/endurance",
@@ -15657,12 +16218,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -15721,12 +16284,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -15914,7 +16479,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -15963,12 +16529,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -15990,7 +16558,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "u206g-1981/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -16021,12 +16590,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -16085,7 +16656,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -17833,7 +18405,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "u206g-1981-floatplane/climb/normal/climb speed.csv": {
       "identity": "climb/speed-climb",
@@ -18140,7 +18713,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "u206g-1981-floatplane/climb/best angle of climb speed.csv": {
       "identity": "best-angle-climb-speed",
@@ -19188,7 +19762,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -19305,7 +19880,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -19424,7 +20000,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -19555,7 +20132,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -19565,7 +20143,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -19583,7 +20162,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "u206g-1981-floatplane/cruise/65 gallons/endurance.csv": {
       "identity": "cruise/endurance",
@@ -19647,12 +20227,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -19733,7 +20315,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -19743,7 +20326,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -19798,7 +20382,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "u206g-1981-floatplane/cruise/88 gallons/endurance.csv": {
       "identity": "cruise/endurance",
@@ -19862,12 +20447,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -19982,7 +20569,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -19992,7 +20580,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -20009,7 +20598,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "u206g-1981-floatplane/cruise/65 gallons/full throttle/endurance.csv": {
       "identity": "cruise/endurance",
@@ -20069,12 +20659,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -20151,7 +20743,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -20161,7 +20754,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -20178,7 +20772,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "u206g-1981-floatplane/cruise/88 gallons/full throttle/endurance.csv": {
       "identity": "cruise/endurance",
@@ -20238,12 +20833,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -20303,12 +20900,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -20369,7 +20968,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -20420,12 +21020,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -20447,7 +21049,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "u206g-1981-floatplane/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -20480,12 +21083,14 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -20544,7 +21149,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -20587,7 +21193,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -20627,7 +21239,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -20667,7 +21285,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -20707,7 +21331,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -20803,7 +21433,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -20842,7 +21478,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -20881,7 +21523,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -20920,7 +21568,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -21562,7 +22216,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -21603,7 +22263,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -21644,7 +22310,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -21685,7 +22357,13 @@
       "when": {
         "climb-schedule": "normal"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -21725,7 +22403,13 @@
       "when": {
         "climb-schedule": "normal"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -21765,7 +22449,13 @@
       "when": {
         "climb-schedule": "normal"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -21803,7 +22493,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -21842,7 +22538,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -21881,7 +22583,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -21920,7 +22628,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22013,7 +22727,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22051,7 +22771,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22089,7 +22815,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22127,7 +22859,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22219,7 +22957,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22258,7 +23002,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22297,7 +23047,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22336,7 +23092,13 @@
       "when": {
         "climb-schedule": "normal"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22377,7 +23139,13 @@
       "when": {
         "climb-schedule": "normal"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22418,7 +23186,13 @@
       "when": {
         "climb-schedule": "normal"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22457,7 +23231,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22496,7 +23276,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22535,7 +23321,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22574,7 +23366,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22615,7 +23413,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22656,7 +23460,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22697,7 +23507,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22738,7 +23554,13 @@
       "when": {
         "climb-schedule": "normal"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22779,7 +23601,13 @@
       "when": {
         "climb-schedule": "normal"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22820,7 +23648,13 @@
       "when": {
         "climb-schedule": "normal"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -22975,6 +23809,11 @@
           "variable": "cruise/percent-power",
           "operator": ">=",
           "value": 65
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3600.0
         }
       ],
       "produces": null,
@@ -22986,7 +23825,8 @@
       "documents": [
         "t206h-nav-iii"
       ],
-      "label": "Weight below 3600 lb +1 ktas per 125 lb"
+      "label": "Weight below 3600 lb +1 ktas per 125 lb",
+      "conservative": 1
     },
     {
       "name": "cruise-airspeed-lighter-weight-below-65",
@@ -23020,6 +23860,11 @@
           "variable": "cruise/percent-power",
           "operator": "<",
           "value": 65
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3600.0
         }
       ],
       "produces": null,
@@ -23031,7 +23876,8 @@
       "documents": [
         "t206h-nav-iii"
       ],
-      "label": "Weight below 3600 lb +1 ktas per 100 lb"
+      "label": "Weight below 3600 lb +1 ktas per 100 lb",
+      "conservative": 1
     },
     {
       "name": "cruise-airspeed-lighter-weight-at-power",
@@ -23063,6 +23909,11 @@
           "variable": "percent-power",
           "operator": ">=",
           "value": 65
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3600.0
         }
       ],
       "produces": null,
@@ -23074,7 +23925,8 @@
       "documents": [
         "t206h-nav-iii"
       ],
-      "label": "Weight below 3600 lb +1 ktas per 125 lb"
+      "label": "Weight below 3600 lb +1 ktas per 125 lb",
+      "conservative": 1
     },
     {
       "name": "cruise-airspeed-lighter-weight-below-65-at-power",
@@ -23106,6 +23958,11 @@
           "variable": "percent-power",
           "operator": "<",
           "value": 65
+        },
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 3600.0
         }
       ],
       "produces": null,
@@ -23117,7 +23974,8 @@
       "documents": [
         "t206h-nav-iii"
       ],
-      "label": "Weight below 3600 lb +1 ktas per 100 lb"
+      "label": "Weight below 3600 lb +1 ktas per 100 lb",
+      "conservative": 1
     },
     {
       "name": "cruise-airspeed-without-fairings-at-power",

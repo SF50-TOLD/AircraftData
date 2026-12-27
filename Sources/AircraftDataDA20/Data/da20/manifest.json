@@ -169,7 +169,8 @@
         28,
         29,
         30,
-        31
+        31,
+        32
       ],
       "limits": [
         0,
@@ -254,9 +255,9 @@
       "notes": [
         0,
         1,
-        32,
         33,
         34,
+        35,
         2,
         3,
         4,
@@ -278,11 +279,12 @@
         20,
         21,
         22,
-        27,
+        23,
         28,
         29,
         30,
-        31
+        31,
+        32
       ],
       "limits": [
         0,
@@ -335,7 +337,8 @@
         "da20-c1 PDF p.33 (printed 1-3)",
         "da20-c1 PDF p.135 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -345,7 +348,8 @@
         "da20-c1 PDF p.246 (printed S1-16)",
         "mt-propeller PDF p.151, cover"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplements",
@@ -357,14 +361,19 @@
         "da20-c1 PDF p.250 (printed S2-4)",
         "da20-c1 PDF p.255 (printed S8-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "winterization kit temperatures",
       "sources": [
         "da20-c1 PDF p.249 (printed S2-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "list of effective pages",
@@ -375,14 +384,16 @@
         "da20-c1 PDF p.141 (printed 5-9)",
         "da20-c1 PDF p.142 (printed 5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "standard atmosphere",
       "sources": [
         "da20-c1 PDF p.135 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "engine and propellers",
@@ -391,7 +402,8 @@
         "da20-c1 PDF p.52 (printed 2-6)",
         "da20-c1 PDF p.135 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "ground idle speed",
@@ -399,7 +411,11 @@
         "da20-c1 PDF p.52 (printed 2-6)",
         "da20-c1 PDF p.149 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "weights",
@@ -407,7 +423,12 @@
         "da20-c1 PDF p.40 (printed 1-10)",
         "da20-c1 PDF p.54 (printed 2-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "demonstrated crosswind",
@@ -416,7 +437,12 @@
         "da20-c1 PDF p.105 (printed 4-3)",
         "da20-c1 PDF p.140 (printed 5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "structural temperature",
@@ -424,14 +450,16 @@
         "da20-c1 PDF p.80 (printed 2-34)",
         "da20-c1 PDF p.106 (printed 4-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "kinds of operation",
       "sources": [
         "da20-c1 PDF p.58 (printed 2-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "take-off distance diagram",
@@ -439,7 +467,11 @@
         "da20-c1 PDF p.141 (printed 5-9)",
         "da20-c1 PDF p.142 (printed 5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off tailwind",
@@ -447,7 +479,11 @@
         "da20-c1 PDF p.141 (printed 5-9)",
         "da20-c1 PDF p.25 (printed 0-23)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off distance examples",
@@ -455,7 +491,11 @@
         "da20-c1 PDF p.141 (printed 5-9)",
         "da20-c1 PDF p.142 (printed 5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off speeds",
@@ -465,7 +505,23 @@
         "da20-c1 PDF p.123 (printed 4-21)",
         "da20-c1 PDF p.105 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
+    },
+    {
+      "subject": "using the wheel brakes for directional control in a crosswind lengthens the takeoff distance",
+      "sources": [
+        "da20-c1 PDF p.123 (printed 4-21)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/distance-over-obstacle"
+      ],
+      "unapplied": true
     },
     {
       "subject": "rate of climb diagrams",
@@ -473,7 +529,11 @@
         "da20-c1 PDF p.143 (printed 5-11)",
         "da20-c1 PDF p.144 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "rate of climb examples",
@@ -481,7 +541,11 @@
         "da20-c1 PDF p.143 (printed 5-11)",
         "da20-c1 PDF p.144 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "wheel fairings",
@@ -490,14 +554,22 @@
         "da20-c1 PDF p.144 (printed 5-12)",
         "da20-c1 PDF p.148 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "balked landing climb",
       "sources": [
         "da20-c1 PDF p.148 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing speeds",
@@ -506,7 +578,11 @@
         "da20-c1 PDF p.148 (printed 5-16)",
         "da20-c1 PDF p.127 (printed 4-25)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -516,7 +592,11 @@
         "da20-c1 PDF p.143 (printed 5-11)",
         "da20-c1 PDF p.144 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruising altitude and service ceiling",
@@ -524,7 +604,12 @@
         "da20-c1 PDF p.143 (printed 5-11)",
         "da20-c1 PDF p.43 (printed 1-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise diagrams",
@@ -533,7 +618,11 @@
         "da20-c1 PDF p.138 (printed 5-6)",
         "da20-c1 PDF p.145 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise performance table",
@@ -542,7 +631,11 @@
         "da20-c1 PDF p.147 (printed 5-15)",
         "da20-c1 PDF p.124 (printed 4-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "disagreement of the cruise diagrams and table",
@@ -552,7 +645,11 @@
         "da20-c1 PDF p.146 (printed 5-14)",
         "da20-c1 PDF p.147 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "wheel fairings in cruise",
@@ -561,7 +658,11 @@
         "da20-c1 PDF p.146 (printed 5-14)",
         "da20-c1 PDF p.147 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
@@ -569,14 +670,22 @@
         "da20-c1 PDF p.83 (printed 3-3)",
         "da20-c1 PDF p.89 (printed 3-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "fast descent",
       "sources": [
         "da20-c1 PDF p.125 (printed 4-23)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency airspeeds",
@@ -585,7 +694,8 @@
         "da20-c1 PDF p.88 (printed 3-8)",
         "da20-c1 PDF p.89 (printed 3-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "landing distance table",
@@ -593,7 +703,11 @@
         "da20-c1 PDF p.149 (printed 5-17)",
         "da20-c1 PDF p.135 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speed",
@@ -602,7 +716,11 @@
         "da20-c1 PDF p.105 (printed 4-3)",
         "da20-c1 PDF p.126 (printed 4-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "propeller supplement",
@@ -613,7 +731,11 @@
         "mt-propeller PDF p.156 (printed 6 of 7)",
         "mt-propeller PDF p.157 (printed 7 of 7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "propeller supplement cruise charts",
@@ -622,7 +744,11 @@
         "mt-propeller PDF p.155 (printed 5 of 7)",
         "mt-propeller PDF p.156 (printed 6 of 7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "propeller supplement cruise table",
@@ -631,7 +757,11 @@
         "mt-propeller PDF p.155 (printed 5 of 7)",
         "mt-propeller PDF p.156 (printed 6 of 7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     }
   ],
   "limits": [
@@ -789,6 +919,8 @@
         "da20-c1 PDF p.105 (printed 4-3)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -805,6 +937,8 @@
         "da20-c1 PDF p.105 (printed 4-3)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -4494,7 +4628,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -4543,7 +4678,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "da20-c1/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -4574,7 +4710,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -4616,12 +4753,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -5229,7 +5368,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         }
       ],
       "checks": [
@@ -5305,7 +5445,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         }
       ],
       "checks": [],
@@ -6701,7 +6842,8 @@
       "units": [
         "m"
       ],
-      "conservative": 1
+      "conservative": 1,
+      "measured_from": "runway-surface"
     },
     "percent-power": {
       "role": "input",

@@ -3,6 +3,7 @@
   "features": [
     "combination-documents",
     "extrapolation-uncertainty",
+    "gradient-unit",
     "result-limits",
     "solution-corrections",
     "undirected-inputs"
@@ -612,7 +613,8 @@
         43,
         44,
         45,
-        46
+        46,
+        47
       ],
       "limits": [
         0,
@@ -1314,7 +1316,6 @@
         33,
         34,
         35,
-        47,
         48,
         49,
         50,
@@ -1323,6 +1324,7 @@
         53,
         54,
         55,
+        56,
         36,
         37,
         38,
@@ -1333,7 +1335,8 @@
         43,
         44,
         45,
-        46
+        46,
+        47
       ],
       "limits": [
         0,
@@ -1425,7 +1428,8 @@
         "afm PDF p.468 (printed 5-97.3)",
         "afm PDF p.469 (printed 5-98.3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "below the printed range",
@@ -1433,7 +1437,12 @@
         "afm PDF p.334 (printed 5-1)",
         "afm PDF p.36 (printed 1-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "interpolation-only cells",
@@ -1449,7 +1458,12 @@
         "afm PDF p.476 (printed 5-103.3)",
         "afm PDF p.466 (printed 5-95)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "wind",
@@ -1461,7 +1475,12 @@
         "afm PDF p.421 (printed 5-69.4)",
         "afm PDF p.422 (printed 5-70.4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "correction charts",
@@ -1502,7 +1521,12 @@
         "afm PDF p.476 (printed 5-103.3)",
         "afm PDF p.477 (printed 5-104.2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "correction chart examples",
@@ -1510,7 +1534,12 @@
         "afm PDF p.432 (printed 5-76.3)",
         "afm PDF p.434 (printed 5-76B.3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "wet runway",
@@ -1537,7 +1566,11 @@
         "afm PDF p.339 (printed 5-6)",
         "afm PDF p.340 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "rolling takeoff",
@@ -1546,7 +1579,11 @@
       ],
       "conditions": {
         "takeoff-technique": "rolling"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -1568,7 +1605,11 @@
         "afm PDF p.451 (printed 5-85.4)",
         "afm PDF p.452 (printed 5-85A.4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing anti-ice",
@@ -1577,7 +1618,11 @@
       ],
       "conditions": {
         "anti-ice": "on"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "factored landing distance",
@@ -1587,14 +1632,22 @@
         "afm PDF p.477 (printed 5-104.2)",
         "afm PDF p.466 (printed 5-95)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "maximum takeoff weight",
       "sources": [
         "afm PDF p.35 (printed 1-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "ambient temperature",
@@ -1603,7 +1656,12 @@
         "afm PDF p.43 (printed 1-9)",
         "afm PDF p.334 (printed 5-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff weight limit",
@@ -1616,7 +1674,11 @@
         "afm PDF p.339 (printed 5-6)",
         "afm PDF p.375 (printed 5-42)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff weight limit envelope",
@@ -1627,7 +1689,12 @@
         "afm PDF p.422 (printed 5-70.4)",
         "afm PDF p.334 (printed 5-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "takeoff weight limit examples",
@@ -1637,7 +1704,11 @@
         "afm PDF p.421 (printed 5-69.4)",
         "afm PDF p.422 (printed 5-70.4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "segment climb gradients",
@@ -1657,7 +1728,11 @@
         "afm PDF p.380 (printed 5-47)",
         "afm PDF p.334 (printed 5-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "approach and landing climb gradients",
@@ -1671,7 +1746,11 @@
         "afm PDF p.467 (printed 5-96)",
         "afm PDF p.334 (printed 5-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "en route climb gradient",
@@ -1684,7 +1763,11 @@
         "afm PDF p.41 (printed 1-7)",
         "afm PDF p.43 (printed 1-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "en route climb speed schedule",
@@ -1695,7 +1778,11 @@
         "afm PDF p.337 (printed 5-4)",
         "afm PDF p.334 (printed 5-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "all engine climb speed",
@@ -1703,7 +1790,11 @@
         "afm PDF p.373 (printed 5-40.4)",
         "afm PDF p.41 (printed 1-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing weight limit",
@@ -1714,7 +1805,11 @@
         "afm PDF p.334 (printed 5-1)",
         "afm PDF p.343 (printed 5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "maximum landing weight",
@@ -1724,7 +1819,11 @@
         "afm PDF p.474 (printed 5-101.4)",
         "afm PDF p.475 (printed 5-102.4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing weight limit envelope",
@@ -1734,7 +1833,11 @@
         "afm PDF p.334 (printed 5-1)",
         "afm PDF p.41 (printed 1-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing weight limit examples",
@@ -1742,7 +1845,11 @@
         "afm PDF p.474 (printed 5-101.4)",
         "afm PDF p.475 (printed 5-102.4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speeds",
@@ -1760,7 +1867,11 @@
         "afm PDF p.41 (printed 1-7)",
         "afm PDF p.36 (printed 1-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "abnormal landings",
@@ -1793,14 +1904,22 @@
         "afm PDF p.477 (printed 5-104.2)",
         "afm PDF p.466 (printed 5-95)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "abnormal landing brake energy",
       "sources": [
         "afm PDF p.303 (printed 4-98)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "brake fault",
@@ -1826,7 +1945,8 @@
       ],
       "conditions": {
         "brake-fault": "illuminated"
-      }
+      },
+      "kind": "manual"
     },
     {
       "subject": "maximum distance for second segment climb",
@@ -1839,7 +1959,11 @@
         "afm PDF p.382 (printed 5-49.1)",
         "afm PDF p.334 (printed 5-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "altitude loss in a turn",
@@ -1851,7 +1975,12 @@
         "afm PDF p.381 (printed 5-48.1)",
         "afm PDF p.382 (printed 5-49.1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "transition segment",
@@ -1864,7 +1993,12 @@
         "afm PDF p.381 (printed 5-48.1)",
         "afm PDF p.382 (printed 5-49.1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "takeoff flight path example",
@@ -1874,7 +2008,12 @@
         "afm PDF p.379 (printed 5-46)",
         "afm PDF p.380 (printed 5-47)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "takeoff flight path charts",
@@ -1887,7 +2026,11 @@
         "afm PDF p.381 (printed 5-48.1)",
         "afm PDF p.382 (printed 5-49.1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "obstacle height entered in the takeoff flight path charts",
@@ -1900,7 +2043,11 @@
         "afm PDF p.381 (printed 5-48.1)",
         "afm PDF p.382 (printed 5-49.1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "obstacle distance entered in the distant takeoff flight path chart",
@@ -1909,7 +2056,12 @@
         "afm PDF p.379 (printed 5-46)",
         "afm PDF p.459 (printed 5-89)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "buffet boundary",
@@ -1917,7 +2069,11 @@
         "afm PDF p.366 (printed 5-33.3)",
         "afm PDF p.367 (printed 5-34.3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "thrust settings",
@@ -1929,7 +2085,13 @@
         "afm PDF p.373 (printed 5-40.4)",
         "afm PDF p.374 (printed 5-41.4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "emergency descent and glide",
@@ -1938,7 +2100,11 @@
         "afm PDF p.183 (printed 3-38)",
         "afm PDF p.39 (printed 1-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "pilot's manual",
@@ -1949,7 +2115,8 @@
         "pilots-manual PDF p.756 (printed 8-3)",
         "pilots-manual PDF p.819 (printed 8-67)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "climb performance",
@@ -1958,7 +2125,11 @@
         "pilots-manual PDF p.764 (printed 8-12.1)",
         "pilots-manual PDF p.756 (printed 8-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -1971,7 +2142,11 @@
         "pilots-manual PDF p.797 (printed 8-45.1)",
         "pilots-manual PDF p.811 (printed 8-59.1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "specific range chart",
@@ -1980,7 +2155,11 @@
         "pilots-manual PDF p.773 (printed 8-21)",
         "pilots-manual PDF p.783 (printed 8-31.1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "descents",
@@ -1990,7 +2169,11 @@
         "pilots-manual PDF p.824 (printed 8-71)",
         "pilots-manual PDF p.825 (printed 8-72)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "holding",
@@ -1998,7 +2181,11 @@
         "pilots-manual PDF p.826 (printed 8-73)",
         "pilots-manual PDF p.822 (printed 8-69)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "departure climb gradient weights",
@@ -2016,7 +2203,26 @@
         "pilots-manual PDF p.884 (printed 8-131.1)",
         "pilots-manual PDF p.892 (printed 8-139.1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
+    },
+    {
+      "subject": "turns steeper than 15\u00b0 of bank invalidate the departure climb weights",
+      "sources": [
+        "pilots-manual PDF p.828 (printed 8-75.1)",
+        "pilots-manual PDF p.829 (printed 8-76.1)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "sid-limit-weight",
+        "sid-limit-weight-with-runway-credit"
+      ],
+      "unapplied": true
     },
     {
       "subject": "departure gradient from the runway end",
@@ -2025,7 +2231,12 @@
         "pilots-manual PDF p.833 (printed 8-80.1)",
         "pilots-manual PDF p.834 (printed 8-81.1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "contaminated runway data addendum",
@@ -2037,7 +2248,12 @@
         "contaminated-runway-data PDF p.510 (printed 3)",
         "contaminated-runway-data PDF p.576 (printed 39)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "wet runway landing",
@@ -2051,7 +2267,11 @@
       ],
       "conditions": {
         "runway-surface": "wet"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "contaminated runway landing",
@@ -2063,7 +2283,11 @@
       ],
       "conditions": {
         "runway-surface": "contaminated"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "contaminated runway takeoff",
@@ -2111,7 +2335,11 @@
       ],
       "conditions": {
         "runway-surface": "contaminated"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "contaminated runway takeoff speeds",
@@ -2124,7 +2352,11 @@
       "conditions": {
         "runway-surface": "contaminated",
         "contaminated-runway-condition": "moderate-depth"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "contaminated runway takeoff speeds, heavy depth",
@@ -2137,7 +2369,11 @@
       "conditions": {
         "runway-surface": "contaminated",
         "contaminated-runway-condition": "heavy-depth"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "contaminated runway takeoff, compacted snow",
@@ -2199,7 +2435,11 @@
       "conditions": {
         "runway-surface": "contaminated",
         "contaminated-runway-condition": "compacted-snow"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "contaminated runway takeoff, wet ice",
@@ -2226,7 +2466,11 @@
       "conditions": {
         "runway-surface": "contaminated",
         "contaminated-runway-condition": "wet-ice"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "target takeoff pitch attitude",
@@ -2264,7 +2508,11 @@
         "contaminated-runway-data PDF p.574 (printed 38.4)",
         "contaminated-runway-data PDF p.575 (printed 38A.4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     }
   ],
   "limits": [
@@ -3220,6 +3468,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "weight",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3236,6 +3486,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "recommended",
+      "quantity": "weight",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3252,6 +3504,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "recommended",
+      "quantity": "weight",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3268,6 +3522,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "recommended",
+      "quantity": "weight",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3766,6 +4022,7 @@
   "refusals": [
     {
       "kind": "unextracted",
+      "cause": "elsewhere",
       "conditions": {
         "runway-surface": "contaminated"
       },
@@ -3779,6 +4036,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "elsewhere",
       "conditions": {
         "runway-surface": "wet"
       },
@@ -3792,6 +4050,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "elsewhere",
       "conditions": {
         "runway-surface": "contaminated"
       },
@@ -4093,6 +4352,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "elsewhere",
       "conditions": {
         "runway-surface": "contaminated",
         "contaminated-runway-condition": "none",
@@ -4108,6 +4368,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "elsewhere",
       "conditions": {
         "runway-surface": "contaminated",
         "runway-contamination": "none",
@@ -4123,6 +4384,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "elsewhere",
       "conditions": {
         "runway-surface": "contaminated"
       },
@@ -4237,7 +4499,7 @@
         },
         {
           "name": "second-segment-climb-gradient",
-          "unit": "percent"
+          "unit": "percent-gradient"
         }
       ]
     },
@@ -41769,7 +42031,7 @@
       "identity": "first-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -42404,7 +42666,7 @@
       "identity": "first-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -42504,7 +42766,7 @@
       "identity": "second-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -43182,7 +43444,7 @@
       "identity": "second-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -43347,7 +43609,7 @@
       "identity": "first-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -43982,7 +44244,7 @@
       "identity": "first-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -44082,7 +44344,7 @@
       "identity": "second-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -44760,7 +45022,7 @@
       "identity": "second-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -44929,7 +45191,7 @@
       "inputs": [
         {
           "name": "uncorrected-first-segment-climb-gradient",
-          "unit": "percent"
+          "unit": "percent-gradient"
         },
         {
           "name": "headwind",
@@ -45015,7 +45277,7 @@
       "identity": "corrected-first-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "first-segment-climb-gradient-flaps-8-anti-ice-off-tailwind",
@@ -45077,7 +45339,7 @@
       "identity": "corrected-first-segment-climb-gradient-apr-off",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "first-segment-climb-gradient-flaps-8-anti-ice-off-tailwind",
@@ -45122,7 +45384,7 @@
       "inputs": [
         {
           "name": "uncorrected-first-segment-climb-gradient",
-          "unit": "percent"
+          "unit": "percent-gradient"
         },
         {
           "name": "headwind",
@@ -45208,7 +45470,7 @@
       "identity": "corrected-first-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "first-segment-climb-gradient-flaps-8-anti-ice-on-tailwind",
@@ -45270,7 +45532,7 @@
       "identity": "corrected-first-segment-climb-gradient-apr-off",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "first-segment-climb-gradient-flaps-8-anti-ice-on-tailwind",
@@ -45315,7 +45577,7 @@
       "inputs": [
         {
           "name": "uncorrected-second-segment-climb-gradient",
-          "unit": "percent"
+          "unit": "percent-gradient"
         },
         {
           "name": "headwind",
@@ -45401,7 +45663,7 @@
       "identity": "corrected-second-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "second-segment-climb-gradient-flaps-8-anti-ice-off-tailwind",
@@ -45463,7 +45725,7 @@
       "identity": "corrected-second-segment-climb-gradient-apr-off",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "second-segment-climb-gradient-flaps-8-anti-ice-off-tailwind",
@@ -45508,7 +45770,7 @@
       "inputs": [
         {
           "name": "uncorrected-second-segment-climb-gradient",
-          "unit": "percent"
+          "unit": "percent-gradient"
         },
         {
           "name": "headwind",
@@ -45594,7 +45856,7 @@
       "identity": "corrected-second-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "second-segment-climb-gradient-flaps-8-anti-ice-on-tailwind",
@@ -45656,7 +45918,7 @@
       "identity": "corrected-second-segment-climb-gradient-apr-off",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "second-segment-climb-gradient-flaps-8-anti-ice-on-tailwind",
@@ -45701,7 +45963,7 @@
       "inputs": [
         {
           "name": "uncorrected-first-segment-climb-gradient",
-          "unit": "percent"
+          "unit": "percent-gradient"
         },
         {
           "name": "headwind",
@@ -45787,7 +46049,7 @@
       "identity": "corrected-first-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "first-segment-climb-gradient-flaps-20-anti-ice-off-tailwind",
@@ -45849,7 +46111,7 @@
       "identity": "corrected-first-segment-climb-gradient-apr-off",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "first-segment-climb-gradient-flaps-20-anti-ice-off-tailwind",
@@ -45894,7 +46156,7 @@
       "inputs": [
         {
           "name": "uncorrected-first-segment-climb-gradient",
-          "unit": "percent"
+          "unit": "percent-gradient"
         },
         {
           "name": "headwind",
@@ -45980,7 +46242,7 @@
       "identity": "corrected-first-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "first-segment-climb-gradient-flaps-20-anti-ice-on-tailwind",
@@ -46042,7 +46304,7 @@
       "identity": "corrected-first-segment-climb-gradient-apr-off",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "first-segment-climb-gradient-flaps-20-anti-ice-on-tailwind",
@@ -46087,7 +46349,7 @@
       "inputs": [
         {
           "name": "uncorrected-second-segment-climb-gradient",
-          "unit": "percent"
+          "unit": "percent-gradient"
         },
         {
           "name": "headwind",
@@ -46173,7 +46435,7 @@
       "identity": "corrected-second-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "second-segment-climb-gradient-flaps-20-anti-ice-off-tailwind",
@@ -46235,7 +46497,7 @@
       "identity": "corrected-second-segment-climb-gradient-apr-off",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "second-segment-climb-gradient-flaps-20-anti-ice-off-tailwind",
@@ -46280,7 +46542,7 @@
       "inputs": [
         {
           "name": "uncorrected-second-segment-climb-gradient",
-          "unit": "percent"
+          "unit": "percent-gradient"
         },
         {
           "name": "headwind",
@@ -46366,7 +46628,7 @@
       "identity": "corrected-second-segment-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "second-segment-climb-gradient-flaps-20-anti-ice-on-tailwind",
@@ -46428,7 +46690,7 @@
       "identity": "corrected-second-segment-climb-gradient-apr-off",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "second-segment-climb-gradient-flaps-20-anti-ice-on-tailwind",
@@ -46469,7 +46731,7 @@
       "identity": "approach-climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -47088,7 +47350,7 @@
       "identity": "approach-climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -47194,7 +47456,7 @@
       "identity": "landing-climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -47813,7 +48075,7 @@
       "identity": "landing-climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -47923,7 +48185,7 @@
       "inputs": [
         {
           "name": "uncorrected-approach-climb-gradient",
-          "unit": "percent"
+          "unit": "percent-gradient"
         },
         {
           "name": "headwind",
@@ -47963,7 +48225,7 @@
       "identity": "corrected-approach-climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "approach-climb-gradient-anti-ice-off-headwind",
@@ -48030,7 +48292,7 @@
       "inputs": [
         {
           "name": "uncorrected-approach-climb-gradient",
-          "unit": "percent"
+          "unit": "percent-gradient"
         },
         {
           "name": "headwind",
@@ -48070,7 +48332,7 @@
       "identity": "corrected-approach-climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "approach-climb-gradient-anti-ice-on-headwind",
@@ -48137,7 +48399,7 @@
       "inputs": [
         {
           "name": "uncorrected-landing-climb-gradient",
-          "unit": "percent"
+          "unit": "percent-gradient"
         },
         {
           "name": "headwind",
@@ -48177,7 +48439,7 @@
       "identity": "corrected-landing-climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "landing-climb-gradient-anti-ice-off-headwind",
@@ -48244,7 +48506,7 @@
       "inputs": [
         {
           "name": "uncorrected-landing-climb-gradient",
-          "unit": "percent"
+          "unit": "percent-gradient"
         },
         {
           "name": "headwind",
@@ -48284,7 +48546,7 @@
       "identity": "corrected-landing-climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "landing-climb-gradient-anti-ice-on-headwind",
@@ -48347,7 +48609,7 @@
       "identity": "en-route-climb-gradient",
       "phase": "climb",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -50101,7 +50363,7 @@
       "identity": "en-route-climb-gradient",
       "phase": "climb",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -57642,7 +57904,7 @@
         },
         {
           "name": "second-segment-climb-gradient",
-          "unit": "percent"
+          "unit": "percent-gradient"
         }
       ],
       "figure": "Figure 5-73.4, ACCELERATION INDEX",
@@ -57935,7 +58197,7 @@
       "identity": "required-first-segment-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "distance",
@@ -57988,7 +58250,7 @@
       "identity": "required-second-segment-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "distance",
@@ -58128,7 +58390,7 @@
       "identity": "required-second-segment-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "distance",
@@ -59231,17 +59493,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "speed-brakes",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended"
         },
         {
           "name": "airspeed",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-operating"
         }
       ],
       "checks": [
@@ -59292,17 +59557,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "speed-brakes",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended"
         },
         {
           "name": "airspeed",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-operating"
         }
       ],
       "checks": [],
@@ -59342,17 +59610,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "speed-brakes",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended"
         },
         {
           "name": "airspeed",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-operating"
         }
       ],
       "checks": [],
@@ -59392,17 +59663,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -59447,17 +59721,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -59500,7 +59777,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "afm/cruise/buffet boundary/altitude.csv": {
       "identity": "buffet-boundary-altitude",
@@ -86890,12 +87168,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-continuous"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -87025,12 +87305,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-continuous"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -87114,7 +87396,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "pilots-manual/climb/all engine/fuel.csv": {
       "identity": "climb/climb-fuel",
@@ -87160,12 +87443,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "maximum-continuous"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -87291,7 +87576,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -87406,7 +87692,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -87520,7 +87807,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -87649,7 +87937,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -87774,7 +88063,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -87909,7 +88199,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -88042,7 +88333,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -88171,7 +88463,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -88296,7 +88589,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -88430,7 +88724,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -88565,7 +88860,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -88672,7 +88968,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -88783,7 +89080,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -88896,7 +89194,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -89009,7 +89308,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -89121,7 +89421,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -89192,7 +89493,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "pilots-manual/cruise/holding/airspeed.csv": {
       "identity": "cruise/speed-holding",
@@ -89229,7 +89531,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -89307,7 +89610,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -89388,7 +89692,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -89475,12 +89780,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "speed-brakes",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "retracted"
         }
       ],
       "checks": [
@@ -89567,12 +89874,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "speed-brakes",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "retracted"
         }
       ],
       "checks": [
@@ -89623,7 +89932,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "pilots-manual/descent/normal/fuel.csv": {
       "identity": "descent/descent-fuel",
@@ -89662,12 +89972,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "speed-brakes",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "retracted"
         }
       ],
       "checks": [
@@ -89754,12 +90066,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "speed-brakes",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "retracted"
         }
       ],
       "checks": [
@@ -89846,12 +90160,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "speed-brakes",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "retracted"
         }
       ],
       "checks": [
@@ -89902,7 +90218,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "pilots-manual/descent/high-speed/fuel.csv": {
       "identity": "descent/descent-fuel",
@@ -89941,12 +90258,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "speed-brakes",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "retracted"
         }
       ],
       "checks": [
@@ -90501,12 +90820,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "takeoff"
         }
       ],
       "checks": [
@@ -95229,12 +95550,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "takeoff"
         }
       ],
       "checks": [
@@ -95396,12 +95719,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "takeoff"
         }
       ],
       "checks": [
@@ -99776,12 +100101,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "takeoff"
         }
       ],
       "checks": [
@@ -99944,12 +100271,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "takeoff"
         }
       ],
       "checks": [
@@ -100671,12 +101000,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "takeoff"
         }
       ],
       "checks": [
@@ -100838,12 +101169,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "takeoff"
         }
       ],
       "checks": [
@@ -101186,12 +101519,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "takeoff"
         }
       ],
       "checks": [
@@ -103149,7 +103484,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "headwind",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "headwind",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -103185,7 +103535,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "tailwind",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "tailwind",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -104524,7 +104889,171 @@
     "abnormal-landing-distance": {
       "role": "produced",
       "units": [],
-      "conservative": null
+      "conservative": null,
+      "stands_for": [
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "stabilizer-heat-failure"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "wing-and-stabilizer-heat-failure"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "wing-heat-failure"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "normal-electrical-system-failure-flaps-0"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "normal-electrical-system-failure-flaps-8"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "normal-electrical-system-failure-flaps-20"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "emergency-brake"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "single-engine"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "aileron-jammed"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "aileron-trim-tab-jammed"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "elevator-jammed"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "partial-flap-flaps-0"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "partial-flap-flaps-8"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "partial-flap-flaps-20"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "rudder-jammed"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "rudder-trim-tab-jammed"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "spoilers-extended"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "spoiler-jammed"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "stabilizer-jammed-nose-down"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "main-hydraulic-system-failure-emergency-braking-flaps-0"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "main-hydraulic-system-failure-emergency-braking-flaps-8"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "main-hydraulic-system-failure-emergency-braking-flaps-20"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "main-hydraulic-system-failure-normal-braking-flaps-0"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "main-hydraulic-system-failure-normal-braking-flaps-8"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "main-hydraulic-system-failure-normal-braking-flaps-20"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "gear-up"
+          }
+        },
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "abnormal-landing": "thrust-reverser-deployed"
+          }
+        }
+      ]
     },
     "acceleration-index": {
       "role": "produced",
@@ -104562,7 +105091,7 @@
     "approach-climb-gradient": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
@@ -104604,7 +105133,15 @@
     "contaminated-landing-distance": {
       "role": "produced",
       "units": [],
-      "conservative": null
+      "conservative": null,
+      "stands_for": [
+        {
+          "identity": "landing/distance-over-obstacle",
+          "conditions": {
+            "runway-surface": "contaminated"
+          }
+        }
+      ]
     },
     "contaminated-landing-factor": {
       "role": "produced",
@@ -105176,28 +105713,28 @@
     "corrected-approach-climb-gradient": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
     "corrected-first-segment-climb-gradient": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
     "corrected-first-segment-climb-gradient-apr-off": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
     "corrected-landing-climb-gradient": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
@@ -105218,14 +105755,14 @@
     "corrected-second-segment-climb-gradient": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
     "corrected-second-segment-climb-gradient-apr-off": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
@@ -105297,7 +105834,8 @@
       "units": [
         "NM"
       ],
-      "conservative": 1
+      "conservative": 1,
+      "measured_from": "reference-zero"
     },
     "dry-runway-landing-distance": {
       "role": "produced",
@@ -105307,7 +105845,7 @@
     "en-route-climb-gradient": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
@@ -105328,17 +105866,33 @@
     "factored-landing-field-length-dry": {
       "role": "produced",
       "units": [],
-      "conservative": null
+      "conservative": null,
+      "margin": {
+        "factor": 1.6667,
+        "available": "lda"
+      }
     },
     "factored-landing-field-length-wet": {
       "role": "produced",
       "units": [],
-      "conservative": null
+      "conservative": null,
+      "margin": {
+        "factor": 1.9167,
+        "available": "lda"
+      },
+      "stands_for": [
+        {
+          "identity": "factored-landing-field-length-dry",
+          "conditions": {
+            "runway-surface": "wet"
+          }
+        }
+      ]
     },
     "first-segment-climb-gradient": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
@@ -105458,9 +106012,10 @@
     "landing-climb-gradient": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
-      "conservative": null
+      "conservative": null,
+      "means": "go-around/climb-gradient"
     },
     "landing-climb-gradient-anti-ice-off-headwind": {
       "role": "carried",
@@ -105584,7 +106139,8 @@
       "units": [
         "ft"
       ],
-      "conservative": 1
+      "conservative": 1,
+      "measured_from": "runway-surface"
     },
     "obstacle-reference-distance": {
       "role": "produced",
@@ -105596,7 +106152,8 @@
       "units": [
         "NM"
       ],
-      "conservative": null
+      "conservative": null,
+      "measured_from": "runway-end"
     },
     "reduced-sid-climb-gradient": {
       "role": "produced",
@@ -105608,19 +106165,20 @@
     "reference-zero-obstacle-distance": {
       "role": "produced",
       "units": [],
-      "conservative": null
+      "conservative": null,
+      "measured_from": "reference-zero"
     },
     "required-first-segment-gradient": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
     "required-second-segment-gradient": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
@@ -105655,7 +106213,7 @@
     "second-segment-climb-gradient": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
@@ -106251,21 +106809,21 @@
     "uncorrected-approach-climb-gradient": {
       "role": "carried",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
     "uncorrected-first-segment-climb-gradient": {
       "role": "carried",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
     "uncorrected-landing-climb-gradient": {
       "role": "carried",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
@@ -106279,7 +106837,7 @@
     "uncorrected-second-segment-climb-gradient": {
       "role": "carried",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },

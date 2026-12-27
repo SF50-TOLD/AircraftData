@@ -1077,7 +1077,8 @@
         "402c-poh PDF p.125 (printed 5-22B)",
         "402c-poh PDF p.126 (printed 5-23)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -1085,7 +1086,8 @@
         "402c-poh PDF p.4 (printed iii)",
         "402c-poh PDF p.2 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "approximation",
@@ -1096,7 +1098,12 @@
         "402c-poh PDF p.106 (printed 5-5)",
         "402c-poh PDF p.107 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff distance",
@@ -1109,7 +1116,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "sample flight",
@@ -1117,14 +1128,16 @@
         "402c-poh PDF p.106 (printed 5-5)",
         "402c-poh PDF p.107 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "demonstrated operating temperature",
       "sources": [
         "402c-poh PDF p.103 (printed 5-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "air minimum control speed",
@@ -1140,7 +1153,11 @@
         "402c-poh PDF p.86 (printed 4-16)",
         "402c-poh PDF p.87 (printed 4-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff rotation and lift-off speeds",
@@ -1156,7 +1173,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "best angle-of-climb speeds",
@@ -1170,7 +1191,11 @@
         "402c-poh PDF p.41 (printed 3-2)",
         "402c-poh PDF p.52 (printed 3-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "intentional one engine inoperative speed",
@@ -1183,7 +1208,8 @@
         "402c-poh PDF p.87 (printed 4-17)",
         "402c-poh PDF p.42 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "engine-inoperative landing and go-around",
@@ -1192,7 +1218,12 @@
         "402c-poh PDF p.57 (printed 3-18)",
         "402c-poh PDF p.41 (printed 3-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "demonstrated crosswind",
@@ -1200,7 +1231,12 @@
         "402c-poh PDF p.76 (printed 4-5)",
         "402c-poh PDF p.17 (printed 1-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "accelerate stop and accelerate go",
@@ -1216,7 +1252,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "accelerate stop and accelerate go corrections",
@@ -1228,7 +1268,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "normal landing distance",
@@ -1244,7 +1288,11 @@
       ],
       "conditions": {
         "landing-flaps": "45"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "normal landing corrections",
@@ -1258,7 +1306,11 @@
         "402c-poh PDF p.48 (printed 3-9)",
         "402c-poh PDF p.66 (printed 3-27)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "maximum climb rate of climb",
@@ -1273,7 +1325,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise climb rate of climb",
@@ -1284,7 +1340,11 @@
       ],
       "conditions": {
         "climb-schedule": "cruise-climb"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one engine inoperative rate of climb",
@@ -1296,14 +1356,22 @@
         "402c-poh PDF p.41 (printed 3-2)",
         "402c-poh PDF p.53 (printed 3-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one engine inoperative configuration",
       "sources": [
         "402c-poh PDF p.131 (printed 5-28)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "engine inoperative service ceiling",
@@ -1312,7 +1380,11 @@
         "402c-poh PDF p.131 (printed 5-28)",
         "402c-poh PDF p.2 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "balked landing climb",
@@ -1323,7 +1395,11 @@
       ],
       "conditions": {
         "landing-flaps": "45"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing climb speed",
@@ -1334,7 +1410,11 @@
       ],
       "conditions": {
         "landing-flaps": "45"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "maximum climb time, fuel and distance",
@@ -1346,7 +1426,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "maximum climb distance wind",
@@ -1356,7 +1440,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise climb time, fuel and distance",
@@ -1368,7 +1456,11 @@
       ],
       "conditions": {
         "climb-schedule": "cruise-climb"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise climb distance wind",
@@ -1379,7 +1471,11 @@
       ],
       "conditions": {
         "climb-schedule": "cruise-climb"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise power settings",
@@ -1388,7 +1484,11 @@
         "402c-poh PDF p.90 (printed 4-20)",
         "402c-poh PDF p.139 (printed 5-36)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "best power mixture",
@@ -1397,15 +1497,27 @@
       ],
       "conditions": {
         "mixture": "best-power"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
-      "subject": "peak EGT operation",
+      "subject": "leaning to peak EGT lowers the cruise airspeed",
       "sources": [
         "402c-poh PDF p.136 (printed 5-33)",
         "402c-poh PDF p.90 (printed 4-20)"
       ],
-      "conditions": {}
+      "conditions": {
+        "mixture": "recommended-lean"
+      },
+      "kind": "manual",
+      "identities": [
+        "cruise/true-airspeed",
+        "cruise/true-airspeed-at-power"
+      ],
+      "unapplied": true
     },
     {
       "subject": "Micro VG supplement",
@@ -1417,7 +1529,8 @@
         "micro-vg PDF p.291 (printed 7)",
         "micro-vg PDF p.292 (printed 8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "Micro VG takeoff distance",
@@ -1434,7 +1547,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "Micro VG accelerate stop and accelerate go",
@@ -1447,7 +1564,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "Micro VG rates of climb",
@@ -1460,7 +1581,11 @@
         "402c-poh PDF p.2 (printed ii)",
         "402c-poh PDF p.108 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Micro VG cruise climb and service ceiling",
@@ -1474,7 +1599,11 @@
         "402c-poh PDF p.2 (printed ii)",
         "402c-poh PDF p.109 (printed 5-8)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Micro VG time, fuel and distance to climb",
@@ -1487,7 +1616,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Micro VG cruise climb time, fuel and distance to climb",
@@ -1500,21 +1633,27 @@
       ],
       "conditions": {
         "climb-schedule": "cruise-climb"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Micro VG limitations",
       "sources": [
         "micro-vg PDF p.289 (printed 5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "operator's guidance on the supplements",
       "sources": [
         "402c-poh PDF p.283"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "Robertson supplement",
@@ -1524,7 +1663,8 @@
         "robertson PDF p.305 (printed ii)",
         "robertson PDF p.307 (printed 1-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "Robertson flaps and the basic handbook's figures",
@@ -1537,7 +1677,13 @@
         "robertson PDF p.309 (printed 2-2)",
         "robertson PDF p.324 (printed 4-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "Robertson takeoff distance (flaps 10\u00b0)",
@@ -1548,7 +1694,11 @@
       ],
       "conditions": {
         "flaps": "10"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "Robertson speeds",
@@ -1563,7 +1713,13 @@
         "robertson PDF p.304 (printed i)",
         "402c-poh PDF p.76 (printed 4-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Robertson takeoff climb (flaps 10\u00b0, gear down)",
@@ -1574,7 +1730,11 @@
       ],
       "conditions": {
         "climb-schedule": "flaps-10"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Robertson engine out climb (flaps 10\u00b0)",
@@ -1587,7 +1747,11 @@
       ],
       "conditions": {
         "climb-flaps": "10"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Robertson accelerate-stop distance (flaps 10\u00b0)",
@@ -1599,7 +1763,11 @@
       ],
       "conditions": {
         "flaps": "10"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "Robertson balked landing climb (flaps 30\u00b0)",
@@ -1610,7 +1778,11 @@
       ],
       "conditions": {
         "landing-flaps": "30"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "Robertson landing distance (flaps 30\u00b0)",
@@ -1623,7 +1795,11 @@
       ],
       "conditions": {
         "landing-flaps": "30"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "document",
@@ -1634,7 +1810,8 @@
         "402b-1973 PDF p.48 (printed 3-8)",
         "402b-1973 PDF p.66 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -1645,7 +1822,8 @@
         "402b-1973 PDF p.41 (printed 2-34)",
         "402b-1973 PDF p.102"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "airspeed and engine limits",
@@ -1654,7 +1832,8 @@
         "402b-1973 PDF p.12 (printed 1-7)",
         "402b-1973 PDF p.67 (printed 6-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "operational data",
@@ -1662,7 +1841,8 @@
         "402b-1973 PDF p.66 (printed 6-1)",
         "402b-1973 PDF p.23 (printed 2-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "normal takeoff",
@@ -1670,7 +1850,11 @@
         "402b-1973 PDF p.68 (printed 6-3)",
         "402b-1973 PDF p.2, PERFORMANCE AND SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "accelerate stop",
@@ -1681,7 +1865,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "single engine takeoff",
@@ -1693,7 +1881,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing performance",
@@ -1706,7 +1898,11 @@
       ],
       "conditions": {
         "landing-flaps": "45"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing and go-around procedures",
@@ -1716,7 +1912,12 @@
         "402b-1973 PDF p.14 (printed 1-9)",
         "402b-1973 PDF p.66 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "multi-engine climb",
@@ -1726,7 +1927,11 @@
         "402b-1973 PDF p.2, PERFORMANCE AND SPECIFICATIONS",
         "402b-1973 PDF p.66 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -1736,7 +1941,11 @@
         "402b-1973 PDF p.66 (printed 6-1)",
         "402b-1973 PDF p.76 (printed 6-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "single engine climb",
@@ -1748,7 +1957,11 @@
         "inoperative-propeller": "feathered",
         "landing-gear": "up",
         "climb-flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "single engine service ceiling",
@@ -1760,7 +1973,11 @@
         "inoperative-propeller": "feathered",
         "landing-gear": "up",
         "climb-flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "single-engine speeds",
@@ -1774,7 +1991,11 @@
         "402b-1973 PDF p.14 (printed 1-9)",
         "402b-1973 PDF p.72 (printed 6-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise power settings",
@@ -1783,7 +2004,11 @@
         "402b-1973 PDF p.25 (printed 2-8)",
         "402b-1973 PDF p.76 (printed 6-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "best power mixture",
@@ -1791,7 +2016,11 @@
         "402b-1973 PDF p.25 (printed 2-8)",
         "402b-1973 PDF p.86 (printed 7-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     }
   ],
   "limits": [
@@ -2308,6 +2537,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3126,6 +3357,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "wet"
       },
@@ -3146,6 +3378,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "water"
       },
@@ -3166,6 +3399,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "slush"
       },
@@ -3186,6 +3420,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "loose-snow"
       },
@@ -3206,6 +3441,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "runway-contamination": "compact-snow"
       },
@@ -10782,7 +11018,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -10907,7 +11144,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -11057,7 +11295,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -11190,12 +11429,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -11260,7 +11501,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "402c-poh/cruise/range/900 lb.csv": {
       "identity": "cruise/range",
@@ -11329,12 +11571,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -11400,7 +11644,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "402c-poh/cruise/range/600 lb.csv": {
       "identity": "cruise/range",
@@ -11469,12 +11714,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -11541,7 +11788,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "402c-poh/cruise/endurance/1236 lb.csv": {
       "identity": "cruise/endurance",
@@ -11610,12 +11858,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -11744,12 +11994,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -11878,12 +12130,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -11998,12 +12252,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -12081,12 +12337,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -12142,12 +12400,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -12204,12 +12464,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -12266,12 +12528,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -12328,12 +12592,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -12416,12 +12682,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "wind",
@@ -12440,7 +12708,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "402c-poh/cruise/specifications/maximum range/range, 900 lb.csv": {
       "identity": "cruise/range",
@@ -12506,12 +12775,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "wind",
@@ -12530,7 +12801,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "402c-poh/cruise/specifications/maximum range/range, 1236 lb.csv": {
       "identity": "cruise/range",
@@ -12596,12 +12868,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "wind",
@@ -12620,7 +12894,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "402c-poh/cruise/specifications/maximum range/endurance, 600 lb.csv": {
       "identity": "cruise/endurance",
@@ -12686,12 +12961,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -12771,12 +13048,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -12856,12 +13135,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -12915,12 +13196,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -12977,12 +13260,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -13039,12 +13324,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -13097,7 +13384,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -13160,7 +13448,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -13250,7 +13539,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "descent-rate",
@@ -13260,12 +13550,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -13344,7 +13636,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "descent-rate",
@@ -13354,12 +13647,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -13438,7 +13733,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "descent-rate",
@@ -13448,12 +13744,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -13535,22 +13833,26 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "feathered"
         },
         {
           "name": "airspeed",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-glide"
         },
         {
           "name": "wind",
@@ -13572,7 +13874,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "402c-poh/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -13603,17 +13906,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "feathered"
         }
       ],
       "checks": [
@@ -13661,22 +13967,26 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -13718,22 +14028,25 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         },
         {
           "name": "flaps",
-          "value": null,
-          "unit": null
+          "value": 45,
+          "unit": "deg"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         }
       ],
       "checks": [],
@@ -20771,22 +21084,25 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         },
         {
           "name": "flaps",
-          "value": null,
-          "unit": null
+          "value": 10,
+          "unit": "deg"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         }
       ],
       "checks": [],
@@ -22578,7 +22894,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "402b-1973/climb/cruise climb/time from sea level.csv": {
       "identity": "climb/climb-time",
@@ -23379,12 +23696,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -23457,7 +23776,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         }
       ],
       "checks": [],
@@ -23508,7 +23828,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         }
       ],
       "checks": [],
@@ -23571,7 +23892,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -23588,7 +23910,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "402b-1973/cruise/specifications/recommended cruise/endurance, 600 lb.csv": {
       "identity": "cruise/endurance",
@@ -23634,7 +23957,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -23693,7 +24017,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -23756,7 +24081,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -23773,7 +24099,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "402b-1973/cruise/specifications/recommended cruise/endurance, 840 lb.csv": {
       "identity": "cruise/endurance",
@@ -23819,7 +24146,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -23878,7 +24206,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -23941,7 +24270,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -23958,7 +24288,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "402b-1973/cruise/specifications/recommended cruise/endurance, 1080 lb.csv": {
       "identity": "cruise/endurance",
@@ -24004,7 +24335,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -24063,7 +24395,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -24126,7 +24459,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -24143,7 +24477,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "402b-1973/cruise/specifications/maximum range/endurance, 600 lb.csv": {
       "identity": "cruise/endurance",
@@ -24189,7 +24524,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -24248,7 +24584,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -24311,7 +24648,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -24328,7 +24666,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "402b-1973/cruise/specifications/maximum range/endurance, 840 lb.csv": {
       "identity": "cruise/endurance",
@@ -24374,7 +24713,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -24433,7 +24773,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -24496,7 +24837,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -24513,7 +24855,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "402b-1973/cruise/specifications/maximum range/endurance, 1080 lb.csv": {
       "identity": "cruise/endurance",
@@ -24559,7 +24902,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -24618,7 +24962,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -24681,12 +25026,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -24772,12 +25119,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -24852,12 +25201,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -24943,12 +25294,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -25034,12 +25387,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -25125,12 +25480,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -25217,12 +25574,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -25254,7 +25613,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "402b-1973/cruise/range/840 lb, no reserve.csv": {
       "identity": "cruise/range",
@@ -25312,12 +25672,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -25349,7 +25711,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "402b-1973/cruise/range/1080 lb, no reserve.csv": {
       "identity": "cruise/range",
@@ -25407,12 +25770,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -25444,7 +25809,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "402b-1973/cruise/range/600 lb, 45 minute reserve.csv": {
       "identity": "cruise/range",
@@ -25514,12 +25880,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -25567,7 +25935,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "402b-1973/cruise/range/600 lb, 45 minute reserve, above 16000 ft.csv": {
       "identity": "cruise/range",
@@ -25637,12 +26006,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -25671,7 +26042,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "402b-1973/cruise/range/840 lb, 45 minute reserve.csv": {
       "identity": "cruise/range",
@@ -25741,12 +26113,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -25793,7 +26167,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "402b-1973/cruise/range/840 lb, 45 minute reserve, above 16000 ft.csv": {
       "identity": "cruise/range",
@@ -25863,12 +26238,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -25897,7 +26274,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "402b-1973/cruise/range/1080 lb, 45 minute reserve.csv": {
       "identity": "cruise/range",
@@ -25967,12 +26345,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -26019,7 +26399,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "402b-1973/cruise/range/1080 lb, 45 minute reserve, above 16000 ft.csv": {
       "identity": "cruise/range",
@@ -26089,12 +26470,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -26123,7 +26506,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "402b-1973/descent/best glide speed, feathered.csv": {
       "identity": "descent/speed-best-glide",
@@ -26149,17 +26533,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "feathered"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -26209,6 +26596,11 @@
           "variable": "altitude",
           "operator": "<=",
           "value": 10000
+        },
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
         }
       ],
       "produces": null,
@@ -26262,6 +26654,11 @@
           "variable": "altitude",
           "operator": ">",
           "value": 10000
+        },
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
         }
       ],
       "produces": null,
@@ -26310,7 +26707,13 @@
       "when": {
         "flaps": "up"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26362,6 +26765,11 @@
           "variable": "altitude",
           "operator": "<=",
           "value": 10000
+        },
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
         }
       ],
       "produces": null,
@@ -26415,6 +26823,11 @@
           "variable": "altitude",
           "operator": ">",
           "value": 10000
+        },
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
         }
       ],
       "produces": null,
@@ -26463,7 +26876,13 @@
       "when": {
         "flaps": "up"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26510,7 +26929,13 @@
       "when": {
         "flaps": "up"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26550,7 +26975,13 @@
       "when": {
         "flaps": "up"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26590,7 +27021,13 @@
       "when": {
         "flaps": "up"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26631,7 +27068,13 @@
       "when": {
         "flaps": "up"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26675,6 +27118,11 @@
           "variable": "altitude",
           "operator": "<=",
           "value": 10000
+        },
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
         }
       ],
       "produces": null,
@@ -26723,6 +27171,11 @@
           "variable": "altitude",
           "operator": ">",
           "value": 10000
+        },
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
         }
       ],
       "produces": null,
@@ -26766,7 +27219,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "estimated",
@@ -26813,6 +27272,11 @@
           "variable": "altitude",
           "operator": "<=",
           "value": 10000
+        },
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
         }
       ],
       "produces": null,
@@ -26861,6 +27325,11 @@
           "variable": "altitude",
           "operator": ">",
           "value": 10000
+        },
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
         }
       ],
       "produces": null,
@@ -26904,7 +27373,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27135,7 +27610,13 @@
       "when": {
         "climb-schedule": "cruise-climb"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind-at-altitude",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27179,7 +27660,13 @@
       "when": {
         "climb-schedule": "cruise-climb"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind-at-altitude",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27223,7 +27710,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind-at-altitude",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27267,7 +27760,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind-at-altitude",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27342,7 +27841,13 @@
       "when": {
         "cruise-power": "as-set"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "weight",
+          "operator": "<",
+          "value": 6850
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27355,7 +27860,8 @@
       "documents": [
         "402c-poh"
       ],
-      "label": "Weight below 6850 lb +5 ktas to +6 ktas per 1000 lb"
+      "label": "Weight below 6850 lb +5 ktas to +6 ktas per 1000 lb",
+      "conservative": 1
     },
     {
       "name": "cruise-true-airspeed-best-power",
@@ -27434,7 +27940,13 @@
       },
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind-at-altitude",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27445,7 +27957,8 @@
       "documents": [
         "402c-poh"
       ],
-      "label": "Headwind at altitude \u2212100% of descent time per 150 kt"
+      "label": "Headwind at altitude \u2212100% of descent time per 150 kt",
+      "conservative": null
     },
     {
       "name": "descent-distance-tailwind-at-altitude",
@@ -27476,7 +27989,13 @@
       },
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind-at-altitude",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27487,7 +28006,8 @@
       "documents": [
         "402c-poh"
       ],
-      "label": "Tailwind at altitude +100% of descent time per 150 kt"
+      "label": "Tailwind at altitude +100% of descent time per 150 kt",
+      "conservative": null
     },
     {
       "name": "micro-vg-takeoff-ground-roll-headwind",
@@ -27676,7 +28196,13 @@
       "when": {
         "flaps": "up"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27715,7 +28241,13 @@
       "when": {
         "flaps": "up"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27754,7 +28286,13 @@
       "when": {
         "flaps": "up"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27793,7 +28331,13 @@
       "when": {
         "flaps": "up"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27965,7 +28509,13 @@
       "when": {
         "climb-schedule": "cruise-climb"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind-at-altitude",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28009,7 +28559,13 @@
       "when": {
         "climb-schedule": "cruise-climb"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind-at-altitude",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28053,7 +28609,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind-at-altitude",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28097,7 +28659,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind-at-altitude",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -30516,7 +31084,13 @@
       "when": {
         "landing-flaps": "45"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -30555,7 +31129,13 @@
       "when": {
         "landing-flaps": "45"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -30596,7 +31176,13 @@
         "landing-gear": "up",
         "climb-flaps": "up"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -34805,7 +35391,8 @@
       "units": [
         "kt"
       ],
-      "conservative": null
+      "conservative": null,
+      "means": "headwind"
     },
     "height-above-terrain": {
       "role": "input",
@@ -34996,7 +35583,8 @@
       "units": [
         "kt"
       ],
-      "conservative": null
+      "conservative": null,
+      "means": "tailwind"
     },
     "temperature": {
       "role": "input",

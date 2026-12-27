@@ -3,6 +3,7 @@
   "features": [
     "embodied-selection",
     "extrapolation-uncertainty",
+    "segment-start-bounds",
     "undirected-inputs"
   ],
   "generator": "afm-extraction 3.0.0",
@@ -678,7 +679,8 @@
         35,
         36,
         37,
-        38
+        38,
+        39
       ],
       "limits": [
         0,
@@ -857,11 +859,11 @@
         10,
         11,
         12,
-        39,
+        40,
         13,
         14,
         15,
-        17,
+        16,
         18,
         19,
         20,
@@ -879,7 +881,7 @@
         32,
         33,
         34,
-        40,
+        35,
         41,
         42,
         43,
@@ -891,12 +893,13 @@
         49,
         50,
         51,
-        35,
+        52,
         36,
         37,
         38,
-        52,
-        53
+        39,
+        53,
+        54
       ],
       "limits": [
         0,
@@ -1068,7 +1071,6 @@
         "takeoff/total distance.csv": "perspective-touch-plus"
       },
       "notes": [
-        54,
         55,
         56,
         57,
@@ -1114,7 +1116,9 @@
         97,
         98,
         99,
-        100
+        100,
+        101,
+        102
       ],
       "limits": [
         12,
@@ -1194,7 +1198,8 @@
         "tks PDF p.353 (printed 9-1)",
         "tks PDF p.413 (printed 1 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "other supplements",
@@ -1207,7 +1212,8 @@
         "tks PDF p.467 (printed 3 of 6)",
         "tks PDF p.410 (printed 4 of 6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -1215,7 +1221,8 @@
         "poh PDF p.1 (printed CoverPage-i)",
         "poh PDF p.2 (printed CoverPage-ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff flap setting",
@@ -1226,7 +1233,11 @@
         "poh PDF p.185 (printed 5-15)",
         "poh PDF p.186 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "runway surface",
@@ -1236,7 +1247,12 @@
         "poh PDF p.185 (printed 5-15)",
         "poh PDF p.186 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "temperatures beyond a table",
@@ -1244,7 +1260,12 @@
         "poh PDF p.184 (printed 5-14)",
         "poh PDF p.173 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "ISA column",
@@ -1253,7 +1274,12 @@
         "poh PDF p.185 (printed 5-15)",
         "poh PDF p.186 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard temperature",
@@ -1261,7 +1287,8 @@
         "poh PDF p.30 (printed 1-10)",
         "poh PDF p.181 (printed 5-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "takeoff corrections",
@@ -1270,16 +1297,26 @@
         "poh PDF p.185 (printed 5-15)",
         "poh PDF p.186 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
-      "subject": "brake release",
+      "subject": "rolling takeoff lengthens the takeoff distance",
       "sources": [
         "poh PDF p.184 (printed 5-14)",
         "poh PDF p.185 (printed 5-15)",
         "poh PDF p.186 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle"
+      ],
+      "unapplied": true
     },
     {
       "subject": "takeoff speeds",
@@ -1288,7 +1325,11 @@
         "poh PDF p.186 (printed 5-16)",
         "poh PDF p.141 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff weights",
@@ -1297,7 +1338,11 @@
         "poh PDF p.186 (printed 5-16)",
         "perspective-touch-plus PDF p.227 (printed 5-23)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "weights below the printed ones",
@@ -1315,7 +1360,8 @@
         "poh PDF p.192 (printed 5-22)",
         "poh PDF p.141 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "air conditioner",
@@ -1323,7 +1369,29 @@
         "poh PDF p.173 (printed 5-3)",
         "poh PDF p.184 (printed 5-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
+    },
+    {
+      "subject": "air conditioner adds to the time, fuel and distance to climb",
+      "sources": [
+        "poh PDF p.173 (printed 5-3)"
+      ],
+      "conditions": {
+        "air-conditioner": "on"
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/climb-time",
+        "climb/climb-fuel",
+        "climb/climb-distance"
+      ],
+      "unapplied": true
     },
     {
       "subject": "demonstrated crosswind",
@@ -1333,21 +1401,28 @@
         "poh PDF p.162 (printed 4-24)",
         "poh PDF p.32 (printed 1-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "demonstrated operating temperature",
       "sources": [
         "poh PDF p.173 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "known icing",
       "sources": [
         "poh PDF p.52 (printed 2-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "landing distance",
@@ -1359,7 +1434,11 @@
         "poh PDF p.43 (printed 2-7)",
         "poh PDF p.59 (printed 2-23)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -1369,7 +1448,11 @@
         "poh PDF p.206 (printed 5-36)",
         "poh PDF p.207 (printed 5-37)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing ISA column",
@@ -1378,7 +1461,11 @@
         "poh PDF p.181 (printed 5-11)",
         "poh PDF p.204 (printed 5-34)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing flaps",
@@ -1388,7 +1475,11 @@
         "poh PDF p.206 (printed 5-36)",
         "poh PDF p.207 (printed 5-37)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing equations",
@@ -1397,7 +1488,11 @@
         "poh PDF p.206 (printed 5-36)",
         "poh PDF p.207 (printed 5-37)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff climb",
@@ -1405,7 +1500,12 @@
         "poh PDF p.187 (printed 5-17)",
         "poh PDF p.188 (printed 5-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "enroute climb",
@@ -1414,7 +1514,11 @@
         "poh PDF p.190 (printed 5-20)",
         "poh PDF p.53 (printed 2-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing climb",
@@ -1424,7 +1528,11 @@
         "poh PDF p.141 (printed 4-3)",
         "poh PDF p.205 (printed 5-35)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing procedure",
@@ -1434,7 +1542,11 @@
         "poh PDF p.202 (printed 5-32)",
         "poh PDF p.203 (printed 5-33)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "climb ISA columns",
@@ -1447,7 +1559,11 @@
         "poh PDF p.203 (printed 5-33)",
         "poh PDF p.181 (printed 5-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "air conditioner and rate of climb",
@@ -1459,7 +1575,11 @@
         "poh PDF p.202 (printed 5-32)",
         "poh PDF p.203 (printed 5-33)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "enroute climb speed",
@@ -1473,7 +1593,11 @@
         "tks PDF p.441 (printed 29 of 52)",
         "tks PDF p.442 (printed 30 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -1491,7 +1615,11 @@
         "poh PDF p.201 (printed 5-31)",
         "poh PDF p.53 (printed 2-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "temperature correction to climb",
@@ -1500,7 +1628,11 @@
         "poh PDF p.192 (printed 5-22)",
         "poh PDF p.30 (printed 1-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "taxi fuel",
@@ -1508,7 +1640,11 @@
         "poh PDF p.191 (printed 5-21)",
         "poh PDF p.192 (printed 5-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise climb procedure",
@@ -1518,7 +1654,11 @@
         "poh PDF p.191 (printed 5-21)",
         "poh PDF p.192 (printed 5-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "worked examples",
@@ -1539,7 +1679,13 @@
         "poh PDF p.206 (printed 5-36)",
         "poh PDF p.207 (printed 5-37)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -1558,7 +1704,13 @@
         "poh PDF p.203 (printed 5-33)",
         "poh PDF p.205 (printed 5-35)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -1566,7 +1718,11 @@
         "poh PDF p.193 (printed 5-23)",
         "poh PDF p.173 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise temperatures",
@@ -1574,7 +1730,11 @@
         "poh PDF p.173 (printed 5-3)",
         "poh PDF p.193 (printed 5-23)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1588,7 +1748,11 @@
         "poh PDF p.193 (printed 5-23)",
         "poh PDF p.173 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide and emergency descent",
@@ -1596,7 +1760,11 @@
         "poh PDF p.85 (printed 3-17)",
         "poh PDF p.40 (printed 2-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "weights below the printed ones with ice accumulation",
@@ -1612,7 +1780,13 @@
         "tks PDF p.452 (printed 40 of 52)",
         "poh PDF p.141 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "descent/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "TKS Anti-Ice System and the POH's tables",
@@ -1629,7 +1803,12 @@
         "tks PDF p.451 (printed 39 of 52)",
         "tks PDF p.452 (printed 40 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "enroute climb with ice accumulation",
@@ -1643,7 +1822,11 @@
         "poh PDF p.189 (printed 5-19)",
         "poh PDF p.190 (printed 5-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "enroute climb speed with ice accumulation",
@@ -1658,7 +1841,11 @@
         "poh PDF p.189 (printed 5-19)",
         "poh PDF p.190 (printed 5-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "enroute climb ISA columns with ice accumulation",
@@ -1674,7 +1861,11 @@
         "perspective-touch-plus PDF p.236 (printed 5-32)",
         "perspective-touch-plus PDF p.237 (printed 5-33)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb with ice accumulation",
@@ -1688,7 +1879,11 @@
         "tks PDF p.447 (printed 35 of 52)",
         "tks PDF p.448 (printed 36 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing climb with ice accumulation",
@@ -1701,7 +1896,11 @@
         "poh PDF p.202 (printed 5-32)",
         "poh PDF p.203 (printed 5-33)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing climb ISA columns with ice accumulation",
@@ -1710,7 +1909,11 @@
         "tks PDF p.450 (printed 38 of 52)",
         "tks PDF p.169 (printed 5-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "landing distance with ice accumulation",
@@ -1722,7 +1925,11 @@
         "tks PDF p.420 (printed 8 of 52)",
         "tks PDF p.421 (printed 9 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing ISA column with ice accumulation",
@@ -1731,7 +1938,11 @@
         "tks PDF p.169 (printed 5-11)",
         "perspective-touch-plus PDF p.271 (printed 5-67)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections with ice accumulation",
@@ -1740,7 +1951,11 @@
         "tks PDF p.452 (printed 40 of 52)",
         "tks PDF p.192 (printed 5-34)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speed with ice accumulation",
@@ -1751,7 +1966,11 @@
         "tks PDF p.452 (printed 40 of 52)",
         "tks PDF p.415 (printed 3 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "TKS Anti-Ice System limitations",
@@ -1760,7 +1979,8 @@
         "tks PDF p.416 (printed 4 of 52)",
         "tks PDF p.418 (printed 6 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise with ice accumulation",
@@ -1770,7 +1990,11 @@
         "tks PDF p.447 (printed 35 of 52)",
         "tks PDF p.448 (printed 36 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide and holding with ice accumulation",
@@ -1779,7 +2003,12 @@
         "tks PDF p.415 (printed 3 of 52)",
         "tks PDF p.418 (printed 6 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "documents",
@@ -1801,7 +2030,8 @@
         "perspective-touch-plus PDF p.226 (printed 5-22)",
         "perspective-touch-plus PDF p.227 (printed 5-23)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -1810,7 +2040,8 @@
         "perspective-touch-plus PDF p.12 (printed Frontmatter-4)",
         "poh PDF p.1 (printed CoverPage-i)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "weights below the printed ones",
@@ -1849,7 +2080,8 @@
         "perspective-touch-plus PDF p.241 (printed 5-37)",
         "perspective-touch-plus PDF p.165 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff distance",
@@ -1864,7 +2096,11 @@
         "poh PDF p.185 (printed 5-15)",
         "poh PDF p.186 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "temperatures beyond a table",
@@ -1891,7 +2127,12 @@
         "perspective-touch-plus PDF p.268 (printed 5-64)",
         "perspective-touch-plus PDF p.269 (printed 5-65)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "ISA column",
@@ -1901,7 +2142,12 @@
         "perspective-touch-plus PDF p.227 (printed 5-23)",
         "perspective-touch-plus PDF p.22 (printed 1-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff corrections",
@@ -1911,7 +2157,11 @@
         "perspective-touch-plus PDF p.30 (printed 2-4)",
         "poh PDF p.184 (printed 5-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "runway surface",
@@ -1923,7 +2173,12 @@
         "perspective-touch-plus PDF p.266 (printed 5-62)",
         "perspective-touch-plus PDF p.268 (printed 5-64)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -1934,7 +2189,30 @@
         "perspective-touch-plus PDF p.178 (printed 4-16)",
         "perspective-touch-plus PDF p.55 (printed 2-29)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
+    },
+    {
+      "subject": "air conditioner adds to the time, fuel and distance to climb",
+      "sources": [
+        "perspective-touch-plus PDF p.207 (printed 5-3)"
+      ],
+      "conditions": {
+        "air-conditioner": "on"
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/climb-time",
+        "climb/climb-fuel",
+        "climb/climb-distance",
+        "climb-fuel-mass"
+      ],
+      "unapplied": true
     },
     {
       "subject": "ice protection",
@@ -1944,7 +2222,8 @@
         "perspective-touch-plus PDF p.46 (printed 2-20)",
         "perspective-touch-plus PDF p.45 (printed 2-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "wheel pants and propeller",
@@ -1956,7 +2235,12 @@
         "perspective-touch-plus PDF p.226 (printed 5-22)",
         "perspective-touch-plus PDF p.227 (printed 5-23)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "demonstrated crosswind",
@@ -1966,7 +2250,12 @@
         "perspective-touch-plus PDF p.188 (printed 4-26)",
         "perspective-touch-plus PDF p.24 (printed 1-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "flaps above 17,500 ft",
@@ -1974,7 +2263,8 @@
         "perspective-touch-plus PDF p.44 (printed 2-18)",
         "perspective-touch-plus PDF p.31 (printed 2-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff climb",
@@ -1984,7 +2274,12 @@
         "poh PDF p.187 (printed 5-17)",
         "poh PDF p.188 (printed 5-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "enroute climb",
@@ -1996,7 +2291,11 @@
         "poh PDF p.189 (printed 5-19)",
         "poh PDF p.190 (printed 5-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb ISA columns",
@@ -2012,7 +2311,11 @@
         "perspective-touch-plus PDF p.209 (printed 5-5)",
         "poh PDF p.181 (printed 5-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "air conditioner and rate of climb",
@@ -2024,7 +2327,11 @@
         "perspective-touch-plus PDF p.236 (printed 5-32)",
         "perspective-touch-plus PDF p.237 (printed 5-33)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "enroute climb speed",
@@ -2036,7 +2343,11 @@
         "perspective-touch-plus PDF p.232 (printed 5-28)",
         "perspective-touch-plus PDF p.233 (printed 5-29)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -2061,7 +2372,11 @@
         "poh PDF p.191 (printed 5-21)",
         "poh PDF p.192 (printed 5-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel to climb in pounds",
@@ -2074,7 +2389,11 @@
         "perspective-touch-plus PDF p.240 (printed 5-36)",
         "perspective-touch-plus PDF p.241 (printed 5-37)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "temperature correction to climb",
@@ -2085,7 +2404,11 @@
         "perspective-touch-plus PDF p.209 (printed 5-5)",
         "perspective-touch-plus PDF p.22 (printed 1-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "taxi fuel",
@@ -2094,7 +2417,11 @@
         "perspective-touch-plus PDF p.242 (printed 5-38)",
         "perspective-touch-plus PDF p.240 (printed 5-36)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise climb procedure",
@@ -2107,7 +2434,11 @@
         "perspective-touch-plus PDF p.242 (printed 5-38)",
         "perspective-touch-plus PDF p.243 (printed 5-39)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "enroute climb with ice accumulation",
@@ -2124,7 +2455,11 @@
         "tks PDF p.441 (printed 29 of 52)",
         "tks PDF p.442 (printed 30 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "enroute climb speed with ice accumulation",
@@ -2140,7 +2475,11 @@
         "perspective-touch-plus PDF p.232 (printed 5-28)",
         "perspective-touch-plus PDF p.233 (printed 5-29)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "enroute climb ISA columns with ice accumulation",
@@ -2157,7 +2496,11 @@
         "tks PDF p.441 (printed 29 of 52)",
         "tks PDF p.442 (printed 30 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb with ice accumulation",
@@ -2173,7 +2516,11 @@
         "perspective-touch-plus PDF p.255 (printed 5-51)",
         "tks PDF p.443 (printed 31 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing climb",
@@ -2185,7 +2532,11 @@
         "poh PDF p.203 (printed 5-33)",
         "perspective-touch-plus PDF p.207 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing procedure",
@@ -2194,7 +2545,11 @@
         "perspective-touch-plus PDF p.260 (printed 5-56)",
         "perspective-touch-plus PDF p.261 (printed 5-57)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing climb with ice accumulation",
@@ -2207,7 +2562,11 @@
         "tks PDF p.449 (printed 37 of 52)",
         "tks PDF p.450 (printed 38 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing climb ISA columns with ice accumulation",
@@ -2218,7 +2577,11 @@
         "tks PDF p.449 (printed 37 of 52)",
         "tks PDF p.450 (printed 38 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "landing distance",
@@ -2237,7 +2600,11 @@
         "poh PDF p.206 (printed 5-36)",
         "poh PDF p.207 (printed 5-37)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing obstacle",
@@ -2253,7 +2620,11 @@
         "perspective-touch-plus PDF p.187 (printed 4-25)",
         "poh PDF p.205 (printed 5-35)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -2267,7 +2638,11 @@
         "poh PDF p.206 (printed 5-36)",
         "poh PDF p.207 (printed 5-37)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing ISA column",
@@ -2276,7 +2651,11 @@
         "perspective-touch-plus PDF p.209 (printed 5-5)",
         "perspective-touch-plus PDF p.207 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing flaps",
@@ -2287,7 +2666,11 @@
         "perspective-touch-plus PDF p.266 (printed 5-62)",
         "perspective-touch-plus PDF p.268 (printed 5-64)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing equations",
@@ -2296,7 +2679,11 @@
         "perspective-touch-plus PDF p.267 (printed 5-63)",
         "perspective-touch-plus PDF p.269 (printed 5-65)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance with ice accumulation",
@@ -2310,7 +2697,11 @@
         "perspective-touch-plus PDF p.207 (printed 5-3)",
         "tks PDF p.452 (printed 40 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing shading with ice accumulation",
@@ -2319,7 +2710,12 @@
         "perspective-touch-plus PDF p.271 (printed 5-67)",
         "perspective-touch-plus PDF p.262 (printed 5-58)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "landing ISA column with ice accumulation",
@@ -2328,7 +2724,11 @@
         "perspective-touch-plus PDF p.209 (printed 5-5)",
         "tks PDF p.452 (printed 40 of 52)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections with ice accumulation",
@@ -2337,7 +2737,11 @@
         "perspective-touch-plus PDF p.266 (printed 5-62)",
         "perspective-touch-plus PDF p.30 (printed 2-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speed with ice accumulation",
@@ -2348,7 +2752,11 @@
         "perspective-touch-plus PDF p.270 (printed 5-66)",
         "perspective-touch-plus PDF p.46 (printed 2-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "Section 4 airspeeds",
@@ -2369,7 +2777,13 @@
         "perspective-touch-plus PDF p.260 (printed 5-56)",
         "perspective-touch-plus PDF p.264 (printed 5-60)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise, range and endurance",
@@ -2379,7 +2793,11 @@
         "perspective-touch-plus PDF p.256 (printed 5-52)",
         "perspective-touch-plus PDF p.207 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise temperatures",
@@ -2387,7 +2805,11 @@
         "perspective-touch-plus PDF p.207 (printed 5-3)",
         "perspective-touch-plus PDF p.244 (printed 5-40)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise with ice accumulation",
@@ -2398,7 +2820,11 @@
         "perspective-touch-plus PDF p.254 (printed 5-50)",
         "perspective-touch-plus PDF p.255 (printed 5-51)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide, emergency descent and holding",
@@ -2409,7 +2835,12 @@
         "perspective-touch-plus PDF p.46 (printed 2-20)",
         "perspective-touch-plus PDF p.203 (printed 4-41)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     }
   ],
   "limits": [
@@ -2422,6 +2853,8 @@
         "poh PDF p.183 (printed 5-13)"
       ],
       "conditions": {},
+      "category": "demonstrated",
+      "quantity": "crosswind",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2730,6 +3163,8 @@
         "tks PDF p.415 (printed 3 of 52)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2745,6 +3180,8 @@
         "tks PDF p.416 (printed 4 of 52)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "temperature",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2762,6 +3199,8 @@
       "conditions": {
         "airframe-ice": "ice-accumulation"
       },
+      "category": "limit",
+      "quantity": "flap-deflection",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2778,6 +3217,8 @@
         "perspective-touch-plus PDF p.223 (printed 5-19)"
       ],
       "conditions": {},
+      "category": "demonstrated",
+      "quantity": "crosswind",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3080,6 +3521,8 @@
         "perspective-touch-plus PDF p.46 (printed 2-20)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3097,6 +3540,8 @@
         "perspective-touch-plus PDF p.46 (printed 2-20)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "temperature",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3116,6 +3561,8 @@
       "conditions": {
         "airframe-ice": "ice-accumulation"
       },
+      "category": "limit",
+      "quantity": "flap-deflection",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -4261,12 +4708,14 @@
         "dry-grass": {
           "label": "Grass Runway, Dry",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         },
         "wet-grass": {
           "label": "Grass Runway, Wet",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": true
         }
       }
     },
@@ -6726,7 +7175,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "poh/climb/time fuel distance/speed.csv": {
       "identity": "climb-profile-speed",
@@ -7051,7 +7501,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "poh/climb/time fuel distance - lean of peak/speed.csv": {
       "identity": "climb-profile-speed",
@@ -11233,7 +11684,8 @@
         "altitude": -1,
         "isa-deviation": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "poh/cruise/full power climb/range.csv": {
       "identity": "cruise/range",
@@ -11276,7 +11728,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -11286,7 +11739,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-economy"
         },
         {
           "name": "usable-fuel",
@@ -11361,7 +11815,8 @@
       "conservative": {
         "altitude": null,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "poh/cruise/full power climb/endurance.csv": {
       "identity": "cruise/endurance",
@@ -11404,12 +11859,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-economy"
         },
         {
           "name": "usable-fuel",
@@ -11526,7 +11983,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -11536,7 +11994,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-economy"
         },
         {
           "name": "usable-fuel",
@@ -11611,7 +12070,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "poh/cruise/cruise climb/endurance.csv": {
       "identity": "cruise/endurance",
@@ -11654,12 +12114,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-economy"
         },
         {
           "name": "usable-fuel",
@@ -11767,17 +12229,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -11843,7 +12308,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "poh/descent/glide ratio.csv": {
       "identity": "descent/glide-ratio",
@@ -11872,17 +12338,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -11911,7 +12380,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "poh/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -11939,17 +12409,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -11997,7 +12470,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         }
       ],
       "checks": [
@@ -12780,7 +13254,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "tks/climb/time fuel distance - ice accumulation/speed.csv": {
       "identity": "climb-profile-speed",
@@ -13976,7 +14451,8 @@
       "conservative": {
         "altitude": null,
         "isa-deviation": -1
-      }
+      },
+      "still_air": true
     },
     "tks/cruise - ice accumulation/full power climb/range.csv": {
       "identity": "cruise/range",
@@ -14019,7 +14495,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -14029,7 +14506,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-economy"
         },
         {
           "name": "usable-fuel",
@@ -14100,7 +14578,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "tks/cruise - ice accumulation/full power climb/endurance.csv": {
       "identity": "cruise/endurance",
@@ -14143,12 +14622,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-economy"
         },
         {
           "name": "usable-fuel",
@@ -14256,17 +14737,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -14332,7 +14816,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "tks/descent - ice accumulation/glide ratio.csv": {
       "identity": "descent/glide-ratio",
@@ -14361,17 +14846,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -14400,7 +14888,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "tks/cruise - ice accumulation/holding speed.csv": {
       "identity": "cruise/speed-holding",
@@ -14429,7 +14918,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -16431,7 +16921,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "perspective-touch-plus/climb/time fuel distance/speed.csv": {
       "identity": "climb-profile-speed",
@@ -16847,7 +17338,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "perspective-touch-plus/climb/time fuel distance - lean of peak/speed.csv": {
       "identity": "climb-profile-speed",
@@ -17781,7 +18273,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "perspective-touch-plus/climb/time fuel distance - ice accumulation/speed.csv": {
       "identity": "climb-profile-speed",
@@ -23041,7 +23534,8 @@
         "altitude": -1,
         "isa-deviation": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "perspective-touch-plus/cruise - ice accumulation/true airspeed.csv": {
       "identity": "cruise/true-airspeed",
@@ -23333,7 +23827,8 @@
       "conservative": {
         "altitude": null,
         "isa-deviation": null
-      }
+      },
+      "still_air": true
     },
     "perspective-touch-plus/cruise/full power climb/range.csv": {
       "identity": "cruise/range",
@@ -23376,7 +23871,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -23463,7 +23959,8 @@
       "conservative": {
         "altitude": null,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "perspective-touch-plus/cruise/full power climb/endurance.csv": {
       "identity": "cruise/endurance",
@@ -23506,7 +24003,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -23630,7 +24128,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -23717,7 +24216,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "perspective-touch-plus/cruise/cruise climb/endurance.csv": {
       "identity": "cruise/endurance",
@@ -23760,7 +24260,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -23884,7 +24385,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -23965,7 +24467,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "perspective-touch-plus/cruise - ice accumulation/full power climb/endurance.csv": {
       "identity": "cruise/endurance",
@@ -24008,7 +24511,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -24121,17 +24625,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -24197,7 +24704,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "perspective-touch-plus/descent/glide ratio.csv": {
       "identity": "descent/glide-ratio",
@@ -24226,17 +24734,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -24265,7 +24776,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "perspective-touch-plus/descent - ice accumulation/glide distance.csv": {
       "identity": "descent/glide-distance",
@@ -24299,17 +24811,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -24375,7 +24890,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "perspective-touch-plus/descent - ice accumulation/glide ratio.csv": {
       "identity": "descent/glide-ratio",
@@ -24404,17 +24920,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "airspeed",
@@ -24443,7 +24962,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "perspective-touch-plus/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -24471,17 +24991,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -24529,7 +25052,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         }
       ],
       "checks": [
@@ -24587,7 +25111,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -25259,7 +25784,13 @@
       },
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "estimated",
@@ -25351,48 +25882,6 @@
       ],
       "documents": [
         "poh"
-      ],
-      "label": "Downhill slope \u22127% to \u221214% of takeoff ground roll per 1%"
-    },
-    {
-      "name": "takeoff-downhill-distance-perspective-touch-plus",
-      "target": "takeoff/distance-over-obstacle",
-      "operation": "fraction",
-      "value": "takeoff-run-downhill-factor",
-      "driver": {
-        "variable": "slope",
-        "per": 1,
-        "pivot": 0,
-        "side": "below",
-        "clamp": [
-          null,
-          null
-        ],
-        "rounding": "continuous",
-        "limits": [
-          null,
-          null
-        ],
-        "unit": null,
-        "round_share": null
-      },
-      "basis": {
-        "table": "takeoff/ground-roll",
-        "after_stage": null,
-        "pinned": {}
-      },
-      "stage": 1,
-      "when": {},
-      "where": [],
-      "produces": null,
-      "reference": "reference",
-      "status": "estimated",
-      "sources": [
-        "perspective-touch-plus PDF p.224 (printed 5-20)",
-        "perspective-touch-plus PDF p.226 (printed 5-22)"
-      ],
-      "documents": [
-        "perspective-touch-plus"
       ],
       "label": "Downhill slope \u22127% to \u221214% of takeoff ground roll per 1%"
     },
@@ -26006,50 +26495,6 @@
       "label": "Uphill slope \u22129% of landing ground roll per 1%"
     },
     {
-      "name": "landing-uphill-distance-perspective-touch-plus",
-      "target": "landing/distance-over-obstacle",
-      "operation": "fraction",
-      "value": "landing-run-uphill-factor",
-      "driver": {
-        "variable": "slope",
-        "per": -1,
-        "pivot": 0,
-        "side": "above",
-        "clamp": [
-          null,
-          null
-        ],
-        "rounding": "continuous",
-        "limits": [
-          null,
-          null
-        ],
-        "unit": null,
-        "round_share": null
-      },
-      "basis": {
-        "table": "landing/ground-roll",
-        "after_stage": null,
-        "pinned": {}
-      },
-      "stage": 1,
-      "when": {},
-      "where": [],
-      "produces": null,
-      "reference": "reference",
-      "status": "estimated",
-      "sources": [
-        "perspective-touch-plus PDF p.264 (printed 5-60)",
-        "perspective-touch-plus PDF p.266 (printed 5-62)",
-        "perspective-touch-plus PDF p.268 (printed 5-64)",
-        "perspective-touch-plus PDF p.270 (printed 5-66)"
-      ],
-      "documents": [
-        "perspective-touch-plus"
-      ],
-      "label": "Uphill slope \u22129% of landing ground roll per 1%"
-    },
-    {
       "name": "landing-downhill-run",
       "target": "landing/ground-roll",
       "operation": "fraction",
@@ -26169,7 +26614,13 @@
       },
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "estimated",
@@ -26509,7 +26960,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26548,7 +27005,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26587,7 +27050,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -26626,7 +27095,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",

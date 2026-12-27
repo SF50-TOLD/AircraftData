@@ -439,7 +439,8 @@
         35,
         36,
         37,
-        38
+        38,
+        39
       ],
       "limits": [
         0,
@@ -476,7 +477,9 @@
         26,
         27,
         28,
-        29
+        29,
+        30,
+        31
       ],
       "variations": {
         "humidity": {
@@ -539,7 +542,6 @@
         "takeoff/total distance.csv": "177rg-1977"
       },
       "notes": [
-        39,
         40,
         41,
         42,
@@ -577,7 +579,9 @@
         74,
         75,
         76,
-        77
+        77,
+        78,
+        79
       ],
       "limits": [
         3,
@@ -599,8 +603,6 @@
         11,
         12,
         13,
-        30,
-        31,
         32,
         33,
         34,
@@ -613,8 +615,12 @@
         41,
         42,
         43,
-        28,
-        29
+        44,
+        45,
+        46,
+        29,
+        30,
+        31
       ],
       "variations": {
         "humidity": {
@@ -678,8 +684,6 @@
         "takeoff/total distance.csv": "177rg-1976"
       },
       "notes": [
-        78,
-        79,
         80,
         81,
         82,
@@ -716,7 +720,9 @@
         113,
         114,
         115,
-        116
+        116,
+        117,
+        118
       ],
       "limits": [
         6,
@@ -738,9 +744,6 @@
         11,
         12,
         13,
-        44,
-        45,
-        46,
         47,
         48,
         49,
@@ -752,8 +755,13 @@
         55,
         56,
         57,
-        28,
-        29
+        58,
+        59,
+        60,
+        61,
+        29,
+        30,
+        31
       ],
       "variations": {
         "humidity": {
@@ -806,8 +814,6 @@
         "takeoff/total to clear 50 ft.csv": "177rg-1975"
       },
       "notes": [
-        117,
-        118,
         119,
         120,
         121,
@@ -833,7 +839,9 @@
         141,
         142,
         143,
-        144
+        144,
+        145,
+        146
       ],
       "limits": [
         9,
@@ -843,10 +851,6 @@
       "refusals": [
         0,
         1,
-        58,
-        59,
-        60,
-        61,
         62,
         63,
         64,
@@ -866,8 +870,12 @@
         78,
         79,
         80,
-        28,
-        29
+        81,
+        82,
+        83,
+        84,
+        29,
+        30
       ]
     },
     "177rg-1974": {
@@ -914,8 +922,6 @@
         "takeoff/total to clear 50 ft.csv": "177rg-1974"
       },
       "notes": [
-        145,
-        146,
         147,
         148,
         149,
@@ -942,7 +948,10 @@
         170,
         171,
         172,
-        173
+        173,
+        174,
+        175,
+        176
       ],
       "limits": [
         12,
@@ -952,10 +961,6 @@
       "refusals": [
         0,
         1,
-        58,
-        59,
-        60,
-        61,
         62,
         63,
         64,
@@ -964,18 +969,22 @@
         67,
         68,
         69,
-        81,
-        82,
-        83,
-        84,
+        70,
+        71,
+        72,
+        73,
         85,
         86,
         87,
         88,
         89,
         90,
-        28,
-        29
+        91,
+        92,
+        93,
+        94,
+        29,
+        30
       ]
     },
     "177rg-1973": {
@@ -1023,9 +1032,6 @@
         "takeoff/total to clear 50 ft.csv": "177rg-1973"
       },
       "notes": [
-        174,
-        175,
-        176,
         177,
         178,
         179,
@@ -1051,7 +1057,11 @@
         199,
         200,
         201,
-        202
+        202,
+        203,
+        204,
+        205,
+        206
       ],
       "limits": [
         15,
@@ -1061,10 +1071,6 @@
       "refusals": [
         0,
         1,
-        58,
-        59,
-        60,
-        61,
         62,
         63,
         64,
@@ -1073,18 +1079,22 @@
         67,
         68,
         69,
-        91,
-        92,
-        93,
-        94,
+        70,
+        71,
+        72,
+        73,
         95,
         96,
         97,
         98,
         99,
         100,
-        28,
-        29
+        101,
+        102,
+        103,
+        104,
+        29,
+        30
       ]
     },
     "177rg-1972": {
@@ -1132,10 +1142,6 @@
         "takeoff/total to clear 50 ft.csv": "177rg-1972"
       },
       "notes": [
-        203,
-        204,
-        205,
-        206,
         207,
         208,
         209,
@@ -1160,7 +1166,12 @@
         228,
         229,
         230,
-        231
+        231,
+        232,
+        233,
+        234,
+        235,
+        236
       ],
       "limits": [
         18,
@@ -1170,10 +1181,6 @@
       "refusals": [
         0,
         1,
-        58,
-        59,
-        60,
-        61,
         62,
         63,
         64,
@@ -1182,18 +1189,22 @@
         67,
         68,
         69,
-        101,
-        102,
-        103,
-        104,
+        70,
+        71,
+        72,
+        73,
         105,
         106,
         107,
         108,
         109,
         110,
-        28,
-        29
+        111,
+        112,
+        113,
+        114,
+        29,
+        30
       ]
     }
   },
@@ -1206,14 +1217,16 @@
         "177rg-1978 PDF p.80 (printed 5-12)",
         "177rg-1978 PDF p.81 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "revision",
       "sources": [
         "177rg-1978 PDF p.2 (printed A)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -1221,7 +1234,8 @@
         "177rg-1978 PDF p.1 (printed Title)",
         "177rg-1978 PDF p.17 (printed 2-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "reading the tables",
@@ -1229,7 +1243,12 @@
         "177rg-1978 PDF p.71 (printed 5-3)",
         "177rg-1978 PDF p.72 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -1238,7 +1257,11 @@
         "177rg-1978 PDF p.81 (printed 5-13)",
         "177rg-1978 PDF p.49 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "deleted distances",
@@ -1246,7 +1269,11 @@
         "177rg-1978 PDF p.80 (printed 5-12)",
         "177rg-1978 PDF p.81 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "wind corrections",
@@ -1254,21 +1281,36 @@
         "177rg-1978 PDF p.80 (printed 5-12)",
         "177rg-1978 PDF p.72 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "dry grass",
       "sources": [
         "177rg-1978 PDF p.80 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "combining corrections",
       "sources": [
         "177rg-1978 PDF p.80 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff conditions and technique",
@@ -1276,7 +1318,11 @@
         "177rg-1978 PDF p.80 (printed 5-12)",
         "177rg-1978 PDF p.81 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -1287,7 +1333,12 @@
         "177rg-1978 PDF p.80 (printed 5-12)",
         "177rg-1978 PDF p.81 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weight limits",
@@ -1295,7 +1346,12 @@
         "177rg-1978 PDF p.20 (printed 2-6)",
         "177rg-1978 PDF p.21 (printed 2-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
@@ -1303,7 +1359,12 @@
         "177rg-1978 PDF p.49 (printed 4-3)",
         "177rg-1978 PDF p.13 (printed 1-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard temperature",
@@ -1311,7 +1372,8 @@
         "177rg-1978 PDF p.12 (printed 1-6)",
         "177rg-1978 PDF p.71 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "supplements",
@@ -1335,7 +1397,34 @@
         "177rg-1978 PDF p.266 (printed 6), Cessna 200A Navomatic Autopilot (Type AF-295B) supplement",
         "177rg-1978 PDF p.272 (printed 6), Cessna 300A Navomatic Autopilot (Type AF-395A) supplement"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
+    },
+    {
+      "subject": "external antennas reduce cruise performance",
+      "sources": [
+        "177rg-1978 PDF p.187 (printed 7/(8 blank)), Cessna 300 Nav/Com (Type RT-385A) supplement",
+        "177rg-1978 PDF p.193 (printed 5/(6 blank)), Cessna 300 ADF (Type R-546E) supplement",
+        "177rg-1978 PDF p.200 (printed 6), Cessna 300 Transponder (Type RT-359A) And Optional Encoding Altimeter (Type EA-401A) supplement",
+        "177rg-1978 PDF p.206 (printed 6), Cessna 300 Transponder (Type RT-359A) And Optional Altitude Encoder (Blind) supplement",
+        "177rg-1978 PDF p.210 (printed 4), DME (Type 190) supplement",
+        "177rg-1978 PDF p.214 (printed 4), HF Transceiver (Type PT10-A) supplement",
+        "177rg-1978 PDF p.218 (printed 4), SSB HF Transceiver (Type ASB-125) supplement",
+        "177rg-1978 PDF p.228 (printed 10), Cessna 400 Nav/Com (Type RT-485A) supplement",
+        "177rg-1978 PDF p.234 (printed 6), Cessna 400 ADF (Type R-446A) supplement",
+        "177rg-1978 PDF p.238 (printed 4), Cessna 400 Marker Beacon (Type R-402A) supplement",
+        "177rg-1978 PDF p.244 (printed 6), Cessna 400 Transponder (Type RT-459A) And Optional Encoding Altimeter (Type EA-401A) supplement",
+        "177rg-1978 PDF p.250 (printed 6), Cessna 400 Transponder (Type RT-459A) And Optional Altitude Encoder (Blind) supplement"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/true-airspeed",
+        "cruise/true-airspeed-at-power",
+        "cruise/range",
+        "cruise/specific-range"
+      ],
+      "unapplied": true
     },
     {
       "subject": "landing distance",
@@ -1343,7 +1432,11 @@
         "177rg-1978 PDF p.93 (printed 5-25/(5-26 blank))",
         "177rg-1978 PDF p.49 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -1351,7 +1444,11 @@
         "177rg-1978 PDF p.93 (printed 5-25/(5-26 blank))",
         "177rg-1978 PDF p.75 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing sample problem",
@@ -1359,7 +1456,11 @@
         "177rg-1978 PDF p.72 (printed 5-4)",
         "177rg-1978 PDF p.75 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "maximum rate of climb",
@@ -1369,7 +1470,11 @@
         "177rg-1978 PDF p.84 (printed 5-16)",
         "177rg-1978 PDF p.49 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -1379,7 +1484,11 @@
         "177rg-1978 PDF p.49 (printed 4-3)",
         "177rg-1978 PDF p.55 (printed 4-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "rate of climb check",
@@ -1389,7 +1498,11 @@
         "177rg-1978 PDF p.12 (printed 1-6)",
         "177rg-1978 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb temperature correction",
@@ -1398,7 +1511,11 @@
         "177rg-1978 PDF p.84 (printed 5-16)",
         "177rg-1978 PDF p.74 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb fuel allowance",
@@ -1407,7 +1524,11 @@
         "177rg-1978 PDF p.84 (printed 5-16)",
         "177rg-1978 PDF p.75 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb distance wind",
@@ -1415,7 +1536,11 @@
         "177rg-1978 PDF p.83 (printed 5-15)",
         "177rg-1978 PDF p.84 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb",
@@ -1424,7 +1549,11 @@
         "177rg-1978 PDF p.49 (printed 4-3)",
         "177rg-1978 PDF p.12 (printed 1-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb speed",
@@ -1433,7 +1562,11 @@
         "177rg-1978 PDF p.63 (printed 4-17)",
         "177rg-1978 PDF p.84 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb sample problem",
@@ -1443,7 +1576,11 @@
         "177rg-1978 PDF p.75 (printed 5-7)",
         "177rg-1978 PDF p.84 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Section 4 speeds",
@@ -1451,7 +1588,13 @@
         "177rg-1978 PDF p.49 (printed 4-3)",
         "177rg-1978 PDF p.29 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff technique",
@@ -1461,7 +1604,11 @@
         "177rg-1978 PDF p.80 (printed 5-12)",
         "177rg-1978 PDF p.81 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -1470,7 +1617,11 @@
         "177rg-1978 PDF p.57 (printed 4-11/(4-12 blank))",
         "177rg-1978 PDF p.67 (printed 4-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -1484,7 +1635,11 @@
         "177rg-1978 PDF p.55 (printed 4-9)",
         "177rg-1978 PDF p.73 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise performance table",
@@ -1493,14 +1648,22 @@
         "177rg-1978 PDF p.91 (printed 5-23)",
         "177rg-1978 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum speed",
       "sources": [
         "177rg-1978 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1510,7 +1673,11 @@
         "177rg-1978 PDF p.4 (printed ii)",
         "177rg-1978 PDF p.73 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "best economy",
@@ -1518,7 +1685,11 @@
         "177rg-1978 PDF p.65 (printed 4-19)",
         "177rg-1978 PDF p.85 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
@@ -1526,7 +1697,11 @@
         "177rg-1978 PDF p.37 (printed 3-11)",
         "177rg-1978 PDF p.29 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency descent",
@@ -1536,14 +1711,22 @@
         "177rg-1978 PDF p.29 (printed 3-3)",
         "177rg-1978 PDF p.31 (printed 3-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "service ceiling",
       "sources": [
         "177rg-1978 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "takeoff and climb mixture",
@@ -1552,7 +1735,12 @@
         "177rg-1978 PDF p.84 (printed 5-16)",
         "177rg-1978 PDF p.80 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "approval of Section 5",
@@ -1562,7 +1750,8 @@
         "177rg-1977 PDF p.73 (printed 5-12)",
         "177rg-1977 PDF p.74 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "revision",
@@ -1573,7 +1762,8 @@
         "177rg-1977 PDF p.168 (printed 3/(4 blank)), Emergency Locator Transmitter (ELT) supplement",
         "177rg-1977 PDF p.242 (printed 6), Cessna 300A Autopilot (Type AF-395A) supplement"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -1581,7 +1771,8 @@
         "177rg-1977 PDF p.1 (printed Title)",
         "177rg-1977 PDF p.15 (printed 2-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "reading the tables",
@@ -1592,7 +1783,12 @@
         "177rg-1977 PDF p.73 (printed 5-12)",
         "177rg-1977 PDF p.74 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -1601,7 +1797,11 @@
         "177rg-1977 PDF p.74 (printed 5-13)",
         "177rg-1977 PDF p.43 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "deleted distances",
@@ -1609,7 +1809,11 @@
         "177rg-1977 PDF p.73 (printed 5-12)",
         "177rg-1977 PDF p.74 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "wind corrections",
@@ -1617,21 +1821,36 @@
         "177rg-1977 PDF p.73 (printed 5-12)",
         "177rg-1977 PDF p.65 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "dry grass",
       "sources": [
         "177rg-1977 PDF p.73 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "combining corrections",
       "sources": [
         "177rg-1977 PDF p.73 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff conditions and technique",
@@ -1639,7 +1858,11 @@
         "177rg-1977 PDF p.73 (printed 5-12)",
         "177rg-1977 PDF p.74 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -1649,7 +1872,12 @@
         "177rg-1977 PDF p.73 (printed 5-12)",
         "177rg-1977 PDF p.74 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance",
@@ -1660,7 +1888,11 @@
         "177rg-1977 PDF p.59 (printed 4-20)",
         "177rg-1977 PDF p.50 (printed 4-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -1668,7 +1900,11 @@
         "177rg-1977 PDF p.86 (printed 5-25/(5-26 blank))",
         "177rg-1977 PDF p.68 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing sample problem",
@@ -1676,7 +1912,11 @@
         "177rg-1977 PDF p.65 (printed 5-4)",
         "177rg-1977 PDF p.68 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "weight limits",
@@ -1684,7 +1924,12 @@
         "177rg-1977 PDF p.18 (printed 2-6)",
         "177rg-1977 PDF p.19 (printed 2-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
@@ -1692,7 +1937,12 @@
         "177rg-1977 PDF p.43 (printed 4-3)",
         "177rg-1977 PDF p.12 (printed 1-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard temperature",
@@ -1700,7 +1950,8 @@
         "177rg-1977 PDF p.11 (printed 1-6)",
         "177rg-1977 PDF p.64 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "supplements",
@@ -1723,7 +1974,34 @@
         "177rg-1977 PDF p.236 (printed 6), Cessna 200A Autopilot (Type AF-295B) supplement",
         "177rg-1977 PDF p.242 (printed 6), Cessna 300A Autopilot (Type AF-395A) supplement"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
+    },
+    {
+      "subject": "external antennas reduce cruise performance",
+      "sources": [
+        "177rg-1977 PDF p.172 (printed 4), Cessna 300 Nav/Com (Type RT-308C) supplement",
+        "177rg-1977 PDF p.177 (printed 5/(6 blank)), Cessna 300 Nav/Com (Type RT-328T) supplement",
+        "177rg-1977 PDF p.182 (printed 5/(6 blank)), Cessna 300 ADF (Type R-546E) supplement",
+        "177rg-1977 PDF p.188 (printed 6), Cessna 300 Transponder (Type RT-359A) and Optional Encoding Altimeter (Type EA-401A) supplement",
+        "177rg-1977 PDF p.194 (printed 6), Cessna 300 Transponder (Type RT-359A) and Optional Altitude Encoder (Blind) supplement",
+        "177rg-1977 PDF p.198 (printed 4), DME (Type 190) supplement",
+        "177rg-1977 PDF p.201 (printed 3/(4 blank)), HF Transceiver (Type PT10-A) supplement",
+        "177rg-1977 PDF p.205 (printed 4), SSB HF Transceiver (Type ASB-125) supplement",
+        "177rg-1977 PDF p.214 (printed 6), Cessna 400 ADF (Type R-446A) supplement",
+        "177rg-1977 PDF p.218 (printed 4), Cessna 400 Marker Beacon (R-402A) supplement",
+        "177rg-1977 PDF p.224 (printed 6), Cessna 400 Transponder (Type RT-459A) and Optional Encoding Altimeter (Type EA-401A) supplement",
+        "177rg-1977 PDF p.230 (printed 6), Cessna 400 Transponder (Type RT-459A) and Optional Altitude Encoder (Blind) supplement"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/true-airspeed",
+        "cruise/true-airspeed-at-power",
+        "cruise/range",
+        "cruise/specific-range"
+      ],
+      "unapplied": true
     },
     {
       "subject": "maximum rate of climb",
@@ -1732,7 +2010,11 @@
         "177rg-1977 PDF p.76 (printed 5-15)",
         "177rg-1977 PDF p.43 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -1742,7 +2024,11 @@
         "177rg-1977 PDF p.43 (printed 4-3)",
         "177rg-1977 PDF p.49 (printed 4-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "rate of climb check",
@@ -1752,7 +2038,11 @@
         "177rg-1977 PDF p.11 (printed 1-6)",
         "177rg-1977 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb temperature correction",
@@ -1761,7 +2051,11 @@
         "177rg-1977 PDF p.77 (printed 5-16)",
         "177rg-1977 PDF p.67 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb fuel allowance",
@@ -1770,7 +2064,11 @@
         "177rg-1977 PDF p.77 (printed 5-16)",
         "177rg-1977 PDF p.68 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb distance wind",
@@ -1778,7 +2076,11 @@
         "177rg-1977 PDF p.76 (printed 5-15)",
         "177rg-1977 PDF p.77 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb",
@@ -1787,7 +2089,11 @@
         "177rg-1977 PDF p.43 (printed 4-3)",
         "177rg-1977 PDF p.11 (printed 1-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb speed",
@@ -1797,7 +2103,11 @@
         "177rg-1977 PDF p.56 (printed 4-17)",
         "177rg-1977 PDF p.77 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb sample problem",
@@ -1805,7 +2115,11 @@
         "177rg-1977 PDF p.67 (printed 5-6)",
         "177rg-1977 PDF p.77 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Section 4 speeds",
@@ -1813,7 +2127,13 @@
         "177rg-1977 PDF p.43 (printed 4-3)",
         "177rg-1977 PDF p.25 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff technique",
@@ -1822,7 +2142,11 @@
         "177rg-1977 PDF p.73 (printed 5-12)",
         "177rg-1977 PDF p.74 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -1831,7 +2155,11 @@
         "177rg-1977 PDF p.50 (printed 4-10)",
         "177rg-1977 PDF p.60 (printed 4-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -1845,7 +2173,11 @@
         "177rg-1977 PDF p.49 (printed 4-9)",
         "177rg-1977 PDF p.66 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise performance table",
@@ -1854,14 +2186,22 @@
         "177rg-1977 PDF p.84 (printed 5-23)",
         "177rg-1977 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum speed",
       "sources": [
         "177rg-1977 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1871,7 +2211,11 @@
         "177rg-1977 PDF p.4 (printed ii)",
         "177rg-1977 PDF p.66 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "best economy",
@@ -1879,7 +2223,11 @@
         "177rg-1977 PDF p.58 (printed 4-19)",
         "177rg-1977 PDF p.78 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
@@ -1887,7 +2235,11 @@
         "177rg-1977 PDF p.32 (printed 3-11)",
         "177rg-1977 PDF p.25 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency descent",
@@ -1896,14 +2248,22 @@
         "177rg-1977 PDF p.25 (printed 3-3)",
         "177rg-1977 PDF p.27 (printed 3-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "service ceiling",
       "sources": [
         "177rg-1977 PDF p.4 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "takeoff and climb mixture",
@@ -1912,7 +2272,12 @@
         "177rg-1977 PDF p.77 (printed 5-16)",
         "177rg-1977 PDF p.73 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "approval of Section 5",
@@ -1922,7 +2287,8 @@
         "177rg-1976 PDF p.83 (printed 5-12)",
         "177rg-1976 PDF p.84 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "revision",
@@ -1932,7 +2298,8 @@
         "177rg-1976 PDF p.72 (printed 5-1/(5-2 blank))",
         "177rg-1976 PDF p.182 (printed 9-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -1940,7 +2307,8 @@
         "177rg-1976 PDF p.2, title page",
         "177rg-1976 PDF p.19 (printed 2-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "reading the tables",
@@ -1951,7 +2319,12 @@
         "177rg-1976 PDF p.83 (printed 5-12)",
         "177rg-1976 PDF p.84 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -1960,7 +2333,11 @@
         "177rg-1976 PDF p.84 (printed 5-13)",
         "177rg-1976 PDF p.51 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "deleted distances",
@@ -1968,7 +2345,11 @@
         "177rg-1976 PDF p.83 (printed 5-12)",
         "177rg-1976 PDF p.84 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "wind corrections",
@@ -1976,21 +2357,36 @@
         "177rg-1976 PDF p.83 (printed 5-12)",
         "177rg-1976 PDF p.75 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "dry grass",
       "sources": [
         "177rg-1976 PDF p.83 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "combining corrections",
       "sources": [
         "177rg-1976 PDF p.83 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff conditions and technique",
@@ -2000,7 +2396,11 @@
         "177rg-1976 PDF p.56 (printed 4-8)",
         "177rg-1976 PDF p.75 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -2010,7 +2410,12 @@
         "177rg-1976 PDF p.83 (printed 5-12)",
         "177rg-1976 PDF p.84 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance",
@@ -2021,7 +2426,11 @@
         "177rg-1976 PDF p.66 (printed 4-18)",
         "177rg-1976 PDF p.5 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -2029,7 +2438,11 @@
         "177rg-1976 PDF p.96 (printed 5-25/(5-26 blank))",
         "177rg-1976 PDF p.78 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing sample problem",
@@ -2037,7 +2450,11 @@
         "177rg-1976 PDF p.75 (printed 5-4)",
         "177rg-1976 PDF p.78 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "weight limits",
@@ -2045,7 +2462,12 @@
         "177rg-1976 PDF p.22 (printed 2-6)",
         "177rg-1976 PDF p.23 (printed 2-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard temperature",
@@ -2053,7 +2475,8 @@
         "177rg-1976 PDF p.13 (printed 1-6)",
         "177rg-1976 PDF p.74 (printed 5-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "supplements",
@@ -2075,7 +2498,8 @@
         "177rg-1976 PDF p.253 (printed 6), Cessna 200A Autopilot (Type AF-295B) supplement",
         "177rg-1976 PDF p.259 (printed 6), Cessna 300A Autopilot (Type AF-395A) supplement"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "maximum rate of climb",
@@ -2084,7 +2508,11 @@
         "177rg-1976 PDF p.86 (printed 5-15)",
         "177rg-1976 PDF p.51 (printed 4-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -2094,7 +2522,11 @@
         "177rg-1976 PDF p.51 (printed 4-3)",
         "177rg-1976 PDF p.57 (printed 4-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "rate of climb check",
@@ -2104,7 +2536,11 @@
         "177rg-1976 PDF p.13 (printed 1-6)",
         "177rg-1976 PDF p.5 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb temperature correction",
@@ -2113,7 +2549,11 @@
         "177rg-1976 PDF p.87 (printed 5-16)",
         "177rg-1976 PDF p.77 (printed 5-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb fuel allowance",
@@ -2122,7 +2562,11 @@
         "177rg-1976 PDF p.87 (printed 5-16)",
         "177rg-1976 PDF p.78 (printed 5-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb distance wind",
@@ -2130,7 +2574,11 @@
         "177rg-1976 PDF p.86 (printed 5-15)",
         "177rg-1976 PDF p.87 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb",
@@ -2139,7 +2587,11 @@
         "177rg-1976 PDF p.51 (printed 4-3)",
         "177rg-1976 PDF p.13 (printed 1-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb speed",
@@ -2149,7 +2601,11 @@
         "177rg-1976 PDF p.63 (printed 4-15)",
         "177rg-1976 PDF p.87 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb sample problem",
@@ -2159,7 +2615,11 @@
         "177rg-1976 PDF p.78 (printed 5-7)",
         "177rg-1976 PDF p.87 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "Section 4 speeds",
@@ -2167,7 +2627,13 @@
         "177rg-1976 PDF p.51 (printed 4-3)",
         "177rg-1976 PDF p.30 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff technique",
@@ -2177,7 +2643,11 @@
         "177rg-1976 PDF p.83 (printed 5-12)",
         "177rg-1976 PDF p.84 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -2186,7 +2656,11 @@
         "177rg-1976 PDF p.58 (printed 4-10)",
         "177rg-1976 PDF p.67 (printed 4-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "crosswind",
@@ -2196,7 +2670,12 @@
         "177rg-1976 PDF p.63 (printed 4-15)",
         "177rg-1976 PDF p.67 (printed 4-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -2210,7 +2689,11 @@
         "177rg-1976 PDF p.57 (printed 4-9)",
         "177rg-1976 PDF p.76 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise performance table",
@@ -2219,14 +2702,22 @@
         "177rg-1976 PDF p.94 (printed 5-23)",
         "177rg-1976 PDF p.5 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum speed",
       "sources": [
         "177rg-1976 PDF p.5 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -2236,7 +2727,11 @@
         "177rg-1976 PDF p.5 (printed ii)",
         "177rg-1976 PDF p.76 (printed 5-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "best economy",
@@ -2244,7 +2739,11 @@
         "177rg-1976 PDF p.65 (printed 4-17)",
         "177rg-1976 PDF p.88 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
@@ -2252,7 +2751,11 @@
         "177rg-1976 PDF p.38 (printed 3-11)",
         "177rg-1976 PDF p.30 (printed 3-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency descent",
@@ -2261,14 +2764,22 @@
         "177rg-1976 PDF p.30 (printed 3-3)",
         "177rg-1976 PDF p.32 (printed 3-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "service ceiling",
       "sources": [
         "177rg-1976 PDF p.5 (printed ii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "takeoff and climb mixture",
@@ -2277,14 +2788,20 @@
         "177rg-1976 PDF p.87 (printed 5-16)",
         "177rg-1976 PDF p.83 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "approval",
       "sources": [
         "177rg-1975 PDF p.29 (printed 4-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "part number and printing",
@@ -2292,7 +2809,8 @@
         "177rg-1975 PDF p.1, cover",
         "177rg-1975 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -2301,7 +2819,8 @@
         "177rg-1975 PDF p.3 (printed iii)",
         "177rg-1975 PDF p.1, cover"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff technique",
@@ -2311,7 +2830,11 @@
         "177rg-1975 PDF p.17 (printed 2-17)",
         "177rg-1975 PDF p.17 (printed 2-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
@@ -2320,7 +2843,11 @@
         "177rg-1975 PDF p.17 (printed 2-17)",
         "177rg-1975 PDF p.41 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reading the take-off data",
@@ -2328,7 +2855,11 @@
         "177rg-1975 PDF p.41 (printed 6-3)",
         "177rg-1975 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off temperature correction",
@@ -2336,21 +2867,33 @@
         "177rg-1975 PDF p.41 (printed 6-3)",
         "177rg-1975 PDF p.40 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off on dry grass",
       "sources": [
         "177rg-1975 PDF p.41 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing gear on take-off",
       "sources": [
         "177rg-1975 PDF p.41 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reading the maximum rate of climb data",
@@ -2361,14 +2904,22 @@
         "177rg-1975 PDF p.17 (printed 2-17)",
         "177rg-1975 PDF p.18 (printed 2-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb fuel allowance",
       "sources": [
         "177rg-1975 PDF p.41 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "rate of climb temperature correction",
@@ -2376,7 +2927,11 @@
         "177rg-1975 PDF p.41 (printed 6-3)",
         "177rg-1975 PDF p.40 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "reading the landing distance table",
@@ -2387,21 +2942,33 @@
         "177rg-1975 PDF p.7 (printed 1-7)",
         "177rg-1975 PDF p.19 (printed 2-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing headwind correction",
       "sources": [
         "177rg-1975 PDF p.44 (printed 6-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing on dry grass",
       "sources": [
         "177rg-1975 PDF p.44 (printed 6-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
@@ -2409,7 +2976,12 @@
         "177rg-1975 PDF p.19 (printed 2-21)",
         "177rg-1975 PDF p.20 (printed 2-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weight limits",
@@ -2417,7 +2989,12 @@
         "177rg-1975 PDF p.29 (printed 4-1)",
         "177rg-1975 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "rotation speeds",
@@ -2425,14 +3002,22 @@
         "177rg-1975 PDF p.6 (printed 1-5)",
         "177rg-1975 PDF p.41 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "obstacle clearance speed",
       "sources": [
         "177rg-1975 PDF p.18 (printed 2-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -2440,7 +3025,11 @@
         "177rg-1975 PDF p.7 (printed 1-7)",
         "177rg-1975 PDF p.20 (printed 2-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "cruise performance",
@@ -2451,23 +3040,36 @@
         "177rg-1975 PDF p.43 (printed 6-7)",
         "177rg-1975 PDF p.44 (printed 6-8)",
         "177rg-1975 PDF p.7 (printed 1-6)",
-        "177rg-1975 PDF p.18 (printed 2-18)"
+        "177rg-1975 PDF p.18 (printed 2-18)",
+        "177rg-1975 PDF p.40 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "mixture",
       "sources": [
         "177rg-1975 PDF p.42 (printed 6-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
       "sources": [
         "177rg-1975 PDF p.45 (printed 6-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "climb and take-off mixture",
@@ -2475,7 +3077,12 @@
         "177rg-1975 PDF p.31 (printed 4-3)",
         "177rg-1975 PDF p.17 (printed 2-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "emergency descent and service ceiling",
@@ -2484,35 +3091,52 @@
         "177rg-1975 PDF p.23 (printed 3-3)",
         "177rg-1975 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "maximum speed",
       "sources": [
         "177rg-1975 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "specified range and time",
       "sources": [
         "177rg-1975 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise performance table",
       "sources": [
         "177rg-1975 PDF p.18 (printed 2-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "approval",
       "sources": [
         "177rg-1974 PDF p.49 (printed 4-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "part number and printing",
@@ -2520,7 +3144,8 @@
         "177rg-1974 PDF p.1, cover",
         "177rg-1974 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -2529,7 +3154,8 @@
         "177rg-1974 PDF p.49 (printed 4-1)",
         "177rg-1974 PDF p.1, cover"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff technique",
@@ -2539,7 +3165,11 @@
         "177rg-1974 PDF p.29 (printed 2-15)",
         "177rg-1974 PDF p.28 (printed 2-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
@@ -2548,7 +3178,11 @@
         "177rg-1974 PDF p.29 (printed 2-15)",
         "177rg-1974 PDF p.69 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reading the take-off data",
@@ -2556,7 +3190,11 @@
         "177rg-1974 PDF p.69 (printed 6-3)",
         "177rg-1974 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off temperature correction",
@@ -2564,21 +3202,33 @@
         "177rg-1974 PDF p.69 (printed 6-3)",
         "177rg-1974 PDF p.67 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off on dry grass",
       "sources": [
         "177rg-1974 PDF p.69 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing gear on take-off",
       "sources": [
         "177rg-1974 PDF p.69 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reading the maximum rate of climb data",
@@ -2588,14 +3238,22 @@
         "177rg-1974 PDF p.12 (printed 1-6)",
         "177rg-1974 PDF p.30 (printed 2-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb fuel allowance",
       "sources": [
         "177rg-1974 PDF p.69 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "rate of climb temperature correction",
@@ -2603,7 +3261,11 @@
         "177rg-1974 PDF p.69 (printed 6-3)",
         "177rg-1974 PDF p.67 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "reading the landing distance table",
@@ -2614,21 +3276,33 @@
         "177rg-1974 PDF p.13 (printed 1-7)",
         "177rg-1974 PDF p.33 (printed 2-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing headwind correction",
       "sources": [
         "177rg-1974 PDF p.75 (printed 6-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing on dry grass",
       "sources": [
         "177rg-1974 PDF p.75 (printed 6-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "edition speeds",
@@ -2637,14 +3311,25 @@
         "177rg-1974 PDF p.75 (printed 6-9)",
         "177rg-1974 PDF p.11 (printed 1-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
       "sources": [
         "177rg-1974 PDF p.34 (printed 2-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weight limits",
@@ -2652,7 +3337,12 @@
         "177rg-1974 PDF p.49 (printed 4-1)",
         "177rg-1974 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "rotation speeds",
@@ -2660,14 +3350,22 @@
         "177rg-1974 PDF p.11 (printed 1-5)",
         "177rg-1974 PDF p.69 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "obstacle clearance speed",
       "sources": [
         "177rg-1974 PDF p.30 (printed 2-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -2675,7 +3373,25 @@
         "177rg-1974 PDF p.13 (printed 1-7)",
         "177rg-1974 PDF p.34 (printed 2-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
+    },
+    {
+      "subject": "ice on the airframe raises the approach speed",
+      "sources": [
+        "177rg-1974 PDF p.47 (printed 3-11)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/speed-approach-range-low",
+        "landing/speed-approach-range-high",
+        "landing/speed-vref"
+      ],
+      "unapplied": true
     },
     {
       "subject": "cruise performance",
@@ -2686,23 +3402,36 @@
         "177rg-1974 PDF p.73 (printed 6-7)",
         "177rg-1974 PDF p.74 (printed 6-8)",
         "177rg-1974 PDF p.12 (printed 1-6)",
-        "177rg-1974 PDF p.30 (printed 2-16)"
+        "177rg-1974 PDF p.30 (printed 2-16)",
+        "177rg-1974 PDF p.67 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "mixture",
       "sources": [
         "177rg-1974 PDF p.70 (printed 6-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
       "sources": [
         "177rg-1974 PDF p.76 (printed 6-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "climb and take-off mixture",
@@ -2710,7 +3439,12 @@
         "177rg-1974 PDF p.51 (printed 4-3)",
         "177rg-1974 PDF p.30 (printed 2-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "emergency descent and service ceiling",
@@ -2719,35 +3453,52 @@
         "177rg-1974 PDF p.43 (printed 3-7)",
         "177rg-1974 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "maximum speed",
       "sources": [
         "177rg-1974 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "specified range and time",
       "sources": [
         "177rg-1974 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum cruise speed table",
       "sources": [
         "177rg-1974 PDF p.30 (printed 2-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "approval",
       "sources": [
         "177rg-1973 PDF p.49 (printed 4-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "part number and printing",
@@ -2755,7 +3506,8 @@
         "177rg-1973 PDF p.1, cover",
         "177rg-1973 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -2764,7 +3516,8 @@
         "177rg-1973 PDF p.49 (printed 4-1)",
         "177rg-1973 PDF p.1, cover"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff technique",
@@ -2773,7 +3526,11 @@
         "177rg-1973 PDF p.11 (printed 1-5)",
         "177rg-1973 PDF p.29 (printed 2-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
@@ -2781,7 +3538,11 @@
         "177rg-1973 PDF p.29 (printed 2-15)",
         "177rg-1973 PDF p.71 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reading the take-off data",
@@ -2790,7 +3551,11 @@
         "177rg-1973 PDF p.77 (printed 6-9)",
         "177rg-1973 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off temperature correction",
@@ -2798,21 +3563,33 @@
         "177rg-1973 PDF p.71 (printed 6-3)",
         "177rg-1973 PDF p.69 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off on dry grass",
       "sources": [
         "177rg-1973 PDF p.71 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing gear on take-off",
       "sources": [
         "177rg-1973 PDF p.71 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reading the maximum rate of climb data",
@@ -2822,14 +3599,22 @@
         "177rg-1973 PDF p.12 (printed 1-6)",
         "177rg-1973 PDF p.30 (printed 2-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb fuel allowance",
       "sources": [
         "177rg-1973 PDF p.71 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "rate of climb temperature correction",
@@ -2837,7 +3622,11 @@
         "177rg-1973 PDF p.71 (printed 6-3)",
         "177rg-1973 PDF p.69 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "reading the landing distance table",
@@ -2848,21 +3637,33 @@
         "177rg-1973 PDF p.13 (printed 1-7)",
         "177rg-1973 PDF p.32 (printed 2-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing headwind correction",
       "sources": [
         "177rg-1973 PDF p.77 (printed 6-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing on dry grass",
       "sources": [
         "177rg-1973 PDF p.77 (printed 6-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "edition take-off data",
@@ -2873,14 +3674,23 @@
         "177rg-1973 PDF p.30 (printed 2-16)",
         "177rg-1973 PDF p.13 (printed 1-7)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "crosswind",
       "sources": [
         "177rg-1973 PDF p.33 (printed 2-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weight limits",
@@ -2888,7 +3698,12 @@
         "177rg-1973 PDF p.49 (printed 4-1)",
         "177rg-1973 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "rotation speeds",
@@ -2897,14 +3712,22 @@
         "177rg-1973 PDF p.12 (printed 1-6)",
         "177rg-1973 PDF p.71 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "obstacle clearance speed",
       "sources": [
         "177rg-1973 PDF p.30 (printed 2-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -2912,7 +3735,25 @@
         "177rg-1973 PDF p.13 (printed 1-7)",
         "177rg-1973 PDF p.33 (printed 2-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
+    },
+    {
+      "subject": "ice on the airframe raises the approach speed",
+      "sources": [
+        "177rg-1973 PDF p.47 (printed 3-11)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/speed-approach-range-low",
+        "landing/speed-approach-range-high",
+        "landing/speed-vref"
+      ],
+      "unapplied": true
     },
     {
       "subject": "cruise performance",
@@ -2923,9 +3764,14 @@
         "177rg-1973 PDF p.75 (printed 6-7)",
         "177rg-1973 PDF p.76 (printed 6-8)",
         "177rg-1973 PDF p.30 (printed 2-16)",
-        "177rg-1973 PDF p.12 (printed 1-6)"
+        "177rg-1973 PDF p.12 (printed 1-6)",
+        "177rg-1973 PDF p.69 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "mixture",
@@ -2934,14 +3780,22 @@
         "177rg-1973 PDF p.86 (printed 7-8)",
         "177rg-1973 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
       "sources": [
         "177rg-1973 PDF p.78 (printed 6-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "climb and take-off mixture",
@@ -2949,7 +3803,12 @@
         "177rg-1973 PDF p.51 (printed 4-3)",
         "177rg-1973 PDF p.30 (printed 2-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "emergency descent and service ceiling",
@@ -2958,35 +3817,52 @@
         "177rg-1973 PDF p.43 (printed 3-7)",
         "177rg-1973 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "maximum speed",
       "sources": [
         "177rg-1973 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "specified range and time",
       "sources": [
         "177rg-1973 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum cruise speed table",
       "sources": [
         "177rg-1973 PDF p.31 (printed 2-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "approval",
       "sources": [
         "177rg-1972 PDF p.24 (printed 4-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "part number and printing",
@@ -2994,7 +3870,8 @@
         "177rg-1972 PDF p.1, cover",
         "177rg-1972 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -3003,7 +3880,8 @@
         "177rg-1972 PDF p.24 (printed 4-1)",
         "177rg-1972 PDF p.1, cover"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff technique",
@@ -3013,7 +3891,11 @@
         "177rg-1972 PDF p.15 (printed 2-15)",
         "177rg-1972 PDF p.15 (printed 2-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
@@ -3022,7 +3904,11 @@
         "177rg-1972 PDF p.15 (printed 2-15)",
         "177rg-1972 PDF p.36 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reading the take-off data",
@@ -3030,7 +3916,11 @@
         "177rg-1972 PDF p.36 (printed 6-3)",
         "177rg-1972 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off temperature correction",
@@ -3038,21 +3928,33 @@
         "177rg-1972 PDF p.36 (printed 6-3)",
         "177rg-1972 PDF p.35 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off on dry grass",
       "sources": [
         "177rg-1972 PDF p.36 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing gear on take-off",
       "sources": [
         "177rg-1972 PDF p.36 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "edition take-off data",
@@ -3060,7 +3962,11 @@
         "177rg-1972 PDF p.36 (printed 6-3)",
         "177rg-1972 PDF p.6 (printed 1-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reading the maximum rate of climb data",
@@ -3070,14 +3976,22 @@
         "177rg-1972 PDF p.7 (printed 1-6)",
         "177rg-1972 PDF p.15 (printed 2-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb fuel allowance",
       "sources": [
         "177rg-1972 PDF p.36 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "rate of climb temperature correction",
@@ -3085,7 +3999,11 @@
         "177rg-1972 PDF p.36 (printed 6-3)",
         "177rg-1972 PDF p.35 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "reading the landing distance table",
@@ -3096,28 +4014,45 @@
         "177rg-1972 PDF p.7 (printed 1-7)",
         "177rg-1972 PDF p.17 (printed 2-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing headwind correction",
       "sources": [
         "177rg-1972 PDF p.39 (printed 6-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing on dry grass",
       "sources": [
         "177rg-1972 PDF p.39 (printed 6-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "crosswind",
       "sources": [
         "177rg-1972 PDF p.17 (printed 2-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weight limits",
@@ -3125,7 +4060,12 @@
         "177rg-1972 PDF p.24 (printed 4-1)",
         "177rg-1972 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "rotation speeds",
@@ -3134,14 +4074,22 @@
         "177rg-1972 PDF p.7 (printed 1-6)",
         "177rg-1972 PDF p.36 (printed 6-3)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "obstacle clearance speed",
       "sources": [
         "177rg-1972 PDF p.15 (printed 2-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing",
@@ -3150,7 +4098,25 @@
         "177rg-1972 PDF p.17 (printed 2-18)",
         "177rg-1972 PDF p.17 (printed 2-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
+    },
+    {
+      "subject": "ice on the airframe raises the approach speed",
+      "sources": [
+        "177rg-1972 PDF p.23 (printed 3-11)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/speed-approach-range-low",
+        "landing/speed-approach-range-high",
+        "landing/speed-vref"
+      ],
+      "unapplied": true
     },
     {
       "subject": "cruise performance",
@@ -3161,9 +4127,14 @@
         "177rg-1972 PDF p.38 (printed 6-7)",
         "177rg-1972 PDF p.39 (printed 6-8)",
         "177rg-1972 PDF p.16 (printed 2-16)",
-        "177rg-1972 PDF p.7 (printed 1-6)"
+        "177rg-1972 PDF p.7 (printed 1-6)",
+        "177rg-1972 PDF p.35 (printed 6-1)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "mixture",
@@ -3172,14 +4143,22 @@
         "177rg-1972 PDF p.44 (printed 7-8)",
         "177rg-1972 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
       "sources": [
         "177rg-1972 PDF p.40 (printed 6-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "climb and take-off mixture",
@@ -3187,7 +4166,12 @@
         "177rg-1972 PDF p.25 (printed 4-3)",
         "177rg-1972 PDF p.15 (printed 2-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "emergency descent and service ceiling",
@@ -3196,28 +4180,44 @@
         "177rg-1972 PDF p.21 (printed 3-7)",
         "177rg-1972 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "maximum speed",
       "sources": [
         "177rg-1972 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "specified range and time",
       "sources": [
         "177rg-1972 PDF p.2, PERFORMANCE - SPECIFICATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum cruise speed table",
       "sources": [
         "177rg-1972 PDF p.16 (printed 2-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     }
   ],
   "limits": [
@@ -4268,18 +5268,30 @@
       ],
       "where": [
         {
-          "any_of": [
-            {
-              "variable": "headwind",
-              "operator": ">",
-              "value": 0
-            },
-            {
-              "variable": "tailwind",
-              "operator": ">",
-              "value": 0
-            }
-          ]
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "177rg-1978 PDF p.91 (printed 5-23)",
+        "177rg-1978 PDF p.73 (printed 5-5)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "mixture": "best-economy"
+      },
+      "identities": [
+        "cruise/range"
+      ],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
         }
       ],
       "reason": "This package gives no figure for this selection.",
@@ -4362,6 +5374,20 @@
         "177rg-1973 PDF p.77 (printed 6-9)",
         "177rg-1972 PDF p.7 (printed 1-7)",
         "177rg-1972 PDF p.39 (printed 6-9)"
+      ]
+    },
+    {
+      "kind": "ineffective",
+      "conditions": {
+        "radio-antennas": "installed"
+      },
+      "identities": [],
+      "reason": "This selection does not apply to this airframe.",
+      "sources": [
+        "177rg-1975 PDF p.40 (printed 6-1)",
+        "177rg-1974 PDF p.67 (printed 6-1)",
+        "177rg-1973 PDF p.69 (printed 6-1)",
+        "177rg-1972 PDF p.35 (printed 6-1)"
       ]
     },
     {
@@ -4645,18 +5671,30 @@
       ],
       "where": [
         {
-          "any_of": [
-            {
-              "variable": "headwind",
-              "operator": ">",
-              "value": 0
-            },
-            {
-              "variable": "tailwind",
-              "operator": ">",
-              "value": 0
-            }
-          ]
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "177rg-1977 PDF p.84 (printed 5-23)",
+        "177rg-1977 PDF p.66 (printed 5-5)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "mixture": "best-economy"
+      },
+      "identities": [
+        "cruise/range"
+      ],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
         }
       ],
       "reason": "This package gives no figure for this selection.",
@@ -4976,18 +6014,30 @@
       ],
       "where": [
         {
-          "any_of": [
-            {
-              "variable": "headwind",
-              "operator": ">",
-              "value": 0
-            },
-            {
-              "variable": "tailwind",
-              "operator": ">",
-              "value": 0
-            }
-          ]
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "reason": "This package gives no figure for this selection.",
+      "sources": [
+        "177rg-1976 PDF p.94 (printed 5-23)",
+        "177rg-1976 PDF p.76 (printed 5-5)"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "conditions": {
+        "mixture": "best-economy"
+      },
+      "identities": [
+        "cruise/range"
+      ],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
         }
       ],
       "reason": "This package gives no figure for this selection.",
@@ -6465,7 +7515,8 @@
         "dry-grass": {
           "label": "dry, grass runway",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         }
       }
     },
@@ -6539,6 +7590,57 @@
         "best-power": {
           "label": "Best Power",
           "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "radio-antennas": {
+      "kind": "equipment",
+      "baseline": "none",
+      "description": "Radio antennas",
+      "sources": [
+        "177rg-1975 PDF p.40 (printed 6-1)",
+        "177rg-1974 PDF p.67 (printed 6-1)",
+        "177rg-1973 PDF p.69 (printed 6-1)",
+        "177rg-1972 PDF p.35 (printed 6-1)"
+      ],
+      "order": [
+        "none",
+        "installed"
+      ],
+      "values": {
+        "none": {
+          "label": "Without optional radio antennas",
+          "effectivity": [],
+          "implies": {}
+        },
+        "installed": {
+          "label": "Optional radio antennas installed",
+          "effectivity": [
+            {
+              "text": "177RG, F177RG; model years 1972 to 1975",
+              "sources": [
+                "177rg-1975 PDF p.40 (printed 6-1)",
+                "177rg-1974 PDF p.67 (printed 6-1)",
+                "177rg-1973 PDF p.69 (printed 6-1)",
+                "177rg-1972 PDF p.35 (printed 6-1)"
+              ],
+              "models": [
+                "177RG",
+                "F177RG"
+              ],
+              "serials": [],
+              "model_years": [
+                {
+                  "first": 1972,
+                  "last": 1975
+                }
+              ],
+              "requires": [],
+              "excludes": [],
+              "serial_suffix": "significant"
+            }
+          ],
           "implies": {}
         }
       }
@@ -6621,7 +7723,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "dry-grass"
-          }
+          },
+          "wet": true
         }
       }
     },
@@ -7890,7 +8993,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "177rg-1978/climb/best angle of climb speed.csv": {
       "identity": "best-angle-climb-speed",
@@ -8354,7 +9458,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "177rg-1978/landing/ground roll.csv": {
       "identity": "landing/ground-roll",
@@ -9180,7 +10285,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -9316,7 +10422,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -9454,7 +10561,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -9578,7 +10686,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9607,7 +10716,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "177rg-1978/cruise/range.csv": {
       "identity": "cruise/range",
@@ -9669,7 +10779,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9679,7 +10790,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -9772,7 +10884,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -9782,7 +10895,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -9861,12 +10975,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -9959,12 +11075,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -10023,12 +11141,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -10150,17 +11270,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -10182,7 +11305,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "177rg-1978/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -10213,17 +11337,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -10269,7 +11396,8 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         },
         {
           "name": "descent-rate",
@@ -10279,7 +11407,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -11684,7 +12813,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "177rg-1977/climb/best angle of climb speed.csv": {
       "identity": "best-angle-climb-speed",
@@ -12148,7 +13278,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "177rg-1977/landing/ground roll.csv": {
       "identity": "landing/ground-roll",
@@ -12991,7 +14122,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -13127,7 +14259,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -13265,7 +14398,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -13389,7 +14523,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13418,7 +14553,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "177rg-1977/cruise/range.csv": {
       "identity": "cruise/range",
@@ -13480,7 +14616,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13490,7 +14627,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -13583,7 +14721,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13593,7 +14732,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -13672,12 +14812,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -13770,12 +14912,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -13834,12 +14978,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -13961,17 +15107,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -13993,7 +15142,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "177rg-1977/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -14024,17 +15174,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -14080,7 +15233,8 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         },
         {
           "name": "descent-rate",
@@ -14090,7 +15244,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -15528,7 +16683,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "177rg-1976/climb/best angle of climb speed.csv": {
       "identity": "best-angle-climb-speed",
@@ -15992,7 +17148,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "177rg-1976/landing/ground roll.csv": {
       "identity": "landing/ground-roll",
@@ -16840,7 +17997,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -16976,7 +18134,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -17114,7 +18273,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -17238,7 +18398,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -17267,7 +18428,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "177rg-1976/cruise/range.csv": {
       "identity": "cruise/range",
@@ -17329,7 +18491,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -17339,7 +18502,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -17432,7 +18596,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -17442,7 +18607,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -17521,12 +18687,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [
@@ -17619,12 +18787,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         }
       ],
       "checks": [],
@@ -17683,12 +18853,14 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "recommended-lean"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -17810,17 +18982,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -17842,7 +19017,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "177rg-1976/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -17873,17 +19049,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -17929,7 +19108,8 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         },
         {
           "name": "descent-rate",
@@ -17939,7 +19119,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -19397,12 +20578,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         }
       ],
       "checks": [],
@@ -19471,12 +20654,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         }
       ],
       "checks": [
@@ -19565,12 +20750,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         }
       ],
       "checks": [],
@@ -19640,12 +20827,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         },
         {
           "name": "usable-fuel",
@@ -19743,12 +20932,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         },
         {
           "name": "usable-fuel",
@@ -19804,7 +20995,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "177rg-1975/cruise/true airspeed at power.csv": {
       "identity": "cruise/true-airspeed-at-power",
@@ -19841,7 +21033,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -19851,7 +21044,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         }
       ],
       "checks": [
@@ -19912,7 +21106,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -19922,7 +21117,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         }
       ],
       "checks": [
@@ -19946,7 +21142,8 @@
       "conservative": {
         "altitude": -1,
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "177rg-1975/cruise/maximum speed.csv": {
       "identity": "cruise/true-airspeed",
@@ -19990,7 +21187,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         }
       ],
       "checks": [
@@ -20042,17 +21240,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -20074,7 +21275,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "177rg-1975/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -20105,17 +21307,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -20161,7 +21366,8 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         },
         {
           "name": "descent-rate",
@@ -20171,7 +21377,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -21627,12 +22834,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         }
       ],
       "checks": [],
@@ -21703,12 +22912,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         }
       ],
       "checks": [
@@ -21799,12 +23010,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         }
       ],
       "checks": [],
@@ -21876,12 +23089,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         },
         {
           "name": "usable-fuel",
@@ -21981,12 +23196,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         },
         {
           "name": "usable-fuel",
@@ -22044,7 +23261,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "177rg-1974/cruise/full throttle/percent power.csv": {
       "identity": "cruise/percent-power",
@@ -22082,12 +23300,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         },
         {
           "name": "power",
@@ -22153,12 +23373,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         },
         {
           "name": "power",
@@ -22230,12 +23452,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         },
         {
           "name": "power",
@@ -22313,12 +23537,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "extended-range"
         },
         {
           "name": "power",
@@ -22376,7 +23602,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "177rg-1974/cruise/maximum speed.csv": {
       "identity": "cruise/true-airspeed",
@@ -22420,7 +23647,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         }
       ],
       "checks": [
@@ -22472,17 +23700,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -22504,7 +23735,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "177rg-1974/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -22535,17 +23767,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -22591,7 +23826,8 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         },
         {
           "name": "descent-rate",
@@ -22601,7 +23837,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -24057,12 +25294,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -24133,12 +25372,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [
@@ -24229,12 +25470,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -24306,12 +25549,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "usable-fuel",
@@ -24411,12 +25656,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "usable-fuel",
@@ -24474,7 +25721,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "177rg-1973/cruise/full throttle/percent power.csv": {
       "identity": "cruise/percent-power",
@@ -24512,7 +25760,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -24583,7 +25832,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -24660,7 +25910,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -24743,7 +25994,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -24806,7 +26058,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "177rg-1973/cruise/maximum speed.csv": {
       "identity": "cruise/true-airspeed",
@@ -24850,7 +26103,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         }
       ],
       "checks": [
@@ -24979,17 +26233,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -25011,7 +26268,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "177rg-1973/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -25042,17 +26300,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -25098,7 +26359,8 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         },
         {
           "name": "descent-rate",
@@ -25108,7 +26370,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -26564,12 +27827,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -26638,12 +27903,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [
@@ -26732,12 +27999,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         }
       ],
       "checks": [],
@@ -26807,12 +28076,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "usable-fuel",
@@ -26910,12 +28181,14 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "normal-lean"
         },
         {
           "name": "usable-fuel",
@@ -26971,7 +28244,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "177rg-1972/cruise/full throttle/percent power.csv": {
       "identity": "cruise/percent-power",
@@ -27009,7 +28283,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -27080,7 +28355,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -27157,7 +28433,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -27240,7 +28517,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "mixture",
@@ -27303,7 +28581,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "177rg-1972/cruise/maximum speed.csv": {
       "identity": "cruise/true-airspeed",
@@ -27347,7 +28626,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "best-power"
         }
       ],
       "checks": [
@@ -27476,17 +28756,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -27508,7 +28791,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "177rg-1972/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -27539,17 +28823,20 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "windmilling"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -27595,7 +28882,8 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         },
         {
           "name": "descent-rate",
@@ -27605,7 +28893,8 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [],
@@ -27820,7 +29109,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27870,7 +29165,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27920,7 +29221,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -27970,7 +29277,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28087,7 +29400,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28125,7 +29444,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28213,7 +29538,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28251,7 +29582,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28339,7 +29676,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28377,7 +29720,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28465,7 +29814,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28503,7 +29858,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28594,7 +29955,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28641,7 +30008,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28688,7 +30061,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28735,7 +30114,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "tailwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28843,7 +30228,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28880,7 +30271,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -28967,7 +30364,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -29004,7 +30407,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -29091,7 +30500,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -29128,7 +30543,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -29215,7 +30636,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -29252,7 +30679,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -29339,7 +30772,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -29386,7 +30825,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -29433,7 +30878,13 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -29482,7 +30933,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -29522,7 +30979,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -29562,7 +31025,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -29602,7 +31071,13 @@
       "when": {
         "climb-schedule": "maximum-rate"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -29616,13 +31091,29 @@
       "label": "Above ISA \u221230 fpm per 5.556\u00b0C"
     },
     {
-      "name": "177rg-1975-takeoff-ground-roll-high-humidity",
+      "name": "177rg-1975-takeoff-ground-roll-temperature-high-humidity",
       "target": "takeoff/ground-roll",
-      "operation": "scale",
-      "value": 1.0,
-      "driver": null,
+      "operation": "fraction",
+      "value": 0.1,
+      "driver": {
+        "variable": "isa-deviation",
+        "per": 11.11111111111111,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": "degC",
+        "round_share": null
+      },
       "basis": null,
-      "stage": 9,
+      "stage": 1,
       "when": {
         "humidity": "high"
       },
@@ -29635,23 +31126,40 @@
       ],
       "produces": null,
       "reference": "reference",
-      "status": "lower-bound",
+      "status": "upper-bound",
       "sources": [
+        "177rg-1975 PDF p.41 (printed 6-3)",
         "177rg-1975 PDF p.40 (printed 6-1)"
       ],
       "documents": [
         "177rg-1975"
       ],
-      "label": "ISA deviation above 0\u00b0C: lower bound"
+      "label": "Above ISA +10% per 11.11\u00b0C"
     },
     {
-      "name": "177rg-1975-takeoff-distance-over-obstacle-high-humidity",
+      "name": "177rg-1975-takeoff-distance-temperature-high-humidity",
       "target": "takeoff/distance-over-obstacle",
-      "operation": "scale",
-      "value": 1.0,
-      "driver": null,
+      "operation": "fraction",
+      "value": 0.1,
+      "driver": {
+        "variable": "isa-deviation",
+        "per": 11.11111111111111,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": "degC",
+        "round_share": null
+      },
       "basis": null,
-      "stage": 9,
+      "stage": 1,
       "when": {
         "humidity": "high"
       },
@@ -29664,26 +31172,42 @@
       ],
       "produces": null,
       "reference": "reference",
-      "status": "lower-bound",
+      "status": "upper-bound",
       "sources": [
+        "177rg-1975 PDF p.41 (printed 6-3)",
         "177rg-1975 PDF p.40 (printed 6-1)"
       ],
       "documents": [
         "177rg-1975"
       ],
-      "label": "ISA deviation above 0\u00b0C: lower bound"
+      "label": "Above ISA +10% per 11.11\u00b0C"
     },
     {
-      "name": "177rg-1975-climb-climb-rate-high-humidity",
-      "target": "climb/climb-rate",
-      "operation": "scale",
-      "value": 1.0,
-      "driver": null,
+      "name": "177rg-1974-takeoff-ground-roll-temperature-high-humidity",
+      "target": "takeoff/ground-roll",
+      "operation": "fraction",
+      "value": 0.1,
+      "driver": {
+        "variable": "isa-deviation",
+        "per": 11.11111111111111,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": "degC",
+        "round_share": null
+      },
       "basis": null,
-      "stage": 9,
+      "stage": 1,
       "when": {
-        "humidity": "high",
-        "climb-schedule": "maximum-rate"
+        "humidity": "high"
       },
       "where": [
         {
@@ -29696,22 +31220,317 @@
       "reference": "reference",
       "status": "upper-bound",
       "sources": [
+        "177rg-1974 PDF p.69 (printed 6-3)",
+        "177rg-1974 PDF p.67 (printed 6-1)"
+      ],
+      "documents": [
+        "177rg-1974"
+      ],
+      "label": "Above ISA +10% per 11.11\u00b0C"
+    },
+    {
+      "name": "177rg-1974-takeoff-distance-temperature-high-humidity",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "fraction",
+      "value": 0.1,
+      "driver": {
+        "variable": "isa-deviation",
+        "per": 11.11111111111111,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": "degC",
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "humidity": "high"
+      },
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "177rg-1974 PDF p.69 (printed 6-3)",
+        "177rg-1974 PDF p.67 (printed 6-1)"
+      ],
+      "documents": [
+        "177rg-1974"
+      ],
+      "label": "Above ISA +10% per 11.11\u00b0C"
+    },
+    {
+      "name": "177rg-1973-takeoff-ground-roll-temperature-high-humidity",
+      "target": "takeoff/ground-roll",
+      "operation": "fraction",
+      "value": 0.1,
+      "driver": {
+        "variable": "isa-deviation",
+        "per": 11.11111111111111,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": "degC",
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "humidity": "high"
+      },
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "177rg-1973 PDF p.71 (printed 6-3)",
+        "177rg-1973 PDF p.69 (printed 6-1)"
+      ],
+      "documents": [
+        "177rg-1973"
+      ],
+      "label": "Above ISA +10% per 11.11\u00b0C"
+    },
+    {
+      "name": "177rg-1973-takeoff-distance-temperature-high-humidity",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "fraction",
+      "value": 0.1,
+      "driver": {
+        "variable": "isa-deviation",
+        "per": 11.11111111111111,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": "degC",
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "humidity": "high"
+      },
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "177rg-1973 PDF p.71 (printed 6-3)",
+        "177rg-1973 PDF p.69 (printed 6-1)"
+      ],
+      "documents": [
+        "177rg-1973"
+      ],
+      "label": "Above ISA +10% per 11.11\u00b0C"
+    },
+    {
+      "name": "177rg-1972-takeoff-ground-roll-temperature-high-humidity",
+      "target": "takeoff/ground-roll",
+      "operation": "fraction",
+      "value": 0.1,
+      "driver": {
+        "variable": "isa-deviation",
+        "per": 11.11111111111111,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": "degC",
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "humidity": "high"
+      },
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "177rg-1972 PDF p.36 (printed 6-3)",
+        "177rg-1972 PDF p.35 (printed 6-1)"
+      ],
+      "documents": [
+        "177rg-1972"
+      ],
+      "label": "Above ISA +10% per 11.11\u00b0C"
+    },
+    {
+      "name": "177rg-1972-takeoff-distance-temperature-high-humidity",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "fraction",
+      "value": 0.1,
+      "driver": {
+        "variable": "isa-deviation",
+        "per": 11.11111111111111,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": "degC",
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "humidity": "high"
+      },
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "upper-bound",
+      "sources": [
+        "177rg-1972 PDF p.36 (printed 6-3)",
+        "177rg-1972 PDF p.35 (printed 6-1)"
+      ],
+      "documents": [
+        "177rg-1972"
+      ],
+      "label": "Above ISA +10% per 11.11\u00b0C"
+    },
+    {
+      "name": "177rg-1975-climb-rate-temperature-high-humidity",
+      "target": "climb/climb-rate",
+      "operation": "add",
+      "value": -30,
+      "driver": {
+        "variable": "isa-deviation",
+        "per": 5.555555555555555,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": "degC",
+        "round_share": null
+      },
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "climb-schedule": "maximum-rate",
+        "humidity": "high"
+      },
+      "where": [
+        {
+          "variable": "isa-deviation",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "lower-bound",
+      "sources": [
+        "177rg-1975 PDF p.41 (printed 6-3)",
         "177rg-1975 PDF p.40 (printed 6-1)"
       ],
       "documents": [
         "177rg-1975"
       ],
-      "label": "ISA deviation above 0\u00b0C: upper bound"
+      "label": "Above ISA \u221230 fpm per 5.556\u00b0C"
     },
     {
-      "name": "177rg-1974-takeoff-ground-roll-high-humidity",
-      "target": "takeoff/ground-roll",
-      "operation": "scale",
-      "value": 1.0,
-      "driver": null,
+      "name": "177rg-1974-climb-rate-temperature-high-humidity",
+      "target": "climb/climb-rate",
+      "operation": "add",
+      "value": -30,
+      "driver": {
+        "variable": "isa-deviation",
+        "per": 5.555555555555555,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": "degC",
+        "round_share": null
+      },
       "basis": null,
-      "stage": 9,
+      "stage": 1,
       "when": {
+        "climb-schedule": "maximum-rate",
         "humidity": "high"
       },
       "where": [
@@ -29725,81 +31544,40 @@
       "reference": "reference",
       "status": "lower-bound",
       "sources": [
+        "177rg-1974 PDF p.69 (printed 6-3)",
         "177rg-1974 PDF p.67 (printed 6-1)"
       ],
       "documents": [
         "177rg-1974"
       ],
-      "label": "ISA deviation above 0\u00b0C: lower bound"
+      "label": "Above ISA \u221230 fpm per 5.556\u00b0C"
     },
     {
-      "name": "177rg-1974-takeoff-distance-over-obstacle-high-humidity",
-      "target": "takeoff/distance-over-obstacle",
-      "operation": "scale",
-      "value": 1.0,
-      "driver": null,
-      "basis": null,
-      "stage": 9,
-      "when": {
-        "humidity": "high"
-      },
-      "where": [
-        {
-          "variable": "isa-deviation",
-          "operator": ">",
-          "value": 0
-        }
-      ],
-      "produces": null,
-      "reference": "reference",
-      "status": "lower-bound",
-      "sources": [
-        "177rg-1974 PDF p.67 (printed 6-1)"
-      ],
-      "documents": [
-        "177rg-1974"
-      ],
-      "label": "ISA deviation above 0\u00b0C: lower bound"
-    },
-    {
-      "name": "177rg-1974-climb-climb-rate-high-humidity",
+      "name": "177rg-1973-climb-rate-temperature-high-humidity",
       "target": "climb/climb-rate",
-      "operation": "scale",
-      "value": 1.0,
-      "driver": null,
-      "basis": null,
-      "stage": 9,
-      "when": {
-        "humidity": "high",
-        "climb-schedule": "maximum-rate"
+      "operation": "add",
+      "value": -30,
+      "driver": {
+        "variable": "isa-deviation",
+        "per": 5.555555555555555,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": "degC",
+        "round_share": null
       },
-      "where": [
-        {
-          "variable": "isa-deviation",
-          "operator": ">",
-          "value": 0
-        }
-      ],
-      "produces": null,
-      "reference": "reference",
-      "status": "upper-bound",
-      "sources": [
-        "177rg-1974 PDF p.67 (printed 6-1)"
-      ],
-      "documents": [
-        "177rg-1974"
-      ],
-      "label": "ISA deviation above 0\u00b0C: upper bound"
-    },
-    {
-      "name": "177rg-1973-takeoff-ground-roll-high-humidity",
-      "target": "takeoff/ground-roll",
-      "operation": "scale",
-      "value": 1.0,
-      "driver": null,
       "basis": null,
-      "stage": 9,
+      "stage": 1,
       "when": {
+        "climb-schedule": "maximum-rate",
         "humidity": "high"
       },
       "where": [
@@ -29813,81 +31591,40 @@
       "reference": "reference",
       "status": "lower-bound",
       "sources": [
+        "177rg-1973 PDF p.71 (printed 6-3)",
         "177rg-1973 PDF p.69 (printed 6-1)"
       ],
       "documents": [
         "177rg-1973"
       ],
-      "label": "ISA deviation above 0\u00b0C: lower bound"
+      "label": "Above ISA \u221230 fpm per 5.556\u00b0C"
     },
     {
-      "name": "177rg-1973-takeoff-distance-over-obstacle-high-humidity",
-      "target": "takeoff/distance-over-obstacle",
-      "operation": "scale",
-      "value": 1.0,
-      "driver": null,
-      "basis": null,
-      "stage": 9,
-      "when": {
-        "humidity": "high"
-      },
-      "where": [
-        {
-          "variable": "isa-deviation",
-          "operator": ">",
-          "value": 0
-        }
-      ],
-      "produces": null,
-      "reference": "reference",
-      "status": "lower-bound",
-      "sources": [
-        "177rg-1973 PDF p.69 (printed 6-1)"
-      ],
-      "documents": [
-        "177rg-1973"
-      ],
-      "label": "ISA deviation above 0\u00b0C: lower bound"
-    },
-    {
-      "name": "177rg-1973-climb-climb-rate-high-humidity",
+      "name": "177rg-1972-climb-rate-temperature-high-humidity",
       "target": "climb/climb-rate",
-      "operation": "scale",
-      "value": 1.0,
-      "driver": null,
-      "basis": null,
-      "stage": 9,
-      "when": {
-        "humidity": "high",
-        "climb-schedule": "maximum-rate"
+      "operation": "add",
+      "value": -30,
+      "driver": {
+        "variable": "isa-deviation",
+        "per": 5.555555555555555,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": "degC",
+        "round_share": null
       },
-      "where": [
-        {
-          "variable": "isa-deviation",
-          "operator": ">",
-          "value": 0
-        }
-      ],
-      "produces": null,
-      "reference": "reference",
-      "status": "upper-bound",
-      "sources": [
-        "177rg-1973 PDF p.69 (printed 6-1)"
-      ],
-      "documents": [
-        "177rg-1973"
-      ],
-      "label": "ISA deviation above 0\u00b0C: upper bound"
-    },
-    {
-      "name": "177rg-1972-takeoff-ground-roll-high-humidity",
-      "target": "takeoff/ground-roll",
-      "operation": "scale",
-      "value": 1.0,
-      "driver": null,
       "basis": null,
-      "stage": 9,
+      "stage": 1,
       "when": {
+        "climb-schedule": "maximum-rate",
         "humidity": "high"
       },
       "where": [
@@ -29901,71 +31638,13 @@
       "reference": "reference",
       "status": "lower-bound",
       "sources": [
+        "177rg-1972 PDF p.36 (printed 6-3)",
         "177rg-1972 PDF p.35 (printed 6-1)"
       ],
       "documents": [
         "177rg-1972"
       ],
-      "label": "ISA deviation above 0\u00b0C: lower bound"
-    },
-    {
-      "name": "177rg-1972-takeoff-distance-over-obstacle-high-humidity",
-      "target": "takeoff/distance-over-obstacle",
-      "operation": "scale",
-      "value": 1.0,
-      "driver": null,
-      "basis": null,
-      "stage": 9,
-      "when": {
-        "humidity": "high"
-      },
-      "where": [
-        {
-          "variable": "isa-deviation",
-          "operator": ">",
-          "value": 0
-        }
-      ],
-      "produces": null,
-      "reference": "reference",
-      "status": "lower-bound",
-      "sources": [
-        "177rg-1972 PDF p.35 (printed 6-1)"
-      ],
-      "documents": [
-        "177rg-1972"
-      ],
-      "label": "ISA deviation above 0\u00b0C: lower bound"
-    },
-    {
-      "name": "177rg-1972-climb-climb-rate-high-humidity",
-      "target": "climb/climb-rate",
-      "operation": "scale",
-      "value": 1.0,
-      "driver": null,
-      "basis": null,
-      "stage": 9,
-      "when": {
-        "humidity": "high",
-        "climb-schedule": "maximum-rate"
-      },
-      "where": [
-        {
-          "variable": "isa-deviation",
-          "operator": ">",
-          "value": 0
-        }
-      ],
-      "produces": null,
-      "reference": "reference",
-      "status": "upper-bound",
-      "sources": [
-        "177rg-1972 PDF p.35 (printed 6-1)"
-      ],
-      "documents": [
-        "177rg-1972"
-      ],
-      "label": "ISA deviation above 0\u00b0C: upper bound"
+      "label": "Above ISA \u221230 fpm per 5.556\u00b0C"
     },
     {
       "name": "cruise-airspeed-best-economy",
@@ -30087,6 +31766,153 @@
         "177rg-1976"
       ],
       "label": "Mixture best economy, cruise/percent power at most 75% \u22120.5 gal/h"
+    },
+    {
+      "name": "cruise-range-headwind-177rg-1978",
+      "target": "cruise/range",
+      "operation": "fraction",
+      "value": 1,
+      "driver": {
+        "variable": "headwind",
+        "per": -1,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": {
+        "table": "cruise/endurance",
+        "after_stage": null,
+        "pinned": {}
+      },
+      "stage": 1,
+      "when": {},
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "advisory",
+      "sources": [
+        "177rg-1978 PDF p.91 (printed 5-23)",
+        "177rg-1978 PDF p.73 (printed 5-5)"
+      ],
+      "documents": [
+        "177rg-1978"
+      ],
+      "label": "Headwind \u2212100% of cruise endurance per kt",
+      "conservative": 1
+    },
+    {
+      "name": "cruise-range-headwind-177rg-1977",
+      "target": "cruise/range",
+      "operation": "fraction",
+      "value": 1,
+      "driver": {
+        "variable": "headwind",
+        "per": -1,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": {
+        "table": "cruise/endurance",
+        "after_stage": null,
+        "pinned": {}
+      },
+      "stage": 1,
+      "when": {},
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "advisory",
+      "sources": [
+        "177rg-1977 PDF p.84 (printed 5-23)",
+        "177rg-1977 PDF p.66 (printed 5-5)"
+      ],
+      "documents": [
+        "177rg-1977"
+      ],
+      "label": "Headwind \u2212100% of cruise endurance per kt",
+      "conservative": 1
+    },
+    {
+      "name": "cruise-range-headwind-177rg-1976",
+      "target": "cruise/range",
+      "operation": "fraction",
+      "value": 1,
+      "driver": {
+        "variable": "headwind",
+        "per": -1,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": {
+        "table": "cruise/endurance",
+        "after_stage": null,
+        "pinned": {}
+      },
+      "stage": 1,
+      "when": {},
+      "where": [
+        {
+          "variable": "headwind",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "advisory",
+      "sources": [
+        "177rg-1976 PDF p.94 (printed 5-23)",
+        "177rg-1976 PDF p.76 (printed 5-5)"
+      ],
+      "documents": [
+        "177rg-1976"
+      ],
+      "label": "Headwind \u2212100% of cruise endurance per kt",
+      "conservative": 1
     },
     {
       "name": "177rg-1975-airspeed-best-economy",
@@ -30466,13 +32292,174 @@
       "label": "Mixture best power +1 ktas"
     },
     {
+      "name": "177rg-1975-airspeed-radio-antennas",
+      "target": "cruise/true-airspeed",
+      "operation": "add",
+      "value": -3,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "radio-antennas": "installed"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "177rg-1975 PDF p.40 (printed 6-1)"
+      ],
+      "documents": [
+        "177rg-1975"
+      ],
+      "label": "Radio antennas installed \u22123 ktas"
+    },
+    {
+      "name": "177rg-1975-airspeed-at-power-radio-antennas",
+      "target": "cruise/true-airspeed-at-power",
+      "operation": "add",
+      "value": -3,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "radio-antennas": "installed"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "177rg-1975 PDF p.40 (printed 6-1)"
+      ],
+      "documents": [
+        "177rg-1975"
+      ],
+      "label": "Radio antennas installed \u22123 ktas"
+    },
+    {
+      "name": "177rg-1974-airspeed-radio-antennas",
+      "target": "cruise/true-airspeed",
+      "operation": "add",
+      "value": -3,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "radio-antennas": "installed"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "177rg-1974 PDF p.67 (printed 6-1)"
+      ],
+      "documents": [
+        "177rg-1974"
+      ],
+      "label": "Radio antennas installed \u22123 ktas"
+    },
+    {
+      "name": "177rg-1973-airspeed-radio-antennas",
+      "target": "cruise/true-airspeed",
+      "operation": "add",
+      "value": -3,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "radio-antennas": "installed"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "177rg-1973 PDF p.69 (printed 6-1)"
+      ],
+      "documents": [
+        "177rg-1973"
+      ],
+      "label": "Radio antennas installed \u22123 ktas"
+    },
+    {
+      "name": "177rg-1973-airspeed-at-power-radio-antennas",
+      "target": "cruise/true-airspeed-at-power",
+      "operation": "add",
+      "value": -3,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "radio-antennas": "installed"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "177rg-1973 PDF p.69 (printed 6-1)"
+      ],
+      "documents": [
+        "177rg-1973"
+      ],
+      "label": "Radio antennas installed \u22123 ktas"
+    },
+    {
+      "name": "177rg-1972-airspeed-radio-antennas",
+      "target": "cruise/true-airspeed",
+      "operation": "add",
+      "value": -3,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "radio-antennas": "installed"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "177rg-1972 PDF p.35 (printed 6-1)"
+      ],
+      "documents": [
+        "177rg-1972"
+      ],
+      "label": "Radio antennas installed \u22123 ktas"
+    },
+    {
+      "name": "177rg-1972-airspeed-at-power-radio-antennas",
+      "target": "cruise/true-airspeed-at-power",
+      "operation": "add",
+      "value": -3,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "radio-antennas": "installed"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "approximate",
+      "sources": [
+        "177rg-1972 PDF p.35 (printed 6-1)"
+      ],
+      "documents": [
+        "177rg-1972"
+      ],
+      "label": "Radio antennas installed \u22123 ktas"
+    },
+    {
       "name": "177rg-1978-takeoff-ground-roll-held-below-2400-lb-takeoff-ground-roll",
       "target": "takeoff/ground-roll",
       "operation": "scale",
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -30502,7 +32489,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -30532,7 +32519,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -30562,7 +32549,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -30592,7 +32579,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -30621,7 +32608,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -30650,7 +32637,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -30679,7 +32666,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -30708,7 +32695,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "normal-climb"
       },
@@ -30737,7 +32724,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "normal-climb"
       },
@@ -30766,7 +32753,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "normal-climb"
       },
@@ -30795,7 +32782,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "normal-climb"
       },
@@ -30824,7 +32811,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -30853,7 +32840,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -30882,7 +32869,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -30912,7 +32899,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -30942,7 +32929,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -30972,7 +32959,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -31002,7 +32989,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -31031,7 +33018,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -31060,7 +33047,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -31089,7 +33076,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -31118,7 +33105,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "normal-climb"
       },
@@ -31147,7 +33134,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "normal-climb"
       },
@@ -31176,7 +33163,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "normal-climb"
       },
@@ -31205,7 +33192,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "normal-climb"
       },
@@ -31234,7 +33221,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -31263,7 +33250,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -31292,7 +33279,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -31322,7 +33309,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -31352,7 +33339,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -31382,7 +33369,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -31412,7 +33399,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -31441,7 +33428,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -31470,7 +33457,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -31499,7 +33486,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -31528,7 +33515,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "normal-climb"
       },
@@ -31557,7 +33544,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "normal-climb"
       },
@@ -31586,7 +33573,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "normal-climb"
       },
@@ -31615,7 +33602,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "normal-climb"
       },
@@ -31644,7 +33631,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -31673,7 +33660,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -31702,7 +33689,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -31737,7 +33724,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -31772,7 +33759,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -31802,7 +33789,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -31831,7 +33818,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -31860,7 +33847,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -31889,7 +33876,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -31923,7 +33910,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -31957,7 +33944,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -31986,7 +33973,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -32021,7 +34008,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -32056,7 +34043,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -32086,7 +34073,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -32115,7 +34102,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -32144,7 +34131,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -32173,7 +34160,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -32207,7 +34194,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -32241,7 +34228,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -32270,7 +34257,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -32305,7 +34292,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -32340,7 +34327,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -32370,7 +34357,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -32399,7 +34386,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -32428,7 +34415,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -32457,7 +34444,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -32491,7 +34478,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -32525,7 +34512,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -32554,7 +34541,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -32589,7 +34576,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -32624,7 +34611,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "flaps": "10",
         "takeoff-technique": "short-field"
@@ -32654,7 +34641,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -32683,7 +34670,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -32712,7 +34699,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "climb-schedule": "maximum-rate"
       },
@@ -32741,7 +34728,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -32775,7 +34762,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },
@@ -32809,7 +34796,7 @@
       "value": 1.0,
       "driver": null,
       "basis": null,
-      "stage": 10,
+      "stage": 2,
       "when": {
         "landing-flaps": "30"
       },

@@ -192,7 +192,8 @@
         27,
         28,
         29,
-        30
+        30,
+        31
       ],
       "limits": [
         0,
@@ -310,7 +311,6 @@
         "vb-1616-true-airspeed/standard-day.csv": "vb-1616"
       },
       "notes": [
-        31,
         32,
         33,
         34,
@@ -340,7 +340,9 @@
         58,
         59,
         60,
-        61
+        61,
+        62,
+        63
       ],
       "limits": [
         11,
@@ -403,14 +405,16 @@
         "vb-1942 PDF p.9 (printed v), Log of Revisions",
         "vb-1942 PDF p.10 (printed vi), Log of Revisions"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance basis",
       "sources": [
         "vb-1942 PDF p.155 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "conditions not on the charts",
@@ -418,7 +422,26 @@
         "vb-1942 PDF p.155 (printed 5-1), 5.3 Introduction - Performance and Flight Planning",
         "vb-1942 PDF p.140 (printed 4-36), 4.23 Takeoff"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
+    },
+    {
+      "subject": "uphill runway gradient lengthens the takeoff distances",
+      "sources": [
+        "vb-1942 PDF p.140 (printed 4-36), 4.23 Takeoff"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "takeoff/accelerate-stop-distance"
+      ],
+      "unapplied": true
     },
     {
       "subject": "extrapolation",
@@ -430,7 +453,12 @@
         "vb-1942 PDF p.182 (printed 5-28), Figure 5-35",
         "vb-1942 PDF p.183 (printed 5-29), Figure 5-37"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions",
@@ -443,7 +471,11 @@
       "conditions": {
         "flaps": "0",
         "takeoff-technique": "short-field"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "accelerate and stop distance",
@@ -454,7 +486,11 @@
       "conditions": {
         "flaps": "0",
         "takeoff-technique": "short-field"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "engine failure during takeoff",
@@ -464,7 +500,11 @@
         "vb-1942 PDF p.78 (printed 3-30), 3.9c Engine Failure During Takeoff (Speed Below 75 KIAS or Gear Down), 3.9d Engine Failure During Takeoff (Speed Above 75 KIAS)",
         "vb-1942 PDF p.170 (printed 5-16), Figure 5-11"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "shaded weights",
@@ -472,7 +512,11 @@
         "vb-1942 PDF p.171 (printed 5-17), Figure 5-13",
         "vb-1942 PDF p.172 (printed 5-18), Figure 5-15"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "normal takeoff",
@@ -481,7 +525,11 @@
         "vb-1942 PDF p.141 (printed 4-37), 4.23 Takeoff (continued) and 4.23a Normal Takeoff",
         "vb-1942 PDF p.163 (printed 5-9), 5.7 Performance Graphs, List of Figures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing chart conditions",
@@ -495,7 +543,11 @@
       "conditions": {
         "landing-flaps": "40",
         "landing-technique": "short-field"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "other landings",
@@ -507,7 +559,12 @@
         "vb-1942 PDF p.125 (printed 4-21), 4.5n Go-Around Checklist",
         "vb-1942 PDF p.163 (printed 5-9), 5.7 Performance Graphs, List of Figures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "maximum weight",
@@ -515,7 +572,8 @@
         "vb-1942 PDF p.33 (printed 2-5), 2.11 Weight Limits",
         "vb-1942 PDF p.163 (printed 5-9), 5.7 Performance Graphs, List of Figures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "airspeed limitations",
@@ -524,7 +582,8 @@
         "vb-1942 PDF p.30 (printed 2-2), 2.3 Airspeed Limitations",
         "vb-1942 PDF p.39 (printed 2-11), 2.35 Placards"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "icing",
@@ -532,14 +591,16 @@
         "vb-1942 PDF p.34 (printed 2-6), 2.19 Types of Operation",
         "vb-1942 PDF p.144 (printed 4-40), 4.27 Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "propellers",
       "sources": [
         "vb-1942 PDF p.17 (printed 1-3), 1.5 Propeller"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplements",
@@ -550,7 +611,8 @@
         "vb-1942 PDF p.307 (printed 9-21), Supplement 4",
         "vb-1942 PDF p.309 (printed 9-23), Supplement 5"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "climb chart conditions",
@@ -561,7 +623,11 @@
         "vb-1942 PDF p.123 (printed 4-19), 4.5i Climb Checklist",
         "vb-1942 PDF p.143 (printed 4-39), 4.25a Takeoff Climb and 4.25b Cruise Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "single engine climb chart conditions",
@@ -576,7 +642,11 @@
         "vb-1942 PDF p.106 (printed 4-2), 4.3 Airspeeds for Safe Operations",
         "vb-1942 PDF p.149 (printed 4-45), 4.45 VSSE - Intentional One Engine Inoperative Speed"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "single engine configuration penalties",
@@ -584,7 +654,11 @@
         "vb-1942 PDF p.82 (printed 3-34), 3.9j Summary of Factors Affecting Single Engine Operations",
         "vb-1942 PDF p.175 (printed 5-21), Figure 5-21"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to climb",
@@ -597,7 +671,11 @@
         "vb-1942 PDF p.123 (printed 4-19), 4.5i Climb Checklist",
         "vb-1942 PDF p.143 (printed 4-39), 4.25a Takeoff Climb and 4.25b Cruise Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "power setting table",
@@ -605,7 +683,11 @@
         "vb-1942 PDF p.177 (printed 5-23), Figure 5-25",
         "vb-1942 PDF p.178 (printed 5-24), Figure 5-27"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise mixture and fuel flow",
@@ -613,7 +695,11 @@
         "vb-1942 PDF p.178 (printed 5-24), Figure 5-27",
         "vb-1942 PDF p.177 (printed 5-23), Figure 5-25"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise speed",
@@ -621,7 +707,11 @@
         "vb-1942 PDF p.178 (printed 5-24), Figure 5-27",
         "vb-1942 PDF p.161 (printed 5-7), 5.5(e) Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "full throttle power",
@@ -629,7 +719,11 @@
         "vb-1942 PDF p.178 (printed 5-24), Figure 5-27",
         "vb-1942 PDF p.177 (printed 5-23), Figure 5-25"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -638,14 +732,22 @@
         "vb-1942 PDF p.180 (printed 5-26), Figure 5-31",
         "vb-1942 PDF p.155 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise with the gear down",
       "sources": [
         "vb-1942 PDF p.145 (printed 4-41), 4.27 Cruise (continued)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to descend",
@@ -654,7 +756,11 @@
         "vb-1942 PDF p.160 (printed 5-6), 5.5(d) Descent",
         "vb-1942 PDF p.155 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "comparison of the two manuals' cruise and descent",
@@ -669,7 +775,12 @@
         "vb-1616 PDF p.163 (printed 5-31), Figure 5-29",
         "vb-1616 PDF p.164 (printed 5-32), Figure 5-31"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency descent",
@@ -677,14 +788,23 @@
         "vb-1942 PDF p.99 (printed 3-51), 3.43 Emergency Descent",
         "vb-1942 PDF p.74 (printed 3-26), 3.5s Emergency Descent checklist"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide, holding and one-engine cruise",
       "sources": [
         "vb-1942 PDF p.175 (printed 5-21), Figure 5-21"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -698,7 +818,8 @@
         "vb-1942 PDF p.182 (printed 5-28), Figure 5-35",
         "vb-1942 PDF p.183 (printed 5-29), Figure 5-37"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "information copy",
@@ -713,14 +834,16 @@
         "vb-1616 PDF p.11 (printed vi-c)",
         "vb-1616 PDF p.17 (printed 1-1), 1.1 Introduction"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance basis",
       "sources": [
         "vb-1616 PDF p.133 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "conditions not on the charts",
@@ -728,7 +851,26 @@
         "vb-1616 PDF p.133 (printed 5-1), 5.3 Introduction - Performance and Flight Planning",
         "vb-1616 PDF p.118 (printed 4-30), 4.23 Takeoff"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
+    },
+    {
+      "subject": "uphill runway gradient lengthens the takeoff distances",
+      "sources": [
+        "vb-1616 PDF p.118 (printed 4-30), 4.23 Takeoff"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "takeoff/accelerate-stop-distance"
+      ],
+      "unapplied": true
     },
     {
       "subject": "extrapolation",
@@ -738,7 +880,12 @@
         "vb-1616 PDF p.149 (printed 5-17), Figure 5-11",
         "vb-1616 PDF p.151 (printed 5-19), Figure 5-13"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions",
@@ -753,7 +900,11 @@
       "conditions": {
         "flaps": "0",
         "takeoff-technique": "short-field"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "engine failure during takeoff",
@@ -761,7 +912,11 @@
         "vb-1616 PDF p.49 (printed 3-3), 3.5a Engine Inoperative Procedures, ENGINE FAILURE DURING TAKEOFF (SPEED BELOW 75 KIAS OR GEAR DOWN)",
         "vb-1616 PDF p.68 (printed 3-22), 3.9c Engine Failure During Takeoff (Speed Below 75 KIAS or Gear Down), 3.9d Engine Failure During Takeoff (Speed Above 75 KIAS)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "shaded weights",
@@ -769,7 +924,11 @@
         "vb-1616 PDF p.149 (printed 5-17), Figure 5-11",
         "vb-1616 PDF p.151 (printed 5-19), Figure 5-13"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "normal takeoff",
@@ -778,7 +937,11 @@
         "vb-1616 PDF p.119 (printed 4-31), 4.23 Takeoff (continued) and 4.23a Normal Takeoff",
         "vb-1616 PDF p.141 (printed 5-9), 5.7 Performance Graphs, List of Figures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "maximum weight",
@@ -786,7 +949,8 @@
         "vb-1616 PDF p.35 (printed 2-5), 2.11 Weight Limits",
         "vb-1616 PDF p.141 (printed 5-9), 5.7 Performance Graphs, List of Figures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "airspeed limitations",
@@ -795,7 +959,8 @@
         "vb-1616 PDF p.32 (printed 2-2), 2.3 Airspeed Limitations",
         "vb-1616 PDF p.38 (printed 2-8), 2.27 Placards"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "icing",
@@ -803,14 +968,16 @@
         "vb-1616 PDF p.36 (printed 2-6), 2.19 Types of Operation",
         "vb-1616 PDF p.122 (printed 4-34), 4.27 Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "propellers",
       "sources": [
         "vb-1616 PDF p.19 (printed 1-3), 1.5 Propeller"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplements",
@@ -834,7 +1001,8 @@
         "vb-1616 PDF p.331 (printed 9-93), Supplement 11",
         "vb-1616 PDF p.332 (printed 9-94), Supplement 11"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "climb chart conditions",
@@ -847,7 +1015,11 @@
         "vb-1616 PDF p.120 (printed 4-32), 4.25a Takeoff Climb",
         "vb-1616 PDF p.121 (printed 4-33), 4.25b Cruise Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "single engine climb chart conditions",
@@ -859,7 +1031,11 @@
         "vb-1616 PDF p.90 (printed 4-2), 4.3 Airspeeds for Safe Operations",
         "vb-1616 PDF p.127 (printed 4-39), 4.45 VSSE - Intentional One Engine Inoperative Speed"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "single engine configuration penalties",
@@ -867,7 +1043,11 @@
         "vb-1616 PDF p.73 (printed 3-27), 3.9j Summary of Factors Affecting Single Engine Operations",
         "vb-1616 PDF p.156 (printed 5-24), Figure 5-19"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to climb",
@@ -881,7 +1061,11 @@
         "vb-1616 PDF p.119 (printed 4-31), 4.23a Normal Takeoff",
         "vb-1616 PDF p.120 (printed 4-32), 4.25a Takeoff Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing chart conditions",
@@ -897,7 +1081,11 @@
       "conditions": {
         "landing-flaps": "40",
         "landing-technique": "short-field"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing extrapolation",
@@ -908,7 +1096,11 @@
       "conditions": {
         "landing-flaps": "40",
         "landing-technique": "short-field"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "other landings",
@@ -920,7 +1112,12 @@
         "vb-1616 PDF p.105 (printed 4-17), 4.5n Go-Around Checklist",
         "vb-1616 PDF p.141 (printed 5-9), 5.7 Performance Graphs, List of Figures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "power setting table",
@@ -928,7 +1125,11 @@
         "vb-1616 PDF p.158 (printed 5-26), Figure 5-23",
         "vb-1616 PDF p.159 (printed 5-27), Figure 5-25"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise mixture and fuel flow",
@@ -936,7 +1137,11 @@
         "vb-1616 PDF p.159 (printed 5-27), Figure 5-25",
         "vb-1616 PDF p.158 (printed 5-26), Figure 5-23"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise speed",
@@ -944,7 +1149,11 @@
         "vb-1616 PDF p.159 (printed 5-27), Figure 5-25",
         "vb-1616 PDF p.139 (printed 5-7), 5.5(e) Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "full throttle power",
@@ -952,7 +1161,11 @@
         "vb-1616 PDF p.159 (printed 5-27), Figure 5-25",
         "vb-1616 PDF p.158 (printed 5-26), Figure 5-23"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -961,14 +1174,22 @@
         "vb-1616 PDF p.163 (printed 5-31), Figure 5-29",
         "vb-1616 PDF p.133 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise with the gear down",
       "sources": [
         "vb-1616 PDF p.123 (printed 4-35), 4.27 Cruise (continued)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to descend",
@@ -977,7 +1198,11 @@
         "vb-1616 PDF p.138 (printed 5-6), 5.5(d) Descent",
         "vb-1616 PDF p.133 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "comparison of the two manuals' cruise and descent",
@@ -992,7 +1217,12 @@
         "vb-1942 PDF p.180 (printed 5-26), Figure 5-31",
         "vb-1942 PDF p.181 (printed 5-27), Figure 5-33"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency descent",
@@ -1001,14 +1231,23 @@
         "vb-1616 PDF p.84, 3.39 and 3.41",
         "vb-1942 PDF p.99 (printed 3-51), 3.43 Emergency Descent"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide, holding and one-engine cruise",
       "sources": [
         "vb-1616 PDF p.156 (printed 5-24), Figure 5-19"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -1022,7 +1261,8 @@
         "vb-1616 PDF p.165 (printed 5-33), Figure 5-33",
         "vb-1616 PDF p.166 (printed 5-34), Figure 5-35"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     }
   ],
   "limits": [
@@ -1098,6 +1338,8 @@
         "vb-1942 PDF p.106 (printed 4-2), 4.3 Airspeeds for Safe Operations"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1114,6 +1356,8 @@
         "vb-1942 PDF p.30 (printed 2-2), 2.3 Airspeed Limitations"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1131,6 +1375,8 @@
         "vb-1942 PDF p.147 (printed 4-43), 4.31a Normal Landing and 4.31b Short Field Performance Landing"
       ],
       "conditions": {},
+      "category": "demonstrated",
+      "quantity": "crosswind",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1322,6 +1568,8 @@
         "vb-1616 PDF p.90 (printed 4-2), 4.3 Airspeeds for Safe Operations"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1339,6 +1587,8 @@
         "vb-1616 PDF p.38 (printed 2-8), 2.27 Placards"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1356,6 +1606,8 @@
         "vb-1616 PDF p.125 (printed 4-37), 4.31a Normal Landing"
       ],
       "conditions": {},
+      "category": "demonstrated",
+      "quantity": "crosswind",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2991,7 +3243,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     }
@@ -14898,7 +15151,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "vb-1942/landing-distance-flaps-40/altitude.csv": {
       "identity": "landing-distance-flaps-40-altitude",
@@ -16460,17 +16714,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -16549,17 +16806,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -16615,17 +16875,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -17397,17 +17660,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "wind",
@@ -17450,7 +17716,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "vb-1942/cruise/best power/endurance.csv": {
       "identity": "cruise/endurance",
@@ -17503,17 +17770,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -17604,17 +17874,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "wind",
@@ -17657,7 +17930,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "vb-1942/cruise/best economy/endurance.csv": {
       "identity": "cruise/endurance",
@@ -17710,17 +17984,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -17846,17 +18123,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -17966,17 +18246,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -18088,17 +18371,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "wind",
@@ -18167,7 +18453,8 @@
         ],
         "tolerance": 1.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "vb-1942/descent/airspeed.csv": {
       "identity": "descent/speed-descent",
@@ -18203,17 +18490,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -18263,17 +18553,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -18313,17 +18606,20 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "high-rpm"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         }
       ],
       "checks": [
@@ -31333,7 +31629,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "vb-1616/vb-1616-landing-distance-flaps-40/altitude.csv": {
       "identity": "vb-1616-landing-distance-flaps-40-altitude",
@@ -32895,17 +33192,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -32984,17 +33284,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -33050,17 +33353,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -33832,17 +34138,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "wind",
@@ -33885,7 +34194,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "vb-1616/cruise/best power/endurance.csv": {
       "identity": "cruise/endurance",
@@ -33938,17 +34248,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -34039,17 +34352,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "wind",
@@ -34092,7 +34408,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "vb-1616/cruise/best economy/endurance.csv": {
       "identity": "cruise/endurance",
@@ -34145,17 +34462,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -34281,17 +34601,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -34401,17 +34724,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -34523,17 +34849,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "wind",
@@ -34602,7 +34931,8 @@
         ],
         "tolerance": 1.0,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "vb-1616/descent/airspeed.csv": {
       "identity": "descent/speed-descent",
@@ -34638,17 +34968,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -34698,17 +35031,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -34880,7 +35216,8 @@
         "vb-1942",
         "vb-1616"
       ],
-      "label": "ISA deviation +1% per 8\u00b0C"
+      "label": "ISA deviation +1% per 8\u00b0C",
+      "conservative": null
     },
     {
       "name": "cruise-true-airspeed-gear-down",

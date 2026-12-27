@@ -13,10 +13,10 @@ listed in `Package.swift`.
 
 ```swift
 dependencies: [
-  .package(url: "https://github.com/SF50-TOLD/SF50-Performance.git", from: "3.0.0"),
+  .package(url: "https://github.com/SF50-TOLD/SF50-Performance.git", from: "3.1.0"),
   .package(
     url: "https://github.com/SF50-TOLD/AircraftData.git",
-    from: "1.0.0",
+    from: "2.0.0",
     traits: ["SF50", "SR22"]
   )
 ],

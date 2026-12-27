@@ -1,6 +1,7 @@
 {
   "format": 3,
   "features": [
+    "gradient-unit",
     "undirected-inputs",
     "unset-equipment-limits"
   ],
@@ -922,14 +923,16 @@
         "e55-poh PDF p.5 (printed A), Log of Revisions, A4 Revision",
         "e55-poh PDF p.1, CASA Aircraft Flight Manual (AFM) Approval Page"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "serial effectivity",
       "sources": [
         "e55-poh PDF p.2, title page"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "E55A performance",
@@ -939,7 +942,12 @@
       ],
       "conditions": {
         "gross-weight-configuration": "e55a"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "operating limits",
@@ -949,14 +957,20 @@
         "e55-poh PDF p.39 (printed 2-3), Section II, AIRSPEED LIMITATIONS",
         "e55-poh PDF p.90 (printed 4-3), Section IV, AIRSPEEDS FOR SAFE OPERATION (Settings established at 5300 lbs.)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "crosswind",
       "sources": [
         "e55-poh PDF p.90 (printed 4-3), Section IV, AIRSPEEDS FOR SAFE OPERATION (Settings established at 5300 lbs.)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "take-off restrictions",
@@ -965,14 +979,19 @@
         "e55-poh PDF p.41 (printed 2-5), Section II, POWER PLANT LIMITATIONS",
         "e55-poh PDF p.99 (printed 4-10), Section IV, TAKE-OFF"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "use of the performance graphs",
       "sources": [
         "e55-poh PDF p.128 (printed 5-13), Section V, COMMENTS PERTINENT TO THE USE OF PERFORMANCE GRAPHS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "take-off distance chart conditions",
@@ -981,7 +1000,11 @@
         "e55-poh PDF p.99 (printed 4-10), Section IV, TAKE-OFF",
         "e55-poh PDF p.120 (printed 5-5), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off distance example",
@@ -990,7 +1013,11 @@
         "e55-poh PDF p.120 (printed 5-5), Section V flight planning example",
         "e55-poh PDF p.119 (printed 5-4), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off flaps",
@@ -999,7 +1026,11 @@
         "e55-poh PDF p.98 (printed 4-9), Section IV, BEFORE TAKEOFF",
         "e55-poh PDF p.139 (printed 5-24), TAKE-OFF DISTANCE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -1016,7 +1047,8 @@
         "e55-poh PDF p.162 (printed 5-47), LANDING DISTANCE",
         "e55-poh PDF p.90 (printed 4-3), Section IV, AIRSPEEDS FOR SAFE OPERATION (Settings established at 5300 lbs.)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "inserts without performance data",
@@ -1029,7 +1061,8 @@
         "e55-poh PDF p.34 to p.36, CASA Airworthiness Directive AD/BEECH 55/85 Amdt 1",
         "e55-poh PDF p.85 to p.87"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "accelerate-stop distance",
@@ -1037,7 +1070,11 @@
         "e55-poh PDF p.140 (printed 5-25), ACCELERATE - STOP DISTANCE",
         "e55-poh PDF p.121 (printed 5-6), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "decision speed",
@@ -1045,7 +1082,11 @@
         "e55-poh PDF p.140 (printed 5-25), ACCELERATE - STOP DISTANCE",
         "e55-poh PDF p.121 (printed 5-6), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "accelerate-go distance",
@@ -1053,7 +1094,11 @@
         "e55-poh PDF p.141 (printed 5-26), ACCELERATE - GO DISTANCE",
         "e55-poh PDF p.121 (printed 5-6), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "accelerate-go ground roll",
@@ -1061,7 +1106,11 @@
         "e55-poh PDF p.141 (printed 5-26), ACCELERATE - GO DISTANCE",
         "e55-poh PDF p.139 (printed 5-24), TAKE-OFF DISTANCE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off weight",
@@ -1072,7 +1121,11 @@
         "e55-poh PDF p.120 (printed 5-5), Section V flight planning example",
         "e55-poh PDF p.121 (printed 5-6), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off flight path",
@@ -1080,7 +1133,12 @@
         "e55-poh PDF p.122 (printed 5-7), Section V flight planning example",
         "e55-poh PDF p.123 (printed 5-8), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "two-engine climb chart",
@@ -1089,14 +1147,22 @@
         "e55-poh PDF p.41 (printed 2-5), Section II, POWER PLANT LIMITATIONS",
         "e55-poh PDF p.99 (printed 4-10), Section IV, MAXIMUM PERFORMANCE CLIMB"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "two-engine climb example",
       "sources": [
         "e55-poh PDF p.142 (printed 5-27), CLIMB - TWO ENGINE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "two-engine climb speeds",
@@ -1105,7 +1171,11 @@
         "e55-poh PDF p.90 (printed 4-3), Section IV, AIRSPEEDS FOR SAFE OPERATION (Settings established at 5300 lbs.)",
         "e55-poh PDF p.99 (printed 4-10), Section IV, MAXIMUM PERFORMANCE CLIMB"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -1113,7 +1183,11 @@
         "e55-poh PDF p.144 (printed 5-29), TIME, FUEL, AND DISTANCE TO CLIMB",
         "e55-poh PDF p.99 (printed 4-10), Section IV, CRUISE CLIMB"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb examples",
@@ -1121,7 +1195,11 @@
         "e55-poh PDF p.144 (printed 5-29), TIME, FUEL, AND DISTANCE TO CLIMB",
         "e55-poh PDF p.123 (printed 5-8), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise climb speed",
@@ -1130,7 +1208,11 @@
         "e55-poh PDF p.90 (printed 4-3), Section IV, AIRSPEEDS FOR SAFE OPERATION (Settings established at 5300 lbs.)",
         "e55-poh PDF p.99 (printed 4-10), Section IV, CRUISE CLIMB"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one-engine take-off climb gradient",
@@ -1138,14 +1220,22 @@
         "e55-poh PDF p.143 (printed 5-28), TAKE-OFF CLIMB GRADIENT - ONE ENGINE INOPERATIVE",
         "e55-poh PDF p.122 (printed 5-7), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "one-engine climb",
       "sources": [
         "e55-poh PDF p.145 (printed 5-30), CLIMB - ONE ENGINE INOPERATIVE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one-engine service ceiling",
@@ -1153,7 +1243,11 @@
         "e55-poh PDF p.146 (printed 5-31), SERVICE CEILING - ONE ENGINE INOPERATIVE",
         "e55-poh PDF p.145 (printed 5-30), CLIMB - ONE ENGINE INOPERATIVE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one-engine speeds",
@@ -1166,7 +1260,12 @@
         "e55-poh PDF p.75 (printed 3-9), Section III, ONE ENGINE INOPERATIVE LANDING and ONE ENGINE INOPERATIVE GO-AROUND",
         "e55-poh PDF p.71 (printed 3-5), Section III, ENGINE FAILURE AFTER LIFT-OFF AND IN FLIGHT"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "landing flaps",
@@ -1179,14 +1278,22 @@
         "e55-poh PDF p.128 (printed 5-13), Section V flight planning example",
         "e55-poh PDF p.75 (printed 3-9), Section III, ONE ENGINE INOPERATIVE LANDING and ONE ENGINE INOPERATIVE GO-AROUND"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance chart",
       "sources": [
         "e55-poh PDF p.162 (printed 5-47), LANDING DISTANCE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance example",
@@ -1196,7 +1303,11 @@
         "e55-poh PDF p.120 (printed 5-5), Section V flight planning example",
         "e55-poh PDF p.127 (printed 5-12), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing approach speed",
@@ -1204,14 +1315,22 @@
         "e55-poh PDF p.162 (printed 5-47), LANDING DISTANCE",
         "e55-poh PDF p.90 (printed 4-3), Section IV, AIRSPEEDS FOR SAFE OPERATION (Settings established at 5300 lbs.)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "balked landing climb chart",
       "sources": [
         "e55-poh PDF p.161 (printed 5-46), CLIMB - BALKED LANDING"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing climb example",
@@ -1219,7 +1338,11 @@
         "e55-poh PDF p.161 (printed 5-46), CLIMB - BALKED LANDING",
         "e55-poh PDF p.128 (printed 5-13), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing procedure",
@@ -1229,7 +1352,11 @@
         "e55-poh PDF p.161 (printed 5-46), CLIMB - BALKED LANDING",
         "e55-poh PDF p.142 (printed 5-27), CLIMB - TWO ENGINE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "landing weight",
@@ -1238,7 +1365,12 @@
         "e55-poh PDF p.161 (printed 5-46), CLIMB - BALKED LANDING",
         "e55-poh PDF p.44 (printed 2-8), Section II, WEIGHTS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "cruise power settings",
@@ -1248,7 +1380,11 @@
         "e55-poh PDF p.125 (printed 5-10), Section V flight planning example",
         "e55-poh PDF p.127 (printed 5-12), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise power settings above 12,000 ft",
@@ -1256,7 +1392,11 @@
         "e55-poh PDF p.149 (printed 5-34) to p.152 (printed 5-37), CRUISE POWER SETTINGS",
         "e55-poh PDF p.147 (printed 5-32), CRUISE SPEEDS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise speeds chart",
@@ -1269,7 +1409,11 @@
         "e55-poh PDF p.156 (printed 5-41)",
         "e55-poh PDF p.158 (printed 5-43)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance profiles",
@@ -1283,14 +1427,22 @@
         "e55-poh PDF p.158 (printed 5-43)",
         "e55-poh PDF p.147 (printed 5-32), CRUISE SPEEDS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "holding time",
       "sources": [
         "e55-poh PDF p.159 (printed 5-44), HOLDING TIME"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to descend",
@@ -1298,7 +1450,11 @@
         "e55-poh PDF p.160 (printed 5-45), TIME, FUEL AND DISTANCE TO DESCEND",
         "e55-poh PDF p.125 (printed 5-10), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "descent speeds",
@@ -1306,7 +1462,11 @@
         "e55-poh PDF p.101 (printed 4-12), Section IV, DESCENT",
         "e55-poh PDF p.160 (printed 5-45), TIME, FUEL AND DISTANCE TO DESCEND"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide and emergency descent",
@@ -1315,7 +1475,11 @@
         "e55-poh PDF p.73 (printed 3-7), Section III, EMERGENCY DESCENT",
         "e55-poh PDF p.69 (printed 3-3), Section III, EMERGENCY AIRSPEEDS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "fuel for start, runup, taxi and take-off",
@@ -1325,21 +1489,35 @@
         "e55-poh PDF p.155 (printed 5-40)",
         "e55-poh PDF p.157 (printed 5-42)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "manifold pressure and rpm for cruise",
       "sources": [
         "e55-poh PDF p.135 (printed 5-20), MANIFOLD PRESSURE vs RPM"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "fuel flow vs brake horsepower",
       "sources": [
         "e55-poh PDF p.148 (printed 5-33), FUEL FLOW vs BRAKE HORSEPOWER"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "mixture in cruise",
@@ -1349,7 +1527,11 @@
         "e55-poh PDF p.148 (printed 5-33), FUEL FLOW vs BRAKE HORSEPOWER",
         "e55-poh PDF p.125 (printed 5-10), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "one engine inoperative cruise",
@@ -1358,7 +1540,11 @@
         "e55-poh PDF p.149 (printed 5-34) to p.152 (printed 5-37), CRUISE POWER SETTINGS",
         "e55-poh PDF p.83 (printed 3-17), Section III, SIMULATED ONE ENGINE INOPERATIVE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "document",
@@ -1374,7 +1560,8 @@
         "b55-poh PDF p.3, Log of Temporary Changes",
         "b55-poh PDF p.118 (printed 5-3), Section V, INTRODUCTION TO PERFORMANCE AND FLIGHT PLANNING"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "serial effectivity and the gross weight kit",
@@ -1387,7 +1574,8 @@
         "b55-poh PDF p.44 (printed 2-11)",
         "b55-poh PDF p.118 (printed 5-3), Section V, INTRODUCTION TO PERFORMANCE AND FLIGHT PLANNING"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "operating limits",
@@ -1397,7 +1585,8 @@
         "b55-poh PDF p.36 (printed 2-3), Section II, AIRSPEED LIMITATIONS",
         "b55-poh PDF p.90 (printed 4-3), Section IV, AIRSPEEDS FOR SAFE OPERATION (5100 LBS)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "take-off restrictions",
@@ -1407,7 +1596,11 @@
         "b55-poh PDF p.324, Auxiliary Fuel Tank Annunciator Light supplement, LIMITATIONS, PLACARDS",
         "b55-poh PDF p.322 to p.326, Auxiliary Fuel Tank Annunciator Light supplement"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "crosswind",
@@ -1415,14 +1608,20 @@
         "b55-poh PDF p.90 (printed 4-3), Section IV, AIRSPEEDS FOR SAFE OPERATION (5100 LBS)",
         "b55-poh PDF p.139 (printed 5-24), WIND COMPONENTS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "use of the performance graphs",
       "sources": [
         "b55-poh PDF p.129 (printed 5-14), Section V, COMMENTS PERTINENT TO THE USE OF PERFORMANCE GRAPHS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "take-off flaps",
@@ -1431,7 +1630,11 @@
         "b55-poh PDF p.98 (printed 4-9), Section IV, BEFORE TAKEOFF",
         "b55-poh PDF p.140 (printed 5-25), TAKE-OFF DISTANCE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "inserts without performance data",
@@ -1452,14 +1655,16 @@
         "b55-poh PDF p.335",
         "b55-poh PDF p.336, Hartzell Propeller supplement, STC SA795CE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "operation in the United Kingdom",
       "sources": [
         "b55-poh PDF p.297 to p.304, Operation In The United Kingdom supplement"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "take-off distance chart conditions",
@@ -1468,7 +1673,11 @@
         "b55-poh PDF p.121 (printed 5-6), Section V flight planning example",
         "b55-poh PDF p.90 (printed 4-3), Section IV, AIRSPEEDS FOR SAFE OPERATION (5100 LBS)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off distance example",
@@ -1479,7 +1688,11 @@
         "b55-poh PDF p.142 (printed 5-27), ACCELERATE - GO",
         "b55-poh PDF p.122 (printed 5-7), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -1497,7 +1710,8 @@
         "b55-poh PDF p.90 (printed 4-3), Section IV, AIRSPEEDS FOR SAFE OPERATION (5100 LBS)",
         "b55-poh PDF p.118 (printed 5-3), Section V, INTRODUCTION TO PERFORMANCE AND FLIGHT PLANNING"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "accelerate-stop distance",
@@ -1505,7 +1719,11 @@
         "b55-poh PDF p.141 (printed 5-26), ACCELERATE - STOP DISTANCE",
         "b55-poh PDF p.121 (printed 5-6), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "decision speed",
@@ -1513,7 +1731,11 @@
         "b55-poh PDF p.141 (printed 5-26), ACCELERATE - STOP DISTANCE",
         "b55-poh PDF p.121 (printed 5-6), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "accelerate-go distance",
@@ -1521,7 +1743,11 @@
         "b55-poh PDF p.142 (printed 5-27), ACCELERATE - GO",
         "b55-poh PDF p.122 (printed 5-7), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off weight",
@@ -1530,14 +1756,23 @@
         "b55-poh PDF p.74 (printed 3-5), Section III, ENGINE FAILURE AFTER LIFT-OFF AND IN FLIGHT",
         "b55-poh PDF p.120 (printed 5-5), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off flight path",
       "sources": [
         "b55-poh PDF p.123 (printed 5-8), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "two-engine climb",
@@ -1546,14 +1781,22 @@
         "b55-poh PDF p.99 (printed 4-10), Section IV, MAXIMUM PERFORMANCE CLIMB",
         "b55-poh PDF p.38 (printed 2-5), Section II, POWER PLANT LIMITATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "two-engine climb example",
       "sources": [
         "b55-poh PDF p.143 (printed 5-28), CLIMB - TWO ENGINE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "two-engine climb speeds",
@@ -1562,7 +1805,11 @@
         "b55-poh PDF p.90 (printed 4-3), Section IV, AIRSPEEDS FOR SAFE OPERATION (5100 LBS)",
         "b55-poh PDF p.99 (printed 4-10), Section IV, MAXIMUM PERFORMANCE CLIMB"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one-engine take-off climb gradient",
@@ -1570,14 +1817,22 @@
         "b55-poh PDF p.144 (printed 5-29), TAKE-OFF CLIMB GRADIENT - ONE ENGINE INOPERATIVE",
         "b55-poh PDF p.122 (printed 5-7), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "one-engine climb",
       "sources": [
         "b55-poh PDF p.146 (printed 5-31), CLIMB - ONE ENGINE INOPERATIVE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one-engine service ceiling",
@@ -1585,7 +1840,11 @@
         "b55-poh PDF p.147 (printed 5-32), SERVICE CEILING - ONE ENGINE INOPERATIVE",
         "b55-poh PDF p.146 (printed 5-31), CLIMB - ONE ENGINE INOPERATIVE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one-engine speeds",
@@ -1598,7 +1857,12 @@
         "b55-poh PDF p.78 (printed 3-9), Section III, ONE ENGINE INOPERATIVE LANDING and GO-AROUND",
         "b55-poh PDF p.74 (printed 3-5), Section III, ENGINE FAILURE AFTER LIFT-OFF AND IN FLIGHT"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb",
@@ -1606,7 +1870,11 @@
         "b55-poh PDF p.145 (printed 5-30), TIME, FUEL AND DISTANCE TO CLIMB",
         "b55-poh PDF p.99 (printed 4-10), Section IV, CRUISE CLIMB"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb examples",
@@ -1614,7 +1882,11 @@
         "b55-poh PDF p.145 (printed 5-30), TIME, FUEL AND DISTANCE TO CLIMB",
         "b55-poh PDF p.124 (printed 5-9), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise climb speed",
@@ -1623,7 +1895,11 @@
         "b55-poh PDF p.90 (printed 4-3), Section IV, AIRSPEEDS FOR SAFE OPERATION (5100 LBS)",
         "b55-poh PDF p.99 (printed 4-10), Section IV, CRUISE CLIMB"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing flaps",
@@ -1635,14 +1911,22 @@
         "b55-poh PDF p.161 (printed 5-46), CLIMB - BALKED LANDING",
         "b55-poh PDF p.78 (printed 3-9), Section III, ONE ENGINE INOPERATIVE LANDING and GO-AROUND"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance chart",
       "sources": [
         "b55-poh PDF p.162 (printed 5-47), LANDING DISTANCE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance example",
@@ -1651,7 +1935,11 @@
         "b55-poh PDF p.128 (printed 5-13), Section V flight planning example",
         "b55-poh PDF p.120 (printed 5-5), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing approach speed",
@@ -1659,14 +1947,22 @@
         "b55-poh PDF p.162 (printed 5-47), LANDING DISTANCE",
         "b55-poh PDF p.90 (printed 4-3), Section IV, AIRSPEEDS FOR SAFE OPERATION (5100 LBS)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "balked landing climb chart",
       "sources": [
         "b55-poh PDF p.161 (printed 5-46), CLIMB - BALKED LANDING"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing climb example",
@@ -1674,7 +1970,11 @@
         "b55-poh PDF p.161 (printed 5-46), CLIMB - BALKED LANDING",
         "b55-poh PDF p.128 (printed 5-13), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "balked landing procedure",
@@ -1684,7 +1984,11 @@
         "b55-poh PDF p.161 (printed 5-46), CLIMB - BALKED LANDING",
         "b55-poh PDF p.143 (printed 5-28), CLIMB - TWO ENGINE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "landing weight",
@@ -1693,7 +1997,12 @@
         "b55-poh PDF p.161 (printed 5-46), CLIMB - BALKED LANDING",
         "b55-poh PDF p.42 (printed 2-9), Section II, WEIGHTS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*",
+        "go-around/*"
+      ]
     },
     {
       "subject": "cruise power settings",
@@ -1702,7 +2011,11 @@
         "b55-poh PDF p.125 (printed 5-10), Section V flight planning example",
         "b55-poh PDF p.127 (printed 5-12), Section V flight planning example, TIME - FUEL - DISTANCE and reserve fuel"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "flight planning example's cruise figures",
@@ -1711,7 +2024,11 @@
         "b55-poh PDF p.127 (printed 5-12), Section V flight planning example, TIME - FUEL - DISTANCE and reserve fuel",
         "b55-poh PDF p.151 (printed 5-36) to p.154 (printed 5-39), CRUISE POWER SETTINGS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "fuel flow vs fuel pressure",
@@ -1719,7 +2036,11 @@
         "b55-poh PDF p.150 (printed 5-35), FUEL FLOW vs FUEL PRESSURE",
         "b55-poh PDF p.125 (printed 5-10), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise speeds chart",
@@ -1730,7 +2051,11 @@
         "b55-poh PDF p.156 (printed 5-41), ENDURANCE PROFILE",
         "b55-poh PDF p.158 (printed 5-43)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance profiles",
@@ -1742,7 +2067,11 @@
         "b55-poh PDF p.158 (printed 5-43)",
         "b55-poh PDF p.148 (printed 5-33), CRUISE SPEEDS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "misdrawn maximum power range",
@@ -1753,14 +2082,22 @@
         "b55-poh PDF p.158 (printed 5-43)",
         "b55-poh PDF p.148 (printed 5-33), CRUISE SPEEDS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "holding time",
       "sources": [
         "b55-poh PDF p.159 (printed 5-44), HOLDING TIME"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to descend",
@@ -1768,7 +2105,11 @@
         "b55-poh PDF p.160 (printed 5-45), TIME, FUEL AND DISTANCE TO DESCEND",
         "b55-poh PDF p.126 (printed 5-11), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "descent speeds",
@@ -1776,7 +2117,11 @@
         "b55-poh PDF p.101 (printed 4-12), Section IV, DESCENT",
         "b55-poh PDF p.160 (printed 5-45), TIME, FUEL AND DISTANCE TO DESCEND"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide and emergency descent",
@@ -1785,7 +2130,11 @@
         "b55-poh PDF p.76 (printed 3-7), Section III, EMERGENCY DESCENT",
         "b55-poh PDF p.72 (printed 3-3), Section III, EMERGENCY AIRSPEEDS (5100 LBS)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "fuel for start, runup, taxi and take-off",
@@ -1794,21 +2143,35 @@
         "b55-poh PDF p.155 (printed 5-40), RANGE PROFILE",
         "b55-poh PDF p.157 (printed 5-42)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "manifold pressure and rpm for cruise",
       "sources": [
         "b55-poh PDF p.136 (printed 5-21), MANIFOLD PRESSURE vs RPM"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "fuel flow vs brake horsepower",
       "sources": [
         "b55-poh PDF p.149 (printed 5-34), FUEL FLOW vs BRAKE HORSEPOWER"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
     },
     {
       "subject": "mixture in cruise",
@@ -1818,7 +2181,11 @@
         "b55-poh PDF p.149 (printed 5-34), FUEL FLOW vs BRAKE HORSEPOWER",
         "b55-poh PDF p.125 (printed 5-10), Section V flight planning example"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "one engine inoperative cruise",
@@ -1828,7 +2195,11 @@
         "b55-poh PDF p.85 (printed 3-16), Section III, SIMULATED ONE ENGINE INOPERATIVE",
         "b55-poh PDF p.86 (printed 3-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "operation in the United Kingdom without its supplement",
@@ -1839,7 +2210,12 @@
         "b55-uk PDF p.302 (printed 6 of 8), SECTION IV - NORMAL PROCEDURES, FLAPLESS LANDING",
         "b55-uk PDF p.300 (printed 4 of 8), SECTION II, AIR TEMPERATURE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "approval and revision",
@@ -1850,7 +2226,8 @@
         "b55-poh PDF p.292, Section IX, LOG OF SUPPLEMENTS",
         "b55-poh PDF p.293"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity",
@@ -1859,7 +2236,8 @@
         "b55-uk PDF p.299 (printed 3 of 8), SECTION I - GENERAL",
         "b55-poh PDF p.1, title page"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "certification and scheduled performance",
@@ -1868,7 +2246,8 @@
         "b55-uk PDF p.300 (printed 4 of 8), SECTION II, PERFORMANCE",
         "b55-poh PDF p.1, title page"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "take-off distance graph",
@@ -1877,14 +2256,22 @@
         "b55-uk PDF p.302 (printed 6 of 8), SECTION V - PERFORMANCE, TAKE-OFF DISTANCE",
         "b55-poh PDF p.140 (printed 5-25), TAKE-OFF DISTANCE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "reported winds",
       "sources": [
         "b55-uk PDF p.303 (printed 7 of 8), TAKE-OFF DISTANCE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off speeds",
@@ -1895,14 +2282,19 @@
         "b55-poh PDF p.140 (printed 5-25), TAKE-OFF DISTANCE",
         "b55-poh PDF p.36 (printed 2-3), Section II, AIRSPEED LIMITATIONS"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "lighter weights",
       "sources": [
         "b55-uk PDF p.303 (printed 7 of 8), TAKE-OFF DISTANCE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "grass runways",
@@ -1911,7 +2303,12 @@
       ],
       "conditions": {
         "runway-surface": "grass"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air temperature",
@@ -1921,7 +2318,8 @@
       ],
       "conditions": {
         "operation": "scheduled"
-      }
+      },
+      "kind": "manual"
     },
     {
       "subject": "flapless landing",
@@ -1933,14 +2331,22 @@
       ],
       "conditions": {
         "landing-flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "true airspeed over water",
       "sources": [
         "b55-uk PDF p.300 (printed 4 of 8), SECTION II, CRUISE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "paragraphs without a performance figure",
@@ -1950,7 +2356,8 @@
         "b55-uk SECTION III",
         "b55-uk PDF p.304 (printed 8 of 8), SECTIONS VI, VII and VIII"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     }
   ],
   "limits": [
@@ -2707,6 +3114,8 @@
         "operation": "scheduled"
       },
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "isa-deviation",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3570,6 +3979,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "unreliable",
       "conditions": {
         "cruise-power": "maximum",
         "fuel-tanks": "100-gallons"
@@ -4185,7 +4595,8 @@
         "grass": {
           "label": "short dry grass with a firm subsoil",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         }
       }
     },
@@ -4568,7 +4979,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     }
@@ -6308,7 +6720,7 @@
       "identity": "climb/climb-gradient",
       "phase": "climb",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "climb-gradient-altitude",
@@ -7719,7 +8131,8 @@
         ],
         "tolerance": 1.6,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "e55-poh/two-engine-climb-speeds/cruise climb.csv": {
       "identity": "climb/speed-climb",
@@ -7821,7 +8234,7 @@
       "identity": "single-engine-takeoff-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "single-engine-takeoff-climb-gradient-altitude",
@@ -8029,7 +8442,7 @@
       "identity": "single-engine-climb-gradient",
       "phase": "climb",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "single-engine-climb-gradient-altitude",
@@ -9136,7 +9549,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "balked-landing-climb-gradient-altitude",
@@ -11352,7 +11765,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -11476,7 +11890,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -11617,7 +12032,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -11758,7 +12174,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -11889,7 +12306,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -11919,7 +12337,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -11936,7 +12355,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "e55-poh/cruise/recommended cruise power, 24 in Hg/range, 100 gallons.csv": {
       "identity": "cruise/range",
@@ -11980,7 +12400,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -12010,7 +12431,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -12046,7 +12468,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "e55-poh/cruise/recommended cruise power, 21 in Hg/range, 100 gallons.csv": {
       "identity": "cruise/range",
@@ -12090,7 +12513,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -12120,7 +12544,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -12156,7 +12581,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "e55-poh/cruise/economy cruise power/range, 100 gallons.csv": {
       "identity": "cruise/range",
@@ -12200,7 +12626,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -12230,7 +12657,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -12247,7 +12675,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "e55-poh/cruise/maximum cruise power/endurance, 100 gallons.csv": {
       "identity": "cruise/endurance",
@@ -12291,7 +12720,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -12321,7 +12751,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -12382,7 +12813,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -12412,7 +12844,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -12492,7 +12925,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -12522,7 +12956,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -12602,7 +13037,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -12632,7 +13068,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -12693,7 +13130,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -12723,7 +13161,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -12740,7 +13179,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "e55-poh/cruise/recommended cruise power, 24 in Hg/range, 136 gallons.csv": {
       "identity": "cruise/range",
@@ -12784,7 +13224,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -12814,7 +13255,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -12850,7 +13292,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "e55-poh/cruise/recommended cruise power, 21 in Hg/range, 136 gallons.csv": {
       "identity": "cruise/range",
@@ -12894,7 +13337,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -12924,7 +13368,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -12960,7 +13405,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "e55-poh/cruise/economy cruise power/range, 136 gallons.csv": {
       "identity": "cruise/range",
@@ -13004,7 +13450,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13034,7 +13481,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -13051,7 +13499,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "e55-poh/cruise/maximum cruise power/endurance, 136 gallons.csv": {
       "identity": "cruise/endurance",
@@ -13095,7 +13544,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13125,7 +13575,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -13186,7 +13637,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13216,7 +13668,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -13296,7 +13749,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13326,7 +13780,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -13406,7 +13861,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13436,7 +13892,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -13497,7 +13954,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13527,7 +13985,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -13544,7 +14003,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "e55-poh/cruise/recommended cruise power, 24 in Hg/range, 166 gallons.csv": {
       "identity": "cruise/range",
@@ -13588,7 +14048,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13618,7 +14079,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -13654,7 +14116,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "e55-poh/cruise/recommended cruise power, 21 in Hg/range, 166 gallons.csv": {
       "identity": "cruise/range",
@@ -13698,7 +14161,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13728,7 +14192,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -13764,7 +14229,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "e55-poh/cruise/economy cruise power/range, 166 gallons.csv": {
       "identity": "cruise/range",
@@ -13808,7 +14274,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13838,7 +14305,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -13855,7 +14323,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "e55-poh/cruise/maximum cruise power/endurance, 166 gallons.csv": {
       "identity": "cruise/endurance",
@@ -13899,7 +14368,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -13929,7 +14399,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -13990,7 +14461,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -14020,7 +14492,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -14100,7 +14573,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -14130,7 +14604,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -14210,7 +14685,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -14240,7 +14716,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -14386,7 +14863,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -14401,12 +14879,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -14530,7 +15010,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -14545,12 +15026,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -14674,7 +15157,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -14689,12 +15173,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -14788,7 +15274,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "e55-poh/descent/emergency descent speed.csv": {
       "identity": "descent/speed-emergency-descent",
@@ -14819,7 +15306,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "propeller",
@@ -14829,7 +15317,8 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         },
         {
           "name": "flaps",
@@ -14879,22 +15368,26 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "feathered"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -14936,12 +15429,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -14983,12 +15478,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -15071,22 +15568,26 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "feathered"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -15121,7 +15622,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "b55-poh/b55-takeoff-distance/altitude.csv": {
       "identity": "b55-takeoff-distance-altitude",
@@ -17052,7 +17554,7 @@
       "identity": "climb/climb-gradient",
       "phase": "climb",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "b55-climb-gradient-altitude",
@@ -17270,7 +17772,7 @@
       "identity": "single-engine-takeoff-climb-gradient",
       "phase": "takeoff",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "b55-single-engine-takeoff-climb-gradient-altitude",
@@ -17478,7 +17980,7 @@
       "identity": "single-engine-climb-gradient",
       "phase": "climb",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "b55-single-engine-climb-gradient-altitude",
@@ -18604,7 +19106,8 @@
         ],
         "tolerance": 1.55,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "b55-poh/two-engine-climb-speeds/cruise climb.csv": {
       "identity": "climb/speed-climb",
@@ -19294,7 +19797,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "b55-balked-landing-climb-gradient-altitude",
@@ -21823,7 +22326,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -21947,7 +22451,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -22088,7 +22593,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -22212,7 +22718,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -22397,7 +22904,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -22427,7 +22935,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -22444,7 +22953,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "b55-poh/cruise/recommended cruise power, 24 in Hg/range, 100 gallons.csv": {
       "identity": "cruise/range",
@@ -22488,7 +22998,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -22518,7 +23029,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -22554,7 +23066,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "b55-poh/cruise/recommended cruise power, 22 in Hg/range, 100 gallons.csv": {
       "identity": "cruise/range",
@@ -22598,7 +23111,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -22628,7 +23142,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -22645,7 +23160,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "b55-poh/cruise/economy cruise power/range, 100 gallons.csv": {
       "identity": "cruise/range",
@@ -22689,7 +23205,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -22719,7 +23236,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -22736,7 +23254,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "b55-poh/cruise/maximum cruise power/endurance, 100 gallons.csv": {
       "identity": "cruise/endurance",
@@ -22780,7 +23299,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -22810,7 +23330,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -22871,7 +23392,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -22901,7 +23423,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -22981,7 +23504,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -23011,7 +23535,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -23072,7 +23597,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -23102,7 +23628,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -23163,7 +23690,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -23193,7 +23721,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -23210,7 +23739,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "b55-poh/cruise/recommended cruise power, 24 in Hg/range, 136 gallons.csv": {
       "identity": "cruise/range",
@@ -23254,7 +23784,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -23284,7 +23815,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -23320,7 +23852,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "b55-poh/cruise/recommended cruise power, 22 in Hg/range, 136 gallons.csv": {
       "identity": "cruise/range",
@@ -23364,7 +23897,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -23394,7 +23928,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -23411,7 +23946,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "b55-poh/cruise/economy cruise power/range, 136 gallons.csv": {
       "identity": "cruise/range",
@@ -23455,7 +23991,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -23485,7 +24022,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -23502,7 +24040,8 @@
       },
       "conservative": {
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "b55-poh/cruise/maximum cruise power/endurance, 136 gallons.csv": {
       "identity": "cruise/endurance",
@@ -23546,7 +24085,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -23576,7 +24116,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -23637,7 +24178,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -23667,7 +24209,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [
@@ -23747,7 +24290,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -23777,7 +24321,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -23838,7 +24383,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -23868,7 +24414,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "economy-cruise"
         }
       ],
       "checks": [],
@@ -24010,7 +24557,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -24025,12 +24573,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -24154,7 +24704,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -24169,12 +24720,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -24298,7 +24851,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -24313,12 +24867,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -24412,7 +24968,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "b55-poh/descent/emergency descent speed.csv": {
       "identity": "descent/speed-emergency-descent",
@@ -24443,7 +25000,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "idle"
         },
         {
           "name": "propeller",
@@ -24453,7 +25011,8 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "down"
         },
         {
           "name": "flaps",
@@ -24503,22 +25062,26 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "feathered"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -24560,12 +25123,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -24607,12 +25172,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -24695,22 +25262,26 @@
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "feathered"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -24745,7 +25316,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "b55-uk/b55-uk-takeoff-distance/altitude.csv": {
       "identity": "b55-uk-takeoff-distance-altitude",
@@ -34112,7 +34684,7 @@
     "single-engine-climb-gradient": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },
@@ -34175,7 +34747,7 @@
     "single-engine-takeoff-climb-gradient": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },

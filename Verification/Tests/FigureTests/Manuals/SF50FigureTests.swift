@@ -147,26 +147,27 @@ struct `The SF50's takeoff charts` {
 
   /// The chart's notes at 6,000 lb: 7% off the run and 6% off the distance for each 10 kt of headwind,
   /// 40% and 35% on for 10 kt of tailwind, 14% on the run for each 1% uphill and 2% off for each 1%
-  /// downhill, and 21% on the distance for an unpaved runway.
+  /// downhill, and 21% on the distance for an unpaved runway, where there is no run. The distance
+  /// gains the feet that the slope adds to the run, and loses none.
   @Test(
     arguments: [
-      (Operation(weight: 6000, headwind: 10), 0.93, 0.94),
-      (Operation(weight: 6000, headwind: -10), 1.40, 1.35),
-      (Operation(weight: 6000, slope: 0.02), 1.28, 1),
-      (Operation(weight: 6000, slope: -0.02), 0.96, 1),
-      (Operation(weight: 6000, surface: .turf), 1, 1.21),
-      (Operation(weight: 6000, headwind: -10, slope: 0.02), 1.68, 1.35)
-    ] as [(Operation, Double, Double)]
+      (Operation(weight: 6000, headwind: 10), 0.93, 3519 * 0.94),
+      (Operation(weight: 6000, headwind: -10), 1.40, 3519 * 1.35),
+      (Operation(weight: 6000, slope: 0.02), 1.28, 3519 + 2231 * 0.28),
+      (Operation(weight: 6000, slope: -0.02), 0.96, 3519),
+      (Operation(weight: 6000, surface: .turf), nil, 3519 * 1.21),
+      (Operation(weight: 6000, headwind: -10, slope: 0.02), 1.68, 3519 * 1.35 + 2231 * 0.28)
+    ] as [(Operation, Double?, Double)]
   )
   func `are corrected by their notes, added together`(
     operation: Operation,
-    run: Double,
+    run: Double?,
     distance: Double
   ) throws {
     let results = try Airplane.sf50().takeoff(operation).results
 
-    #expect(isSame(results.takeoffRun.number(in: .feet), 2231 * run))
-    #expect(isSame(results.takeoffDistance.number(in: .feet), 3519 * distance))
+    #expect(isSame(results.takeoffRun.number(in: .feet), run.map { 2231 * $0 }))
+    #expect(isSame(results.takeoffDistance.number(in: .feet), distance))
   }
 }
 
@@ -236,19 +237,22 @@ struct `The SF50's landing charts` {
   }
 
   /// The chart's notes with flaps 50 at 5,550 lb: 42% on the run and 38% on the distance for 10 kt of
-  /// tailwind, 6% on the run for each 1% downhill and 20% on the distance for an unpaved runway.
+  /// tailwind, 6% on the run for each 1% downhill and 20% on the distance for an unpaved runway, where
+  /// there is no run. The distance gains the feet that the slope adds to the run.
   @Test(
     arguments: [
-      (Operation(weight: 5550, headwind: -10, choices: [.flaps: "50"]), 1.42, 1.38),
-      (Operation(weight: 5550, slope: -0.02, choices: [.flaps: "50"]), 1.12, 1),
-      (Operation(weight: 5550, surface: .turf, choices: [.flaps: "50"]), 1, 1.20)
-    ] as [(Operation, Double, Double)]
+      (Operation(weight: 5550, headwind: -10, choices: [.flaps: "50"]), 1.42, 3247 * 1.38),
+      (
+        Operation(weight: 5550, slope: -0.02, choices: [.flaps: "50"]), 1.12, 3247 + 2177 * 0.12
+      ),
+      (Operation(weight: 5550, surface: .turf, choices: [.flaps: "50"]), nil, 3247 * 1.20)
+    ] as [(Operation, Double?, Double)]
   )
-  func `are corrected by their notes`(operation: Operation, run: Double, distance: Double) throws {
+  func `are corrected by their notes`(operation: Operation, run: Double?, distance: Double) throws {
     let results = try Airplane.sf50().landing(operation).results
 
-    #expect(isSame(results.landingRun.number(in: .feet), 2177 * run))
-    #expect(isSame(results.landingDistance.number(in: .feet), 3247 * distance))
+    #expect(isSame(results.landingRun.number(in: .feet), run.map { 2177 * $0 }))
+    #expect(isSame(results.landingDistance.number(in: .feet), distance))
   }
 
   /// The chart leaves the cells blank where the airplane doesn't climb well enough to go around.
@@ -368,7 +372,7 @@ struct `The SF50's contaminated runways` {
   }
 
   /// The factors of AC 91-79B for the distance, by runway condition code. The circular gives none for
-  /// the run. Code 6 is a dry runway.
+  /// the run. Code 6 is a dry runway, and the manual has a run for a paved one only.
   @Test(
     arguments: [
       (1, .paved, 5.10), (2, .paved, 4.00), (3, .paved, 3.20), (4, .paved, 2.80),
@@ -390,7 +394,7 @@ struct `The SF50's contaminated runways` {
     ).results
 
     #expect(isSame(results.landingDistance.number(in: .feet), 2566 * factor))
-    #expect(results.landingRun.number(in: .feet) == (code == 6 ? 1650 : nil))
+    #expect(results.landingRun.number(in: .feet) == (code == 6 && surface == .paved ? 1650 : nil))
   }
 
   @Test

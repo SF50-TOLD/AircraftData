@@ -418,7 +418,9 @@
         28,
         29,
         30,
-        31
+        31,
+        32,
+        33
       ],
       "limits": [
         0,
@@ -581,8 +583,6 @@
         "takeoff/paved/weight.csv": "m20r"
       },
       "notes": [
-        32,
-        33,
         34,
         35,
         36,
@@ -620,7 +620,11 @@
         68,
         69,
         70,
-        71
+        71,
+        72,
+        73,
+        74,
+        75
       ],
       "limits": [
         5,
@@ -797,8 +801,6 @@
         "takeoff/paved/weight.csv": "m20r"
       },
       "notes": [
-        32,
-        33,
         34,
         35,
         36,
@@ -827,18 +829,22 @@
         59,
         60,
         61,
-        72,
-        73,
         62,
         63,
         64,
         65,
+        76,
+        77,
         66,
         67,
         68,
         69,
         70,
-        71
+        71,
+        72,
+        73,
+        74,
+        75
       ],
       "limits": [
         5,
@@ -998,10 +1004,6 @@
         "takeoff/paved/speed at 50 ft.csv": "m20tn"
       },
       "notes": [
-        74,
-        75,
-        76,
-        77,
         78,
         79,
         80,
@@ -1033,7 +1035,12 @@
         106,
         107,
         108,
-        109
+        109,
+        110,
+        111,
+        112,
+        113,
+        114
       ],
       "limits": [
         15,
@@ -1191,11 +1198,6 @@
         "takeoff/paved/speed at 50 ft.csv": "m20v"
       },
       "notes": [
-        110,
-        111,
-        112,
-        113,
-        114,
         115,
         116,
         117,
@@ -1231,7 +1233,14 @@
         147,
         148,
         149,
-        150
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157
       ],
       "limits": [
         23,
@@ -1328,13 +1337,6 @@
         "takeoff/take-off and climb/rotation speed, low end.csv": "m20f"
       },
       "notes": [
-        151,
-        152,
-        153,
-        154,
-        155,
-        156,
-        157,
         158,
         159,
         160,
@@ -1349,7 +1351,14 @@
         169,
         170,
         171,
-        172
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
       ],
       "limits": [
         34,
@@ -1468,13 +1477,6 @@
         "takeoff/take-off and climb/rotation speed, low end.csv": "m20f"
       },
       "notes": [
-        151,
-        152,
-        153,
-        154,
-        155,
-        156,
-        157,
         158,
         159,
         160,
@@ -1489,11 +1491,18 @@
         169,
         170,
         171,
+        172,
         173,
         174,
         175,
         176,
-        172
+        177,
+        178,
+        180,
+        181,
+        182,
+        183,
+        179
       ],
       "limits": [
         34,
@@ -1599,7 +1608,8 @@
         "m20j PDF p.92 (printed 5-24), Cruise Power Schedule (2 of 2)",
         "m20j PDF p.103 (printed 5-35), Normal Landing Distance - Grass Surface"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "serial effectivity",
@@ -1610,7 +1620,8 @@
         "m20j PDF p.13 (printed 1-3), Descriptive Data",
         "m20j PDF p.25 (printed 2-5), Power Plant Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "propeller",
@@ -1619,7 +1630,8 @@
         "m20j PDF p.14 (printed 1-4), Propeller and Maximum Certificated Weights",
         "m20j PDF p.25 (printed 2-5), Power Plant Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff flaps",
@@ -1628,7 +1640,11 @@
         "m20j PDF p.62 (printed 4-8), Before Takeoff",
         "m20j PDF p.63 (printed 4-9), Takeoff (Normal)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "cowl flaps",
@@ -1637,21 +1653,47 @@
         "m20j PDF p.83 (printed 5-15), Normal Takeoff Distance",
         "m20j PDF p.62 (printed 4-8), Before Takeoff"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "fuel in the selected tank",
       "sources": [
         "m20j PDF p.27 (printed 2-7), Weight Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "descent/*"
+      ]
+    },
+    {
+      "subject": "ice on the airframe raises the approach speed and lengthens the landing",
+      "sources": [
+        "m20j PDF p.51 (printed 3-13), Icing"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/speed-approach",
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "unapplied": true
     },
     {
       "subject": "engine cooling",
       "sources": [
         "m20j PDF p.72 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "demonstrated crosswind",
@@ -1661,7 +1703,12 @@
         "m20j PDF p.103 (printed 5-35), Normal Landing Distance - Grass Surface",
         "m20j PDF p.74 (printed 5-6), Crosswind Component Chart"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard atmosphere and humidity",
@@ -1673,7 +1720,8 @@
         "m20j PDF p.102 (printed 5-34), Normal Landing Distance",
         "m20j PDF p.103 (printed 5-35), Normal Landing Distance - Grass Surface"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "conditions not on the charts",
@@ -1681,7 +1729,27 @@
         "m20j PDF p.71 (printed 5-3), Introduction and Variables",
         "m20j PDF p.72 (printed 5-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
+    },
+    {
+      "subject": "a sloped or soft runway changes the takeoff and landing distances",
+      "sources": [
+        "m20j PDF p.71 (printed 5-3), Introduction and Variables"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "unapplied": true
     },
     {
       "subject": "landing flaps",
@@ -1689,7 +1757,11 @@
         "m20j PDF p.66 (printed 4-12), Landing (Normal)",
         "m20j PDF p.102 (printed 5-34), Normal Landing Distance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions",
@@ -1699,7 +1771,11 @@
       ],
       "conditions": {
         "runway-surface": "paved"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -1708,7 +1784,11 @@
       ],
       "conditions": {
         "runway-surface": "paved"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions",
@@ -1717,7 +1797,11 @@
       ],
       "conditions": {
         "runway-surface": "grass"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -1726,7 +1810,11 @@
       ],
       "conditions": {
         "runway-surface": "grass"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing chart conditions",
@@ -1737,7 +1825,11 @@
       "conditions": {
         "runway-surface": "paved",
         "landing-flaps": "33"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing chart conditions",
@@ -1749,7 +1841,11 @@
       "conditions": {
         "runway-surface": "grass",
         "landing-flaps": "33"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speeds",
@@ -1760,7 +1856,11 @@
       ],
       "conditions": {
         "landing-flaps": "33"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "climb chart conditions",
@@ -1771,7 +1871,11 @@
         "m20j PDF p.5 (printed i), List of Effective Pages",
         "m20j PDF p.69 (printed 5-1), Table of Contents"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "normal climb power",
@@ -1780,7 +1884,11 @@
         "m20j PDF p.63 (printed 4-9), Climb (Cruise) and Climb (Best Rate)(Vy)",
         "m20j PDF p.86 (printed 5-18), Normal Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -1791,7 +1899,11 @@
         "m20j PDF p.63 (printed 4-9), Climb (Cruise) and Climb (Best Rate)(Vy)",
         "m20j PDF p.66 (printed 4-12), Go Around (Balked Landing)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "procedure speeds",
@@ -1804,7 +1916,13 @@
         "m20j PDF p.86 (printed 5-18), Normal Climb",
         "m20j PDF p.87 (printed 5-19), Balked Landing Climbs"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "time, fuel and distance to climb conditions",
@@ -1816,14 +1934,22 @@
         "m20j PDF p.5 (printed i), List of Effective Pages",
         "m20j PDF p.69 (printed 5-1), Table of Contents"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel for start, taxi and takeoff",
       "sources": [
         "m20j PDF p.88 (printed 5-20), Time, Fuel and Distance to Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -1837,7 +1963,8 @@
         "m20j PDF p.87 (printed 5-19), Balked Landing Climbs",
         "m20j PDF p.89 (printed 5-21), Time-Fuel-Distance to Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise power schedule",
@@ -1846,7 +1973,11 @@
         "m20j PDF p.92 (printed 5-24), Cruise Power Schedule (2 of 2)",
         "m20j PDF p.90 (printed 5-22), Cruise & Range Data Conditions"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise power available",
@@ -1862,14 +1993,22 @@
         "m20j PDF p.100 (printed 5-32), Endurance 55% Power",
         "m20j PDF p.101 (printed 5-33), Endurance 45% Power"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "true airspeed",
       "sources": [
         "m20j PDF p.93 (printed 5-25), Speed, Power vs Altitude"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1884,7 +2023,11 @@
         "m20j PDF p.100 (printed 5-32), Endurance 55% Power",
         "m20j PDF p.101 (printed 5-33), Endurance 45% Power"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cowl flaps and lower doors in cruise",
@@ -1892,7 +2035,11 @@
         "m20j PDF p.72 (printed 5-4)",
         "m20j PDF p.64 (printed 4-10), Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide",
@@ -1900,7 +2047,11 @@
         "m20j PDF p.47 (printed 3-9), Emergency Descent Procedure and Maximum Glide Distance",
         "m20j PDF p.42 (printed 3-4), Airspeeds for Emergency Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency descent",
@@ -1909,7 +2060,11 @@
         "m20j PDF p.42 (printed 3-4), Airspeeds for Emergency Operations",
         "m20j PDF p.65 (printed 4-11), Descent"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "document status",
@@ -1923,7 +2078,8 @@
         "m20r PDF p.22 (printed 2-3), Airspeed Limitations, Figure 2-1",
         "m20r PDF p.82 (printed 5-13), Takeoff Distance - Hard Surface"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "serial effectivity",
@@ -1932,7 +2088,8 @@
         "m20r PDF p.5 (printed ii), List of Effective Pages (con't.)",
         "m20r PDF p.2 (printed title page)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "propeller",
@@ -1940,7 +2097,8 @@
         "m20r PDF p.13 (printed 1-3), Introduction and Descriptive Data",
         "m20r PDF p.24 (printed 2-5), Power Plant Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff flaps",
@@ -1948,14 +2106,23 @@
         "m20r PDF p.82 (printed 5-13), Takeoff Distance - Hard Surface",
         "m20r PDF p.64 (printed 4-11), Before Takeoff"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "fuel in the selected tank",
       "sources": [
         "m20r PDF p.26 (printed 2-7), Fuel Limitations and Weight Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "oil temperature for takeoff",
@@ -1963,14 +2130,33 @@
         "m20r PDF p.24 (printed 2-5), Power Plant Limitations",
         "m20r PDF p.64 (printed 4-11), Before Takeoff"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "known icing",
       "sources": [
         "m20r PDF p.27 (printed 2-8), Kinds of Operation Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
+    },
+    {
+      "subject": "ice on the airframe raises the approach speed and lengthens the landing",
+      "sources": [
+        "m20r PDF p.52 (printed 3-15), Icing"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/speed-approach",
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "unapplied": true
     },
     {
       "subject": "demonstrated crosswind",
@@ -1982,7 +2168,12 @@
         "m20r PDF p.57 (printed 4-4), Speeds for Normal Operation",
         "m20r PDF p.75 (printed 5-6), Crosswind Component Chart"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard atmosphere and humidity",
@@ -1992,28 +2183,53 @@
         "m20r PDF p.82 (printed 5-13), Takeoff Distance - Hard Surface",
         "m20r PDF p.83 (printed 5-14), Takeoff Distance - Grass Surface"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "performance basis",
       "sources": [
         "m20r PDF p.72 (printed 5-3), Introduction and Variables"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
+    },
+    {
+      "subject": "a sloped or soft runway changes the takeoff and landing distances",
+      "sources": [
+        "m20r PDF p.72 (printed 5-3), Introduction and Variables"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "unapplied": true
     },
     {
       "subject": "maximum performance takeoff",
       "sources": [
         "m20r PDF p.64 (printed 4-11), Takeoff (Normal)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "overweight landing",
       "sources": [
         "m20r PDF p.48 (printed 3-11), Overweight Landing Procedures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions",
@@ -2022,7 +2238,11 @@
       ],
       "conditions": {
         "runway-surface": "paved"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -2033,7 +2253,11 @@
       ],
       "conditions": {
         "runway-surface": "paved"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "grass takeoff chart conditions",
@@ -2043,7 +2267,11 @@
       ],
       "conditions": {
         "runway-surface": "grass"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "grass takeoff speeds",
@@ -2054,7 +2282,11 @@
       ],
       "conditions": {
         "runway-surface": "grass"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing chart conditions",
@@ -2065,7 +2297,11 @@
       "conditions": {
         "runway-surface": "paved",
         "landing-flaps": "33"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "grass landing chart conditions",
@@ -2076,7 +2312,11 @@
       "conditions": {
         "runway-surface": "grass",
         "landing-flaps": "33"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speeds",
@@ -2088,7 +2328,11 @@
       ],
       "conditions": {
         "landing-flaps": "33"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "maximum rate of climb chart conditions",
@@ -2098,7 +2342,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise rate of climb chart conditions",
@@ -2108,7 +2356,11 @@
       ],
       "conditions": {
         "climb-schedule": "cruise-climb"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -2119,7 +2371,11 @@
         "m20r PDF p.64 (printed 4-11), Climb (Cruise) and Climb (Best Rate)(Vy)",
         "m20r PDF p.68 (printed 4-15), Go Around (Balked Landing)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb schedule",
@@ -2128,7 +2384,11 @@
         "m20r PDF p.85 (printed 5-16), Cruise Rate of Climb",
         "m20r PDF p.64 (printed 4-11), Climb (Cruise) and Climb (Best Rate)(Vy)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "section IV procedure speeds",
@@ -2139,7 +2399,8 @@
         "m20r PDF p.67 (printed 4-14), Approach for Landing",
         "m20r PDF p.68 (printed 4-15), Go Around (Balked Landing)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "best angle of climb speed",
@@ -2148,7 +2409,11 @@
         "m20r PDF p.57 (printed 4-4), Speeds for Normal Operation",
         "m20r PDF p.26 (printed 2-7), Fuel Limitations and Weight Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "go-around speed",
@@ -2159,7 +2424,11 @@
       ],
       "conditions": {
         "landing-flaps": "33"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "maximum rate time, fuel and distance to climb chart",
@@ -2168,7 +2437,11 @@
       ],
       "conditions": {
         "climb-schedule": "maximum-rate"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise climb time, fuel and distance to climb chart",
@@ -2177,7 +2450,11 @@
       ],
       "conditions": {
         "climb-schedule": "cruise-climb"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "section V coverage",
@@ -2194,7 +2471,8 @@
         "m20r PDF p.81 (printed 5-12), Stall Speed vs. Angle of Bank",
         "m20r PDF p.99 (printed 5-30)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "section IX supplements",
@@ -2212,7 +2490,8 @@
         "m20r PDF p.211 (printed 1 OF 5), Garmin GTX 33 Mode S Transponder supplement, title page",
         "m20r PDF p.215 (printed 5 OF 5), Garmin GTX 33 Mode S Transponder supplement, Section V"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "lighter weights",
@@ -2226,7 +2505,8 @@
         "m20r PDF p.86 (printed 5-17), Time-Fuel-Distance to Climb (Max Rate)",
         "m20r PDF p.87 (printed 5-18), Time-Fuel-Distance to Climb (Cruise Climb)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cruise power settings",
@@ -2235,7 +2515,11 @@
         "m20r PDF p.72 (printed 5-3), Introduction and Variables",
         "m20r PDF p.65 (printed 4-12), Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise power available",
@@ -2244,14 +2528,22 @@
         "m20r PDF p.89 (printed 5-20), Speed, Power vs Altitude",
         "m20r PDF p.90 (printed 5-21), Range"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "true airspeed",
       "sources": [
         "m20r PDF p.89 (printed 5-20), Speed, Power vs Altitude"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -2260,7 +2552,11 @@
         "m20r PDF p.90 (printed 5-21), Range",
         "m20r PDF p.91 (printed 5-22), Endurance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "mission profiles",
@@ -2271,14 +2567,22 @@
         "m20r PDF p.97 (printed 5-28), Mission Profile - 600 NM",
         "m20r PDF p.98 (printed 5-29), Mission Profile - 800 NM"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "landing gear doors",
       "sources": [
         "m20r PDF p.73 (printed 5-4), Performance Considerations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "descent",
@@ -2287,7 +2591,11 @@
         "m20r PDF p.66 (printed 4-13), Descent (Normal)",
         "m20r PDF p.180 (printed 4 of 4), Precise Speedbrake System supplement, Sections IV to X"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide",
@@ -2296,7 +2604,11 @@
         "m20r PDF p.41 (printed 3-4), Airspeeds for Emergency Operations",
         "m20r PDF p.48 (printed 3-11), Overweight Landing Procedures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency descent",
@@ -2304,7 +2616,11 @@
         "m20r PDF p.47 (printed 3-10), Emergency Descent Procedure and Maximum Glide Distance",
         "m20r PDF p.41 (printed 3-4), Airspeeds for Emergency Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "propeller de-ice supplement",
@@ -2314,7 +2630,8 @@
         "propeller-de-ice PDF p.209 (printed 3 of 3), Section II - Limitations",
         "m20r PDF p.27 (printed 2-8), Kinds of Operation Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "propeller de-ice climb",
@@ -2322,7 +2639,11 @@
         "propeller-de-ice PDF p.209 (printed 3 of 3), Section V - Performance",
         "m20r PDF p.73 (printed 5-4), Performance Considerations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "document status",
@@ -2336,7 +2657,8 @@
         "m20tn PDF p.139 (printed 5-45), Landing - Ground Roll",
         "m20tn PDF p.140 (printed 5-46), Landing - Over 50' (15m) Obstacle"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "serial effectivity",
@@ -2345,21 +2667,27 @@
         "m20tn PDF p.11 (printed i to v) to p.15",
         "m20tn PDF p.7 (printed title page)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "engine and propeller",
       "sources": [
         "m20tn PDF p.38 (printed 2-6), Power Plant Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "minimum oil temperature for takeoff",
       "sources": [
         "m20tn PDF p.38 (printed 2-6), Power Plant Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
@@ -2367,7 +2695,11 @@
         "m20tn PDF p.110 (printed 5-16), Takeoff Distance - Ground Roll",
         "m20tn PDF p.88 (printed 4-12), Before Takeoff, Takeoff (Normal) and Takeoff (Short Field)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff power",
@@ -2376,21 +2708,45 @@
         "m20tn PDF p.111 (printed 5-17), Takeoff Distance - Over 50' (15m) Obstacle",
         "m20tn PDF p.88 (printed 4-12), Before Takeoff, Takeoff (Normal) and Takeoff (Short Field)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "fuel in the selected tank",
       "sources": [
         "m20tn PDF p.40 (printed 2-8), Fuel Limitations and Weight Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "icing",
       "sources": [
         "m20tn PDF p.41 (printed 2-9), Kinds of Operation Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
+    },
+    {
+      "subject": "ice on the airframe raises the approach speed and lengthens the landing",
+      "sources": [
+        "m20tn PDF p.75 (printed 3-23), Icing"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/speed-approach",
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "unapplied": true
     },
     {
       "subject": "demonstrated crosswind",
@@ -2401,7 +2757,12 @@
         "m20tn PDF p.139 (printed 5-45), Landing - Ground Roll",
         "m20tn PDF p.140 (printed 5-46), Landing - Over 50' (15m) Obstacle"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard atmosphere",
@@ -2412,7 +2773,8 @@
         "m20tn PDF p.139 (printed 5-45), Landing - Ground Roll",
         "m20tn PDF p.140 (printed 5-46), Landing - Over 50' (15m) Obstacle"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "runway slope",
@@ -2423,7 +2785,11 @@
         "m20tn PDF p.139 (printed 5-45), Landing - Ground Roll",
         "m20tn PDF p.140 (printed 5-46), Landing - Over 50' (15m) Obstacle"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "humidity",
@@ -2431,14 +2797,22 @@
         "m20tn PDF p.110 (printed 5-16), Takeoff Distance - Ground Roll",
         "m20tn PDF p.111 (printed 5-17), Takeoff Distance - Over 50' (15m) Obstacle"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "landing gear doors",
       "sources": [
         "m20tn PDF p.97 (printed 5-3), Landing Gear Doors"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "landing conditions",
@@ -2451,7 +2825,11 @@
       ],
       "conditions": {
         "landing-flaps": "33"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speeds",
@@ -2463,7 +2841,11 @@
       ],
       "conditions": {
         "landing-flaps": "33"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "brake speed",
@@ -2473,7 +2855,11 @@
       ],
       "conditions": {
         "landing-flaps": "33"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing chart example",
@@ -2483,14 +2869,22 @@
       ],
       "conditions": {
         "landing-flaps": "33"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "overweight landing",
       "sources": [
         "m20tn PDF p.69 (printed 3-17), Overweight Landing Procedures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "rate of climb charts",
@@ -2498,7 +2892,11 @@
         "m20tn PDF p.114 (printed 5-20), Rate of Climb at Vy",
         "m20tn PDF p.115 (printed 5-21), Rate of Climb at 120 KIAS (Cruise Climb)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -2509,7 +2907,11 @@
         "m20tn PDF p.89 (printed 4-13), Climb (Cruise) and Climb (Best Rate, Vy)",
         "m20tn PDF p.92 (printed 4-16), Go Around (Balked Landing)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb schedule",
@@ -2518,7 +2920,11 @@
         "m20tn PDF p.115 (printed 5-21), Rate of Climb at 120 KIAS (Cruise Climb)",
         "m20tn PDF p.89 (printed 4-13), Climb (Cruise) and Climb (Best Rate, Vy)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time fuel distance to climb",
@@ -2526,7 +2932,11 @@
         "m20tn PDF p.116 (printed 5-22), Time - Fuel - Distance (to Climb at Vy)",
         "m20tn PDF p.117 (printed 5-23), Time - Fuel - Distance (to Climb at 120 KIAS)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing climb",
@@ -2534,7 +2944,11 @@
         "m20tn PDF p.95 (printed 5-1), Section V Table of Contents",
         "m20tn PDF p.80 (printed 4-4), Speeds for Normal Operation"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "section IV procedure speeds",
@@ -2549,7 +2963,8 @@
         "m20tn PDF p.93 (printed 4-17), Landing",
         "m20tn PDF p.56 (printed 3-4), Airspeeds for Emergency Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "takeoff speeds",
@@ -2558,7 +2973,11 @@
         "m20tn PDF p.88 (printed 4-12), Before Takeoff, Takeoff (Normal) and Takeoff (Short Field)",
         "m20tn PDF p.111 (printed 5-17), Takeoff Distance - Over 50' (15m) Obstacle"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "best angle of climb speed",
@@ -2567,7 +2986,11 @@
         "m20tn PDF p.80 (printed 4-4), Speeds for Normal Operation",
         "m20tn PDF p.40 (printed 2-8), Fuel Limitations and Weight Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "go-around speed",
@@ -2577,7 +3000,11 @@
       ],
       "conditions": {
         "landing-flaps": "33"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "speed and power settings",
@@ -2587,7 +3014,11 @@
         "m20tn PDF p.127 (printed 5-33), Speed and Power Settings vs Altitude (Best Economy)",
         "m20tn PDF p.127 to p.132"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise mixtures",
@@ -2598,7 +3029,11 @@
         "m20tn PDF p.127 to p.132",
         "m20tn PDF p.119 (printed 5-25), Cruise Power Settings & Fuel Flows, Best Economy"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise power settings",
@@ -2606,7 +3041,11 @@
         "m20tn PDF p.118 (printed 5-24), Cruise Power Settings & Fuel Flows, Best Power",
         "m20tn PDF p.119 (printed 5-25), Cruise Power Settings & Fuel Flows, Best Economy"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -2614,14 +3053,22 @@
         "m20tn PDF p.133 (printed 5-39), Range and Endurance",
         "m20tn PDF p.133 (printed 5-39) to p.136 (printed 5-42)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "landing gear doors in cruise",
       "sources": [
         "m20tn PDF p.97 (printed 5-3), Landing Gear Doors"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "descent",
@@ -2630,7 +3077,11 @@
         "m20tn PDF p.138 (printed 5-44), Time - Fuel - Distance to Descend (Maintain 1000 fpm Rate of Descent)",
         "m20tn PDF p.91 (printed 4-15), Descent"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide",
@@ -2638,7 +3089,11 @@
         "m20tn PDF p.68 (printed 3-16), Maximum Glide Distance",
         "m20tn PDF p.56 (printed 3-4), Airspeeds for Emergency Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency descent",
@@ -2647,7 +3102,11 @@
         "m20tn PDF p.67 (printed 3-15), Emergency Descent Procedure",
         "m20tn PDF p.36 (printed 2-4), Airspeed Limitations, Figure 2-1"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -2661,7 +3120,8 @@
         "m20tn PDF p.116 (printed 5-22), Time - Fuel - Distance (to Climb at Vy)",
         "m20tn PDF p.117 (printed 5-23), Time - Fuel - Distance (to Climb at 120 KIAS)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "document status",
@@ -2676,7 +3136,8 @@
         "m20v PDF p.118 (printed 5-17), Takeoff Distance - Ground Roll",
         "m20v PDF p.119 (printed 5-18), Takeoff Distance - Over 50' (15m) Obstacle"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "supplements",
@@ -2684,7 +3145,8 @@
         "m20v PDF p.250 (printed 9-1), Section IX",
         "m20v PDF p.250 (printed 9-1) to p.253 (printed 9-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "serial effectivity",
@@ -2693,7 +3155,8 @@
         "m20v PDF p.8 (printed i to vi) to p.13",
         "m20v PDF p.4 (printed title page)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "engine and propeller",
@@ -2701,14 +3164,19 @@
         "m20v PDF p.37 (printed 2-6), Power Plant Limitations",
         "m20v PDF p.22 (printed 1-5), Descriptive Data, Engine"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "minimum oil temperature for takeoff",
       "sources": [
         "m20v PDF p.37 (printed 2-6), Power Plant Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
@@ -2717,7 +3185,11 @@
         "m20v PDF p.119 (printed 5-18), Takeoff Distance - Over 50' (15m) Obstacle",
         "m20v PDF p.95 (printed 4-12), Before Takeoff"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff power",
@@ -2726,7 +3198,11 @@
         "m20v PDF p.119 (printed 5-18), Takeoff Distance - Over 50' (15m) Obstacle",
         "m20v PDF p.96 (printed 4-13), Takeoff, Takeoff (Normal) and Takeoff (Short Field)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -2736,21 +3212,45 @@
         "m20v PDF p.87 (printed 4-4), Speeds for Normal Operation",
         "m20v PDF p.96 (printed 4-13), Takeoff, Takeoff (Normal) and Takeoff (Short Field)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "fuel in the selected tank",
       "sources": [
         "m20v PDF p.39 (printed 2-8), Fuel Limitations and Weight Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "icing",
       "sources": [
         "m20v PDF p.40 (printed 2-9), Kinds of Operation Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
+    },
+    {
+      "subject": "ice on the airframe raises the approach speed and lengthens the landing",
+      "sources": [
+        "m20v PDF p.82 (printed 3-29), Icing"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/speed-approach",
+        "landing/ground-roll",
+        "landing/distance-over-obstacle"
+      ],
+      "unapplied": true
     },
     {
       "subject": "demonstrated crosswind",
@@ -2761,7 +3261,12 @@
         "m20v PDF p.172 (printed 5-71), Landing - Ground Roll",
         "m20v PDF p.173 (printed 5-72), Landing - Over 50' (15m) Obstacle"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard atmosphere",
@@ -2771,7 +3276,8 @@
         "m20v PDF p.118 (printed 5-17), Takeoff Distance - Ground Roll",
         "m20v PDF p.119 (printed 5-18), Takeoff Distance - Over 50' (15m) Obstacle"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "runway slope",
@@ -2782,7 +3288,11 @@
         "m20v PDF p.172 (printed 5-71), Landing - Ground Roll",
         "m20v PDF p.173 (printed 5-72), Landing - Over 50' (15m) Obstacle"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "humidity",
@@ -2790,7 +3300,11 @@
         "m20v PDF p.118 (printed 5-17), Takeoff Distance - Ground Roll",
         "m20v PDF p.119 (printed 5-18), Takeoff Distance - Over 50' (15m) Obstacle"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "standard configuration",
@@ -2799,7 +3313,11 @@
         "m20v PDF p.172 (printed 5-71), Landing - Ground Roll",
         "m20v PDF p.173 (printed 5-72), Landing - Over 50' (15m) Obstacle"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "landing conditions",
@@ -2811,7 +3329,11 @@
       ],
       "conditions": {
         "landing-flaps": "33"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speeds",
@@ -2823,7 +3345,11 @@
       ],
       "conditions": {
         "landing-flaps": "33"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "brake speed",
@@ -2833,7 +3359,11 @@
       ],
       "conditions": {
         "landing-flaps": "33"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing chart examples",
@@ -2843,21 +3373,33 @@
       ],
       "conditions": {
         "landing-flaps": "33"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing gear doors",
       "sources": [
         "m20v PDF p.105 (printed 5-4), Landing Gear Doors"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "overweight landing",
       "sources": [
         "m20v PDF p.76 (printed 3-23), Overweight Landing Procedures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "rate of climb charts",
@@ -2865,7 +3407,11 @@
         "m20v PDF p.120 (printed 5-19), Rate of Climb at Vy",
         "m20v PDF p.121 (printed 5-20), Rate of Climb at 120 KIAS (Cruise Climb)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -2876,7 +3422,11 @@
         "m20v PDF p.97 (printed 4-14), Climb (Cruise) and Climb (Best Rate, Vy)",
         "m20v PDF p.100 (printed 4-17), Go Around (Balked Landing)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb schedule",
@@ -2885,7 +3435,11 @@
         "m20v PDF p.121 (printed 5-20), Rate of Climb at 120 KIAS (Cruise Climb)",
         "m20v PDF p.97 (printed 4-14), Climb (Cruise) and Climb (Best Rate, Vy)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "time fuel distance to climb",
@@ -2893,7 +3447,11 @@
         "m20v PDF p.122 (printed 5-21), Time - Fuel - Distance (to Climb at Vy)",
         "m20v PDF p.123 (printed 5-22), Time - Fuel - Distance (to Climb at 120 KIAS)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "balked landing climb",
@@ -2901,7 +3459,11 @@
         "m20v PDF p.102 (printed 5-1), Section V Table of Contents",
         "m20v PDF p.87 (printed 4-4), Speeds for Normal Operation"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "section IV procedure speeds",
@@ -2913,7 +3475,8 @@
         "m20v PDF p.100 (printed 4-17), Landing (Normal)",
         "m20v PDF p.57 (printed 3-4), Airspeeds for Emergency Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "best angle of climb speed",
@@ -2922,7 +3485,11 @@
         "m20v PDF p.87 (printed 4-4), Speeds for Normal Operation",
         "m20v PDF p.39 (printed 2-8), Fuel Limitations and Weight Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "go-around speed",
@@ -2932,7 +3499,11 @@
       ],
       "conditions": {
         "landing-flaps": "33"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "speed and power settings",
@@ -2942,7 +3513,11 @@
         "m20v PDF p.133 (printed 5-32), Speed and Power Settings vs Altitude (Best Economy)",
         "m20v PDF p.133 to p.139"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "filled entries",
@@ -2953,7 +3528,11 @@
         "m20v PDF p.140 (printed 5-39), Range and Endurance",
         "m20v PDF p.155 (printed 5-54), Range and Endurance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise power settings",
@@ -2961,7 +3540,11 @@
         "m20v PDF p.124 (printed 5-23), Cruise Power Settings & Fuel Flows, Best Power",
         "m20v PDF p.125 (printed 5-24), Cruise Power Settings & Fuel Flows, Best Economy"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -2973,7 +3556,25 @@
         "m20v PDF p.156 (printed 5-55), Range and Endurance",
         "m20v PDF p.156 (printed 5-55) to p.169 (printed 5-68)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
+    },
+    {
+      "subject": "range and endurance between printed conditions are to be read conservatively",
+      "sources": [
+        "m20v PDF p.140 (printed 5-39), Range and Endurance",
+        "m20v PDF p.155 (printed 5-54), Range and Endurance"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/range",
+        "cruise/endurance"
+      ],
+      "unapplied": true
     },
     {
       "subject": "range with less fuel or a wind",
@@ -2981,28 +3582,45 @@
         "m20v PDF p.140 (printed 5-39), Range and Endurance",
         "m20v PDF p.155 (printed 5-54), Range and Endurance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "landing gear doors and step in cruise",
       "sources": [
         "m20v PDF p.105 (printed 5-4), Landing Gear Doors"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "true airspeed indicator",
       "sources": [
         "m20v PDF p.105 (printed 5-4), Landing Gear Doors"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
-      "subject": "cruise configuration",
+      "subject": "de-icing or air conditioning provisions aren't in the cruise speeds",
       "sources": [
         "m20v PDF p.104 (printed 5-3), Performance Considerations, General"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/true-airspeed"
+      ],
+      "unapplied": true
     },
     {
       "subject": "descent",
@@ -3012,7 +3630,11 @@
         "m20v PDF p.98 (printed 4-15), Normal Descent - Gear Up",
         "m20v PDF p.99 (printed 4-16), Normal Descent - Gear Down"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide",
@@ -3020,7 +3642,11 @@
         "m20v PDF p.75 (printed 3-22), Maximum Glide Distance",
         "m20v PDF p.57 (printed 3-4), Airspeeds for Emergency Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "emergency descent",
@@ -3029,7 +3655,11 @@
         "m20v PDF p.74 (printed 3-21), Emergency Descent Procedure",
         "m20v PDF p.35 (printed 2-4), Airspeed Limitations, Figure 2-1"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -3043,7 +3673,8 @@
         "m20v PDF p.122 (printed 5-21), Time - Fuel - Distance (to Climb at Vy)",
         "m20v PDF p.123 (printed 5-22), Time - Fuel - Distance (to Climb at 120 KIAS)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "document status",
@@ -3061,14 +3692,16 @@
         "m20f PDF p.55 (printed 45), Part V, Airspeed Limitations, Flight Load Factors and Maximum Weight",
         "m20f PDF p.59 (printed back cover)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "serial effectivity",
       "sources": [
         "m20f PDF p.2 (printed title page)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "engine and propeller",
@@ -3076,14 +3709,16 @@
         "m20f PDF p.54 (printed 44), Part V, Operating Limitations",
         "m20f PDF p.44 (printed 35), Figure 1, Take Off & Climb Data"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "engine speed ranges",
       "sources": [
         "m20f PDF p.54 (printed 44), Part V, Operating Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "cowl flaps",
@@ -3091,7 +3726,13 @@
         "m20f PDF p.54 (printed 44), Part V, Operating Limitations",
         "m20f PDF p.44 (printed 35), Figure 1, Take Off & Climb Data"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "power boost",
@@ -3101,7 +3742,12 @@
         "m20f PDF p.57 (printed 47), Part V, Power Boost",
         "m20f PDF p.44 (printed 35), Figure 1, Take Off & Climb Data"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "icing",
@@ -3109,7 +3755,8 @@
         "m20f PDF p.56 (printed 46), Part V, Types of Operation",
         "m20f PDF p.9 (printed 2), Power Boost"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "airspeeds",
@@ -3118,7 +3765,8 @@
         "m20f PDF p.6, Table of Contents, Parts IV and V",
         "m20f PDF p.44 (printed 35), Figure 1, Take Off & Climb Data"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "maximum weight",
@@ -3126,7 +3774,8 @@
         "m20f PDF p.55 (printed 45), Part V, Airspeed Limitations, Flight Load Factors and Maximum Weight",
         "m20f PDF p.26 (printed 19), Part II, Weight & Balance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "takeoff and climb data",
@@ -3134,7 +3783,12 @@
         "m20f PDF p.44 (printed 35), Figure 1, Take Off & Climb Data",
         "m20f PDF p.45 (printed 36), Figure 2, Executive 21 Climb Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "takeoff flaps",
@@ -3142,7 +3796,11 @@
         "m20f PDF p.44 (printed 35), Figure 1, Take Off & Climb Data",
         "m20f PDF p.51 (printed 42), Figure 4, Stall Speed Vs. Bank Angle"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "climb performance",
@@ -3151,7 +3809,11 @@
         "m20f PDF p.44 (printed 35), Figure 1, Take Off & Climb Data",
         "m20f PDF p.32 (printed 25), Part II, Take-Off and Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise and range data",
@@ -3162,35 +3824,55 @@
         "m20f PDF p.49 (printed 40), Figure 3C, Cruise & Range Data",
         "m20f PDF p.50 (printed 41), Figure 3D, Cruise & Range Data"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "leaning",
       "sources": [
         "m20f PDF p.33 (printed 26), Part II, Cruise Procedures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "maximum range speed",
       "sources": [
         "m20f PDF p.51 (printed 42), Figure 5, Maximum Range and Glide Range"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "glide range",
       "sources": [
         "m20f PDF p.51 (printed 42), Figure 5, Maximum Range and Glide Range"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "let-down",
       "sources": [
         "m20f PDF p.34 (printed 27), Part II, Let-Down Procedures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -3202,7 +3884,11 @@
         "m20f PDF p.45 (printed 36), Figure 2, Executive 21 Climb Performance",
         "m20f PDF p.55 (printed 45), Part V, Airspeed Limitations, Flight Load Factors and Maximum Weight"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing data",
@@ -3211,7 +3897,11 @@
         "m20f PDF p.55 (printed 45), Part V, Airspeed Limitations, Flight Load Factors and Maximum Weight",
         "m20f PDF p.51 (printed 42), Figure 4, Stall Speed Vs. Bank Angle"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing approach speed",
@@ -3220,7 +3910,11 @@
         "m20f PDF p.51 (printed 42), Figure 4, Stall Speed Vs. Bank Angle",
         "m20f PDF p.35 (printed 28), Part II, Landing Procedures and Normal Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "go-around",
@@ -3230,7 +3924,11 @@
         "m20f PDF p.36 (printed 29), Part II, Normal Landing and Stopping the Engine",
         "m20f PDF p.6, Table of Contents, Parts IV and V"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -3239,7 +3937,8 @@
         "m20f PDF p.45 (printed 36), Figure 2, Executive 21 Climb Performance",
         "m20f PDF p.52 (printed 43), Figure 6, Landing Data"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "hartzell propeller supplement",
@@ -3248,14 +3947,19 @@
         "hartzell-two-blade-propeller PDF p.85 (printed 2 of 6), Log of Revisions",
         "hartzell-two-blade-propeller PDF p.86 (printed 3 of 6), Section III - Normal Procedures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "hartzell propeller takeoff",
       "sources": [
         "hartzell-two-blade-propeller PDF p.88 (printed 5 of 6), Section VI - Performance"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "hartzell propeller climb",
@@ -3266,7 +3970,11 @@
         "hartzell-two-blade-propeller PDF p.89 (printed 6 of 6), Section VI - Performance, Cruise",
         "m20f PDF p.31 (printed 24), Part II, Take-Off and Climb"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "hartzell propeller cruise and glide",
@@ -3276,7 +3984,12 @@
         "hartzell-two-blade-propeller PDF p.88 (printed 5 of 6), Section VI - Performance",
         "hartzell-two-blade-propeller PDF p.89 (printed 6 of 6), Section VI - Performance, Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     }
   ],
   "limits": [
@@ -3333,6 +4046,8 @@
         "m20j PDF p.23 (printed 2-3), Airspeed Limitations, Figure 2-1"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3443,6 +4158,8 @@
         "m20r PDF p.22 (printed 2-3), Airspeed Limitations, Figure 2-1"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3458,6 +4175,8 @@
         "m20r PDF p.22 (printed 2-3), Airspeed Limitations, Figure 2-1"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3473,6 +4192,8 @@
         "m20r PDF p.22 (printed 2-3), Airspeed Limitations, Figure 2-1"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3488,6 +4209,8 @@
         "m20r PDF p.22 (printed 2-3), Airspeed Limitations, Figure 2-1"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3650,6 +4373,8 @@
         "m20tn PDF p.36 (printed 2-4), Airspeed Limitations, Figure 2-1"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3665,6 +4390,8 @@
         "m20tn PDF p.36 (printed 2-4), Airspeed Limitations, Figure 2-1"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3680,6 +4407,8 @@
         "m20tn PDF p.36 (printed 2-4), Airspeed Limitations, Figure 2-1"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3695,6 +4424,8 @@
         "m20tn PDF p.36 (printed 2-4), Airspeed Limitations, Figure 2-1"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3800,6 +4531,8 @@
         "m20v PDF p.35 (printed 2-4), Airspeed Limitations, Figure 2-1"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3815,6 +4548,8 @@
         "m20v PDF p.35 (printed 2-4), Airspeed Limitations, Figure 2-1"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3830,6 +4565,8 @@
         "m20v PDF p.35 (printed 2-4), Airspeed Limitations, Figure 2-1"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3845,6 +4582,8 @@
         "m20v PDF p.35 (printed 2-4), Airspeed Limitations, Figure 2-1"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -4022,6 +4761,8 @@
         "m20f PDF p.55 (printed 45), Part V, Airspeed Limitations, Flight Load Factors and Maximum Weight"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -4037,6 +4778,8 @@
         "m20f PDF p.55 (printed 45), Part V, Airspeed Limitations, Flight Load Factors and Maximum Weight"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -4054,6 +4797,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "manifold-pressure",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -5577,6 +6322,7 @@
     },
     {
       "kind": "unextracted",
+      "cause": "missing-pages",
       "conditions": {
         "cruise-power": "as-set"
       },
@@ -5684,7 +6430,8 @@
         "grass": {
           "label": "SHORT LEVEL DRY GRASS",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         }
       }
     },
@@ -5777,7 +6524,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     },
@@ -9401,7 +10149,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "m20j/climb/time fuel distance/fuel at 2500 lb.csv": {
       "identity": "climb/climb-fuel",
@@ -9649,7 +10398,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "m20j/climb/time fuel distance/fuel at 2900 lb.csv": {
       "identity": "climb/climb-fuel",
@@ -13014,17 +13764,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -13165,17 +13918,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "start-taxi-takeoff",
@@ -13200,7 +13956,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         },
         {
           "name": "wind",
@@ -13305,7 +14062,8 @@
       },
       "conservative": {
         "engine-rpm": 1
-      }
+      },
+      "still_air": true
     },
     "m20j/cruise/best economy/range.csv": {
       "identity": "cruise/range",
@@ -13356,17 +14114,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "start-taxi-takeoff",
@@ -13391,7 +14152,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         },
         {
           "name": "wind",
@@ -13419,7 +14181,8 @@
       },
       "conservative": {
         "engine-rpm": 1
-      }
+      },
+      "still_air": true
     },
     "m20j/cruise/endurance density altitude.csv": {
       "identity": "m20j-endurance-density-altitude",
@@ -13526,17 +14289,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "start-taxi-takeoff",
@@ -13561,7 +14327,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         }
       ],
       "checks": [
@@ -13713,17 +14480,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "start-taxi-takeoff",
@@ -13748,7 +14518,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         }
       ],
       "checks": [],
@@ -14142,17 +14913,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "wind",
@@ -14180,7 +14954,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "m20j/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -14213,17 +14988,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -14279,12 +15057,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -14327,12 +15107,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -14380,12 +15162,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -14446,12 +15230,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -14511,12 +15297,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [],
@@ -16721,7 +17509,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "m20r/climb/maximum rate/time fuel distance/fuel at 2600 lb.csv": {
       "identity": "climb/climb-fuel",
@@ -16992,7 +17781,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "m20r/climb/maximum rate/time fuel distance/fuel at 3200 lb.csv": {
       "identity": "climb/climb-fuel",
@@ -17240,7 +18030,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "m20r/climb/cruise climb/time fuel distance/fuel at 2600 lb.csv": {
       "identity": "climb/climb-fuel",
@@ -17510,7 +18301,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "m20r/climb/cruise climb/time fuel distance/fuel at 3200 lb.csv": {
       "identity": "climb/climb-fuel",
@@ -19853,12 +20645,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -19934,12 +20728,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
@@ -19996,12 +20792,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
@@ -20116,12 +20914,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "start-taxi-takeoff",
@@ -20146,7 +20946,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         },
         {
           "name": "wind",
@@ -20188,7 +20989,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "m20r/cruise/best economy/range by percent power.csv": {
       "identity": "cruise/range",
@@ -20240,12 +21042,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "start-taxi-takeoff",
@@ -20270,7 +21074,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         },
         {
           "name": "wind",
@@ -20292,7 +21097,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "m20r/cruise/best power/standard day endurance.csv": {
       "identity": "cruise/endurance",
@@ -20344,12 +21150,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "start-taxi-takeoff",
@@ -20374,12 +21182,14 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [
@@ -20468,12 +21278,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "start-taxi-takeoff",
@@ -20498,12 +21310,14 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         },
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         }
       ],
       "checks": [],
@@ -20577,12 +21391,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "start-taxi-takeoff",
@@ -20602,7 +21418,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -20708,7 +21525,8 @@
       "conservative": {
         "percent-power": -1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "m20r/cruise/best power/trip fuel.csv": {
       "identity": "cruise/trip-fuel",
@@ -20764,12 +21582,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "start-taxi-takeoff",
@@ -20789,7 +21609,8 @@
         {
           "name": "temperature",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "standard"
         },
         {
           "name": "wind",
@@ -20895,7 +21716,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "m20r/cruise/warmest temperature.csv": {
       "identity": "maximum-cruise-power-temperature",
@@ -21415,12 +22237,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "mixture",
@@ -21514,12 +22338,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "mixture",
@@ -21613,12 +22439,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "mixture",
@@ -21669,7 +22497,8 @@
       },
       "conservative": {
         "altitude": null
-      }
+      },
+      "still_air": true
     },
     "m20r/descent/maximum glide distance.csv": {
       "identity": "descent/glide-distance",
@@ -21702,17 +22531,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         },
         {
           "name": "wind",
@@ -21740,7 +22572,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "m20r/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -21773,17 +22606,20 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "cowl-flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "closed"
         }
       ],
       "checks": [
@@ -21839,7 +22675,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -21882,7 +22719,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -21930,7 +22768,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -21991,7 +22830,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -22051,7 +22891,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -22101,12 +22942,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "mixture",
@@ -24526,7 +25369,8 @@
             "flag": "inferred"
           }
         ]
-      }
+      },
+      "still_air": true
     },
     "m20tn/climb/cruise climb/time fuel distance/time altitude.csv": {
       "identity": "m20tn-time-fuel-distance-cruise-climb-time-altitude",
@@ -25266,7 +26110,8 @@
             "flag": "inferred"
           }
         ]
-      }
+      },
+      "still_air": true
     },
     "m20tn/climb/best angle of climb speed.csv": {
       "identity": "best-angle-climb-speed",
@@ -25529,12 +26374,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -28817,12 +29664,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -32133,12 +32982,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -34951,12 +35802,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -38716,17 +39569,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -38827,17 +39683,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -39030,17 +39889,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -39185,7 +40047,8 @@
       "conservative": {
         "altitude": null,
         "isa-deviation": null
-      }
+      },
+      "still_air": true
     },
     "m20tn/descent/1000 fpm/time to descend.csv": {
       "identity": "descent/descent-time",
@@ -39233,17 +40096,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -39344,17 +40210,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -39548,17 +40417,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -39703,7 +40575,8 @@
       "conservative": {
         "altitude": null,
         "isa-deviation": null
-      }
+      },
+      "still_air": true
     },
     "m20tn/descent/500 fpm/descent speed.csv": {
       "identity": "descent/speed-descent",
@@ -39741,17 +40614,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -39803,17 +40679,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -39860,12 +40739,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -39893,7 +40774,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "m20tn/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -39926,12 +40808,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -39987,7 +40871,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -40030,7 +40915,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -40078,7 +40964,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -40139,7 +41026,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -40199,7 +41087,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -42614,7 +43503,8 @@
             "flag": "inferred"
           }
         ]
-      }
+      },
+      "still_air": true
     },
     "m20v/climb/cruise climb/time fuel distance/time altitude.csv": {
       "identity": "m20v-time-fuel-distance-cruise-climb-time-altitude",
@@ -43293,7 +44183,8 @@
             "flag": "inferred"
           }
         ]
-      }
+      },
+      "still_air": true
     },
     "m20v/climb/best angle of climb speed.csv": {
       "identity": "best-angle-climb-speed",
@@ -43556,12 +44447,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -46952,12 +47845,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -50368,12 +51263,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -54017,12 +54914,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -57711,7 +58610,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         },
         {
           "name": "wind",
@@ -57721,12 +58621,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -62227,7 +63129,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         },
         {
           "name": "wind",
@@ -62237,12 +63140,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -66688,7 +67593,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         },
         {
           "name": "wind",
@@ -66698,12 +67604,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -71454,7 +72362,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         },
         {
           "name": "wind",
@@ -71464,12 +72373,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -76220,7 +77131,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         },
         {
           "name": "wind",
@@ -76230,12 +77142,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -80709,7 +81623,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         },
         {
           "name": "wind",
@@ -80719,12 +81634,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -85170,7 +86087,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         },
         {
           "name": "wind",
@@ -85180,12 +86098,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -89936,7 +90856,8 @@
         {
           "name": "reserve-power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "cruise"
         },
         {
           "name": "wind",
@@ -89946,12 +90867,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -94673,17 +95596,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -94784,17 +95710,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -94980,17 +95909,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -95135,7 +96067,8 @@
       "conservative": {
         "altitude": null,
         "isa-deviation": null
-      }
+      },
+      "still_air": true
     },
     "m20v/descent/1000 fpm/time to descend.csv": {
       "identity": "descent/descent-time",
@@ -95183,17 +96116,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -95294,17 +96230,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -95491,17 +96430,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -95639,7 +96581,8 @@
       "conservative": {
         "altitude": null,
         "isa-deviation": null
-      }
+      },
+      "still_air": true
     },
     "m20v/descent/500 fpm/descent speed.csv": {
       "identity": "descent/speed-descent",
@@ -95677,17 +96620,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -95739,17 +96685,20 @@
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "rich-of-peak"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -95796,12 +96745,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -95829,7 +96780,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "m20v/descent/best glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -95862,12 +96814,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -95923,7 +96877,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -95966,7 +96921,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -96014,7 +96970,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -96075,7 +97032,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -96135,7 +97093,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -97689,12 +98648,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wind",
@@ -97751,12 +98712,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -97803,7 +98766,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "m20f/descent/propeller windmilling/glide ratio.csv": {
       "identity": "descent/glide-ratio",
@@ -97836,12 +98800,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -97865,7 +98831,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "m20f/descent/propeller windmilling/glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -97893,12 +98860,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -97955,12 +98924,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -98007,7 +98978,8 @@
       },
       "conservative": {
         "height-above-terrain": -1
-      }
+      },
+      "still_air": true
     },
     "m20f/descent/propeller stopped/glide ratio.csv": {
       "identity": "descent/glide-ratio",
@@ -98040,12 +99012,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -98069,7 +99043,8 @@
         ],
         "tolerance": null,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "m20f/descent/propeller stopped/glide speed.csv": {
       "identity": "descent/speed-best-glide",
@@ -98097,12 +99072,14 @@
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "weight",
@@ -98150,7 +99127,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "altitude",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "altitude",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -98187,7 +99179,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -98199,7 +99206,8 @@
       "documents": [
         "m20j"
       ],
-      "label": "ISA deviation +0.4 inHg per 10\u00b0C"
+      "label": "ISA deviation +0.4 inHg per 10\u00b0C",
+      "conservative": null
     },
     {
       "name": "m20j-true-airspeed-cowl-flaps-quarter-open",
@@ -98589,7 +99597,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -98599,7 +99622,8 @@
       "documents": [
         "m20r"
       ],
-      "label": "ISA deviation +0.4 inHg per 10\u00b0C"
+      "label": "ISA deviation +0.4 inHg per 10\u00b0C",
+      "conservative": null
     },
     {
       "name": "m20r-true-airspeed-inboard-doors-removed",
@@ -98743,7 +99767,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "approach-speed-increase",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "approach-speed-increase",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -98780,7 +99819,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "approach-speed-increase",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "approach-speed-increase",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -98819,7 +99873,22 @@
       "when": {
         "mixture": "lean-of-peak"
       },
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -98829,7 +99898,8 @@
       "documents": [
         "m20tn"
       ],
-      "label": "ISA deviation \u22120.6 gal/h per 10\u00b0C"
+      "label": "ISA deviation \u22120.6 gal/h per 10\u00b0C",
+      "conservative": -1
     },
     {
       "name": "m20tn-true-airspeed-inboard-doors-removed",
@@ -98925,7 +99995,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "approach-speed-increase",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "approach-speed-increase",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -98962,7 +100047,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "approach-speed-increase",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "approach-speed-increase",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -99109,7 +100209,8 @@
       "documents": [
         "m20v"
       ],
-      "label": "Usable fuel below 89 gal cruise specific range per gal"
+      "label": "Usable fuel below 89 gal cruise specific range per gal",
+      "conservative": null
     },
     {
       "name": "m20v-endurance-89-gallons-less-fuel",
@@ -99154,7 +100255,8 @@
       "documents": [
         "m20v"
       ],
-      "label": "Usable fuel below 89 gal load time per 89 gal"
+      "label": "Usable fuel below 89 gal load time per 89 gal",
+      "conservative": null
     },
     {
       "name": "m20v-range-100-gallons-less-fuel",
@@ -99199,7 +100301,8 @@
       "documents": [
         "m20v"
       ],
-      "label": "Usable fuel below 100 gal cruise specific range per gal"
+      "label": "Usable fuel below 100 gal cruise specific range per gal",
+      "conservative": null
     },
     {
       "name": "m20v-endurance-100-gallons-less-fuel",
@@ -99244,7 +100347,8 @@
       "documents": [
         "m20v"
       ],
-      "label": "Usable fuel below 100 gal load time per 100 gal"
+      "label": "Usable fuel below 100 gal load time per 100 gal",
+      "conservative": null
     },
     {
       "name": "m20v-range-headwind",
@@ -99271,7 +100375,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "headwind",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "headwind",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -99282,7 +100401,8 @@
       "documents": [
         "m20v"
       ],
-      "label": "Headwind \u22123.05 NM to \u221210.14 NM per kt"
+      "label": "Headwind \u22123.05 NM to \u221210.14 NM per kt",
+      "conservative": 1
     },
     {
       "name": "m20v-range-tailwind",
@@ -99309,7 +100429,22 @@
       "basis": null,
       "stage": 1,
       "when": {},
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "tailwind",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "tailwind",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "advisory",
@@ -99320,7 +100455,8 @@
       "documents": [
         "m20v"
       ],
-      "label": "Tailwind +3.05 NM to +10.14 NM per kt"
+      "label": "Tailwind +3.05 NM to +10.14 NM per kt",
+      "conservative": -1
     },
     {
       "name": "hartzell-propeller-ground-roll",

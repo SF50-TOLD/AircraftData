@@ -275,7 +275,8 @@
         44,
         45,
         46,
-        47
+        47,
+        48
       ],
       "limits": [
         0,
@@ -319,8 +320,7 @@
         29,
         30,
         31,
-        32,
-        33
+        32
       ]
     },
     "lance": {
@@ -414,7 +414,6 @@
         "lance-true-airspeed/altitude.csv": "lance"
       },
       "notes": [
-        48,
         49,
         50,
         51,
@@ -454,7 +453,8 @@
         85,
         86,
         87,
-        88
+        88,
+        89
       ],
       "limits": [
         7,
@@ -465,6 +465,7 @@
         12
       ],
       "refusals": [
+        33,
         34,
         35,
         36,
@@ -493,13 +494,12 @@
         59,
         60,
         61,
-        62,
+        28,
         29,
         30,
         31,
         32,
-        33,
-        63
+        62
       ]
     }
   },
@@ -525,7 +525,8 @@
         "saratoga PDF p.129 (printed 5-33), Figure 5-43",
         "saratoga PDF p.130 (printed 5-34), Figure 5-45"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "serial effectivity",
@@ -533,7 +534,8 @@
         "saratoga PDF p.1 (printed cover)",
         "saratoga PDF p.3 (printed iii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "standard atmosphere",
@@ -541,7 +543,8 @@
         "saratoga PDF p.29 (printed 1-9), Meteorological Terminology, ISA",
         "saratoga PDF p.97 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "wind components",
@@ -556,14 +559,20 @@
         "saratoga PDF p.129 (printed 5-33), Figure 5-43",
         "saratoga PDF p.130 (printed 5-34), Figure 5-45"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "conditions not on the charts",
       "sources": [
         "saratoga PDF p.97 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "extrapolation",
@@ -578,7 +587,12 @@
         "saratoga PDF p.129 (printed 5-33), Figure 5-43",
         "saratoga PDF p.130 (printed 5-34), Figure 5-45"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions",
@@ -596,7 +610,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "maximum effort with flaps 0\u00b0",
@@ -609,7 +627,11 @@
       "conditions": {
         "takeoff-technique": "maximum-effort",
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "maximum effort takeoff examples",
@@ -621,7 +643,11 @@
       "conditions": {
         "takeoff-technique": "maximum-effort",
         "flaps": "up"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "maximum effort takeoff speeds",
@@ -632,7 +658,11 @@
       "conditions": {
         "takeoff-technique": "maximum-effort",
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "maximum effort with flaps 25\u00b0",
@@ -645,7 +675,11 @@
       "conditions": {
         "takeoff-technique": "maximum-effort",
         "flaps": "25"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "maximum effort flaps 25\u00b0 examples",
@@ -656,7 +690,11 @@
       "conditions": {
         "takeoff-technique": "maximum-effort",
         "flaps": "25"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "maximum effort flaps 25\u00b0 takeoff speeds",
@@ -669,7 +707,11 @@
       "conditions": {
         "takeoff-technique": "maximum-effort",
         "flaps": "25"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flight planning takeoff distance",
@@ -681,7 +723,11 @@
         "takeoff-technique": "maximum-effort",
         "flaps": "25",
         "propeller": "three-blade"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff examples",
@@ -693,7 +739,11 @@
       "conditions": {
         "takeoff-technique": "normal",
         "flaps": "up"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff procedure speeds",
@@ -706,7 +756,11 @@
       "conditions": {
         "takeoff-technique": "normal",
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -723,7 +777,12 @@
         "saratoga PDF p.114 (printed 5-18), Figure 5-15",
         "saratoga PDF p.115 (printed 5-19), Figure 5-17"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -739,7 +798,13 @@
         "saratoga PDF p.118 (printed 5-22), Figure 5-23",
         "saratoga PDF p.77 (printed 4-11), Approach and Landing checklist"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "supplements",
@@ -762,7 +827,8 @@
         "saratoga PDF p.341",
         "saratoga PDF p.345"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "propeller hub",
@@ -771,7 +837,8 @@
         "saratoga PDF p.36 (printed 2-2), 2.7 Power Plant Limitations",
         "saratoga PDF p.37 (printed 2-3), 2.7 Power Plant Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "demonstrated crosswind",
@@ -779,7 +846,12 @@
         "saratoga PDF p.43 (printed 2-9), 2.27 Placards",
         "saratoga PDF p.68 (printed 4-2), Section 4 airspeeds"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "types of operations",
@@ -788,7 +860,8 @@
         "saratoga PDF p.42 (printed 2-8), 2.27 Placards, takeoff and landing check lists",
         "saratoga PDF p.41 (printed 2-7), 2.25 Flight with Rear Cabin Door or Rear Cabin Door and Cargo Door Removed"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "lighter weights",
@@ -810,7 +883,8 @@
         "saratoga PDF p.131 (printed 5-35), Figure 5-47",
         "saratoga PDF p.132 (printed 5-36), Figure 5-49"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "weights",
@@ -818,7 +892,12 @@
         "saratoga PDF p.25 (printed 1-5), 1.11 Maximum Weights",
         "saratoga PDF p.38 (printed 2-4), 2.11 Weight Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "climb charts",
@@ -827,7 +906,11 @@
         "saratoga PDF p.117 (printed 5-21), Figure 5-21",
         "saratoga PDF p.98 (printed 5-2), WARNING"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb mixture",
@@ -837,7 +920,11 @@
         "saratoga PDF p.89 (printed 4-23), 4.27 Cruising",
         "saratoga PDF p.90 (printed 4-24), 4.27 Cruising"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb power",
@@ -850,7 +937,11 @@
         "saratoga PDF p.38 (printed 2-4), 2.9 Power Plant Instrument Markings",
         "saratoga PDF p.44 (printed 2-10), 2.27 Placards"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "wheel fairings",
@@ -860,7 +951,28 @@
       ],
       "conditions": {
         "wheel-pants": "removed"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
+    },
+    {
+      "subject": "removed wheel fairings add to the time, fuel and distance to climb",
+      "sources": [
+        "saratoga PDF p.116 (printed 5-20), Figure 5-19",
+        "saratoga PDF p.117 (printed 5-21), Figure 5-21"
+      ],
+      "conditions": {
+        "wheel-pants": "removed"
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/climb-time",
+        "climb/climb-fuel",
+        "climb/climb-distance"
+      ],
+      "unapplied": true
     },
     {
       "subject": "climb examples",
@@ -868,7 +980,11 @@
         "saratoga PDF p.116 (printed 5-20), Figure 5-19",
         "saratoga PDF p.117 (printed 5-21), Figure 5-21"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -880,7 +996,11 @@
         "saratoga PDF p.89 (printed 4-23), 4.25 Climb",
         "saratoga PDF p.93 (printed 4-25), 4.31 Go-Around"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to climb",
@@ -893,7 +1013,11 @@
         "saratoga PDF p.214 (printed 9-4), Supplement 1 Section 5",
         "saratoga PDF p.215 (printed 9-5), Supplement 1 Section 5"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to climb example",
@@ -903,7 +1027,11 @@
         "saratoga PDF p.99 (printed 5-3), 5.5(a) Aircraft Loading",
         "saratoga PDF p.100 (printed 5-4), 5.5(b) Takeoff and Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing charts",
@@ -916,7 +1044,11 @@
       "conditions": {
         "landing-flaps": "40",
         "brakes": "standard"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "heavy duty landing charts",
@@ -928,7 +1060,11 @@
       "conditions": {
         "landing-flaps": "40",
         "brakes": "heavy-duty"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "heavy duty landing examples",
@@ -939,7 +1075,11 @@
       "conditions": {
         "landing-flaps": "40",
         "brakes": "heavy-duty"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing examples",
@@ -952,7 +1092,11 @@
       "conditions": {
         "landing-flaps": "40",
         "brakes": "standard"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speed",
@@ -965,7 +1109,11 @@
       ],
       "conditions": {
         "landing-flaps": "40"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "go-around speed",
@@ -975,7 +1123,11 @@
         "saratoga PDF p.213 (printed 9-3), Supplement 1 Air Conditioning Installation",
         "saratoga PDF p.105 (printed 5-9), 5.7 Performance Graphs, List of Figures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "power setting table",
@@ -984,7 +1136,11 @@
         "saratoga PDF p.122 (printed 5-26), Figure 5-29",
         "saratoga PDF p.89 (printed 4-23), 4.27 Cruising"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise speed",
@@ -992,7 +1148,11 @@
         "saratoga PDF p.122 (printed 5-26), Figure 5-29",
         "saratoga PDF p.121 (printed 5-25), Figure 5-27"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise mixture and fuel flow",
@@ -1001,7 +1161,11 @@
         "saratoga PDF p.122 (printed 5-26), Figure 5-29",
         "saratoga PDF p.90 (printed 4-24), 4.27 Cruising"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "full throttle power",
@@ -1010,7 +1174,11 @@
         "saratoga PDF p.119 (printed 5-23), Figure 5-25",
         "saratoga PDF p.124 (printed 5-28), Figure 5-33"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range",
@@ -1018,14 +1186,22 @@
         "saratoga PDF p.124 (printed 5-28), Figure 5-33",
         "saratoga PDF p.101 (printed 5-5), 5.5(c) NOTE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "endurance",
       "sources": [
         "saratoga PDF p.126 (printed 5-30), Figure 5-37"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "air conditioner and cruise",
@@ -1033,7 +1209,11 @@
         "saratoga PDF p.215 (printed 9-5), Supplement 1 Section 5",
         "saratoga PDF p.58 (printed 3-10), 3.13 Power Off Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to descend",
@@ -1042,7 +1222,11 @@
         "saratoga PDF p.102 (printed 5-6), 5.5(d) Descent",
         "saratoga PDF p.101 (printed 5-5), 5.5(c) NOTE"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide",
@@ -1052,7 +1236,11 @@
         "saratoga PDF p.57 (printed 3-9), 3.11 Engine Power Loss in Flight",
         "saratoga PDF p.58 (printed 3-10), 3.13 Power Off Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "cruise, descent and glide weight",
@@ -1064,7 +1252,12 @@
         "saratoga PDF p.127 (printed 5-31), Figure 5-39",
         "saratoga PDF p.128 (printed 5-32), Figure 5-41"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "document status",
@@ -1087,7 +1280,8 @@
         "lance PDF p.107 (printed 5-31)",
         "lance PDF p.108 (printed 5-32)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "serial effectivity",
@@ -1095,7 +1289,8 @@
         "lance PDF p.1 (printed cover)",
         "lance PDF p.3 (printed iii)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "standard atmosphere",
@@ -1103,7 +1298,8 @@
         "lance PDF p.18 (printed 1-6), Meteorological Terminology",
         "lance PDF p.77 (printed 5-1), 5.3 Introduction to Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "wind components",
@@ -1118,14 +1314,20 @@
         "lance PDF p.107 (printed 5-31), Figure 5-39",
         "lance PDF p.108 (printed 5-32), Figure 5-41"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "conditions not on the charts",
       "sources": [
         "lance PDF p.77 (printed 5-1), 5.3 Introduction to Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "extrapolation",
@@ -1143,7 +1345,12 @@
         "lance PDF p.107 (printed 5-31), Figure 5-39",
         "lance PDF p.108 (printed 5-32), Figure 5-41"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff charts",
@@ -1153,7 +1360,11 @@
       ],
       "conditions": {
         "flaps": "25"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff examples",
@@ -1165,7 +1376,11 @@
       ],
       "conditions": {
         "flaps": "25"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flaps up takeoff examples",
@@ -1177,7 +1392,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "takeoff speeds",
@@ -1189,7 +1408,11 @@
       ],
       "conditions": {
         "flaps": "25"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flaps up takeoff charts",
@@ -1199,7 +1422,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "flaps up takeoff speeds",
@@ -1211,7 +1438,11 @@
       ],
       "conditions": {
         "flaps": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "climb charts",
@@ -1219,7 +1450,11 @@
         "lance PDF p.94 (printed 5-18), Figure 5-15",
         "lance PDF p.95 (printed 5-19), Figure 5-17"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb examples",
@@ -1227,7 +1462,11 @@
         "lance PDF p.94 (printed 5-18), Figure 5-15",
         "lance PDF p.95 (printed 5-19), Figure 5-17"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speeds",
@@ -1238,7 +1477,11 @@
         "lance PDF p.61 (printed 4-5), Climb checklist",
         "lance PDF p.69 (printed 4-13), 4.25 Climb and its footnote"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel, distance and time to climb",
@@ -1250,7 +1493,11 @@
       "conditions": {
         "climb-schedule": "2700-rpm",
         "landing-gear": "up"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel, distance and time to climb example",
@@ -1264,7 +1511,11 @@
       "conditions": {
         "climb-schedule": "2700-rpm",
         "landing-gear": "up"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing charts",
@@ -1275,7 +1526,11 @@
       "conditions": {
         "landing-flaps": "40",
         "brakes": "standard"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing examples",
@@ -1288,7 +1543,11 @@
       "conditions": {
         "landing-flaps": "40",
         "brakes": "standard"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speed",
@@ -1302,7 +1561,11 @@
       "conditions": {
         "landing-flaps": "40",
         "brakes": "standard"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "heavy duty landing charts",
@@ -1313,7 +1576,11 @@
       "conditions": {
         "landing-flaps": "40",
         "brakes": "heavy-duty"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "heavy duty landing examples",
@@ -1324,7 +1591,11 @@
       "conditions": {
         "landing-flaps": "40",
         "brakes": "heavy-duty"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "heavy duty approach speed",
@@ -1339,7 +1610,11 @@
       "conditions": {
         "landing-flaps": "40",
         "brakes": "heavy-duty"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "flap settings",
@@ -1355,7 +1630,12 @@
         "lance PDF p.107 (printed 5-31), Figure 5-39",
         "lance PDF p.108 (printed 5-32), Figure 5-41"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "air conditioner",
@@ -1375,7 +1655,13 @@
         "lance PDF p.107 (printed 5-31), Figure 5-39",
         "lance PDF p.108 (printed 5-32), Figure 5-41"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "supplements",
@@ -1387,7 +1673,8 @@
         "lance PDF p.196 (printed 9-18), Section 5 of Supplements 2 to 5",
         "lance PDF p.197 (printed 9-19), Section 5 of Supplements 2 to 5"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "equipment list",
@@ -1395,7 +1682,8 @@
         "lance PDF p.3 (printed iii)",
         "lance PDF p.128 (printed 6-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "propeller",
@@ -1403,7 +1691,8 @@
         "lance PDF p.15 (printed 1-3), 1.5 Propellers",
         "lance PDF p.133 (printed 7-3), Section 7"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "demonstrated crosswind",
@@ -1411,7 +1700,12 @@
         "lance PDF p.35 (printed 2-7), 2.25 Placards",
         "lance PDF p.57 (printed 4-1), 4.3 Airspeeds for Safe Operation"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "weights",
@@ -1422,7 +1716,12 @@
         "lance PDF p.94 (printed 5-18), Figure 5-15",
         "lance PDF p.95 (printed 5-19), Figure 5-17"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "lighter weights",
@@ -1442,7 +1741,8 @@
         "lance PDF p.107 (printed 5-31), Figure 5-39",
         "lance PDF p.108 (printed 5-32), Figure 5-41"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "go-around",
@@ -1451,7 +1751,11 @@
         "lance PDF p.181 (printed 9-3), Supplement 1 Air Conditioning Installation, Sections 1 and 2",
         "lance PDF p.85 (printed 5-9), 5.7 Performance Graphs, List of Figures"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "power setting table",
@@ -1460,7 +1764,11 @@
         "lance PDF p.100 (printed 5-24), Figure 5-25",
         "lance PDF p.70 (printed 4-14), 4.27 Cruising"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "cruise speed and fuel flow",
@@ -1468,7 +1776,11 @@
         "lance PDF p.99 (printed 5-23), Figure 5-23",
         "lance PDF p.100 (printed 5-24), Figure 5-25"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "full throttle power",
@@ -1476,7 +1788,11 @@
         "lance PDF p.100 (printed 5-24), Figure 5-25",
         "lance PDF p.99 (printed 5-23), Figure 5-23"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range and endurance",
@@ -1484,7 +1800,11 @@
         "lance PDF p.101 (printed 5-25), Figure 5-27",
         "lance PDF p.102 (printed 5-26), Figure 5-29"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "air conditioner and cruise",
@@ -1492,7 +1812,11 @@
         "lance PDF p.182 (printed 9-4), Supplement 1 Section 5",
         "lance PDF p.49 (printed 3-9), 3.13 Power Off Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to descend",
@@ -1500,7 +1824,11 @@
         "lance PDF p.103 (printed 5-27), Figure 5-31",
         "lance PDF p.81 (printed 5-5), 5.5(d) Descent and (e) Cruise"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "glide",
@@ -1509,7 +1837,11 @@
         "lance PDF p.47 (printed 3-7), 3.9 Engine Power Loss During Takeoff",
         "lance PDF p.49 (printed 3-9), 3.13 Power Off Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "descent/*"
+      ]
     },
     {
       "subject": "standard day near sea level",
@@ -1521,7 +1853,13 @@
         "lance PDF p.103 (printed 5-27), Figure 5-31",
         "lance PDF p.104 (printed 5-28), Figure 5-33"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "cruise, descent and glide weight",
@@ -1533,7 +1871,12 @@
         "lance PDF p.103 (printed 5-27), Figure 5-31",
         "lance PDF p.104 (printed 5-28), Figure 5-33"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     }
   ],
   "limits": [
@@ -1895,7 +2238,9 @@
         "climb/speed-climb",
         "go-around/*",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -1917,7 +2262,9 @@
         "climb/speed-climb",
         "go-around/*",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -2107,21 +2454,6 @@
         "saratoga PDF p.122 (printed 5-26), Figure 5-29",
         "saratoga PDF p.124 (printed 5-28), Figure 5-33",
         "saratoga PDF p.126 (printed 5-30), Figure 5-37"
-      ]
-    },
-    {
-      "kind": "unsupported",
-      "conditions": {
-        "cruise-power": "maximum",
-        "mixture": "leaned"
-      },
-      "identities": [
-        "cruise/true-airspeed"
-      ],
-      "reason": "This package gives no figure for this selection.",
-      "sources": [
-        "saratoga PDF p.121 (printed 5-25), Figure 5-27",
-        "saratoga PDF p.122 (printed 5-26), Figure 5-29"
       ]
     },
     {
@@ -2572,7 +2904,9 @@
         "climb/climb-distance",
         "climb/speed-climb",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -2593,7 +2927,9 @@
         "climb/climb-distance",
         "climb/speed-climb",
         "cruise/*",
-        "descent/*"
+        "descent/*",
+        "best-angle-climb-speed",
+        "normal-climb-speed"
       ],
       "reason": "This package gives no figure for this selection.",
       "sources": [
@@ -3848,7 +4184,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     }
@@ -8563,7 +8900,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "saratoga/landing-distance-standard/altitude.csv": {
       "identity": "landing-distance-standard-altitude",
@@ -10683,12 +11021,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [
@@ -10739,10 +11079,22 @@
       ],
       "figure": "Figure 5-29, Speed - Cruise Power",
       "conditions": {
-        "cruise-power": "maximum",
-        "mixture": "best-economy"
+        "cruise-power": "maximum"
       },
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "axis": "mixture",
+              "value": "best-economy"
+            },
+            {
+              "axis": "mixture",
+              "value": "leaned"
+            }
+          ]
+        }
+      ],
       "produces": null,
       "obstacle": null,
       "datum": null,
@@ -10763,12 +11115,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [],
@@ -10863,12 +11217,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         }
       ],
       "checks": [
@@ -10947,12 +11303,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "climb",
@@ -10977,7 +11335,8 @@
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         },
         {
           "name": "wind",
@@ -11041,7 +11400,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "saratoga/cruise/no reserve/range.csv": {
       "identity": "cruise/range",
@@ -11090,12 +11450,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "climb",
@@ -11110,7 +11472,8 @@
         {
           "name": "wheel-pants",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "installed"
         },
         {
           "name": "wind",
@@ -11174,7 +11537,8 @@
       "conservative": {
         "percent-power": 1,
         "altitude": -1
-      }
+      },
+      "still_air": true
     },
     "saratoga/cruise/45 min reserve/endurance.csv": {
       "identity": "cruise/endurance",
@@ -11223,12 +11587,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "climb",
@@ -11335,12 +11701,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "climb",
@@ -12415,12 +12783,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -12530,12 +12900,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -12645,12 +13017,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -12734,7 +13108,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "saratoga/glide-distance/altitude.csv": {
       "identity": "glide-distance-altitude",
@@ -12812,7 +13187,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "weight",
@@ -12822,12 +13198,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "low-rpm"
         },
         {
           "name": "wind",
@@ -12896,7 +13274,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "saratoga/descent/airspeed.csv": {
       "identity": "descent/speed-descent",
@@ -16419,7 +16798,8 @@
         ],
         "tolerance": 1.25,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "lance/lance-landing-distance-standard/altitude.csv": {
       "identity": "lance-landing-distance-standard-altitude",
@@ -19220,12 +19600,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "propeller",
@@ -19286,12 +19668,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "propeller",
@@ -19365,12 +19749,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "propeller",
@@ -19474,12 +19860,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "propeller",
@@ -19559,12 +19947,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "propeller",
@@ -19678,17 +20068,20 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "climb",
@@ -19751,7 +20144,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "lance/lance-range-no-reserve/altitude.csv": {
       "identity": "lance-range-no-reserve-altitude",
@@ -19846,17 +20240,20 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "climb",
@@ -19909,7 +20306,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "lance/lance-endurance-45-min-reserve/altitude.csv": {
       "identity": "lance-endurance-45-min-reserve-altitude",
@@ -20004,17 +20402,20 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "climb",
@@ -20167,17 +20568,20 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "peak"
         },
         {
           "name": "climb",
@@ -21117,17 +21521,20 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -21237,17 +21644,20 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -21357,17 +21767,20 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "airspeed",
@@ -21446,7 +21859,8 @@
         ],
         "tolerance": 2.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "lance/lance-glide-distance/altitude.csv": {
       "identity": "lance-glide-distance-altitude",
@@ -21524,7 +21938,8 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "off"
         },
         {
           "name": "weight",
@@ -21534,17 +21949,20 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "propeller",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "low-rpm"
         },
         {
           "name": "wind",
@@ -21613,7 +22031,8 @@
         ],
         "tolerance": 1.25,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "lance/descent/airspeed.csv": {
       "identity": "descent/speed-descent",
@@ -21792,7 +22211,8 @@
       "documents": [
         "saratoga"
       ],
-      "label": "ISA deviation +0.15 inHg per 5\u00b0C"
+      "label": "ISA deviation +0.15 inHg per 5\u00b0C",
+      "conservative": null
     },
     {
       "name": "saratoga-fuel-flow-50-rich-of-peak",
@@ -21827,7 +22247,6 @@
       "basis": null,
       "stage": 1,
       "when": {
-        "cruise-power": "as-set",
         "mixture": "leaned"
       },
       "where": [],
@@ -21840,7 +22259,7 @@
       "documents": [
         "saratoga"
       ],
-      "label": "Cruise power as set, mixture leaned +2 ktas"
+      "label": "Mixture leaned +2 ktas"
     },
     {
       "name": "saratoga-true-airspeed-wheel-fairings-removed",
@@ -21930,7 +22349,8 @@
       "documents": [
         "saratoga"
       ],
-      "label": "ISA deviation +1 NM per 1\u00b0C"
+      "label": "ISA deviation +1 NM per 1\u00b0C",
+      "conservative": -1
     },
     {
       "name": "saratoga-range-colder",
@@ -21973,7 +22393,8 @@
       "documents": [
         "saratoga"
       ],
-      "label": "ISA deviation +1.5 NM per 1\u00b0C"
+      "label": "ISA deviation +1.5 NM per 1\u00b0C",
+      "conservative": -1
     },
     {
       "name": "saratoga-range-wheel-fairings-removed",
@@ -22048,7 +22469,22 @@
       "when": {
         "cruise-power": "as-set"
       },
-      "where": [],
+      "where": [
+        {
+          "any_of": [
+            {
+              "variable": "isa-deviation",
+              "operator": "<",
+              "value": 0
+            },
+            {
+              "variable": "isa-deviation",
+              "operator": ">",
+              "value": 0
+            }
+          ]
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "approximate",
@@ -22058,7 +22494,8 @@
       "documents": [
         "lance"
       ],
-      "label": "ISA deviation +0.18 inHg per 5.556\u00b0C"
+      "label": "ISA deviation +0.18 inHg per 5.556\u00b0C",
+      "conservative": null
     },
     {
       "name": "lance-true-airspeed-air-conditioner",

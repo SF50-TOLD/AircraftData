@@ -1,6 +1,7 @@
 {
   "format": 3,
   "features": [
+    "gradient-unit",
     "true-airspeed",
     "undirected-inputs"
   ],
@@ -219,7 +220,10 @@
         23,
         24,
         25,
-        26
+        26,
+        27,
+        28,
+        29
       ],
       "limits": [
         0,
@@ -341,9 +345,6 @@
         "takeoff/take-off ground roll up to 1700 kg/weight.csv": "tdi"
       },
       "notes": [
-        27,
-        28,
-        29,
         30,
         31,
         32,
@@ -366,7 +367,13 @@
         49,
         50,
         51,
-        52
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
       ],
       "limits": [
         19,
@@ -465,12 +472,6 @@
         "takeoff/take-off distances/weight.csv": "ng"
       },
       "notes": [
-        53,
-        54,
-        55,
-        56,
-        57,
-        58,
         59,
         60,
         61,
@@ -497,7 +498,14 @@
         82,
         83,
         84,
-        85
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
       ],
       "limits": [
         41,
@@ -537,6 +545,12 @@
         "cruise-power": {
           "absent": [
             "maximum"
+          ]
+        },
+        "inoperative-propeller": {
+          "absent": [
+            "feathered",
+            "windmilling"
           ]
         }
       }
@@ -583,7 +597,8 @@
         "gfc700 PDF p.136 (printed 3-56)",
         "gfc700 PDF p.138 (printed 3-58)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity, modification level and supplements",
@@ -596,14 +611,16 @@
         "gfc700 PDF p.411 (printed 9-3)",
         "gfc700 PDF p.412 (printed 9-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "category",
       "sources": [
         "gfc700 PDF p.1"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "take-off distance conditions",
@@ -616,7 +633,11 @@
         "gfc700 PDF p.256 (printed 5-14)",
         "gfc700 PDF p.258 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off distance diagrams",
@@ -628,7 +649,11 @@
         "gfc700 PDF p.252 (printed 5-10)",
         "gfc700 PDF p.54 (printed 2-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off corrections",
@@ -636,7 +661,25 @@
         "gfc700 PDF p.253 (printed 5-11)",
         "gfc700 PDF p.254 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
+    },
+    {
+      "subject": "rain lengthens the takeoff distance and lowers the cruise speed",
+      "sources": [
+        "gfc700 PDF p.192 (printed 4A-54)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "cruise/true-airspeed"
+      ],
+      "unapplied": true
     },
     {
       "subject": "take-off speeds",
@@ -646,7 +689,11 @@
         "gfc700 PDF p.171 (printed 4A-33)",
         "gfc700 PDF p.45 (printed 2-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "mass limits",
@@ -655,7 +702,8 @@
         "gfc700 PDF p.55 (printed 2-15)",
         "gfc700 PDF p.142 (printed 4A-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "airspeed and altitude limits",
@@ -663,7 +711,8 @@
         "gfc700 PDF p.44 (printed 2-4)",
         "gfc700 PDF p.59 (printed 2-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "kinds of operation and runway surfaces",
@@ -676,7 +725,12 @@
         "gfc700 PDF p.270 (printed 5-28)",
         "gfc700 PDF p.271 (printed 5-29)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard atmosphere and wind",
@@ -685,7 +739,8 @@
         "gfc700 PDF p.26 (printed 1-10)",
         "gfc700 PDF p.251 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "climb speeds",
@@ -695,7 +750,26 @@
         "gfc700 PDF p.142 (printed 4A-4)",
         "gfc700 PDF p.184 (printed 4A-46)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
+    },
+    {
+      "subject": "oil or coolant temperature in the yellow range during climb reduces the climb rate",
+      "sources": [
+        "gfc700 PDF p.184 (printed 4A-46)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/climb-rate",
+        "climb/climb-gradient",
+        "takeoff/climb-rate",
+        "takeoff/climb-gradient"
+      ],
+      "unapplied": true
     },
     {
       "subject": "take-off climb diagrams",
@@ -704,7 +778,11 @@
         "gfc700 PDF p.261 (printed 5-19)",
         "gfc700 PDF p.259 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "cruise climb diagrams",
@@ -713,7 +791,11 @@
         "gfc700 PDF p.264 (printed 5-22)",
         "gfc700 PDF p.262 (printed 5-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb gradient formula",
@@ -721,7 +803,11 @@
         "gfc700 PDF p.259 (printed 5-17)",
         "gfc700 PDF p.262 (printed 5-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one engine inoperative climb diagrams",
@@ -730,7 +816,11 @@
         "gfc700 PDF p.266 (printed 5-24)",
         "gfc700 PDF p.267 (printed 5-25)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one engine inoperative climb speed",
@@ -744,7 +834,11 @@
         "gfc700 PDF p.107 (printed 3-27)",
         "gfc700 PDF p.111 (printed 3-31)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one engine inoperative climb gradient",
@@ -753,7 +847,24 @@
         "gfc700 PDF p.265 (printed 5-23)",
         "gfc700 PDF p.111 (printed 3-31)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
+    },
+    {
+      "subject": "one engine inoperative climb with the propeller unfeathered",
+      "sources": [
+        "gfc700 PDF p.99 (printed 3-19)",
+        "gfc700 PDF p.265 (printed 5-23)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing distance conditions",
@@ -763,7 +874,11 @@
         "gfc700 PDF p.274 (printed 5-32)",
         "gfc700 PDF p.55 (printed 2-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance diagrams",
@@ -774,14 +889,22 @@
         "gfc700 PDF p.275 (printed 5-33)",
         "gfc700 PDF p.270 (printed 5-28)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
       "sources": [
         "gfc700 PDF p.271 (printed 5-29)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speeds",
@@ -797,7 +920,11 @@
         "gfc700 PDF p.240 (printed 4B-46)",
         "gfc700 PDF p.110 (printed 3-30)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "go-around gradient of climb",
@@ -806,7 +933,11 @@
         "gfc700 PDF p.244 (printed 5-2)",
         "gfc700 PDF p.55 (printed 2-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "go-around procedure speed",
@@ -817,7 +948,11 @@
         "gfc700 PDF p.182 (printed 4A-44)",
         "gfc700 PDF p.276 (printed 5-34)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "fuel flow and cruising true airspeed",
@@ -827,14 +962,22 @@
         "gfc700 PDF p.269 (printed 5-27)",
         "gfc700 PDF p.185 (printed 4A-47)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "load altitudes",
       "sources": [
         "gfc700 PDF p.269 (printed 5-27)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range, glide and descent",
@@ -843,7 +986,12 @@
         "gfc700 PDF p.136 (printed 3-56)",
         "gfc700 PDF p.114 (printed 3-34)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "document approval",
@@ -860,7 +1008,8 @@
         "tdi PDF p.10 (printed 0-8)",
         "tdi PDF p.20 (printed 0-18)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity, modification level and supplements",
@@ -876,14 +1025,16 @@
         "tdi PDF p.408 (printed 9-4)",
         "tdi PDF p.409 (printed 9-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "category",
       "sources": [
         "tdi PDF p.1 (printed 0-0)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "take-off distance conditions",
@@ -896,7 +1047,11 @@
         "tdi PDF p.250 (printed 5-14)",
         "tdi PDF p.252 (printed 5-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off distance diagrams",
@@ -908,7 +1063,11 @@
         "tdi PDF p.246 (printed 5-10)",
         "tdi PDF p.62 (printed 2-16)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off corrections",
@@ -916,7 +1075,25 @@
         "tdi PDF p.247 (printed 5-11)",
         "tdi PDF p.248 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
+    },
+    {
+      "subject": "rain lengthens the takeoff distance and lowers the cruise speed",
+      "sources": [
+        "tdi PDF p.199 (printed 4A-45)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "cruise/true-airspeed"
+      ],
+      "unapplied": true
     },
     {
       "subject": "take-off speeds",
@@ -926,7 +1103,11 @@
         "tdi PDF p.188 (printed 4A-34)",
         "tdi PDF p.52 (printed 2-6)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "mass limits",
@@ -935,7 +1116,8 @@
         "tdi PDF p.63 (printed 2-17)",
         "tdi PDF p.158 (printed 4A-4)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "airspeed and altitude limits",
@@ -943,7 +1125,8 @@
         "tdi PDF p.50 (printed 2-4)",
         "tdi PDF p.67 (printed 2-21)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "kinds of operation and runway surfaces",
@@ -954,7 +1137,12 @@
         "tdi PDF p.247 (printed 5-11)",
         "tdi PDF p.248 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard atmosphere and wind",
@@ -963,7 +1151,8 @@
         "tdi PDF p.31 (printed 1-11)",
         "tdi PDF p.245 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "climb speeds",
@@ -974,7 +1163,26 @@
         "tdi PDF p.158 (printed 4A-4)",
         "tdi PDF p.190 (printed 4A-36)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
+    },
+    {
+      "subject": "oil or coolant temperature in the yellow range during climb reduces the climb rate",
+      "sources": [
+        "tdi PDF p.190 (printed 4A-36)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/climb-rate",
+        "climb/climb-gradient",
+        "takeoff/climb-rate",
+        "takeoff/climb-gradient"
+      ],
+      "unapplied": true
     },
     {
       "subject": "climb diagrams",
@@ -985,7 +1193,11 @@
         "tdi PDF p.258 (printed 5-22)",
         "tdi PDF p.253 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb gradient formula",
@@ -993,7 +1205,11 @@
         "tdi PDF p.253 (printed 5-17)",
         "tdi PDF p.256 (printed 5-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one engine inoperative climb diagrams",
@@ -1002,7 +1218,11 @@
         "tdi PDF p.260 (printed 5-24)",
         "tdi PDF p.261 (printed 5-25)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one engine inoperative climb speed",
@@ -1015,7 +1235,11 @@
         "tdi PDF p.123 (printed 3-37)",
         "tdi PDF p.128 (printed 3-42)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one engine inoperative climb gradient",
@@ -1024,7 +1248,24 @@
         "tdi PDF p.259 (printed 5-23)",
         "tdi PDF p.128 (printed 3-42)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
+    },
+    {
+      "subject": "one engine inoperative climb with the propeller unfeathered",
+      "sources": [
+        "tdi PDF p.111 (printed 3-25)",
+        "tdi PDF p.259 (printed 5-23)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "landing distance conditions",
@@ -1035,7 +1276,11 @@
         "tdi PDF p.268 (printed 5-32)",
         "tdi PDF p.63 (printed 2-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance diagrams",
@@ -1046,14 +1291,22 @@
         "tdi PDF p.269 (printed 5-33)",
         "tdi PDF p.264 (printed 5-28)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
       "sources": [
         "tdi PDF p.265 (printed 5-29)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing speeds",
@@ -1071,7 +1324,11 @@
         "tdi PDF p.127 (printed 3-41)",
         "tdi PDF p.129 (printed 3-43)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "go-around gradient of climb",
@@ -1080,7 +1337,11 @@
         "tdi PDF p.238 (printed 5-2)",
         "tdi PDF p.63 (printed 2-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "go-around procedure speed",
@@ -1090,7 +1351,11 @@
         "tdi PDF p.235 (printed 4B-33)",
         "tdi PDF p.270 (printed 5-34)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "fuel flow and cruising true airspeed",
@@ -1100,14 +1365,22 @@
         "tdi PDF p.263 (printed 5-27)",
         "tdi PDF p.191 (printed 4A-37)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "load altitudes",
       "sources": [
         "tdi PDF p.263 (printed 5-27)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range, glide and descent",
@@ -1116,7 +1389,12 @@
         "tdi PDF p.153 (printed 3-67)",
         "tdi PDF p.131 (printed 3-45)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     },
     {
       "subject": "document approval",
@@ -1136,7 +1414,8 @@
         "ng PDF p.14 (printed 0-12)",
         "ng PDF p.15 (printed 0-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "effectivity, modification level and supplements",
@@ -1147,7 +1426,8 @@
         "ng PDF p.46 (printed 2-6)",
         "ng PDF p.400 (printed 9-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "category",
@@ -1155,7 +1435,8 @@
         "ng PDF p.59 (printed 2-19)",
         "ng PDF p.1 (printed 0-0)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "take-off distance conditions",
@@ -1164,7 +1445,11 @@
         "ng PDF p.269 (printed 5-11)",
         "ng PDF p.271 (printed 5-13)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off distance diagram",
@@ -1172,7 +1457,11 @@
         "ng PDF p.271 (printed 5-13)",
         "ng PDF p.268 (printed 5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off corrections",
@@ -1180,7 +1469,11 @@
         "ng PDF p.269 (printed 5-11)",
         "ng PDF p.270 (printed 5-12)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "take-off speeds",
@@ -1191,7 +1484,11 @@
         "ng PDF p.183 (printed 4A-33)",
         "ng PDF p.45 (printed 2-5)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "mass limits",
@@ -1201,7 +1498,8 @@
         "ng PDF p.278 (printed 5-20)",
         "ng PDF p.256 (printed 4B-42)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "airspeed, altitude and temperature limits",
@@ -1213,7 +1511,8 @@
         "ng PDF p.271 (printed 5-13)",
         "ng PDF p.273 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "kinds of operation and runway surfaces",
@@ -1227,7 +1526,12 @@
         "ng PDF p.279 (printed 5-21)",
         "ng PDF p.280 (printed 5-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "standard atmosphere and wind",
@@ -1236,22 +1540,35 @@
         "ng PDF p.25 (printed 1-9)",
         "ng PDF p.267 (printed 5-9)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
-      "subject": "rain",
+      "subject": "rain lengthens the takeoff distance and lowers the cruise speed",
       "sources": [
         "ng PDF p.210 (printed 4A-60)",
         "ng PDF p.269 (printed 5-11)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/ground-roll",
+        "takeoff/distance-over-obstacle",
+        "cruise/true-airspeed"
+      ],
+      "unapplied": true
     },
     {
       "subject": "rate of climb at take-off power",
       "sources": [
         "ng PDF p.268 (printed 5-10)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "climb performance conditions",
@@ -1261,7 +1578,24 @@
         "ng PDF p.184 (printed 4A-34)",
         "ng PDF p.183 (printed 4A-33)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
+    },
+    {
+      "subject": "oil or coolant temperature in the yellow range during climb reduces the climb rate",
+      "sources": [
+        "ng PDF p.184 (printed 4A-34)"
+      ],
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/climb-rate",
+        "climb/climb-gradient"
+      ],
+      "unapplied": true
     },
     {
       "subject": "climb speeds",
@@ -1272,21 +1606,33 @@
         "ng PDF p.183 (printed 4A-33)",
         "ng PDF p.184 (printed 4A-34)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb gradient formula",
       "sources": [
         "ng PDF p.272 (printed 5-14)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb performance diagram",
       "sources": [
         "ng PDF p.273 (printed 5-15)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one engine inoperative climb diagram",
@@ -1294,7 +1640,11 @@
         "ng PDF p.274 (printed 5-16)",
         "ng PDF p.275 (printed 5-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one engine inoperative climb speed",
@@ -1306,7 +1656,11 @@
         "ng PDF p.113 (printed 3-33)",
         "ng PDF p.120 (printed 3-40)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "one engine inoperative climb gradient",
@@ -1315,7 +1669,12 @@
         "ng PDF p.274 (printed 5-16)",
         "ng PDF p.120 (printed 3-40)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "climb/*"
+      ]
     },
     {
       "subject": "landing distance conditions",
@@ -1326,7 +1685,11 @@
         "ng PDF p.200 (printed 4A-50)",
         "ng PDF p.201 (printed 4A-51)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance diagram, flaps LDG",
@@ -1334,7 +1697,11 @@
         "ng PDF p.281 (printed 5-23)",
         "ng PDF p.278 (printed 5-20)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections",
@@ -1342,7 +1709,11 @@
         "ng PDF p.279 (printed 5-21)",
         "ng PDF p.280 (printed 5-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing approach speed, flaps LDG",
@@ -1355,7 +1726,11 @@
         "ng PDF p.117 (printed 3-37)",
         "ng PDF p.118 (printed 3-38)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance diagram, flaps UP or APP",
@@ -1363,14 +1738,22 @@
         "ng PDF p.282 (printed 5-24)",
         "ng PDF p.239 (printed 4B-25)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing distance example, flaps UP or APP",
       "sources": [
         "ng PDF p.282 (printed 5-24)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing corrections, flaps UP or APP",
@@ -1378,7 +1761,11 @@
         "ng PDF p.279 (printed 5-21)",
         "ng PDF p.280 (printed 5-22)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "abnormal flap position approach speeds",
@@ -1391,7 +1778,11 @@
         "ng PDF p.117 (printed 3-37)",
         "ng PDF p.118 (printed 3-38)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "go-around gradient of climb",
@@ -1401,7 +1792,11 @@
         "ng PDF p.260 (printed 5-2)",
         "ng PDF p.57 (printed 2-17)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "go-around procedure speed",
@@ -1410,7 +1805,11 @@
         "ng PDF p.154 (printed 4A-4)",
         "ng PDF p.283 (printed 5-25)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "go-around/*"
+      ]
     },
     {
       "subject": "fuel flow and cruising true airspeed",
@@ -1420,14 +1819,22 @@
         "ng PDF p.277 (printed 5-19)",
         "ng PDF p.189 (printed 4A-39)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "load altitudes",
       "sources": [
         "ng PDF p.277 (printed 5-19)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "range, glide and descent",
@@ -1436,7 +1843,12 @@
         "ng PDF p.147 (printed 3-67)",
         "ng PDF p.123 (printed 3-43)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*",
+        "descent/*"
+      ]
     }
   ],
   "limits": [
@@ -1569,6 +1981,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "airplane-temperature",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1579,12 +1993,14 @@
     {
       "name": "minimum-single-engine-climb-gradient-for-continued-takeoff",
       "value": 3.3,
-      "unit": "percent",
+      "unit": "percent-gradient",
       "sources": [
         "gfc700 PDF p.104 (printed 3-24)"
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "recommended",
+      "quantity": "single-engine-climb-gradient",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1601,6 +2017,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "recommended",
+      "quantity": "height-above-terrain",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1748,6 +2166,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "weight",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1766,6 +2186,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "weight",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1783,6 +2205,8 @@
         "gfc700 PDF p.44 (printed 2-4)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1798,6 +2222,8 @@
         "gfc700 PDF p.44 (printed 2-4)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1813,6 +2239,8 @@
         "gfc700 PDF p.44 (printed 2-4)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2014,6 +2442,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "airplane-temperature",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2024,12 +2454,14 @@
     {
       "name": "minimum-single-engine-climb-gradient-for-continued-takeoff",
       "value": 3.3,
-      "unit": "percent",
+      "unit": "percent-gradient",
       "sources": [
         "tdi PDF p.120 (printed 3-34)"
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "recommended",
+      "quantity": "single-engine-climb-gradient",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2046,6 +2478,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "recommended",
+      "quantity": "height-above-terrain",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2280,6 +2714,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "weight",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2298,6 +2734,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "weight",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2316,6 +2754,8 @@
         "tdi PDF p.76 (printed 2-30)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2332,6 +2772,8 @@
         "tdi PDF p.76 (printed 2-30)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2347,6 +2789,8 @@
         "tdi PDF p.50 (printed 2-4)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2595,12 +3039,14 @@
     {
       "name": "minimum-single-engine-climb-gradient-for-continued-takeoff",
       "value": 3.3,
-      "unit": "percent",
+      "unit": "percent-gradient",
       "sources": [
         "ng PDF p.113 (printed 3-33)"
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "recommended",
+      "quantity": "single-engine-climb-gradient",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2617,6 +3063,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "recommended",
+      "quantity": "height-above-terrain",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2636,6 +3084,8 @@
       ],
       "conditions": {},
       "unenforced": "This limit is recorded but not enforced.",
+      "category": "limit",
+      "quantity": "weight",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2651,6 +3101,8 @@
         "ng PDF p.44 (printed 2-4)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2666,6 +3118,8 @@
         "ng PDF p.44 (printed 2-4)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -2681,6 +3135,8 @@
         "ng PDF p.44 (printed 2-4)"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -3477,22 +3933,26 @@
         "grass-up-to-5-cm": {
           "label": "Grass up to 5 cm (2 in) long",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         },
         "grass-5-to-10-cm": {
           "label": "Grass 5 to 10 cm (2 to 4 in) long",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         },
         "grass-10-to-25-cm": {
           "label": "Grass longer than 10 cm (4 in), up to 25 cm (10 in)",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         },
         "grass-over-25-cm": {
           "label": "Grass longer than 25 cm (10 in)",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": false
         }
       }
     },
@@ -3532,7 +3992,8 @@
         "wet-grass": {
           "label": "wet grass",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": true
         },
         "soft": {
           "label": "soft ground",
@@ -3542,7 +4003,8 @@
         "wet-soft-grass": {
           "label": "wet soft grass",
           "effectivity": [],
-          "implies": {}
+          "implies": {},
+          "wet": true
         },
         "wet": {
           "label": "Wet runway",
@@ -3675,6 +4137,33 @@
         },
         "maximum-continuous": {
           "label": "92 % LOAD",
+          "effectivity": [],
+          "implies": {}
+        }
+      }
+    },
+    "inoperative-propeller": {
+      "kind": "operational",
+      "baseline": "feathered",
+      "description": "Inoperative propeller",
+      "sources": [
+        "gfc700 PDF p.265 (printed 5-23)",
+        "gfc700 PDF p.99 (printed 3-19)",
+        "tdi PDF p.259 (printed 5-23)",
+        "tdi PDF p.111 (printed 3-25)"
+      ],
+      "order": [
+        "feathered",
+        "windmilling"
+      ],
+      "values": {
+        "feathered": {
+          "label": "Inoperative engine propeller feathered",
+          "effectivity": [],
+          "implies": {}
+        },
+        "windmilling": {
+          "label": "Inoperative engine propeller unfeathered",
           "effectivity": [],
           "implies": {}
         }
@@ -7361,7 +7850,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -7577,7 +8066,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -7961,12 +8450,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -8039,12 +8530,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -11865,7 +12358,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -12081,7 +12574,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -12465,12 +12958,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -12543,12 +13038,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -14722,7 +15219,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -14938,7 +15435,7 @@
       "identity": "go-around/climb-gradient",
       "phase": "go-around",
       "quantity": "climb-gradient",
-      "unit": "percent",
+      "unit": "percent-gradient",
       "inputs": [
         {
           "name": "altitude",
@@ -15320,12 +15817,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -15398,12 +15897,14 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         },
         {
           "name": "landing-gear",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
@@ -16622,6 +17123,29 @@
         "gfc700"
       ],
       "label": "Weight below 1785 kg: lower bound"
+    },
+    {
+      "name": "gfc700-single-engine-climb-rate-unfeathered-propeller",
+      "target": "single-engine-climb-rate",
+      "operation": "add",
+      "value": -200,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "inoperative-propeller": "windmilling"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "lower-bound",
+      "sources": [
+        "gfc700 PDF p.99 (printed 3-19)"
+      ],
+      "documents": [
+        "gfc700"
+      ],
+      "label": "Inoperative propeller windmilling \u2212200 fpm"
     },
     {
       "name": "gfc700-landing-ground-roll-grass-up-to-5-cm",
@@ -18561,6 +19085,29 @@
         "tdi"
       ],
       "label": "Weight below 1785 kg: lower bound"
+    },
+    {
+      "name": "tdi-single-engine-climb-rate-unfeathered-propeller",
+      "target": "single-engine-climb-rate",
+      "operation": "add",
+      "value": -200,
+      "driver": null,
+      "basis": null,
+      "stage": 1,
+      "when": {
+        "inoperative-propeller": "windmilling"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "lower-bound",
+      "sources": [
+        "tdi PDF p.111 (printed 3-25)"
+      ],
+      "documents": [
+        "tdi"
+      ],
+      "label": "Inoperative propeller windmilling \u2212200 fpm"
     },
     {
       "name": "tdi-landing-ground-roll-grass-up-to-5-cm",
@@ -21472,7 +22019,7 @@
         "tdi PDF p.253 (printed 5-17)"
       ],
       "label": "0.95 \u00d7 (takeoff climb rate \u00f7 vy true speed)",
-      "unit": "percent"
+      "unit": "percent-gradient"
     },
     {
       "name": "en-route-climb-true-speed",
@@ -21506,7 +22053,7 @@
         "ng PDF p.272 (printed 5-14)"
       ],
       "label": "0.95 \u00d7 (climb rate \u00f7 en route climb true speed)",
-      "unit": "percent"
+      "unit": "percent-gradient"
     },
     {
       "name": "oei-climb-true-speed",
@@ -21540,7 +22087,7 @@
         "ng PDF p.274 (printed 5-16)"
       ],
       "label": "0.95 \u00d7 (single engine climb rate \u00f7 oei climb true speed)",
-      "unit": "percent"
+      "unit": "percent-gradient"
     }
   ],
   "variables": {
@@ -21946,7 +22493,7 @@
     "single-engine-climb-gradient": {
       "role": "produced",
       "units": [
-        "percent"
+        "percent-gradient"
       ],
       "conservative": null
     },

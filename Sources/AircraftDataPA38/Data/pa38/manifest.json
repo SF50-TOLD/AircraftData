@@ -153,7 +153,8 @@
         24,
         25,
         26,
-        27
+        27,
+        28
       ],
       "limits": [
         0,
@@ -197,21 +198,31 @@
         "tomahawk PDF p.81 (printed 4-20), 4.27 Cruising",
         "tomahawk PDF p.82 (printed 4-21), 4.27 Cruising"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "cruise/*"
+      ]
     },
     {
       "subject": "performance basis",
       "sources": [
         "tomahawk PDF p.90 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "conditions not on the charts",
       "sources": [
         "tomahawk PDF p.90 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "extrapolation",
@@ -220,7 +231,12 @@
         "tomahawk PDF p.104 (printed 5-13), Figure 5-5",
         "tomahawk PDF p.105 (printed 5-14), Figure 5-7"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "takeoff chart conditions",
@@ -235,7 +251,11 @@
       ],
       "conditions": {
         "flaps": "0"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "one notch chart conditions",
@@ -250,7 +270,11 @@
       ],
       "conditions": {
         "flaps": "21"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "one notch chart limits",
@@ -260,7 +284,11 @@
       ],
       "conditions": {
         "flaps": "21"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "takeoff/*"
+      ]
     },
     {
       "subject": "climb chart conditions",
@@ -271,7 +299,11 @@
         "tomahawk PDF p.80 (printed 4-19), 4.23 Takeoff",
         "tomahawk PDF p.81 (printed 4-20), 4.23 Takeoff, SOFT FIELD"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb chart limits",
@@ -279,7 +311,11 @@
         "tomahawk PDF p.108 (printed 5-17), Figure 5-13",
         "tomahawk PDF p.91 (printed 5-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "climb speed",
@@ -293,7 +329,11 @@
         "tomahawk PDF p.90 (printed 5-1), 5.3 Introduction - Performance and Flight Planning",
         "tomahawk PDF p.37 (printed 2-4), 2.11 Weight Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to climb",
@@ -302,7 +342,11 @@
         "tomahawk PDF p.94 (printed 5-5), 5.5(c) Climb",
         "tomahawk PDF p.93 (printed 5-4), 5.5(b) Takeoff and Landing"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "fuel, time and distance to climb limits",
@@ -310,7 +354,11 @@
         "tomahawk PDF p.109 (printed 5-18), Figure 5-15",
         "tomahawk PDF p.91 (printed 5-2)"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*"
+      ]
     },
     {
       "subject": "6.00 x 6 wheels",
@@ -319,7 +367,28 @@
         "tomahawk PDF p.165 (printed 7-3), 7.7 Landing Gear and Brakes",
         "tomahawk PDF p.108 (printed 5-17), Figure 5-13"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "climb/*",
+        "cruise/*"
+      ]
+    },
+    {
+      "subject": "6.00 x 6 wheels add to the time, fuel and distance to climb",
+      "sources": [
+        "tomahawk PDF p.90 (printed 5-1), 5.3 Introduction - Performance and Flight Planning"
+      ],
+      "conditions": {
+        "wheels": "600x6"
+      },
+      "kind": "manual",
+      "identities": [
+        "climb/climb-time",
+        "climb/climb-fuel",
+        "climb/climb-distance"
+      ],
+      "unapplied": true
     },
     {
       "subject": "weight",
@@ -341,7 +410,8 @@
         "tomahawk PDF p.62 (printed 4-1), 4.3 Airspeeds for Safe Operations",
         "tomahawk PDF p.63 (printed 4-2), 4.3 Airspeeds for Safe Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "landing chart conditions",
@@ -358,7 +428,11 @@
       "conditions": {
         "landing-flaps": "34",
         "flow-strips": "outboard"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "landing chart limits",
@@ -370,7 +444,11 @@
       "conditions": {
         "landing-flaps": "34",
         "flow-strips": "outboard"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "approach speed",
@@ -386,7 +464,11 @@
       "conditions": {
         "landing-flaps": "34",
         "flow-strips": "outboard"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "outboard and inboard landing chart conditions",
@@ -403,7 +485,11 @@
       "conditions": {
         "landing-flaps": "34",
         "flow-strips": "outboard-inboard"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "outboard and inboard landing chart limits",
@@ -415,7 +501,11 @@
       "conditions": {
         "landing-flaps": "34",
         "flow-strips": "outboard-inboard"
-      }
+      },
+      "kind": "package",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "outboard and inboard approach speed",
@@ -431,7 +521,11 @@
       "conditions": {
         "landing-flaps": "34",
         "flow-strips": "outboard-inboard"
-      }
+      },
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "flow strips",
@@ -445,7 +539,11 @@
         "tomahawk PDF p.84 (printed 4-23), 4.35 Stalls and Slow Flight",
         "tomahawk PDF p.144, Equipment List, item 83 A, Flow Strips"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "landing/*"
+      ]
     },
     {
       "subject": "category",
@@ -453,7 +551,8 @@
         "tomahawk PDF p.1 (printed title page)",
         "tomahawk PDF p.37 (printed 2-4), 2.11 Weight Limits"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "flap settings",
@@ -467,7 +566,12 @@
         "tomahawk PDF p.106 (printed 5-15), Figure 5-9",
         "tomahawk PDF p.107 (printed 5-16), Figure 5-11"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "demonstrated crosswind",
@@ -476,14 +580,20 @@
         "tomahawk PDF p.62 (printed 4-1), 4.3 Airspeeds for Safe Operations",
         "tomahawk PDF p.63 (printed 4-2), 4.3 Airspeeds for Safe Operations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual",
+      "identities": [
+        "takeoff/*",
+        "landing/*"
+      ]
     },
     {
       "subject": "engine",
       "sources": [
         "tomahawk PDF p.35 (printed 2-2), 2.7 Power Plant Limitations"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "standard atmosphere",
@@ -495,7 +605,8 @@
         "tomahawk PDF p.107 (printed 5-16), Figure 5-11",
         "tomahawk PDF p.108 (printed 5-17), Figure 5-13"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     },
     {
       "subject": "serial effectivity",
@@ -505,7 +616,8 @@
         "tomahawk PDF p.4 (printed iii)",
         "tomahawk PDF p.165 (printed 7-3), 7.7 Landing Gear and Brakes"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "manual"
     },
     {
       "subject": "document",
@@ -514,7 +626,8 @@
         "tomahawk PDF p.2 (printed ii)",
         "tomahawk PDF p.19 (printed vi-l), Log of Revisions"
       ],
-      "conditions": {}
+      "conditions": {},
+      "kind": "package"
     }
   ],
   "limits": [
@@ -606,6 +719,8 @@
         "tomahawk PDF p.83 (printed 4-22), 4.29 Approach and Landing"
       ],
       "conditions": {},
+      "category": "limit",
+      "quantity": "airspeed",
       "bounds": null,
       "side": null,
       "identities": [],
@@ -1176,7 +1291,8 @@
           "effectivity": [],
           "implies": {
             "runway-surface": "grass"
-          }
+          },
+          "wet": true
         }
       }
     },
@@ -8587,7 +8703,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "tomahawk/landing-ground-roll/altitude.csv": {
       "identity": "landing-ground-roll-altitude",
@@ -14505,7 +14622,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "tomahawk/range-best-power-no-reserve/altitude.csv": {
       "identity": "range-best-power-no-reserve-altitude",
@@ -15798,7 +15916,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "tomahawk/range-best-economy-45-min/altitude.csv": {
       "identity": "range-best-economy-45-min-altitude",
@@ -16969,7 +17088,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "tomahawk/range-best-economy-no-reserve/altitude.csv": {
       "identity": "range-best-economy-no-reserve-altitude",
@@ -18130,7 +18250,8 @@
       },
       "conservative": {
         "percent-power": 1
-      }
+      },
+      "still_air": true
     },
     "tomahawk/endurance-best-power-45-min/altitude.csv": {
       "identity": "endurance-best-power-45-min-altitude",
@@ -24444,12 +24565,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [
@@ -26442,12 +26565,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [
@@ -28398,12 +28523,14 @@
         {
           "name": "power",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "as-required"
         },
         {
           "name": "mixture",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "full-rich"
         }
       ],
       "checks": [
@@ -28452,7 +28579,8 @@
         ],
         "tolerance": 0.5,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "tomahawk/glide-distance/altitude.csv": {
       "identity": "glide-distance-altitude",
@@ -30090,7 +30218,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [
@@ -30139,7 +30268,8 @@
         ],
         "tolerance": 0.25,
         "flags": []
-      }
+      },
+      "still_air": true
     },
     "tomahawk/cruise/best power/fuel flow.csv": {
       "identity": "cruise/fuel-flow",
@@ -30378,7 +30508,8 @@
         {
           "name": "flaps",
           "value": null,
-          "unit": null
+          "unit": null,
+          "setting": "up"
         }
       ],
       "checks": [],
