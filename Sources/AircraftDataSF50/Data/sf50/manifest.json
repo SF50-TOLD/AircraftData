@@ -3,6 +3,7 @@
   "features": [
     "embodied-selection",
     "extrapolation-uncertainty",
+    "reader-rules",
     "undirected-inputs"
   ],
   "generator": "afm-extraction 3.0.0",
@@ -1986,6 +1987,7 @@
       "identities": [
         "takeoff/ground-roll"
       ],
+      "reader": "table",
       "reason": "This package gives no figure for this selection.",
       "sources": [
         "g1 PDF p.312 (printed 5-20)",
@@ -2009,6 +2011,7 @@
       "identities": [
         "landing/ground-roll"
       ],
+      "reader": "table",
       "reason": "This package gives no figure for this selection.",
       "sources": [
         "g1 PDF p.423 (printed 5-131)",
@@ -29115,6 +29118,100 @@
       "label": "Runway surface unpaved +21%"
     },
     {
+      "name": "takeoff-distance-downhill",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "fraction",
+      "value": "takeoff-run-downhill-factor",
+      "driver": {
+        "variable": "slope",
+        "per": 1,
+        "pivot": 0,
+        "side": "below",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": {
+        "table": "paved-takeoff-ground-run",
+        "after_stage": null,
+        "pinned": {
+          "headwind": 0,
+          "tailwind": 0,
+          "slope": 0
+        }
+      },
+      "stage": 1,
+      "when": {},
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.312 (printed 5-20)",
+        "g1 PDF p.314 (printed 5-22)",
+        "g1 PDF p.316 (printed 5-24)",
+        "g2 PDF p.277 (printed 5-21)",
+        "g2 PDF p.279 (printed 5-23)",
+        "g2 PDF p.281 (printed 5-25)",
+        "g2+ PDF p.4 (printed 4 of 46)",
+        "g2+ PDF p.6 (printed 6 of 46)",
+        "g2+ PDF p.8 (printed 8 of 46)"
+      ],
+      "documents": [],
+      "label": "Downhill slope \u22121% to \u22125% of paved takeoff ground run per 1%",
+      "reader": "equation"
+    },
+    {
+      "name": "takeoff-run-unpaved",
+      "target": "takeoff/ground-roll",
+      "operation": "fraction",
+      "value": "takeoff-distance-unpaved-factor",
+      "driver": null,
+      "basis": {
+        "table": "takeoff/distance-over-obstacle",
+        "after_stage": null,
+        "pinned": {}
+      },
+      "stage": 1,
+      "when": {
+        "runway-surface": "unpaved"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.312 (printed 5-20)",
+        "g1 PDF p.314 (printed 5-22)",
+        "g1 PDF p.316 (printed 5-24)",
+        "g2 PDF p.277 (printed 5-21)",
+        "g2 PDF p.279 (printed 5-23)",
+        "g2 PDF p.281 (printed 5-25)",
+        "g2+ PDF p.4 (printed 4 of 46)",
+        "g2+ PDF p.6 (printed 6 of 46)",
+        "g2+ PDF p.8 (printed 8 of 46)",
+        "g1 PDF p.51 (printed 2-5)",
+        "g2 PDF p.32 (printed 2-6)"
+      ],
+      "documents": [],
+      "label": "Runway surface unpaved +21% of takeoff distance over obstacle",
+      "reader": "equation"
+    },
+    {
       "name": "landing-run-headwind",
       "target": "landing/ground-roll",
       "operation": "fraction",
@@ -29519,6 +29616,114 @@
       ],
       "documents": [],
       "label": "Runway surface unpaved +20%"
+    },
+    {
+      "name": "landing-distance-uphill",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": "landing-run-uphill-factor",
+      "driver": {
+        "variable": "slope",
+        "per": -1,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": {
+        "table": "paved-landing-ground-run",
+        "after_stage": null,
+        "pinned": {
+          "headwind": 0,
+          "tailwind": 0,
+          "slope": 0
+        }
+      },
+      "stage": 1,
+      "when": {},
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.423 (printed 5-131)",
+        "g1 PDF p.425 (printed 5-133)",
+        "g1 PDF p.427 (printed 5-135)",
+        "g1 PDF p.430 (printed 5-138)",
+        "g1 PDF p.432 (printed 5-140)",
+        "g1 PDF p.434 (printed 5-142)",
+        "g2 PDF p.398 (printed 5-142)",
+        "g2 PDF p.400 (printed 5-144)",
+        "g2 PDF p.402 (printed 5-146)",
+        "g2 PDF p.405 (printed 5-149)",
+        "g2 PDF p.407 (printed 5-151)",
+        "g2 PDF p.409 (printed 5-153)",
+        "g2+ PDF p.22 (printed 22 of 46)",
+        "g2+ PDF p.24 (printed 24 of 46)",
+        "g2+ PDF p.26 (printed 26 of 46)",
+        "g2+ PDF p.28 (printed 28 of 46)"
+      ],
+      "documents": [],
+      "label": "Uphill slope \u22125% to \u22126% of paved landing ground run per 1%",
+      "reader": "equation"
+    },
+    {
+      "name": "landing-run-unpaved",
+      "target": "landing/ground-roll",
+      "operation": "fraction",
+      "value": "landing-distance-unpaved-factor",
+      "driver": null,
+      "basis": {
+        "table": "landing/distance-over-obstacle",
+        "after_stage": null,
+        "pinned": {}
+      },
+      "stage": 1,
+      "when": {
+        "runway-surface": "unpaved"
+      },
+      "where": [],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.423 (printed 5-131)",
+        "g1 PDF p.425 (printed 5-133)",
+        "g1 PDF p.427 (printed 5-135)",
+        "g1 PDF p.430 (printed 5-138)",
+        "g1 PDF p.432 (printed 5-140)",
+        "g1 PDF p.434 (printed 5-142)",
+        "g2 PDF p.398 (printed 5-142)",
+        "g2 PDF p.400 (printed 5-144)",
+        "g2 PDF p.402 (printed 5-146)",
+        "g2 PDF p.405 (printed 5-149)",
+        "g2 PDF p.407 (printed 5-151)",
+        "g2 PDF p.409 (printed 5-153)",
+        "g2+ PDF p.22 (printed 22 of 46)",
+        "g2+ PDF p.24 (printed 24 of 46)",
+        "g2+ PDF p.26 (printed 26 of 46)",
+        "g2+ PDF p.28 (printed 28 of 46)",
+        "g1 PDF p.51 (printed 2-5)",
+        "g2 PDF p.32 (printed 2-6)"
+      ],
+      "documents": [],
+      "label": "Runway surface unpaved +20% of landing distance over obstacle",
+      "reader": "equation"
     },
     {
       "name": "landing-run-wet",
@@ -30227,7 +30432,13 @@
       "when": {
         "runway-contamination": "water"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<=",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "estimated",
@@ -30238,7 +30449,7 @@
         "g2 PDF p.436 (printed 5-180)"
       ],
       "documents": [],
-      "label": "Runway contamination water +100% of landing ground roll"
+      "label": "Runway contamination water, slope at most 0% +100% of landing ground roll"
     },
     {
       "name": "landing-distance-water-dry-run",
@@ -30255,7 +30466,13 @@
       "when": {
         "runway-contamination": "water"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<=",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "estimated",
@@ -30266,7 +30483,151 @@
         "g2 PDF p.436 (printed 5-180)"
       ],
       "documents": [],
-      "label": "Runway contamination water \u2212100% of landing ground roll"
+      "label": "Runway contamination water, slope at most 0% \u2212100% of landing ground roll"
+    },
+    {
+      "name": "landing-distance-water-run-uphill",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": 1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 2,
+        "pinned": {
+          "slope": 0
+        }
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "water"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination water, slope above 0% +100% of landing ground roll",
+      "reader": "table"
+    },
+    {
+      "name": "landing-distance-water-dry-run-uphill",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": -1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 1,
+        "pinned": {
+          "slope": 0
+        }
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "water"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination water, slope above 0% \u2212100% of landing ground roll",
+      "reader": "table"
+    },
+    {
+      "name": "landing-distance-water-run-uphill-equation",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": 1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 2,
+        "pinned": {}
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "water"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination water, slope above 0% +100% of landing ground roll",
+      "reader": "equation"
+    },
+    {
+      "name": "landing-distance-water-dry-run-uphill-equation",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": -1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 1,
+        "pinned": {}
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "water"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination water, slope above 0% \u2212100% of landing ground roll",
+      "reader": "equation"
     },
     {
       "name": "landing-run-slush-wet-snow",
@@ -30307,7 +30668,13 @@
       "when": {
         "runway-contamination": "slush-wet-snow"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<=",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "estimated",
@@ -30318,7 +30685,7 @@
         "g2 PDF p.436 (printed 5-180)"
       ],
       "documents": [],
-      "label": "Runway contamination slush wet snow +100% of landing ground roll"
+      "label": "Runway contamination slush wet snow, slope at most 0% +100% of landing ground roll"
     },
     {
       "name": "landing-distance-slush-wet-snow-dry-run",
@@ -30335,7 +30702,13 @@
       "when": {
         "runway-contamination": "slush-wet-snow"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<=",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "estimated",
@@ -30346,7 +30719,151 @@
         "g2 PDF p.436 (printed 5-180)"
       ],
       "documents": [],
-      "label": "Runway contamination slush wet snow \u2212100% of landing ground roll"
+      "label": "Runway contamination slush wet snow, slope at most 0% \u2212100% of landing ground roll"
+    },
+    {
+      "name": "landing-distance-slush-wet-snow-run-uphill",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": 1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 2,
+        "pinned": {
+          "slope": 0
+        }
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "slush-wet-snow"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination slush wet snow, slope above 0% +100% of landing ground roll",
+      "reader": "table"
+    },
+    {
+      "name": "landing-distance-slush-wet-snow-dry-run-uphill",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": -1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 1,
+        "pinned": {
+          "slope": 0
+        }
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "slush-wet-snow"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination slush wet snow, slope above 0% \u2212100% of landing ground roll",
+      "reader": "table"
+    },
+    {
+      "name": "landing-distance-slush-wet-snow-run-uphill-equation",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": 1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 2,
+        "pinned": {}
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "slush-wet-snow"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination slush wet snow, slope above 0% +100% of landing ground roll",
+      "reader": "equation"
+    },
+    {
+      "name": "landing-distance-slush-wet-snow-dry-run-uphill-equation",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": -1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 1,
+        "pinned": {}
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "slush-wet-snow"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination slush wet snow, slope above 0% \u2212100% of landing ground roll",
+      "reader": "equation"
     },
     {
       "name": "landing-run-dry-snow",
@@ -30403,7 +30920,13 @@
       "when": {
         "runway-contamination": "dry-snow"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<=",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "estimated",
@@ -30414,7 +30937,7 @@
         "g2 PDF p.436 (printed 5-180)"
       ],
       "documents": [],
-      "label": "Runway contamination dry snow +100% of landing ground roll"
+      "label": "Runway contamination dry snow, slope at most 0% +100% of landing ground roll"
     },
     {
       "name": "landing-distance-dry-snow-dry-run",
@@ -30431,7 +30954,13 @@
       "when": {
         "runway-contamination": "dry-snow"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<=",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "estimated",
@@ -30442,7 +30971,151 @@
         "g2 PDF p.436 (printed 5-180)"
       ],
       "documents": [],
-      "label": "Runway contamination dry snow \u2212100% of landing ground roll"
+      "label": "Runway contamination dry snow, slope at most 0% \u2212100% of landing ground roll"
+    },
+    {
+      "name": "landing-distance-dry-snow-run-uphill",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": 1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 2,
+        "pinned": {
+          "slope": 0
+        }
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "dry-snow"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination dry snow, slope above 0% +100% of landing ground roll",
+      "reader": "table"
+    },
+    {
+      "name": "landing-distance-dry-snow-dry-run-uphill",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": -1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 1,
+        "pinned": {
+          "slope": 0
+        }
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "dry-snow"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination dry snow, slope above 0% \u2212100% of landing ground roll",
+      "reader": "table"
+    },
+    {
+      "name": "landing-distance-dry-snow-run-uphill-equation",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": 1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 2,
+        "pinned": {}
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "dry-snow"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination dry snow, slope above 0% +100% of landing ground roll",
+      "reader": "equation"
+    },
+    {
+      "name": "landing-distance-dry-snow-dry-run-uphill-equation",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": -1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 1,
+        "pinned": {}
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "dry-snow"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination dry snow, slope above 0% \u2212100% of landing ground roll",
+      "reader": "equation"
     },
     {
       "name": "landing-run-compact-snow",
@@ -30483,7 +31156,13 @@
       "when": {
         "runway-contamination": "compact-snow"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<=",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "estimated",
@@ -30494,7 +31173,7 @@
         "g2 PDF p.436 (printed 5-180)"
       ],
       "documents": [],
-      "label": "Runway contamination compact snow +100% of landing ground roll"
+      "label": "Runway contamination compact snow, slope at most 0% +100% of landing ground roll"
     },
     {
       "name": "landing-distance-compact-snow-dry-run",
@@ -30511,7 +31190,13 @@
       "when": {
         "runway-contamination": "compact-snow"
       },
-      "where": [],
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<=",
+          "value": 0
+        }
+      ],
       "produces": null,
       "reference": "reference",
       "status": "estimated",
@@ -30522,7 +31207,151 @@
         "g2 PDF p.436 (printed 5-180)"
       ],
       "documents": [],
-      "label": "Runway contamination compact snow \u2212100% of landing ground roll"
+      "label": "Runway contamination compact snow, slope at most 0% \u2212100% of landing ground roll"
+    },
+    {
+      "name": "landing-distance-compact-snow-run-uphill",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": 1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 2,
+        "pinned": {
+          "slope": 0
+        }
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "compact-snow"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination compact snow, slope above 0% +100% of landing ground roll",
+      "reader": "table"
+    },
+    {
+      "name": "landing-distance-compact-snow-dry-run-uphill",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": -1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 1,
+        "pinned": {
+          "slope": 0
+        }
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "compact-snow"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination compact snow, slope above 0% \u2212100% of landing ground roll",
+      "reader": "table"
+    },
+    {
+      "name": "landing-distance-compact-snow-run-uphill-equation",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": 1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 2,
+        "pinned": {}
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "compact-snow"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination compact snow, slope above 0% +100% of landing ground roll",
+      "reader": "equation"
+    },
+    {
+      "name": "landing-distance-compact-snow-dry-run-uphill-equation",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": -1.0,
+      "driver": null,
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": 1,
+        "pinned": {}
+      },
+      "stage": 2,
+      "when": {
+        "runway-contamination": "compact-snow"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "g1 PDF p.460 (printed 5-168)",
+        "g1 PDF p.461 (printed 5-169)",
+        "g2 PDF p.435 (printed 5-179)",
+        "g2 PDF p.436 (printed 5-180)"
+      ],
+      "documents": [],
+      "label": "Runway contamination compact snow, slope above 0% \u2212100% of landing ground roll",
+      "reader": "equation"
     },
     {
       "name": "contaminated-ground-roll-minimum",

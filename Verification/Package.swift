@@ -6,7 +6,7 @@ import PackageDescription
 let (library, libraryIdentity): (Package.Dependency, String) = {
   guard let path = Context.environment["AIRCRAFT_PERFORMANCE_PATH"], !path.isEmpty else {
     return (
-      .package(url: "https://github.com/SF50-TOLD/SF50-Performance.git", from: "3.1.0"),
+      .package(url: "https://github.com/SF50-TOLD/SF50-Performance.git", from: "3.2.0"),
       "SF50-Performance"
     )
   }

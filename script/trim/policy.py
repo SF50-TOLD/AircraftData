@@ -336,7 +336,10 @@ TABLES = {
     **MARGIN,
 }
 
+READER = scalars("reader", of=one_of("table", "equation"))  # format 3
+
 MODIFIERS = {
+    **READER,
     **scalars("name", "target", "value", "produces", "reference", "with_documents"),
     **scalars("operation", of=one_of("fraction", "add", "replace", "scale")),
     **scalars("stage", of=NUMBER),
@@ -358,6 +361,7 @@ MODIFIERS = {
 }
 
 COMBINATIONS = {
+    **READER,
     **scalars("name", "produces"),
     **scalars("rule", of=RULE),
     **scalars("coefficient", of=NUMBER),
@@ -397,6 +401,7 @@ SOLUTIONS = {
 }
 
 REFUSALS = {  # format 3
+    **READER,
     **scalars("kind", of=one_of("unsupported", "unextracted", "ineffective", "unselected")),
     **selections("conditions"),
     **lists("identities", "except", "several"),

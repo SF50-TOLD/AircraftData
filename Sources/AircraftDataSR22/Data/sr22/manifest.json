@@ -3,6 +3,7 @@
   "features": [
     "embodied-selection",
     "extrapolation-uncertainty",
+    "reader-rules",
     "segment-start-bounds",
     "undirected-inputs"
   ],
@@ -38349,6 +38350,55 @@
       "label": "Downhill slope \u22127% to \u221214% of takeoff ground roll per 1%"
     },
     {
+      "name": "takeoff-downhill-distance-perspective-touch-plus",
+      "target": "takeoff/distance-over-obstacle",
+      "operation": "fraction",
+      "value": "takeoff-run-downhill-factor",
+      "driver": {
+        "variable": "slope",
+        "per": 1,
+        "pivot": 0,
+        "side": "below",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": {
+        "table": "takeoff/ground-roll",
+        "after_stage": null,
+        "pinned": {}
+      },
+      "stage": 1,
+      "when": {},
+      "where": [
+        {
+          "variable": "slope",
+          "operator": "<",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "perspective-touch-plus PDF p.208 (printed 5-20)",
+        "perspective-touch-plus PDF p.210 (printed 5-22)"
+      ],
+      "documents": [
+        "perspective-touch-plus"
+      ],
+      "label": "Downhill slope \u22127% to \u221214% of takeoff ground roll per 1%",
+      "reader": "equation"
+    },
+    {
       "name": "takeoff-dry-grass-run",
       "target": "takeoff/ground-roll",
       "operation": "fraction",
@@ -38837,6 +38887,60 @@
         "g3-wing"
       ],
       "label": "Uphill slope \u22129% of landing ground roll per 1%"
+    },
+    {
+      "name": "landing-uphill-distance-perspective-touch-plus",
+      "target": "landing/distance-over-obstacle",
+      "operation": "fraction",
+      "value": "landing-run-uphill-factor",
+      "driver": {
+        "variable": "slope",
+        "per": -1,
+        "pivot": 0,
+        "side": "above",
+        "clamp": [
+          null,
+          null
+        ],
+        "rounding": "continuous",
+        "limits": [
+          null,
+          null
+        ],
+        "unit": null,
+        "round_share": null
+      },
+      "basis": {
+        "table": "landing/ground-roll",
+        "after_stage": null,
+        "pinned": {}
+      },
+      "stage": 1,
+      "when": {
+        "flaps": "100",
+        "airframe-ice": "clean"
+      },
+      "where": [
+        {
+          "variable": "slope",
+          "operator": ">",
+          "value": 0
+        }
+      ],
+      "produces": null,
+      "reference": "reference",
+      "status": "estimated",
+      "sources": [
+        "perspective-touch-plus PDF p.239 (printed 5-51)",
+        "perspective-touch-plus PDF p.241 (printed 5-53)",
+        "perspective-touch-plus PDF p.243 (printed 5-55)",
+        "perspective-touch-plus PDF p.245 (printed 5-57)"
+      ],
+      "documents": [
+        "perspective-touch-plus"
+      ],
+      "label": "Uphill slope \u22129% of landing ground roll per 1%",
+      "reader": "equation"
     },
     {
       "name": "landing-downhill-run",
